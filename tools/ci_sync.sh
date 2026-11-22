@@ -1,0 +1,75 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# CI entrypoint for scheduled/manual Wahapedia 11e -> BSData JSON sync.
+#
+# Environment variables:
+#   FORCE_SYNC         - "true" to rebuild even if Last_update.csv is unchanged (default: false)
+#   SYNC_MODE          - "commit" (push directly to target branch) or "mr" (open a GitLab MR)
+#   GITLAB_SYNC_TOKEN  - GitLab Project Access Token with write_repository scope
+#   GITLAB_SYNC_NAME   - Git commit author name (default: Wahapedia Sync Bot)
+#   GITLAB_SYNC_EMAIL  - Git commit author email
+#   REPORT_DIR         - Directory for sync summary artifacts (default: reports)
+
+REPORT_DIR="${REPORT_DIR:-reports}"
+SYNC_MODE="${SYNC_MODE:-commit}"
+FORCE_SYNC="${FORCE_SYNC:-false}"
+
+mkdir -p "$REPORT_DIR"
+
+echo "==> Running unit tests before sync..."
+python3 -m unittest discover -s tests -v
+
+echo "==> Running Wahapedia 11e sync (FORCE_SYNC=${FORCE_SYNC})..."
+SYNC_ARGS=(sync --report-dir "$REPORT_DIR")
+if [ "$FORCE_SYNC" = "true" ]; then
+  SYNC_ARGS+=(--force)
+fi
+python3 -m tools.wahapedia_sync "${SYNC_ARGS[@]}"
+
+echo "==> Verifying tests and schema validation after sync..."
+python3 -m unittest discover -s tests -v
+python3 -m tools.wahapedia_sync validate
+
+if git diff --quiet && [ -z "$(git status --porcelain -- '*.json' .wahapedia-state.json)" ]; then
+  echo "==> No catalogue or manifest changes detected. Nothing to commit."
+  exit 0
+fi
+
+echo "==> Changed files:"
+git status --short -- '*.json' .wahapedia-state.json
+
+if [ -z "${GITLAB_SYNC_TOKEN:-}" ]; then
+  echo "WARNING: GITLAB_SYNC_TOKEN is not set; skipping git commit/push."
+  exit 0
+fi
+
+if [ -n "${CI_SERVER_TLS_CA_FILE:-}" ] && [ -f "${CI_SERVER_TLS_CA_FILE}" ]; then
+  git config http.sslCAInfo "${CI_SERVER_TLS_CA_FILE}"
+fi
+
+git config user.name "${GITLAB_SYNC_NAME:-Wahapedia Sync Bot}"
+git config user.email "${GITLAB_SYNC_EMAIL:-wahapedia-sync-bot@users.noreply.gitlab.local}"
+
+LAST_UPDATE="$(python3 -c 'import json; print(json.load(open(".wahapedia-state.json")).get("wahapedia_last_update", "unknown"))')"
+TARGET_BRANCH="${CI_COMMIT_REF_NAME:-main}"
+REMOTE_URL="https://oauth2:${GITLAB_SYNC_TOKEN}@${CI_SERVER_HOST}/${CI_PROJECT_PATH}.git"
+
+git add -- '*.json' .wahapedia-state.json
+git commit -m "chore(wahapedia): sync 11e catalogues (${LAST_UPDATE})"
+
+if [ "$SYNC_MODE" = "mr" ]; then
+  BRANCH_SLUG="$(echo "$LAST_UPDATE" | tr ' :' '--' | tr -cd '0-9-')"
+  SYNC_BRANCH="wahapedia/sync-${BRANCH_SLUG:-latest}"
+  echo "==> Pushing to branch ${SYNC_BRANCH} and opening Merge Request -> ${TARGET_BRANCH}..."
+  git push --force "$REMOTE_URL" "HEAD:refs/heads/${SYNC_BRANCH}" \
+    -o merge_request.create \
+    -o "merge_request.target=${TARGET_BRANCH}" \
+    -o "merge_request.title=chore(wahapedia): sync 11e catalogues (${LAST_UPDATE})" \
+    -o merge_request.remove_source_branch
+else
+  echo "==> Pushing updated catalogues directly to ${TARGET_BRANCH}..."
+  git push "$REMOTE_URL" "HEAD:refs/heads/${TARGET_BRANCH}"
+fi
+
+echo "==> Sync push complete (${LAST_UPDATE})."

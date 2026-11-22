@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import csv
+import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass
@@ -11,6 +12,8 @@ from pathlib import Path
 from .config import WAHAPEDIA_BASE_URL, WAHAPEDIA_CSV_FILES
 
 USER_AGENT = "wh40k-11e-wahapedia-sync/1.0 (+https://wahapedia.ru)"
+DEFAULT_RETRIES = 3
+DEFAULT_BACKOFF_SECONDS = 2.0
 
 
 @dataclass
@@ -39,10 +42,26 @@ class WahapediaDataset:
     detachments_chapter_dp: list[dict[str, str]]
 
 
-def _http_get_bytes(url: str, timeout: int = 30) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read()
+def _http_get_bytes(
+    url: str,
+    timeout: int = 30,
+    retries: int = DEFAULT_RETRIES,
+    backoff: float = DEFAULT_BACKOFF_SECONDS,
+) -> bytes:
+    last_exc: Exception | None = None
+    for attempt in range(1, max(1, retries) + 1):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read()
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            last_exc = exc
+            if isinstance(exc, urllib.error.HTTPError) and 400 <= exc.code < 500 and exc.code != 429:
+                raise
+            if attempt < retries:
+                time.sleep(backoff * (2 ** (attempt - 1)))
+    assert last_exc is not None
+    raise last_exc
 
 
 def fetch_remote_last_update(base_url: str = WAHAPEDIA_BASE_URL, timeout: int = 30) -> str:

@@ -8,10 +8,11 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .builder import build_catalogues
+from .builder import BuildStats, build_catalogues
 from .config import GAME_SYSTEM_FILENAME, STATE_FILENAME, WAHAPEDIA_BASE_URL
 from .fetcher import download_all_csvs, fetch_remote_last_update, load_dataset
 from .ids import GameSystemIndex
+from .manifest import MANIFEST_FILENAME, build_manifest, build_pages_site, write_manifest
 from .validator import validate_catalogues
 
 
@@ -39,6 +40,49 @@ def _write_state(repo_dir: Path, last_update: str, summary: dict) -> None:
     (repo_dir / STATE_FILENAME).write_text(
         json.dumps(payload, indent=2) + "\n", encoding="utf-8"
     )
+
+
+def _write_sync_report(
+    report_dir: Path,
+    status: str,
+    previous_ts: str,
+    current_ts: str,
+    stats: list[BuildStats],
+) -> None:
+    report_dir.mkdir(parents=True, exist_ok=True)
+    summary = {
+        "status": status,
+        "generated_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "previous_wahapedia_last_update": previous_ts,
+        "current_wahapedia_last_update": current_ts,
+        "catalogues": len(stats),
+        "units": sum(s.units for s in stats),
+        "detachments": sum(s.detachments for s in stats),
+        "enhancements": sum(s.enhancements for s in stats),
+        "wargear_groups": sum(s.wargear_groups for s in stats),
+    }
+    (report_dir / "sync-summary.json").write_text(
+        json.dumps(summary, indent=2) + "\n", encoding="utf-8"
+    )
+    lines = [
+        "# Wahapedia 11e Sync Summary",
+        "",
+        f"- **Status:** `{status}`",
+        f"- **Previous Wahapedia timestamp:** `{previous_ts or 'none'}`",
+        f"- **Current Wahapedia timestamp:** `{current_ts or 'unknown'}`",
+        f"- **Catalogues built:** {summary['catalogues']}",
+        f"- **Units:** {summary['units']} | **Detachments:** {summary['detachments']} | **Enhancements:** {summary['enhancements']} | **Wargear groups/options:** {summary['wargear_groups']}",
+        "",
+    ]
+    if stats:
+        lines.append("| Catalogue | Units | Legends | Detachments | Enhancements | Wargear |")
+        lines.append("| --- | ---: | ---: | ---: | ---: | ---: |")
+        for s in stats:
+            lines.append(
+                f"| {s.filename} | {s.units} | {s.legends_units} | {s.detachments} | {s.enhancements} | {s.wargear_groups} |"
+            )
+        lines.append("")
+    (report_dir / "sync-summary.md").write_text("\n".join(lines), encoding="utf-8")
 
 
 def cmd_check(args: argparse.Namespace) -> int:
@@ -111,6 +155,7 @@ def cmd_build(args: argparse.Namespace) -> int:
                 "wargear_groups": total_wg,
             },
         )
+        write_manifest(repo_dir)
     return 0
 
 
@@ -137,9 +182,39 @@ def cmd_validate(args: argparse.Namespace) -> int:
     return 1 if err_total else 0
 
 
+def cmd_manifest(args: argparse.Namespace) -> int:
+    repo_dir = Path(args.repo_dir).resolve()
+    if args.check:
+        expected = build_manifest(repo_dir)
+        manifest_path = repo_dir / MANIFEST_FILENAME
+        if not manifest_path.exists():
+            print(f"FAIL: {MANIFEST_FILENAME} is missing. Run 'manifest' to generate it.", file=sys.stderr)
+            return 1
+        actual = json.loads(manifest_path.read_text(encoding="utf-8"))
+        if actual != expected:
+            print(f"FAIL: {MANIFEST_FILENAME} is out of date. Run 'python3 -m tools.wahapedia_sync manifest'.", file=sys.stderr)
+            return 1
+        print(f"OK   {MANIFEST_FILENAME} matches {len(expected['catalogues'])} catalogues.")
+        return 0
+
+    if args.pages_dir:
+        pages_dir = Path(args.pages_dir).resolve()
+        manifest = build_pages_site(repo_dir, pages_dir)
+        print(
+            f"Built GitLab Pages bundle in {pages_dir} "
+            f"({len(manifest['catalogues'])} catalogues + {GAME_SYSTEM_FILENAME} + index.json + index.html)."
+        )
+        return 0
+
+    manifest = write_manifest(repo_dir)
+    print(f"Wrote {repo_dir / MANIFEST_FILENAME} ({len(manifest['catalogues'])} catalogues).")
+    return 0
+
+
 def cmd_sync(args: argparse.Namespace) -> int:
     repo_dir = Path(args.repo_dir).resolve()
     cache_dir = Path(args.cache_dir).resolve()
+    report_dir = Path(args.report_dir).resolve() if args.report_dir else None
     state = _read_state(repo_dir)
     local_ts = state.get("wahapedia_last_update", "")
 
@@ -147,6 +222,8 @@ def cmd_sync(args: argparse.Namespace) -> int:
         remote_ts = fetch_remote_last_update(base_url=args.base_url)
         if not args.force and remote_ts == local_ts:
             print(f"Already up to date with Wahapedia ({remote_ts}). Use --force to rebuild.")
+            if report_dir:
+                _write_sync_report(report_dir, "up_to_date", local_ts, remote_ts, [])
             return 0
         print(f"Wahapedia update detected ({local_ts or 'none'} -> {remote_ts}); downloading CSVs...")
         download_all_csvs(cache_dir=cache_dir, base_url=args.base_url)
@@ -162,6 +239,8 @@ def cmd_sync(args: argparse.Namespace) -> int:
         for r in results:
             for e in r.errors[:5]:
                 print(f"  [{r.filename}] {e}", file=sys.stderr)
+        if report_dir:
+            _write_sync_report(report_dir, "validation_failed", local_ts, dataset.last_update, stats)
         return 1
 
     _write_state(
@@ -175,8 +254,13 @@ def cmd_sync(args: argparse.Namespace) -> int:
             "wargear_groups": sum(s.wargear_groups for s in stats),
         },
     )
+    write_manifest(repo_dir)
+
+    if report_dir:
+        _write_sync_report(report_dir, "synced", local_ts, dataset.last_update, stats)
+
     print(
-        f"Sync complete: {len(stats)} catalogues rebuilt and validated "
+        f"Sync complete: {len(stats)} catalogues rebuilt, validated, and indexed "
         f"(Wahapedia last_update={dataset.last_update})."
     )
     return 0
@@ -220,7 +304,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_build.add_argument("--catalogue", action="append", help="Build only specific catalogue filename(s).")
     p_build.add_argument("--faction", action="append", help="Build only specific Wahapedia faction_id(s).")
     p_build.add_argument("--dry-run", action="store_true", help="Build in memory without writing files.")
-    p_build.add_argument("--update-state", action="store_true", help="Write .wahapedia-state.json after full build.")
+    p_build.add_argument("--update-state", action="store_true", help="Write .wahapedia-state.json and index.json.")
     p_build.set_defaults(func=cmd_build)
 
     p_val = sub.add_parser("validate", help="Validate BSData JSON catalogues.")
@@ -228,9 +312,15 @@ def build_parser() -> argparse.ArgumentParser:
     p_val.add_argument("-v", "--verbose", action="store_true", help="Show per-catalogue OK lines.")
     p_val.set_defaults(func=cmd_validate)
 
-    p_sync = sub.add_parser("sync", help="Check, fetch, build, validate, and update state.")
+    p_man = sub.add_parser("manifest", help="Generate or verify index.json and GitLab Pages bundle.")
+    p_man.add_argument("--check", action="store_true", help="Fail if index.json is missing or stale.")
+    p_man.add_argument("--pages-dir", help="Build full GitLab Pages static site into this directory.")
+    p_man.set_defaults(func=cmd_manifest)
+
+    p_sync = sub.add_parser("sync", help="Check, fetch, build, validate, and update state/manifest.")
     p_sync.add_argument("--force", action="store_true", help="Rebuild even if Last_update.csv has not changed.")
     p_sync.add_argument("--skip-fetch", action="store_true", help="Use already-cached CSVs without network.")
+    p_sync.add_argument("--report-dir", help="Optional directory for sync-summary.{json,md} reports.")
     p_sync.set_defaults(func=cmd_sync)
 
     return parser

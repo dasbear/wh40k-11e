@@ -28,7 +28,9 @@
 !/tests
 !/tests/**
 
-# Ignore Python bytecode and local Wahapedia CSV cache
+# Ignore Python bytecode, local Wahapedia CSV cache, and CI build outputs
 __pycache__/
 *.py[cod]
 .wahapedia-cache/
+public/
+reports/

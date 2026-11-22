@@ -10,8 +10,9 @@ from pathlib import Path
 
 from tools.wahapedia_sync.builder import build_catalogues
 from tools.wahapedia_sync.config import GAME_SYSTEM_FILENAME
-from tools.wahapedia_sync.fetcher import WahapediaDataset
+from tools.wahapedia_sync.fetcher import WahapediaDataset, _http_get_bytes
 from tools.wahapedia_sync.ids import GameSystemIndex, det_id
+from tools.wahapedia_sync.manifest import build_manifest, build_pages_site, write_manifest
 from tools.wahapedia_sync.parsers import (
     parse_default_loadout,
     parse_model_costs,
@@ -20,6 +21,8 @@ from tools.wahapedia_sync.parsers import (
 )
 from tools.wahapedia_sync.text_utils import extract_li_items, html_to_inline, html_to_text
 from tools.wahapedia_sync.validator import validate_catalogues
+from unittest import mock
+import urllib.error
 
 REPO_DIR = Path(__file__).resolve().parents[1]
 
@@ -264,6 +267,58 @@ class TestBuilderAndValidator(unittest.TestCase):
     def test_det_id_format(self) -> None:
         gid = det_id("a", "b", "c")
         self.assertRegex(gid, r"^[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}$")
+
+    def test_manifest_and_pages_bundle(self) -> None:
+        gs = GameSystemIndex.from_file(REPO_DIR / GAME_SYSTEM_FILENAME)
+        ds = self._sample_dataset()
+
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp)
+            shutil.copy(REPO_DIR / GAME_SYSTEM_FILENAME, p / GAME_SYSTEM_FILENAME)
+            shutil.copy(REPO_DIR / "Unaligned Forces.json", p / "Unaligned Forces.json")
+            build_catalogues(ds, p, gs, filter_filenames={"Orks.json"}, write=True)
+
+            manifest = write_manifest(p)
+            self.assertEqual(manifest["schemaVersion"], 1)
+            self.assertEqual(manifest["gameSystem"]["filename"], GAME_SYSTEM_FILENAME)
+            self.assertEqual(len(manifest["gameSystem"]["sha256"]), 64)
+            orks_m = next(c for c in manifest["catalogues"] if c["filename"] == "Orks.json")
+            self.assertEqual(orks_m["unitCount"], 3)
+            self.assertEqual(orks_m["detachmentCount"], 1)
+            self.assertEqual(orks_m["enhancementCount"], 1)
+            self.assertEqual(build_manifest(p), manifest)
+
+            pub = p / "public"
+            build_pages_site(p, pub)
+            self.assertTrue((pub / "index.json").exists())
+            self.assertTrue((pub / "index.html").exists())
+            self.assertTrue((pub / "Orks.json").exists())
+            self.assertTrue((pub / GAME_SYSTEM_FILENAME).exists())
+            self.assertIn("Powered by Wahapedia", (pub / "index.html").read_text(encoding="utf-8"))
+
+    def test_http_get_bytes_retries_transient_errors(self) -> None:
+        class _Resp:
+            def __enter__(self) -> "_Resp":
+                return self
+
+            def __exit__(self, *args: object) -> None:
+                return None
+
+            def read(self) -> bytes:
+                return b"ok"
+
+        calls = {"n": 0}
+
+        def fake_urlopen(req: object, timeout: int = 30) -> _Resp:
+            calls["n"] += 1
+            if calls["n"] < 2:
+                raise urllib.error.URLError("transient")
+            return _Resp()
+
+        with mock.patch("urllib.request.urlopen", side_effect=fake_urlopen):
+            data = _http_get_bytes("https://example.invalid/test.csv", retries=3, backoff=0.0)
+        self.assertEqual(data, b"ok")
+        self.assertEqual(calls["n"], 2)
 
 
 if __name__ == "__main__":

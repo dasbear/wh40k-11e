@@ -31,6 +31,11 @@ python3 -m tools.wahapedia_sync build --catalogue "Orks.json"
 # Validate all generated BSData JSON catalogues
 python3 -m tools.wahapedia_sync validate -v
 
+# Regenerate or verify index.json (list-builder manifest) and build GitLab Pages bundle
+python3 -m tools.wahapedia_sync manifest
+python3 -m tools.wahapedia_sync manifest --check
+python3 -m tools.wahapedia_sync manifest --pages-dir public
+
 # Run the unit & integration test suite
 python3 -m unittest discover -s tests -v
 ```
@@ -38,6 +43,7 @@ python3 -m unittest discover -s tests -v
 ### What Gets Generated
 
 - **Preserved BSData IDs & Schema:** Keeps existing catalogue `id`s, filenames, `gameSystemId` (`sys-352e-adc2-7639-d610`), profile types, cost types, and core GameSystem rule/category links.
+- **List-Builder Manifest (`index.json`) & GitLab Pages Feed:** `index.json` catalogs `Warhammer 40,000.json` and all 44 catalogues with `id`, `name`, `urlPath`, `revision`, `library`, `factionIds`, `catalogueLinks`, unit/detachment/enhancement counts, byte sizes, and SHA-256 checksums. On every push to `main`, GitLab Pages publishes `index.json`, `index.html`, and every `.json` catalogue over HTTPS.
 - **11th Edition Rules Fidelity:**
   - Multi-size `Unit Size` groups with accurate points deltas.
   - 11th Edition tiered copy surcharges (`YOUR 2ND+`, `YOUR 3RD+`, `YOUR 4TH+ UNIT COSTS`) via `localConditionGroups` (`before` + `instanceOf`).
@@ -47,10 +53,27 @@ python3 -m unittest discover -s tests -v
   - `Leading` / `Supporting` associations from `Datasheets_leader.csv`, Legends gating via `Show Legends`, and clean plain-text rule descriptions.
   - Space Marine chapter catalogues inherit `Imperium - Space Marines.json` without duplicating root `Detachment` / `Warlord` / `Enhancements` entries.
 
-### GitLab CI Scheduled Automation (`.gitlab-ci.yml`)
+### GitLab CI/CD Automation (`.gitlab-ci.yml`)
 
-1. In GitLab (**Settings -> Access Tokens**), create a Project Access Token with the `write_repository` scope (Maintainer or Developer role if pushing to a protected branch).
-2. In **Settings -> CI/CD -> Variables**, add `GITLAB_SYNC_TOKEN` (masked & protected) set to that token.
-3. In **Build -> Pipeline schedules**, create a schedule (e.g., daily at `06:00` UTC) on `main`.
+The pipeline has three stages:
 
-When the schedule runs, GitLab CI checks Wahapedia's `Last_update.csv`; if new data is available, it downloads the CSVs, rebuilds and validates all 43 catalogues, updates `.wahapedia-state.json`, and pushes a commit with `[skip ci]`.
+1. **`test_and_validate`** (pushes & MRs): Runs `unittest`, validates all 43 generated catalogues, and verifies `index.json` is up to date.
+2. **`sync_wahapedia`** (daily schedule at `06:00 UTC` or manual web trigger): Runs [`tools/ci_sync.sh`](tools/ci_sync.sh) under `resource_group: wahapedia-sync`. Checks `Last_update.csv`; if updated, rebuilds and validates all catalogues + `index.json`, saves `reports/sync-summary.{md,json}` as an artifact, and pushes directly to `main` (triggering `test_and_validate` + `pages`). Set `SYNC_MODE=mr` to open a Merge Request instead, or `FORCE_SYNC=true` to force a rebuild.
+3. **`pages`** (pushes to `main`): Builds `public/` (`index.html`, `index.json`, `Warhammer 40,000.json`, and all catalogues) and publishes GitLab Pages.
+
+#### One-Step GitLab Setup (`tools/setup_gitlab_ci.py`)
+
+Create a GitLab Project Access Token with `write_repository` scope (for `GITLAB_SYNC_TOKEN`) and use an `api`-scoped token to configure the project automatically:
+
+```bash
+export GITLAB_ADMIN_TOKEN="<token with api scope>"
+export GITLAB_SYNC_TOKEN="<project access token with write_repository scope>"
+
+# Preview changes first
+python3 tools/setup_gitlab_ci.py --dry-run
+
+# Configure GITLAB_SYNC_TOKEN variable + daily 06:00 UTC schedule on main
+python3 tools/setup_gitlab_ci.py --cron "0 6 * * *" --ref main
+```
+
+(Pass `--insecure` if your self-hosted GitLab uses a self-signed certificate, or `--trigger` to run the first scheduled sync immediately.)

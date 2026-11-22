@@ -1,0 +1,50 @@
+stages:
+  - test
+  - sync
+
+variables:
+  PYTHON_IMAGE: "python:3.12-slim"
+
+test_sync_pipeline:
+  stage: test
+  image: $PYTHON_IMAGE
+  script:
+    - python3 -m unittest discover -s tests -v
+    - python3 -m tools.wahapedia_sync validate
+  rules:
+    - if: '$CI_PIPELINE_SOURCE != "schedule"'
+
+sync_wahapedia:
+  stage: sync
+  image: $PYTHON_IMAGE
+  script:
+    - apt-get update -qq && apt-get install -y -qq git ca-certificates >/dev/null
+    - |
+      set -euo pipefail
+      if [ "${FORCE_SYNC:-false}" = "true" ]; then
+        python3 -m tools.wahapedia_sync sync --force
+      else
+        python3 -m tools.wahapedia_sync sync
+      fi
+    - |
+      if git diff --quiet && [ -z "$(git status --porcelain)" ]; then
+        echo "No catalogue changes to commit."
+        exit 0
+      fi
+    - |
+      if [ -z "${GITLAB_SYNC_TOKEN:-}" ]; then
+        echo "GITLAB_SYNC_TOKEN is not set; skipping automatic git push."
+        git status --short
+        exit 0
+      fi
+      git config user.name "${GITLAB_SYNC_NAME:-Wahapedia Sync Bot}"
+      git config user.email "${GITLAB_SYNC_EMAIL:-wahapedia-sync-bot@users.noreply.gitlab.local}"
+      REMOTE_URL="https://oauth2:${GITLAB_SYNC_TOKEN}@${CI_SERVER_HOST}/${CI_PROJECT_PATH}.git"
+      LAST_UPDATE=$(python3 -c 'import json; print(json.load(open(".wahapedia-state.json")).get("wahapedia_last_update", "unknown"))')
+      git add *.json .wahapedia-state.json
+      git commit -m "chore(wahapedia): sync 11e catalogues (${LAST_UPDATE}) [skip ci]"
+      git push "$REMOTE_URL" "HEAD:${CI_COMMIT_REF_NAME}"
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "schedule"'
+    - if: '$CI_PIPELINE_SOURCE == "web"'
+      when: manual

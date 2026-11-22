@@ -2,45 +2,777 @@
   "catalogue": {
     "name": "Imperium - Adeptus Astartes - Raven Guard",
     "id": "6e59-e1ee-47ad-6ce5",
+    "authorName": "Wahapedia Sync (Powered by Wahapedia)",
+    "authorUrl": "https://wahapedia.ru/wh40k11ed/",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-352e-adc2-7639-d610",
-    "gameSystemRevision": 1,
+    "gameSystemRevision": 16,
     "library": false,
-    "revision": 4,
+    "revision": 5,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
-      {"name": "Imperium - Space Marines", "id": "4142-7347-ddc2-705a", "importRootEntries": true, "targetId": "e0af-67df-9d63-8fb7", "type": "catalogue"},
       {
-        "name": "Imperium - Imperial Knights - Library",
-        "id": "9a99-a0ad-519f-4619",
+        "name": "Imperium - Space Marines",
+        "id": "1781-00c2-4c9e-6572",
         "importRootEntries": true,
-        "targetId": "1b6d-dc06-5db9-c7d1",
+        "targetId": "e0af-67df-9d63-8fb7",
         "type": "catalogue"
+      }
+    ],
+    "categoryEntries": [
+      {
+        "name": "Aethon Shaan",
+        "id": "390b-d2ba-3875-a307",
+        "hidden": false
       },
-      {"name": "Imperium - Agents of the Imperium", "id": "d580-ac13-6238-5511", "importRootEntries": true, "targetId": "b00-cd86-4b4c-97ba", "type": "catalogue"}
-    ],
-    "entryLinks": [
-      {"name": "Kayvaan Shrike", "id": "8ec7-1c8b-5540-5f14", "hidden": false, "import": true, "targetId": "339f-9776-243d-69a6", "type": "selectionEntry"},
-      {"name": "Aethon Shaan", "id": "5519-9de6-e650-d2c7", "hidden": false, "import": true, "targetId": "cbb9-15e9-16ae-6597", "type": "selectionEntry"}
-    ],
-    "infoLinks": [{"name": "Lone Operative", "id": "cf46-1303-160c-bc8d", "hidden": false, "targetId": "a8a0-8fe7-898-e0f3", "type": "rule"}],
-    "sharedSelectionEntries": [
+      {
+        "name": "Assault Intercessors With Jump Packs",
+        "id": "f4bb-c8fe-6264-c5b6",
+        "hidden": false
+      },
+      {
+        "name": "Chapter Master",
+        "id": "4d18-6c47-de63-c36c",
+        "hidden": false
+      },
       {
         "name": "Kayvaan Shrike",
-        "id": "339f-9776-243d-69a6",
+        "id": "2bc7-4f0a-a01c-01ed",
+        "hidden": false
+      },
+      {
+        "name": "Phobos",
+        "id": "de41-19b4-5cd0-d7fe",
+        "hidden": false
+      },
+      {
+        "name": "Tacticus",
+        "id": "605e-bca7-4380-381e",
+        "hidden": false
+      },
+      {
+        "name": "Vanguard Veteran Squad With Jump Packs",
+        "id": "79e1-24b2-101b-b160",
+        "hidden": false
+      }
+    ],
+    "entryLinks": [
+      {
+        "name": "Aethon Shaan",
+        "id": "7f24-83e8-6e31-ce1c",
+        "hidden": false,
+        "import": true,
+        "targetId": "353a-5097-3d69-bed0",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Kayvaan Shrike",
+        "id": "7e44-145d-99e6-3ab7",
+        "hidden": false,
+        "import": true,
+        "targetId": "43af-1ffa-6a6e-2d76",
+        "type": "selectionEntry"
+      }
+    ],
+    "sharedRules": [
+      {
+        "name": "Blackwing Mantle (Once per phase, per army)",
+        "id": "6054-06c4-0dba-53a9",
+        "hidden": false,
+        "description": "You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that stratagem this phase. If you do:\n\n- That use is -1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase."
+      },
+      {
+        "name": "Combat Doctrines",
+        "id": "e040-627c-1e84-4995",
+        "hidden": false,
+        "description": "At the start of your Command phase, you can select one combat doctrine listed below. If you do, that combat doctrine is active for friendly ADEPTUS ASTARTES units with this ability until the start of your next Command phase.\n\nASSAULT DOCTRINEWhen this unit is selected to make an advance move, that advance move does not prevent this unit from being eligible to declare a charge.\n\nDEVASTATOR DOCTRINEThis unit's ranged attacks have [ASSAULT].\n\nTACTICAL DOCTRINEWhen this unit is selected to make a fall-back move, that fall-back move does not prevent this unit from being eligible to shoot and eligible to declare a charge.\nUnless otherwise stated:\n\n- You can only select each combat doctrine once per battle.\n- Only one combat doctrine can be active for each unit. If a rule makes a combat doctrine active for a unit, any combat doctrine previously active for that unit is no longer active for that unit."
+      },
+      {
+        "name": "Echo of the Ravenspire",
+        "id": "cd85-c987-ee97-53b1",
+        "hidden": false,
+        "description": "At the end of your opponent's Fight phase, if this unit is unengaged, you can place this unit in strategic reserves."
+      },
+      {
+        "name": "Master of Shadows",
+        "id": "96e4-dbd2-3dbe-6c8e",
+        "hidden": false,
+        "description": "In your Command phase, you can select one friendly Adeptus Astartes Infantry unit. You can re-roll charge rolls for that unit until the start of your next Command phase."
+      },
+      {
+        "name": "Transhuman Strategist",
+        "id": "903c-fd30-aa67-0a1e",
+        "hidden": false,
+        "description": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+      },
+      {
+        "name": "Trifold Path of Shadow",
+        "id": "f136-6bfe-7f15-8290",
+        "hidden": false,
+        "description": "This unit has:\n\n- Stealth.\n- -3\" detection range."
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "name": "Aethon Shaan",
+        "id": "353a-5097-3d69-bed0",
         "hidden": false,
         "import": true,
         "type": "model",
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "e8c9-50df-86b4-2264",
+            "primary": true,
+            "targetId": "4f3a-f0f7-6647-348d"
+          },
+          {
+            "name": "Explosives",
+            "id": "fb63-29f0-0a6e-1a88",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Jump Pack",
+            "id": "a40b-24f0-572a-38a4",
+            "primary": false,
+            "targetId": "dda2-bb0a-215e-ad9c"
+          },
+          {
+            "name": "Tacticus",
+            "id": "5a87-6ab7-7034-f7ca",
+            "primary": false,
+            "targetId": "605e-bca7-4380-381e"
+          },
+          {
+            "name": "Smoke",
+            "id": "b159-e997-0f91-3db8",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Fly",
+            "id": "4dc0-79dc-c8a7-b428",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Imperium",
+            "id": "8a6d-d98b-f928-9296",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Infantry",
+            "id": "b258-f000-2eac-7657",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Chapter Master",
+            "id": "2777-78c5-2d28-6e50",
+            "primary": false,
+            "targetId": "4d18-6c47-de63-c36c"
+          },
+          {
+            "name": "Character",
+            "id": "fb9c-ddfd-b88e-41d1",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Aethon Shaan",
+            "id": "e7db-d6d7-954f-ce63",
+            "primary": false,
+            "targetId": "390b-d2ba-3875-a307"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "9550-5870-5707-ab9b",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Faction: Raven Guard",
+            "id": "7f54-2b89-8990-fabd",
+            "primary": false,
+            "targetId": "84b7-7194-3b84-1b0c"
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 105
+          },
+          {
+            "name": "Crusade Points",
+            "typeId": "b03b-c239-15a5-da55",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Battle Honours",
+            "typeId": "75bb-ded1-c86d-bdf0",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Experience",
+            "typeId": "a623-fe74-1d33-cddf",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Weapon Modifications",
+            "typeId": "716d-91b7-d55a-1022",
+            "value": 0
+          },
+          {
+            "name": "Blackstone Fragments",
+            "typeId": "ac6b-ced3-9b5e-9a6e",
+            "value": 0
+          },
+          {
+            "name": "Detachment Points",
+            "typeId": "82ae-1066-5107-6ae0",
+            "value": 0
+          },
+          {
+            "name": "Enhancements",
+            "typeId": "f759-1bc4-cb3a-f0d2",
+            "value": 0
+          }
+        ],
+        "constraints": [
+          {
+            "id": "34b0-655f-462e-b6d4",
+            "field": "selections",
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "d0b0-cb70-07e7-3416",
+            "childId": "any",
+            "field": "f759-1bc4-cb3a-f0d2",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "message": "An Attached Unit can only take 1 Enhancement.",
+            "scope": "root-entry",
+            "shared": true,
+            "traverseAssociationGroup": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Aethon Shaan",
+            "id": "3f5d-92aa-cf82-6d73",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {
+                "name": "M",
+                "$text": "14\"",
+                "typeId": "e703-ecb6-5ce7-aec1"
+              },
+              {
+                "name": "T",
+                "$text": "5",
+                "typeId": "d29d-cf75-fc2d-34a4"
+              },
+              {
+                "name": "Sv",
+                "$text": "3+",
+                "typeId": "450-a17e-9d5e-29da"
+              },
+              {
+                "name": "W",
+                "$text": "5",
+                "typeId": "750a-a2ec-90d3-21fe"
+              },
+              {
+                "name": "LD",
+                "$text": "6+",
+                "typeId": "58d2-b879-49c7-43bc"
+              },
+              {
+                "name": "OC",
+                "$text": "1",
+                "typeId": "bef7-942a-1a23-59f8"
+              },
+              {
+                "name": "InSv",
+                "$text": "4+",
+                "typeId": "55a7-5b54-c60d-11dc"
+              }
+            ]
+          },
+          {
+            "name": "Heavy Bolt Pistol",
+            "id": "ffb1-1a82-0608-6b6f",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "18\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "1",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "2+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "5",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "-1",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "CLOSE-QUARTERS",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Claws of Severax",
+            "id": "7a8c-3cd2-ed11-f104",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "7",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "2+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "5",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "-2",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "2",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "Twin-linked, SUSTAINED HITS 2: non-MONSTER/VEHICLE",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deep Strike",
+            "id": "3b6b-da59-c519-eaa2",
+            "hidden": false,
+            "targetId": "7cb5-dd6b-dd87-ad3b",
+            "type": "rule"
+          },
+          {
+            "name": "Lone Operative",
+            "id": "b8c8-b31b-4e13-d812",
+            "hidden": false,
+            "targetId": "a8a0-8fe7-898-e0f3",
+            "type": "rule"
+          },
+          {
+            "name": "Stealth",
+            "id": "d3b0-fa41-993c-8afc",
+            "hidden": false,
+            "targetId": "bec5-4288-34a6-ccfa",
+            "type": "rule"
+          },
+          {
+            "name": "Combat Doctrines",
+            "id": "049c-d59c-8c4c-8e34",
+            "hidden": false,
+            "targetId": "e040-627c-1e84-4995",
+            "type": "rule"
+          },
+          {
+            "name": "Transhuman Strategist",
+            "id": "b1b4-f0a6-1a23-52ca",
+            "hidden": false,
+            "targetId": "903c-fd30-aa67-0a1e",
+            "type": "rule"
+          },
+          {
+            "name": "Master of Shadows",
+            "id": "c511-4f21-464c-a731",
+            "hidden": false,
+            "targetId": "96e4-dbd2-3dbe-6c8e",
+            "type": "rule"
+          },
+          {
+            "name": "Blackwing Mantle (Once per phase, per army)",
+            "id": "07c6-30be-87a9-34e8",
+            "hidden": false,
+            "targetId": "6054-06c4-0dba-53a9",
+            "type": "rule"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "d2f1-3b47-0b46-e0df",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "6a61-a020-77da-8061",
+            "type": "selectionEntry"
+          }
+        ],
+        "comment": "Composition: 1 Aethon Shaan model\nLoadout: This model is equipped with: 1 Claws of Severax; 1 Heavy Bolt Pistol.\nCosts: 1 model = 105 pts"
+      },
+      {
+        "name": "Kayvaan Shrike",
+        "id": "43af-1ffa-6a6e-2d76",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "8927-a75c-af38-0fc3",
+            "primary": true,
+            "targetId": "4f3a-f0f7-6647-348d"
+          },
+          {
+            "name": "Infantry",
+            "id": "ebb9-5f82-9878-ce64",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Captain",
+            "id": "c0be-37c8-f811-3578",
+            "primary": false,
+            "targetId": "2d7f-1892-2fd0-e29c"
+          },
+          {
+            "name": "Character",
+            "id": "669a-4e79-8c74-8fa1",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Fly",
+            "id": "4064-19bc-822e-b710",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Imperium",
+            "id": "c622-93ee-0587-fa3c",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Smoke",
+            "id": "8a35-2f1b-c5e0-994c",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Phobos",
+            "id": "46ae-3fcf-3248-09e5",
+            "primary": false,
+            "targetId": "de41-19b4-5cd0-d7fe"
+          },
+          {
+            "name": "Explosives",
+            "id": "5c20-42ec-7929-39e9",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Jump Pack",
+            "id": "ca6c-233a-470b-8050",
+            "primary": false,
+            "targetId": "dda2-bb0a-215e-ad9c"
+          },
+          {
+            "name": "Kayvaan Shrike",
+            "id": "b8d2-275b-1a2a-5ee2",
+            "primary": false,
+            "targetId": "2bc7-4f0a-a01c-01ed"
+          },
+          {
+            "name": "Faction: Raven Guard",
+            "id": "aa35-399e-83a0-2e1a",
+            "primary": false,
+            "targetId": "84b7-7194-3b84-1b0c"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "2f25-6bb4-857f-5f7d",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 95
+          },
+          {
+            "name": "Crusade Points",
+            "typeId": "b03b-c239-15a5-da55",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Battle Honours",
+            "typeId": "75bb-ded1-c86d-bdf0",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Experience",
+            "typeId": "a623-fe74-1d33-cddf",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Weapon Modifications",
+            "typeId": "716d-91b7-d55a-1022",
+            "value": 0
+          },
+          {
+            "name": "Blackstone Fragments",
+            "typeId": "ac6b-ced3-9b5e-9a6e",
+            "value": 0
+          },
+          {
+            "name": "Detachment Points",
+            "typeId": "82ae-1066-5107-6ae0",
+            "value": 0
+          },
+          {
+            "name": "Enhancements",
+            "typeId": "f759-1bc4-cb3a-f0d2",
+            "value": 0
+          }
+        ],
+        "constraints": [
+          {
+            "id": "f821-e550-6146-d9dc",
+            "field": "selections",
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "d1c5-ec3e-7d30-e9d1",
+            "childId": "any",
+            "field": "f759-1bc4-cb3a-f0d2",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "message": "An Attached Unit can only take 1 Enhancement.",
+            "scope": "root-entry",
+            "shared": true,
+            "traverseAssociationGroup": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Kayvaan Shrike",
+            "id": "28f8-521b-ece7-5f3a",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {
+                "name": "M",
+                "$text": "12\"",
+                "typeId": "e703-ecb6-5ce7-aec1"
+              },
+              {
+                "name": "T",
+                "$text": "4",
+                "typeId": "d29d-cf75-fc2d-34a4"
+              },
+              {
+                "name": "Sv",
+                "$text": "3+",
+                "typeId": "450-a17e-9d5e-29da"
+              },
+              {
+                "name": "W",
+                "$text": "5",
+                "typeId": "750a-a2ec-90d3-21fe"
+              },
+              {
+                "name": "LD",
+                "$text": "6+",
+                "typeId": "58d2-b879-49c7-43bc"
+              },
+              {
+                "name": "OC",
+                "$text": "1",
+                "typeId": "bef7-942a-1a23-59f8"
+              },
+              {
+                "name": "InSv",
+                "$text": "4+",
+                "typeId": "55a7-5b54-c60d-11dc"
+              }
+            ]
+          },
+          {
+            "name": "Leader",
+            "id": "e4c3-c603-118e-fdd1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "- Assault Intercessors With Jump Packs\n- Vanguard Veteran Squad With Jump Packs",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Blackout",
+            "id": "610d-6ffe-26d8-384e",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "18\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "1",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "2+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "5",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "-1",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "2",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "Precision, CLOSE-QUARTERS",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Raven's Talons",
+            "id": "3523-7a1a-963b-37ef",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "7",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "2+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "5",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "-2",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "2",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "Precision, Twin-linked",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          }
+        ],
         "associations": [
           {
             "name": "Leading",
-            "id": "ea9f-2d81-2bfe-9a93",
+            "id": "b434-a3ac-e3fc-800f",
             "action": "group",
             "childId": "unit",
             "childName": "unit",
             "includeChildSelections": true,
-            "label": "Led by",
+            "label": "Leader",
             "max": 1,
             "min": 0,
             "scope": "force",
@@ -49,8 +781,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6c92-4e9d-b5e5-1287",
-                    "childName": "Assault Intercessors with Jump Packs",
+                    "childId": "f4bb-c8fe-6264-c5b6",
+                    "childName": "Assault Intercessors With Jump Packs",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -58,17 +790,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "21e8-92f1-9d9a-8c49",
-                    "childName": "Assault Squad with Jump Packs",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "17c0-599-955a-bdab",
-                    "childName": "Vanguard Veteran Squad with Jump Packs",
+                    "childId": "79e1-24b2-101b-b160",
+                    "childName": "Vanguard Veteran Squad With Jump Packs",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -80,401 +803,69 @@
             ]
           }
         ],
-        "categoryLinks": [
-          {"name": "Epic Hero", "id": "5f4a-196b-1bdb-f032", "primary": true, "targetId": "4f3a-f0f7-6647-348d"},
-          {"name": "Character", "id": "dc2-6e09-ecae-705c", "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
-          {"name": "Infantry", "id": "e710-c28-8925-9d1b", "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
-          {"name": "Imperium", "id": "82d1-b78-bef6-5dcd", "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
-          {"name": "Fly", "id": "829a-2262-2b34-ee42", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
-          {"name": "Jump Pack", "id": "835c-c945-97-23ac", "primary": false, "targetId": "dda2-bb0a-215e-ad9c"},
-          {"name": "Faction: Adeptus Astartes", "id": "4eb3-bb5-f7a8-3be0", "primary": false, "targetId": "6e7-40c-58d9-e402"},
-          {"name": "Faction: Raven Guard", "id": "204b-8967-eb6b-e23f", "primary": false, "targetId": "84b7-7194-3b84-1b0c"},
-          {"name": "Chapter Master", "id": "2933-41fe-e2fa-f739", "primary": false, "targetId": "5bd8-882d-302b-48f3"},
-          {"name": "Kayvaan Shrike", "id": "70ef-4e91-488-c67f", "primary": false, "targetId": "a4c3-fdb-4d12-e303"},
-          {"name": "Phobos", "id": "87fd-51c6-d46e-53c6", "primary": false, "targetId": "7295-ed65-8ff4-7a5f"},
-          {"name": "Leader", "id": "8faf-fe08-4f9b-ebb0", "hidden": false, "primary": false, "targetId": "1556-9b56-fba6-4370"}
-        ],
-        "constraints": [{"id": "efd3-3d1a-f561-bdbf", "field": "selections", "scope": "roster", "shared": true, "type": "max", "value": 1}],
-        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 100}],
-        "entryLinks": [{"name": "Warlord", "id": "1ca1-abf3-563f-725f", "hidden": false, "import": true, "sortIndex": 2, "targetId": "caa-f869-3cbd-b48e", "type": "selectionEntry"}],
         "infoLinks": [
-          {"name": "Leader", "id": "df41-a640-25b9-fa28", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Oath of Moment", "id": "8269-c8d-6c08-b8e4", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
           {
-            "name": "Lone Operative",
-            "id": "7588-d43a-da8e-84ee",
+            "name": "Deep Strike",
+            "id": "3b0b-79f3-69a2-79f7",
             "hidden": false,
-            "targetId": "a8a0-8fe7-898-e0f3",
-            "type": "rule",
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "cbb9-15e9-16ae-6597",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          },
-          {"name": "Deep Strike", "id": "7c9-77f1-dd05-3fc1", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Stealth", "id": "f773-9042-cdb0-5c49", "hidden": false, "targetId": "bec5-4288-34a6-ccfa", "type": "rule"}
-        ],
-        "modifiers": [
-          {
-            "field": "category",
-            "type": "remove",
-            "value": "5bd8-882d-302b-48f3",
-            "conditions": [
-              {
-                "childId": "cbb9-15e9-16ae-6597",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "2d7f-1892-2fd0-e29c",
-            "conditions": [
-              {
-                "childId": "cbb9-15e9-16ae-6597",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
-        ],
-        "profiles": [
-          {
-            "name": "Kayvaan Shrike",
-            "id": "8753-86b1-ba10-487a",
-            "hidden": false,
-            "typeId": "c547-1836-d8a-ff4f",
-            "typeName": "Unit",
-            "characteristics": [
-              {"name": "M", "$text": "12\"", "typeId": "e703-ecb6-5ce7-aec1"},
-              {"name": "T", "$text": "4", "typeId": "d29d-cf75-fc2d-34a4"},
-              {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
-              {"name": "W", "$text": "5", "typeId": "750a-a2ec-90d3-21fe"},
-              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
-              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
-              {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"}
-            ]
-          },
-          {
-            "name": "Trifold Path of Shadow",
-            "id": "f688-b597-c9de-b5ac",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "While this model is leading a unit, models  in this unit cannot be targeted by ranged attacks unless the attacking model is within 12\".",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
-            "name": "Echo of the Ravenspire",
-            "id": "b769-af88-7e44-e386",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "At the end of your opponent’s turn, if this model’s unit is not within Engagement Range of any enemy models, you can remove it from the battlefield and place it into Strategic Reserves.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
+            "targetId": "7cb5-dd6b-dd87-ad3b",
+            "type": "rule"
           },
           {
             "name": "Leader",
-            "id": "babb-fe84-e1d4-1012",
+            "id": "8977-d424-2f77-511b",
             "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "This model can be attached to the following units:\n\n■ ASSAULT INTERCESSORS WITH JUMP PACKS\n■ VANGUARD VETERAN SQUAD WITH JUMP PACKS",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
+            "targetId": "b4dd-3e1f-41cb-218f",
+            "type": "rule"
           },
           {
-            "name": "Inspiring Commander",
-            "id": "ed25-707a-ee0b-6b2f",
+            "name": "Lone Operative",
+            "id": "c160-84dd-31e8-e4c2",
             "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "If you include this model in your army, until the end of the battle, non-Character models in Assault\nIntercessors with Jump Packs units from your army have an Objective Control characteristic of 2 while they are not Battle-shocked.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          }
-        ],
-        "selectionEntries": [
-          {
-            "name": "Blackout",
-            "id": "b2d0-b85d-3880-3efe",
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "constraints": [
-              {"id": "e1f6-cabd-f5a4-c1f9", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "5406-4a6d-7f19-9e96", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-            ],
-            "infoLinks": [
-              {"name": "Pistol", "id": "7e20-fedc-d0e7-93d7", "hidden": false, "targetId": "8bf7-8812-923d-29e4", "type": "rule"},
-              {"name": "Precision", "id": "9416-5183-f8bb-d1ea", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"}
-            ],
-            "profiles": [
-              {
-                "name": "Blackout",
-                "id": "6521-4333-c221-6c5b",
-                "hidden": false,
-                "typeId": "f77d-b953-8fa4-b762",
-                "typeName": "Ranged Weapons",
-                "characteristics": [
-                  {"name": "Range", "$text": "18\"", "typeId": "9896-9419-16a1-92fc"},
-                  {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
-                  {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
-                  {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
-                  {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
-                  {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                  {"name": "Keywords", "$text": "Pistol, Precision", "typeId": "7f1b-8591-2fcf-d01c"}
-                ]
-              }
-            ]
+            "targetId": "a8a0-8fe7-898-e0f3",
+            "type": "rule"
           },
           {
-            "name": "The Raven's Talons",
-            "id": "e4fe-9ddc-4e91-c960",
+            "name": "Combat Doctrines",
+            "id": "3ed8-07bb-6fa3-4eca",
             "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "constraints": [
-              {"id": "85e2-58ed-992b-9901", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "ded4-cfd8-9dfa-462", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-            ],
-            "infoLinks": [
-              {"name": "Twin-linked", "id": "7775-f720-bd7d-71ea", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"},
-              {"name": "Precision", "id": "3fa7-4d8e-f4e5-be21", "hidden": false, "targetId": "9143-31ae-e0a6-6007", "type": "rule"}
-            ],
-            "profiles": [
-              {
-                "name": "The Raven's Talons",
-                "id": "2ebd-2e8d-801c-45a6",
-                "hidden": false,
-                "typeId": "8a40-4aaa-c780-9046",
-                "typeName": "Melee Weapons",
-                "characteristics": [
-                  {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-                  {"name": "A", "$text": "7", "typeId": "2337-daa1-6682-b110"},
-                  {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
-                  {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
-                  {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
-                  {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                  {"name": "Keywords", "$text": "Precision, Twin-linked", "typeId": "893f-9000-ccf7-648e"}
-                ]
-              }
-            ]
-          }
-        ],
-        "selectionEntryGroups": [
+            "targetId": "e040-627c-1e84-4995",
+            "type": "rule"
+          },
           {
-            "name": "Crusade",
-            "id": "f071-4d39-b573-d8b2",
+            "name": "Transhuman Strategist",
+            "id": "ddb8-4db1-e0f7-1859",
             "hidden": false,
-            "sortIndex": 1,
-            "entryLinks": [{"name": "Mighty Champions", "id": "4efd-4719-5cbe-e6ba", "hidden": false, "import": true, "targetId": "f842-6e90-bc5a-80f1", "type": "selectionEntryGroup"}]
+            "targetId": "903c-fd30-aa67-0a1e",
+            "type": "rule"
+          },
+          {
+            "name": "Trifold Path of Shadow",
+            "id": "2c10-8511-f669-ca3d",
+            "hidden": false,
+            "targetId": "f136-6bfe-7f15-8290",
+            "type": "rule"
+          },
+          {
+            "name": "Echo of the Ravenspire",
+            "id": "fc27-657a-3603-6c8c",
+            "hidden": false,
+            "targetId": "cd85-c987-ee97-53b1",
+            "type": "rule"
           }
-        ]
-      },
-      {
-        "name": "Aethon Shaan",
-        "id": "cbb9-15e9-16ae-6597",
-        "hidden": false,
-        "import": true,
-        "type": "model",
-        "categoryLinks": [
-          {"name": "Character", "id": "8786-fb4d-3f45-01d4", "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
-          {"name": "Epic Hero", "id": "283d-4785-e1e7-1003", "primary": true, "targetId": "4f3a-f0f7-6647-348d"},
-          {"name": "Infantry", "id": "f5f8-5ed2-fc47-d023", "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
-          {"name": "Fly", "id": "5a19-2125-bd8e-9e39", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
-          {"name": "Jump Pack", "id": "86da-61c9-3a04-a65f", "primary": false, "targetId": "dda2-bb0a-215e-ad9c"},
-          {"name": "Imperium", "id": "8422-edda-9aab-5ba9", "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
-          {"name": "Faction: Adeptus Astartes", "id": "5712-84fe-f31e-f520", "primary": false, "targetId": "6e7-40c-58d9-e402"},
-          {"name": "Faction: Raven Guard", "id": "10b4-bdf4-c9c6-0461", "primary": false, "targetId": "84b7-7194-3b84-1b0c"},
-          {"name": "Tacticus", "id": "39d5-d24f-dc94-6c95", "primary": false, "targetId": "5179-8ede-45e3-49a2"},
-          {"name": "Chapter Master", "id": "decf-5df1-41d6-f7fd", "primary": false, "targetId": "5bd8-882d-302b-48f3"},
-          {"name": "Aethon Shaan", "id": "99b0-46a3-a073-5b8c", "primary": false, "targetId": "137d-c790-9826-095d"},
-          {"name": "Leader", "id": "d753-dd48-0e3b-18ea", "hidden": false, "primary": false, "targetId": "1556-9b56-fba6-4370"}
-        ],
-        "constraints": [{"id": "8a9f-725f-268e-0d5e", "field": "selections", "scope": "roster", "shared": true, "type": "max", "value": 1}],
-        "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 100},
-          {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
-          {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
-          {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
-          {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
-          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
-          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
-          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
-          {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
-          {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
         ],
         "entryLinks": [
           {
-            "name": "Heavy Bolt Pistol",
-            "id": "2326-3d93-b612-6235",
+            "name": "Warlord",
+            "id": "3791-a15b-b2e2-479b",
             "hidden": false,
             "import": true,
-            "targetId": "eca4-d5d2-18a1-01a8",
-            "type": "selectionEntry",
-            "constraints": [
-              {"id": "422e-8efb-d3e5-d931-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "422e-8efb-d3e5-d931-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-            ]
-          },
-          {"name": "Warlord", "id": "2050-4b6a-c632-c1de", "hidden": false, "import": true, "sortIndex": 2, "targetId": "caa-f869-3cbd-b48e", "type": "selectionEntry"}
-        ],
-        "infoLinks": [
-          {"name": "Deep Strike", "id": "b628-a463-3a3a-822c", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Oath of Moment", "id": "0665-b752-c071-f547", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
-          {"name": "Stealth", "id": "f6cc-d9d4-a37a-0a0e", "hidden": false, "targetId": "bec5-4288-34a6-ccfa", "type": "rule"},
-          {"name": "Lone Operative", "id": "403c-1123-9dbc-c0ff", "hidden": false, "targetId": "a8a0-8fe7-898-e0f3", "type": "rule"}
-        ],
-        "profiles": [
-          {
-            "name": "Aethon Shaan",
-            "id": "8df6-281c-884c-7c5c",
-            "hidden": false,
-            "typeId": "c547-1836-d8a-ff4f",
-            "typeName": "Unit",
-            "characteristics": [
-              {"name": "M", "$text": "14\"", "typeId": "e703-ecb6-5ce7-aec1"},
-              {"name": "T", "$text": "4", "typeId": "d29d-cf75-fc2d-34a4"},
-              {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
-              {"name": "W", "$text": "5", "typeId": "750a-a2ec-90d3-21fe"},
-              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
-              {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
-              {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"}
-            ]
-          },
-          {
-            "name": "Chapter Master of the Raven Guard",
-            "id": "f9e2-1180-e33c-e82c",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "At the start of the Declare Battle Formations step, if your army includes Aethon Shaan and Kayvaan\nShrike, until the end of the battle, your Kayvaan Shrike unit loses its Lone Operative ability and it\nreplaces its Chapter Master keyword with Captain.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
-            "name": "Master of Shadows",
-            "id": "5dbe-abfc-6ac6-2061",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "In your Command phase, you can select one unit from your opponent’s army. Until the start of your next Command phase, each time an Adeptus Astartes unit from your army declares a charge while it is within 12\" of that enemy unit, you can re-roll the Charge roll, but it must declare that enemy unit as a target of that charge (if possible).",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
-            "name": "Blackwing Mantle",
-            "id": "1384-de6c-2c62-4f26",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "You can target this model’s unit with the Rapid Ingress and Heroic Intervention Stratagems for 0CP,\neven if you have already used that Stratagem on a different unit this phase.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
+            "sortIndex": 2,
+            "targetId": "6a61-a020-77da-8061",
+            "type": "selectionEntry"
           }
         ],
-        "selectionEntries": [
-          {
-            "name": "Claws of Severax",
-            "id": "13de-b9ab-2901-38e2",
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "constraints": [
-              {"id": "67c9-75e2-4632-2059-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "67c9-75e2-4632-2059-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-            ],
-            "infoLinks": [
-              {"name": "Sustained Hits", "id": "78fc-f0be-3cbf-283d", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"},
-              {"name": "Twin-linked", "id": "5ea5-a021-befb-5958", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}
-            ],
-            "profiles": [
-              {
-                "name": "Claws of Severax",
-                "id": "ab3f-9aac-cca1-cbe6",
-                "hidden": false,
-                "typeId": "8a40-4aaa-c780-9046",
-                "typeName": "Melee Weapons",
-                "characteristics": [
-                  {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-                  {"name": "A", "$text": "7", "typeId": "2337-daa1-6682-b110"},
-                  {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
-                  {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
-                  {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
-                  {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
-                  {"name": "Keywords", "$text": "Sustained Hits 2, Twin-linked", "typeId": "893f-9000-ccf7-648e"}
-                ]
-              }
-            ]
-          }
-        ],
-        "selectionEntryGroups": [
-          {
-            "name": "Crusade",
-            "id": "7365-e3e1-d249-bd4f",
-            "hidden": false,
-            "sortIndex": 1,
-            "entryLinks": [{"name": "Mighty Champions", "id": "7694-ae85-bdb5-1ec5", "hidden": false, "import": true, "targetId": "f842-6e90-bc5a-80f1", "type": "selectionEntryGroup"}]
-          }
-        ]
+        "comment": "Composition: 1 Kayvaan Shrike model\nLoadout: This model is equipped with: 1 Blackout; 1 Raven's Talons.\nCosts: 1 model = 95 pts"
       }
     ]
   }

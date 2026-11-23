@@ -76,6 +76,85 @@ SM_DETACHMENT_CHAPTER_MAP: dict[str, str] = {
 
 
 @dataclass(frozen=True)
+class DetachmentUnitGate:
+    """Units carrying `faction_keyword` in `faction_id` require `detachment_name`."""
+
+    faction_id: str
+    faction_keyword: str
+    detachment_name: str
+    exclude_faction_keyword: str | None = None
+    cannot_be_warlord: bool = True
+    # Optional combined points cap by Battle Size (Incursion, Strike Force, Onslaught)
+    pts_caps: tuple[int, int, int] | None = None
+
+
+DETACHMENT_UNIT_GATES: tuple[DetachmentUnitGate, ...] = (
+    DetachmentUnitGate(
+        faction_id="DG",
+        faction_keyword="Plague Legions",
+        detachment_name="Tallyband Summoners",
+        pts_caps=(500, 1000, 1500),
+    ),
+    DetachmentUnitGate(
+        faction_id="EC",
+        faction_keyword="Legions of Excess",
+        detachment_name="Carnival of Excess",
+        pts_caps=(500, 1000, 1500),
+    ),
+    DetachmentUnitGate(
+        faction_id="TS",
+        faction_keyword="Scintillating Legions",
+        detachment_name="Changehost of Deceit",
+        pts_caps=(500, 1000, 1500),
+    ),
+    DetachmentUnitGate(
+        faction_id="WE",
+        faction_keyword="Blood Legions",
+        detachment_name="Khorne Daemonkin",
+        pts_caps=(500, 1000, 1500),
+    ),
+    DetachmentUnitGate(
+        faction_id="CD",
+        faction_keyword="Heretic Astartes",
+        detachment_name="Shadow Legion",
+        pts_caps=(500, 1000, 1500),
+    ),
+    DetachmentUnitGate(
+        faction_id="GC",
+        faction_keyword="Astra Militarum",
+        detachment_name="Brood Brother Auxilia",
+        pts_caps=(500, 1000, 1500),
+    ),
+    DetachmentUnitGate(
+        faction_id="GC",
+        faction_keyword="Tyranids",
+        detachment_name="Final Day",
+        pts_caps=(500, 1000, 1500),
+    ),
+    DetachmentUnitGate(
+        faction_id="QI",
+        faction_keyword="Adeptus Mechanicus",
+        detachment_name="Questor Forgepact",
+        pts_caps=(500, 500, 500),
+    ),
+    DetachmentUnitGate(
+        faction_id="QT",
+        faction_keyword="Heretic Astartes",
+        detachment_name="Iconoclast Fiefdom",
+        pts_caps=(500, 500, 500),
+    ),
+    DetachmentUnitGate(
+        faction_id="AE",
+        faction_keyword="Ynnari",
+        exclude_faction_keyword="Asuryani",
+        detachment_name="Devoted of Ynnead",
+        cannot_be_warlord=False,
+        pts_caps=None,
+    ),
+)
+
+
+@dataclass(frozen=True)
 class CatalogueLinkSpec:
     name: str
     target_id: str

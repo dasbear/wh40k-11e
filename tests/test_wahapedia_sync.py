@@ -233,9 +233,10 @@ class TestBuilderAndValidator(unittest.TestCase):
 
             cat = json.loads(raw1)["catalogue"]
             self.assertEqual(cat["id"], "a55f-b7b3-6c65-a05f")
-            # Check Warboss paid wargear option & Leader association
+            # Check Warboss paid wargear option & Leader association (min: 0)
             warboss = next(e for e in cat["sharedSelectionEntries"] if e["name"] == "Warboss")
             self.assertEqual(warboss["associations"][0]["label"], "Leader")
+            self.assertEqual(warboss["associations"][0]["min"], 0)
             wg_root = next(g for g in warboss["selectionEntryGroups"] if g["name"] == "Wargear")
             swap_grp = wg_root["selectionEntryGroups"][0]
             klaw = next(x for x in swap_grp["selectionEntries"] if x["name"] == "Power Klaw")

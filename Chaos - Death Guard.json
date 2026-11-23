@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 18,
+    "revision": 19,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1518,6 +1518,23 @@
                 "scope": "roster",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "70e5-095c-5732-5e57",
+                "childName": "Tallyband Summoners",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
                 "value": 1
               }
             ]
@@ -20062,6 +20079,23 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "70e5-095c-5732-5e57",
+                "childName": "Tallyband Summoners",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -20109,15 +20143,6 @@
           }
         ],
         "entryLinks": [
-          {
-            "name": "Warlord",
-            "id": "7532-b4bd-a000-957b",
-            "hidden": false,
-            "import": true,
-            "sortIndex": 2,
-            "targetId": "8d7a-36fd-8c92-bb7e",
-            "type": "selectionEntry"
-          },
           {
             "name": "Enhancements",
             "id": "c59c-641f-b7e8-8efa",
@@ -27660,6 +27685,23 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "70e5-095c-5732-5e57",
+                "childName": "Tallyband Summoners",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -28163,6 +28205,23 @@
                 "scope": "roster",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "70e5-095c-5732-5e57",
+                "childName": "Tallyband Summoners",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
                 "value": 1
               }
             ]
@@ -31071,6 +31130,23 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "70e5-095c-5732-5e57",
+                "childName": "Tallyband Summoners",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -32718,6 +32794,25 @@
             ]
           }
         ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "70e5-095c-5732-5e57",
+                "childName": "Tallyband Summoners",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "infoLinks": [
           {
             "name": "Deadly Demise D6",
@@ -32760,17 +32855,6 @@
             "hidden": false,
             "targetId": "7d12-63e3-4828-f77e",
             "type": "rule"
-          }
-        ],
-        "entryLinks": [
-          {
-            "name": "Warlord",
-            "id": "a608-9c89-6f6d-95a8",
-            "hidden": false,
-            "import": true,
-            "sortIndex": 2,
-            "targetId": "8d7a-36fd-8c92-bb7e",
-            "type": "selectionEntry"
           }
         ],
         "comment": "Composition: 1 Rotigus - EPIC HERO\nLoadout: This model is equipped with: streams of brackish filth; gnarlrod.\nCosts: 1 model = 280 pts"
@@ -36027,7 +36111,8 @@
                   }
                 ]
               }
-            ]
+            ],
+            "comment": "ALLY_CAP:Plague Legions:500/1000/1500"
           },
           {
             "name": "Virulent Vectorium",

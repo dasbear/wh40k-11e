@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 18,
+    "revision": 19,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1885,6 +1885,23 @@
                 "scope": "roster",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "d5e3-f9c4-f886-b59a",
+                "childName": "Changehost of Deceit",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
                 "value": 1
               }
             ]
@@ -12475,6 +12492,23 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "d5e3-f9c4-f886-b59a",
+                "childName": "Changehost of Deceit",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -17180,6 +17214,25 @@
             ]
           }
         ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "d5e3-f9c4-f886-b59a",
+                "childName": "Changehost of Deceit",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "infoLinks": [
           {
             "name": "Deadly Demise D6",
@@ -17215,17 +17268,6 @@
             "hidden": false,
             "targetId": "d399-2d94-1788-dc6d",
             "type": "rule"
-          }
-        ],
-        "entryLinks": [
-          {
-            "name": "Warlord",
-            "id": "7852-92b3-a991-6320",
-            "hidden": false,
-            "import": true,
-            "sortIndex": 2,
-            "targetId": "5f55-1a48-1537-4891",
-            "type": "selectionEntry"
           }
         ],
         "comment": "Composition: 1 Kairos Fateweaver - EPIC HERO\nLoadout: This model is equipped with: Infernal Gateway; Staff of Tomorrow.\nCosts: 1 model = 305 pts"
@@ -17613,6 +17655,23 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "d5e3-f9c4-f886-b59a",
+                "childName": "Changehost of Deceit",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -17653,15 +17712,6 @@
           }
         ],
         "entryLinks": [
-          {
-            "name": "Warlord",
-            "id": "5c77-d05b-9ed8-13bc",
-            "hidden": false,
-            "import": true,
-            "sortIndex": 2,
-            "targetId": "5f55-1a48-1537-4891",
-            "type": "selectionEntry"
-          },
           {
             "name": "Enhancements",
             "id": "75b0-f4b6-e305-ac93",
@@ -19935,6 +19985,23 @@
                 "scope": "roster",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "d5e3-f9c4-f886-b59a",
+                "childName": "Changehost of Deceit",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
                 "value": 1
               }
             ]
@@ -22464,6 +22531,23 @@
                 "scope": "roster",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "d5e3-f9c4-f886-b59a",
+                "childName": "Changehost of Deceit",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
                 "value": 1
               }
             ]
@@ -26747,7 +26831,8 @@
                   }
                 ]
               }
-            ]
+            ],
+            "comment": "ALLY_CAP:Scintillating Legions:500/1000/1500"
           },
           {
             "name": "Grand Coven",

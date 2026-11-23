@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 3,
+    "revision": 4,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -20116,6 +20116,23 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "4d45-a962-0f40-90e9",
+                "childName": "Questor Forgepact",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -20149,15 +20166,6 @@
           }
         ],
         "entryLinks": [
-          {
-            "name": "Warlord",
-            "id": "abdd-99ae-3d0b-9813",
-            "hidden": false,
-            "import": true,
-            "sortIndex": 2,
-            "targetId": "11ee-e6e5-ba62-c81a",
-            "type": "selectionEntry"
-          },
           {
             "name": "Enhancements",
             "id": "83db-102b-8a94-703d",
@@ -20438,6 +20446,23 @@
                 "scope": "roster",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "4d45-a962-0f40-90e9",
+                "childName": "Questor Forgepact",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
                 "value": 1
               }
             ]
@@ -21549,6 +21574,23 @@
                 "scope": "roster",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "4d45-a962-0f40-90e9",
+                "childName": "Questor Forgepact",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
                 "value": 1
               }
             ]
@@ -22673,6 +22715,23 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "4d45-a962-0f40-90e9",
+                "childName": "Questor Forgepact",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -22706,15 +22765,6 @@
           }
         ],
         "entryLinks": [
-          {
-            "name": "Warlord",
-            "id": "baf8-2822-c721-37b0",
-            "hidden": false,
-            "import": true,
-            "sortIndex": 2,
-            "targetId": "11ee-e6e5-ba62-c81a",
-            "type": "selectionEntry"
-          },
           {
             "name": "Enhancements",
             "id": "19a5-1b34-f2b2-e516",
@@ -23503,6 +23553,23 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "4d45-a962-0f40-90e9",
+                "childName": "Questor Forgepact",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -23536,15 +23603,6 @@
           }
         ],
         "entryLinks": [
-          {
-            "name": "Warlord",
-            "id": "2218-60ea-f07d-b751",
-            "hidden": false,
-            "import": true,
-            "sortIndex": 2,
-            "targetId": "11ee-e6e5-ba62-c81a",
-            "type": "selectionEntry"
-          },
           {
             "name": "Enhancements",
             "id": "fb6c-93a8-1bfc-a4cd",
@@ -24449,7 +24507,8 @@
                   }
                 ]
               }
-            ]
+            ],
+            "comment": "ALLY_CAP:Adeptus Mechanicus:500/500/500"
           },
           {
             "name": "Questoris Companions",

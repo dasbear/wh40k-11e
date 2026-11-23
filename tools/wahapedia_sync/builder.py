@@ -11,10 +11,12 @@ from typing import Any
 
 from .config import (
     CATALOGUE_SPECS,
+    DETACHMENT_UNIT_GATES,
     SM_CHAPTER_KEYWORDS,
     SM_DETACHMENT_CHAPTER_MAP,
     SPACE_MARINES_ID,
     CatalogueSpec,
+    DetachmentUnitGate,
 )
 from .fetcher import WahapediaDataset
 from .ids import GameSystemIndex, det_id, normalize_key
@@ -219,6 +221,11 @@ class CatalogueBuilder:
             for s in CATALOGUE_SPECS
             if s.sm_chapter
         }
+        # Map normalized detachment name -> BSData detachment ID for gating units
+        self.detachment_bs_id_by_norm: dict[str, str] = {}
+        self.active_gates: list[DetachmentUnitGate] = [
+            g for g in DETACHMENT_UNIT_GATES if g.faction_id in spec.faction_ids
+        ]
 
     # ------------------------------------------------------------------
     # Helpers: Categories, Rules, Profiles
@@ -515,6 +522,7 @@ class CatalogueBuilder:
             det_id_waha = det["id"]
             det_name = normalize_quotes(det["name"]).strip()
             det_bs_id = det_id(self.spec.catalogue_id, "detachment", det_id_waha)
+            self.detachment_bs_id_by_norm[normalize_key(det_name)] = det_bs_id
 
             # Detachment Points (plus Space Marine chapter visibility & DP override modifiers)
             dp_val = int(det["dp"]) if det.get("dp", "").isdigit() else 0
@@ -652,6 +660,19 @@ class CatalogueBuilder:
                 det_entry["modifiers"] = det_modifiers
             if det_profiles:
                 det_entry["profiles"] = det_profiles
+            # Attach structured ally points-cap metadata in comment if this detachment unlocks gated units
+            gate_caps = [
+                g
+                for g in self.active_gates
+                if normalize_key(g.detachment_name) == normalize_key(det_name)
+                and g.pts_caps is not None
+            ]
+            if gate_caps:
+                det_entry["comment"] = "; ".join(
+                    f"ALLY_CAP:{g.faction_keyword}:{g.pts_caps[0]}/{g.pts_caps[1]}/{g.pts_caps[2]}"
+                    for g in gate_caps
+                    if g.pts_caps
+                )
             det_entries.append(det_entry)
             self.stats.detachments += 1
 
@@ -1418,6 +1439,48 @@ class CatalogueBuilder:
                     }
                 )
 
+        # Detachment-gated units (e.g. Death Guard Plague Legions -> Tallyband Summoners)
+        raw_fkw_norms = {
+            normalize_key(kr.get("keyword", ""))
+            for kr in kw_rows
+            if kr.get("is_faction_keyword", "").lower() == "true" and kr.get("keyword", "").strip()
+        }
+        matched_gates: list[DetachmentUnitGate] = []
+        if not self.spec.library:
+            for gate in self.active_gates:
+                if normalize_key(gate.faction_keyword) not in raw_fkw_norms:
+                    continue
+                if (
+                    gate.exclude_faction_keyword
+                    and normalize_key(gate.exclude_faction_keyword) in raw_fkw_norms
+                ):
+                    continue
+                det_bs_id = self.detachment_bs_id_by_norm.get(
+                    normalize_key(gate.detachment_name)
+                )
+                if not det_bs_id:
+                    continue
+                matched_gates.append(gate)
+                modifiers.append(
+                    {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": True,
+                        "conditions": [
+                            {
+                                "childId": det_bs_id,
+                                "childName": gate.detachment_name,
+                                "field": "selections",
+                                "includeChildSelections": True,
+                                "scope": "roster",
+                                "shared": True,
+                                "type": "lessThan",
+                                "value": 1,
+                            }
+                        ],
+                    }
+                )
+
         # 4. Profiles (Unit statlines, Transport, Damaged, Psychic, Abilities)
         profiles: list[dict[str, Any]] = []
         model_rows = sorted(
@@ -1541,8 +1604,31 @@ class CatalogueBuilder:
         # 6. Leader / Support Associations
         associations: list[dict[str, Any]] = []
         attached_ids = self.data.leaders_by_leader.get(ds_id, [])
+        is_sup = ds.get("is_support", "").lower() == "true"
+
+        # Detect special mandatory-join abilities (e.g. LOYAL PROTECTOR / ATTACHÉS:
+        # "this model/unit must join one Command Squad unit from your army")
+        must_join_keywords: list[str] = []
+        cannot_be_warlord = any(g.cannot_be_warlord for g in matched_gates)
+        cannot_take_enhancements = False
+        for ar in ab_rows:
+            desc_plain = html_to_inline(
+                ar.get("description") or self.data.abilities_by_id.get(ar.get("ability_id", ""), {}).get("description", "")
+            )
+            low_desc = desc_plain.lower()
+            if "cannot be your warlord" in low_desc:
+                cannot_be_warlord = True
+            if "cannot be given enhancements" in low_desc or "cannot take enhancements" in low_desc:
+                cannot_take_enhancements = True
+            mj = re.search(
+                r"must\s+join\s+one\s+([A-Za-z0-9' -]+?)\s+unit\s+from\s+your\s+army",
+                desc_plain,
+                re.IGNORECASE,
+            )
+            if mj:
+                must_join_keywords.append(mj.group(1).strip())
+
         if attached_ids:
-            is_sup = ds.get("is_support", "").lower() == "true"
             assoc_label = "Support" if is_sup else "Leader"
             assoc_conditions: list[dict[str, Any]] = []
             bodyguard_names: list[str] = []
@@ -1575,7 +1661,7 @@ class CatalogueBuilder:
                         "includeChildSelections": True,
                         "label": assoc_label,
                         "max": 1,
-                        "min": 0,
+                        "min": 1 if is_sup else 0,
                         "scope": "force",
                         "conditionGroups": [
                             {"type": "or", "conditions": assoc_conditions}
@@ -1598,6 +1684,39 @@ class CatalogueBuilder:
                         det_id(unit_bs_id, "leader-prof"),
                         {"Description": "\n".join(leader_text_parts)},
                     )
+                )
+        elif must_join_keywords:
+            assoc_conditions = []
+            for kw_name in sorted(set(must_join_keywords)):
+                cat_name, cat_id = self._ensure_category(kw_name, is_faction=False)
+                assoc_conditions.append(
+                    {
+                        "childId": cat_id,
+                        "childName": cat_name,
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": True,
+                        "type": "instanceOf",
+                        "value": 1,
+                    }
+                )
+            if assoc_conditions:
+                associations.append(
+                    {
+                        "name": "Supporting",
+                        "id": det_id(unit_bs_id, "assoc", "Support"),
+                        "action": "group",
+                        "childId": "unit",
+                        "childName": "unit",
+                        "includeChildSelections": True,
+                        "label": "Support",
+                        "max": 1,
+                        "min": 1,
+                        "scope": "force",
+                        "conditionGroups": [
+                            {"type": "or", "conditions": assoc_conditions}
+                        ],
+                    }
                 )
 
         # 7. Unit Size Group (for multi-size datasheets) & Wargear Options
@@ -1745,18 +1864,19 @@ class CatalogueBuilder:
         # 8. EntryLinks on Character units (Warlord + Enhancements)
         unit_entry_links: list[dict[str, Any]] = []
         if not self.spec.library and is_character:
-            unit_entry_links.append(
-                {
-                    "name": "Warlord",
-                    "id": det_id(unit_bs_id, "el-warlord"),
-                    "hidden": False,
-                    "import": True,
-                    "sortIndex": 2,
-                    "targetId": self.warlord_se_id,
-                    "type": "selectionEntry",
-                }
-            )
-            if not is_epic_hero:
+            if not cannot_be_warlord:
+                unit_entry_links.append(
+                    {
+                        "name": "Warlord",
+                        "id": det_id(unit_bs_id, "el-warlord"),
+                        "hidden": False,
+                        "import": True,
+                        "sortIndex": 2,
+                        "targetId": self.warlord_se_id,
+                        "type": "selectionEntry",
+                    }
+                )
+            if not is_epic_hero and not cannot_take_enhancements:
                 unit_entry_links.append(
                     {
                         "name": "Enhancements",

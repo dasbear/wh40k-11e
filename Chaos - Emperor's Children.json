@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 15,
+    "revision": 16,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -4349,6 +4349,23 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f07b-e41b-279f-4fae",
+                "childName": "Carnival of Excess",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -6390,6 +6407,23 @@
                 "scope": "roster",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f07b-e41b-279f-4fae",
+                "childName": "Carnival of Excess",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
                 "value": 1
               }
             ]
@@ -9309,6 +9343,23 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f07b-e41b-279f-4fae",
+                "childName": "Carnival of Excess",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -9349,15 +9400,6 @@
           }
         ],
         "entryLinks": [
-          {
-            "name": "Warlord",
-            "id": "565c-8881-8d5a-3fde",
-            "hidden": false,
-            "import": true,
-            "sortIndex": 2,
-            "targetId": "0b14-8f6c-19a3-cc6c",
-            "type": "selectionEntry"
-          },
           {
             "name": "Enhancements",
             "id": "31ac-82b9-02d2-1452",
@@ -13121,6 +13163,23 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f07b-e41b-279f-4fae",
+                "childName": "Carnival of Excess",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -13824,6 +13883,25 @@
             ]
           }
         ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f07b-e41b-279f-4fae",
+                "childName": "Carnival of Excess",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "infoLinks": [
           {
             "name": "Deadly Demise D6",
@@ -13859,17 +13937,6 @@
             "hidden": false,
             "targetId": "7242-a3b3-06f0-39b1",
             "type": "rule"
-          }
-        ],
-        "entryLinks": [
-          {
-            "name": "Warlord",
-            "id": "dd45-201a-36ba-2cef",
-            "hidden": false,
-            "import": true,
-            "sortIndex": 2,
-            "targetId": "0b14-8f6c-19a3-cc6c",
-            "type": "selectionEntry"
           }
         ],
         "comment": "Composition: 1 Shalaxi Helbane - EPIC HERO\nLoadout: This model is equipped with: lash of Slaanesh; Pavane of Slaanesh; snapping claws; Soulpiercer.\nCosts: 1 model = 315 pts"
@@ -15832,7 +15899,8 @@
                   }
                 ]
               }
-            ]
+            ],
+            "comment": "ALLY_CAP:Legions of Excess:500/1000/1500"
           },
           {
             "name": "Coterie of the Conceited",

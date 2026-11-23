@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 16,
+    "revision": 17,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -2243,6 +2243,23 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "1769-7881-1055-e708",
+                "childName": "Khorne Daemonkin",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -2779,6 +2796,23 @@
                 "scope": "roster",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "1769-7881-1055-e708",
+                "childName": "Khorne Daemonkin",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
                 "value": 1
               }
             ]
@@ -3506,6 +3540,23 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "1769-7881-1055-e708",
+                "childName": "Khorne Daemonkin",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -3546,15 +3597,6 @@
           }
         ],
         "entryLinks": [
-          {
-            "name": "Warlord",
-            "id": "2105-f666-04a8-bc39",
-            "hidden": false,
-            "import": true,
-            "sortIndex": 2,
-            "targetId": "15d8-b1ab-edab-4a2f",
-            "type": "selectionEntry"
-          },
           {
             "name": "Enhancements",
             "id": "87fe-4d67-0b8a-3c3c",
@@ -12393,6 +12435,23 @@
                 "scope": "roster",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "1769-7881-1055-e708",
+                "childName": "Khorne Daemonkin",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
                 "value": 1
               }
             ]
@@ -22818,6 +22877,25 @@
             ]
           }
         ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "1769-7881-1055-e708",
+                "childName": "Khorne Daemonkin",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "infoLinks": [
           {
             "name": "Deadly Demise D6",
@@ -22853,17 +22931,6 @@
             "hidden": false,
             "targetId": "c583-6232-12bf-b148",
             "type": "rule"
-          }
-        ],
-        "entryLinks": [
-          {
-            "name": "Warlord",
-            "id": "52b1-a24c-2803-4502",
-            "hidden": false,
-            "import": true,
-            "sortIndex": 2,
-            "targetId": "15d8-b1ab-edab-4a2f",
-            "type": "selectionEntry"
           }
         ],
         "comment": "Composition: 1 Skarbrand - EPIC HERO\nLoadout: This model is equipped with: bellow of endless fury; Slaughter and Carnage.\nCosts: 1 model = 315 pts"
@@ -24214,7 +24281,8 @@
                   }
                 ]
               }
-            ]
+            ],
+            "comment": "ALLY_CAP:Blood Legions:500/1000/1500"
           },
           {
             "name": "Possessed Slaughterband",

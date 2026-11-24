@@ -148,8 +148,10 @@ class DatasetIndex:
             self.enh_wargear_by_enh[r["enhancement_id"]].append(r)
 
         self.enh_datasheets_by_enh: dict[str, set[str]] = collections.defaultdict(set)
+        self.enh_ids_by_ds: dict[str, set[str]] = collections.defaultdict(set)
         for r in ds.datasheets_enhancements:
             self.enh_datasheets_by_enh[r["enhancement_id"]].add(r["datasheet_id"])
+            self.enh_ids_by_ds[r["datasheet_id"]].add(r["enhancement_id"])
 
         self.chapter_dp_by_det: dict[str, dict[str, int]] = collections.defaultdict(dict)
         for r in ds.detachments_chapter_dp:
@@ -212,6 +214,7 @@ class CatalogueBuilder:
         # Space Marine chapter catalogues inherit Detachment/Warlord/Enhancements
         # from Imperium - Space Marines to avoid duplicate root entries.
         owner_cat_id = SPACE_MARINES_ID if spec.sm_chapter else spec.catalogue_id
+        self.owner_cat_id = owner_cat_id
         self.warlord_se_id = det_id(owner_cat_id, "sharedSE", "Warlord")
         self.detachment_se_id = det_id(owner_cat_id, "sharedSE", "Detachment")
         self.detachment_grp_id = det_id(owner_cat_id, "sharedSEG", "Detachment")
@@ -722,6 +725,8 @@ class CatalogueBuilder:
                         "costs": self.gs.make_costs(pts=enh_cost, enhancements=1),
                         "profiles": enh_profiles,
                     }
+                    if enh.get("upgrade", "").strip().lower() == "true":
+                        enh_entry["comment"] = "UNIT_UPGRADE"
                     enh_entries.append(enh_entry)
                     self.stats.enhancements += 1
 
@@ -1861,10 +1866,29 @@ class CatalogueBuilder:
                 )
             )
 
-        # 8. EntryLinks on Character units (Warlord + Enhancements)
+        # 8. EntryLinks (Warlord + Enhancements — including 11e non-Character Unit Upgrades
+        # and detachment-granted Character/Warlord units like Houndpack Lance War Dogs)
+        eligible_waha_enhs = sorted(self.data.enh_ids_by_ds.get(ds_id, set()))
+        eligible_enh_bs_ids = [
+            det_id(self.owner_cat_id, "enh", eid) for eid in eligible_waha_enhs
+        ]
+
+        # Detachments that explicitly promote specific non-Character units to Character + Warlord
+        warlord_det_ids: list[str] = []
+        if not is_character and not cannot_be_warlord:
+            norm_kw_set = {normalize_key(cl["name"]) for cl in cat_links}
+            det_warlord_rules = (
+                ("houndpack lance", "war dog"),
+                ("subterranean assault", "trygon"),
+            )
+            for det_norm, req_kw in det_warlord_rules:
+                det_bs_id = self.detachment_bs_id_by_norm.get(det_norm)
+                if det_bs_id and req_kw in norm_kw_set:
+                    warlord_det_ids.append(det_bs_id)
+
         unit_entry_links: list[dict[str, Any]] = []
-        if not self.spec.library and is_character:
-            if not cannot_be_warlord:
+        if not self.spec.library:
+            if is_character and not cannot_be_warlord:
                 unit_entry_links.append(
                     {
                         "name": "Warlord",
@@ -1876,7 +1900,11 @@ class CatalogueBuilder:
                         "type": "selectionEntry",
                     }
                 )
-            if not is_epic_hero and not cannot_take_enhancements:
+            if (
+                not is_epic_hero
+                and not cannot_take_enhancements
+                and (is_character or bool(eligible_enh_bs_ids))
+            ):
                 unit_entry_links.append(
                     {
                         "name": "Enhancements",
@@ -1889,7 +1917,7 @@ class CatalogueBuilder:
                     }
                 )
 
-        # Build concise unit composition / loadout comment
+        # Build concise unit composition / loadout comment + structured eligibility tags
         comment_parts: list[str] = []
         if comp_slots:
             comment_parts.append("Composition: " + "; ".join(s.raw for s in comp_slots))
@@ -1898,6 +1926,10 @@ class CatalogueBuilder:
             comment_parts.append("Loadout: " + loadout_clean)
         if cost_plan.raw_summary:
             comment_parts.append("Costs: " + cost_plan.raw_summary)
+        if eligible_enh_bs_ids and not is_epic_hero and not cannot_take_enhancements:
+            comment_parts.append("ELIGIBLE_ENH:" + ",".join(eligible_enh_bs_ids))
+        if warlord_det_ids:
+            comment_parts.append("WARLORD_DETS:" + ",".join(warlord_det_ids))
 
         entry: dict[str, Any] = {
             "name": unit_name,

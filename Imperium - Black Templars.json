@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 7,
+    "revision": 8,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1303,7 +1303,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Castellan model\nLoadout: This model is equipped with: 1 Combi-weapon; 1 Master-crafted Power Weapon.\nCosts: 1 model = 75 pts"
+        "comment": "Composition: 1 Castellan model\nLoadout: This model is equipped with: 1 Combi-weapon; 1 Master-crafted Power Weapon.\nCosts: 1 model = 75 pts\nELIGIBLE_ENH:1201-6ff0-ddc7-b84b,3ced-2152-c211-0631,c323-9c7b-4d8a-b483,b4e1-7b6a-4a4b-9ba9,0c93-01ee-ac1b-d953,aa41-3e92-9471-3b88,ba64-1225-4f68-7bb5,b285-c0f5-23d7-d273,bb52-8df4-c141-6217,27f7-cd6f-b24e-e02d,7654-312f-aadb-4488,e70f-8d38-db2a-d8ca,6cc5-ed9e-591f-59c7,219f-56ce-4c45-e5a3,4652-b7ff-0be8-fcdd,e7d1-9790-bcef-07ee,4677-e2b4-bde6-93d2,9a12-fa33-ce58-29a9,d8f6-a6d5-dc48-df37,d627-f8e0-c77a-e30a,c685-f432-2cc5-fc1f,21b0-70c5-22ce-90ec,3453-4da8-754a-d367,bead-8630-6f4e-1fae,30af-1c74-91e7-9208,b6ee-4292-8b2c-0458,8b26-1660-3971-3f6f,96f1-30a6-6b86-058f,07ff-f0be-8851-427d,76fb-c134-712c-ba4a,7f47-bc6d-ea6d-16ab,6503-01d4-5d85-938f,ccac-fb95-8f7a-2b97,15d3-dc51-d7df-60b7,a41e-46c9-c10d-287b,c36c-6372-e8af-920b,85d7-d4f9-8c0f-1d1f,5f92-a50b-29f7-b6f9,0abb-4470-0a97-1d72,a385-8319-8151-a36a,0244-a195-6b27-2259,4200-4183-4135-6971,99b7-fcae-771a-4c2b,3089-eb25-4da5-e41b,ba0c-d2b5-104b-db94,0d52-75f2-3939-dc8f,9607-e7cf-5950-6592"
       },
       {
         "name": "Chaplain Grimaldus",
@@ -2262,7 +2262,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Crusade Ancient model\nLoadout: This model is equipped with: 1 Bolt Pistol; 1 Master-crafted Power Weapon.\nCosts: 1 model = 45 pts"
+        "comment": "Composition: 1 Crusade Ancient model\nLoadout: This model is equipped with: 1 Bolt Pistol; 1 Master-crafted Power Weapon.\nCosts: 1 model = 45 pts\nELIGIBLE_ENH:1201-6ff0-ddc7-b84b,3ced-2152-c211-0631,c323-9c7b-4d8a-b483,b4e1-7b6a-4a4b-9ba9,0c93-01ee-ac1b-d953,aa41-3e92-9471-3b88,ba64-1225-4f68-7bb5,b285-c0f5-23d7-d273,bb52-8df4-c141-6217,27f7-cd6f-b24e-e02d,7654-312f-aadb-4488,e70f-8d38-db2a-d8ca,6cc5-ed9e-591f-59c7,219f-56ce-4c45-e5a3,4652-b7ff-0be8-fcdd,e7d1-9790-bcef-07ee,4677-e2b4-bde6-93d2,9a12-fa33-ce58-29a9,d8f6-a6d5-dc48-df37,d627-f8e0-c77a-e30a,c685-f432-2cc5-fc1f,21b0-70c5-22ce-90ec,3453-4da8-754a-d367,bead-8630-6f4e-1fae,30af-1c74-91e7-9208,b6ee-4292-8b2c-0458,8b26-1660-3971-3f6f,96f1-30a6-6b86-058f,07ff-f0be-8851-427d,76fb-c134-712c-ba4a,7f47-bc6d-ea6d-16ab,6503-01d4-5d85-938f,ccac-fb95-8f7a-2b97,15d3-dc51-d7df-60b7,a41e-46c9-c10d-287b,c36c-6372-e8af-920b,85d7-d4f9-8c0f-1d1f,5f92-a50b-29f7-b6f9,0abb-4470-0a97-1d72,a385-8319-8151-a36a,0244-a195-6b27-2259,4200-4183-4135-6971,99b7-fcae-771a-4c2b,3089-eb25-4da5-e41b,ba0c-d2b5-104b-db94,0d52-75f2-3939-dc8f,9607-e7cf-5950-6592"
       },
       {
         "name": "Crusader Squad",
@@ -2817,6 +2817,17 @@
             "hidden": false,
             "targetId": "4373-677a-1b5d-994e",
             "type": "rule"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Enhancements",
+            "id": "abb7-cd54-ee11-d01e",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "5879-0680-c0ea-d7f6",
+            "type": "selectionEntryGroup"
           }
         ],
         "selectionEntryGroups": [
@@ -3695,7 +3706,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Sword Brother model; 4-8 Neophyte models; 5-11 Initiate models\nLoadout: The Sword Brother is equipped with: 1 Heavy Bolt Pistol; 1 Master-crafted Power Weapon. Every Neophyte is equipped with: 1 Bolt Pistol; 1 Neophyte Chainsword. Every Initiate is equipped with: 1 Bolt Pistol; 1 Bolt Rifle; 1 Close combat weapon.\nCosts: 10 models = 160 pts; 20 models = 305 pts"
+        "comment": "Composition: 1 Sword Brother model; 4-8 Neophyte models; 5-11 Initiate models\nLoadout: The Sword Brother is equipped with: 1 Heavy Bolt Pistol; 1 Master-crafted Power Weapon. Every Neophyte is equipped with: 1 Bolt Pistol; 1 Neophyte Chainsword. Every Initiate is equipped with: 1 Bolt Pistol; 1 Bolt Rifle; 1 Close combat weapon.\nCosts: 10 models = 160 pts; 20 models = 305 pts\nELIGIBLE_ENH:79f8-406d-5aa1-eeba,4200-4183-4135-6971"
       },
       {
         "name": "Emperor's Champion",
@@ -4160,7 +4171,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Emperor's Champion model\nLoadout: This model is equipped with: 1 Black Sword; 1 Bolt Pistol.\nCosts: 1 model = 100 pts"
+        "comment": "Composition: 1 Emperor's Champion model\nLoadout: This model is equipped with: 1 Black Sword; 1 Bolt Pistol.\nCosts: 1 model = 100 pts\nELIGIBLE_ENH:1201-6ff0-ddc7-b84b,3ced-2152-c211-0631,c323-9c7b-4d8a-b483,b4e1-7b6a-4a4b-9ba9,0c93-01ee-ac1b-d953,aa41-3e92-9471-3b88,ba64-1225-4f68-7bb5,b285-c0f5-23d7-d273,bb52-8df4-c141-6217,27f7-cd6f-b24e-e02d,7654-312f-aadb-4488,e70f-8d38-db2a-d8ca,6cc5-ed9e-591f-59c7,219f-56ce-4c45-e5a3,4652-b7ff-0be8-fcdd,e7d1-9790-bcef-07ee,4677-e2b4-bde6-93d2,9a12-fa33-ce58-29a9,d8f6-a6d5-dc48-df37,d627-f8e0-c77a-e30a,c685-f432-2cc5-fc1f,21b0-70c5-22ce-90ec,3453-4da8-754a-d367,bead-8630-6f4e-1fae,30af-1c74-91e7-9208,b6ee-4292-8b2c-0458,8b26-1660-3971-3f6f,96f1-30a6-6b86-058f,07ff-f0be-8851-427d,76fb-c134-712c-ba4a,7f47-bc6d-ea6d-16ab,6503-01d4-5d85-938f,ccac-fb95-8f7a-2b97,15d3-dc51-d7df-60b7,a41e-46c9-c10d-287b,c36c-6372-e8af-920b,85d7-d4f9-8c0f-1d1f,5f92-a50b-29f7-b6f9,0abb-4470-0a97-1d72,a385-8319-8151-a36a,0244-a195-6b27-2259,4200-4183-4135-6971,99b7-fcae-771a-4c2b,3089-eb25-4da5-e41b,ba0c-d2b5-104b-db94,0d52-75f2-3939-dc8f,9607-e7cf-5950-6592"
       },
       {
         "name": "Execrator",
@@ -4837,7 +4848,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Execrator model\nLoadout: This model is equipped with: 1 Absolvor Bolt Pistol; 1 Crozius Arcanum.\nCosts: 1 model = 65 pts"
+        "comment": "Composition: 1 Execrator model\nLoadout: This model is equipped with: 1 Absolvor Bolt Pistol; 1 Crozius Arcanum.\nCosts: 1 model = 65 pts\nELIGIBLE_ENH:1201-6ff0-ddc7-b84b,3ced-2152-c211-0631,c323-9c7b-4d8a-b483,b4e1-7b6a-4a4b-9ba9,0c93-01ee-ac1b-d953,aa41-3e92-9471-3b88,ba64-1225-4f68-7bb5,b285-c0f5-23d7-d273,bb52-8df4-c141-6217,27f7-cd6f-b24e-e02d,7654-312f-aadb-4488,e70f-8d38-db2a-d8ca,6cc5-ed9e-591f-59c7,219f-56ce-4c45-e5a3,4652-b7ff-0be8-fcdd,e7d1-9790-bcef-07ee,4677-e2b4-bde6-93d2,9a12-fa33-ce58-29a9,d8f6-a6d5-dc48-df37,d627-f8e0-c77a-e30a,c685-f432-2cc5-fc1f,21b0-70c5-22ce-90ec,3453-4da8-754a-d367,bead-8630-6f4e-1fae,30af-1c74-91e7-9208,b6ee-4292-8b2c-0458,8b26-1660-3971-3f6f,96f1-30a6-6b86-058f,07ff-f0be-8851-427d,76fb-c134-712c-ba4a,7f47-bc6d-ea6d-16ab,6503-01d4-5d85-938f,ccac-fb95-8f7a-2b97,06d6-68c6-961f-d8c6,15d3-dc51-d7df-60b7,a41e-46c9-c10d-287b,c36c-6372-e8af-920b,85d7-d4f9-8c0f-1d1f,5f92-a50b-29f7-b6f9,0abb-4470-0a97-1d72,a385-8319-8151-a36a,0244-a195-6b27-2259,4200-4183-4135-6971,99b7-fcae-771a-4c2b,3089-eb25-4da5-e41b,ba0c-d2b5-104b-db94,0d52-75f2-3939-dc8f,9607-e7cf-5950-6592"
       },
       {
         "name": "Gladiator Lancer",
@@ -5222,6 +5233,17 @@
             "type": "rule"
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Enhancements",
+            "id": "6d38-d217-1413-1e40",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "5879-0680-c0ea-d7f6",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "selectionEntryGroups": [
           {
             "name": "Wargear",
@@ -5338,7 +5360,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Gladiator Lancer model\nLoadout: This model is equipped with: 1 Armoured Hull; 1 Defensive Array; 1 Laser Destroyer.\nCosts: 1 model = 165 pts; 1 model = 185 pts; per Multi-melta = 10 pts"
+        "comment": "Composition: 1 Gladiator Lancer model\nLoadout: This model is equipped with: 1 Armoured Hull; 1 Defensive Array; 1 Laser Destroyer.\nCosts: 1 model = 165 pts; 1 model = 185 pts; per Multi-melta = 10 pts\nELIGIBLE_ENH:a7c8-9ed1-c82b-74df,a733-4ed5-ae71-cd79"
       },
       {
         "name": "Gladiator Reaper",
@@ -5723,6 +5745,17 @@
             "type": "rule"
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Enhancements",
+            "id": "1f76-0cd1-116f-5d71",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "5879-0680-c0ea-d7f6",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "selectionEntryGroups": [
           {
             "name": "Wargear",
@@ -5839,7 +5872,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Gladiator Reaper model\nLoadout: This model is equipped with: 1 Armoured Hull; 1 Defensive Array; 1 Twin Heavy Onslaught Gatling Cannon.\nCosts: 1 model = 165 pts; 1 model = 185 pts; per Multi-melta = 10 pts"
+        "comment": "Composition: 1 Gladiator Reaper model\nLoadout: This model is equipped with: 1 Armoured Hull; 1 Defensive Array; 1 Twin Heavy Onslaught Gatling Cannon.\nCosts: 1 model = 165 pts; 1 model = 185 pts; per Multi-melta = 10 pts\nELIGIBLE_ENH:a7c8-9ed1-c82b-74df,a733-4ed5-ae71-cd79"
       },
       {
         "name": "Gladiator Valiant",
@@ -6224,6 +6257,17 @@
             "type": "rule"
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Enhancements",
+            "id": "1c14-2f91-aca0-dbda",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "5879-0680-c0ea-d7f6",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "selectionEntryGroups": [
           {
             "name": "Wargear",
@@ -6340,7 +6384,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Gladiator Valiant model\nLoadout: This model is equipped with: 1 Armoured Hull; 1 Defensive Array; 2 Multi-melta; 1 Twin Las-talon.\nCosts: 1 model = 145 pts; 1 model = 165 pts; per Multi-melta = 10 pts"
+        "comment": "Composition: 1 Gladiator Valiant model\nLoadout: This model is equipped with: 1 Armoured Hull; 1 Defensive Array; 2 Multi-melta; 1 Twin Las-talon.\nCosts: 1 model = 145 pts; 1 model = 165 pts; per Multi-melta = 10 pts\nELIGIBLE_ENH:a7c8-9ed1-c82b-74df,a733-4ed5-ae71-cd79"
       },
       {
         "name": "High Marshal Helbrecht",
@@ -8623,7 +8667,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Marshal model\nLoadout: This model is equipped with: 1 Master-crafted Power Weapon; 1 Plasma Pistol.\nCosts: 1 model = 80 pts"
+        "comment": "Composition: 1 Marshal model\nLoadout: This model is equipped with: 1 Master-crafted Power Weapon; 1 Plasma Pistol.\nCosts: 1 model = 80 pts\nELIGIBLE_ENH:1201-6ff0-ddc7-b84b,f8ef-13b8-5220-ff72,3ced-2152-c211-0631,fd6f-a776-c640-9293,a9b0-8222-2c52-182d,c323-9c7b-4d8a-b483,b4e1-7b6a-4a4b-9ba9,0c93-01ee-ac1b-d953,aa41-3e92-9471-3b88,ba64-1225-4f68-7bb5,b285-c0f5-23d7-d273,bb52-8df4-c141-6217,27f7-cd6f-b24e-e02d,7654-312f-aadb-4488,e70f-8d38-db2a-d8ca,6cc5-ed9e-591f-59c7,219f-56ce-4c45-e5a3,4652-b7ff-0be8-fcdd,e7d1-9790-bcef-07ee,4677-e2b4-bde6-93d2,9a12-fa33-ce58-29a9,d8f6-a6d5-dc48-df37,d627-f8e0-c77a-e30a,c685-f432-2cc5-fc1f,21b0-70c5-22ce-90ec,3453-4da8-754a-d367,bead-8630-6f4e-1fae,9f37-40c1-8a08-3e58,30af-1c74-91e7-9208,b6ee-4292-8b2c-0458,8b26-1660-3971-3f6f,96f1-30a6-6b86-058f,07ff-f0be-8851-427d,76fb-c134-712c-ba4a,7f47-bc6d-ea6d-16ab,6503-01d4-5d85-938f,ccac-fb95-8f7a-2b97,15d3-dc51-d7df-60b7,a41e-46c9-c10d-287b,c36c-6372-e8af-920b,85d7-d4f9-8c0f-1d1f,5f92-a50b-29f7-b6f9,d638-819a-6685-168e,0abb-4470-0a97-1d72,a385-8319-8151-a36a,0244-a195-6b27-2259,4200-4183-4135-6971,99b7-fcae-771a-4c2b,3089-eb25-4da5-e41b,ba0c-d2b5-104b-db94,3982-9220-5c7b-6251,0d52-75f2-3939-dc8f,9607-e7cf-5950-6592"
       },
       {
         "name": "Repulsor",
@@ -9026,6 +9070,17 @@
             "hidden": false,
             "targetId": "0497-0994-9b54-b38a",
             "type": "rule"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Enhancements",
+            "id": "f365-3883-874f-14ba",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "5879-0680-c0ea-d7f6",
+            "type": "selectionEntryGroup"
           }
         ],
         "selectionEntryGroups": [
@@ -9580,7 +9635,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Repulsor model\nLoadout: This model is equipped with: 1 Armoured Hull; 1 Defensive Array; 1 Heavy Onslaught Gatling Cannon; 1 Hunter-slayer Missile; 1 Twin Heavy Bolter.\nCosts: 1 model = 190 pts; 1 model = 210 pts; per Multi-melta = 10 pts"
+        "comment": "Composition: 1 Repulsor model\nLoadout: This model is equipped with: 1 Armoured Hull; 1 Defensive Array; 1 Heavy Onslaught Gatling Cannon; 1 Hunter-slayer Missile; 1 Twin Heavy Bolter.\nCosts: 1 model = 190 pts; 1 model = 210 pts; per Multi-melta = 10 pts\nELIGIBLE_ENH:a7c8-9ed1-c82b-74df,a733-4ed5-ae71-cd79"
       },
       {
         "name": "Repulsor Executioner",
@@ -10073,6 +10128,17 @@
             "type": "rule"
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Enhancements",
+            "id": "d4d4-bb42-dee8-dffb",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "5879-0680-c0ea-d7f6",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "selectionEntryGroups": [
           {
             "name": "Wargear",
@@ -10329,7 +10395,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Repulsor Executioner model\nLoadout: This model is equipped with: 1 Armoured Hull; 1 Defensive Array; 1 Heavy Laser Destroyer; 1 Heavy Onslaught Gatling Cannon; 1 Twin Heavy Bolter.\nCosts: 1 model = 265 pts; 1 model = 285 pts; per Multi-melta = 10 pts"
+        "comment": "Composition: 1 Repulsor Executioner model\nLoadout: This model is equipped with: 1 Armoured Hull; 1 Defensive Array; 1 Heavy Laser Destroyer; 1 Heavy Onslaught Gatling Cannon; 1 Twin Heavy Bolter.\nCosts: 1 model = 265 pts; 1 model = 285 pts; per Multi-melta = 10 pts\nELIGIBLE_ENH:a7c8-9ed1-c82b-74df,a733-4ed5-ae71-cd79"
       },
       {
         "name": "Sword Brethren Squad",
@@ -10654,6 +10720,17 @@
             "hidden": false,
             "targetId": "d7b2-7e47-3d86-bc72",
             "type": "rule"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Enhancements",
+            "id": "378e-225e-31ff-6742",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "5879-0680-c0ea-d7f6",
+            "type": "selectionEntryGroup"
           }
         ],
         "selectionEntryGroups": [
@@ -11443,7 +11520,7 @@
             ]
           }
         ],
-        "comment": "Composition: 4-10 Sword Brother models\nLoadout: Every model is equipped with: 1 Chainsword; 1 Heavy Bolt Pistol.\nCosts: 4 models = 115 pts; 5 models = 140 pts; 9 models = 250 pts; 10 models = 275 pts; 4 models = 135 pts; 5 models = 160 pts; 9 models = 270 pts; 10 models = 295 pts"
+        "comment": "Composition: 4-10 Sword Brother models\nLoadout: Every model is equipped with: 1 Chainsword; 1 Heavy Bolt Pistol.\nCosts: 4 models = 115 pts; 5 models = 140 pts; 9 models = 250 pts; 10 models = 275 pts; 4 models = 135 pts; 5 models = 160 pts; 9 models = 270 pts; 10 models = 295 pts\nELIGIBLE_ENH:4650-7075-88b4-36ab,7086-2155-af5f-018b,4200-4183-4135-6971"
       }
     ]
   }

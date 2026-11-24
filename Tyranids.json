@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 5,
+    "revision": 6,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -2927,7 +2927,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Broodlord\nLoadout: This model is equipped with: Broodlord claws and talons.\nCosts: 1 model = 80 pts"
+        "comment": "Composition: 1 Broodlord\nLoadout: This model is equipped with: Broodlord claws and talons.\nCosts: 1 model = 80 pts\nELIGIBLE_ENH:99b3-cde0-2aff-efe7,5c96-67d8-62fb-53be,1208-c42b-dd35-a713,ec30-baae-88a4-f761,f886-dba8-2f3e-c22f,4653-675f-f269-8a4d,415a-9c85-e6f2-9684,6613-a685-3402-6f89,4fab-4e65-7886-c665,496d-290b-41e7-06bf,11db-a57f-8e10-913c,0ea2-f0c7-ba9c-55ff,a25b-497a-db29-0057,bccd-95e0-2d12-5a12,2c55-c52d-6fdd-54b0,36ce-ef1d-b892-fbe5,8726-ed8d-60c0-61c4,8d3a-6eff-afa9-0541,9a83-709e-da97-c4dd,e11f-f9a9-47da-3867,dacd-abf3-9b65-df23,f610-eeb4-e6ae-81ab,7d6e-7ba9-7bd4-d83b,5676-a4a7-4f24-949d,e68e-858c-a01e-5552,7db1-c59f-9075-2b28,4686-d0b1-1bc1-0e6b"
       },
       {
         "name": "Carnifexes",
@@ -9815,7 +9815,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Hive Tyrant\nLoadout: This model is equipped with: monstrous bonesword and lash whip; monstrous scything talons.\nCosts: 1 model = 195 pts"
+        "comment": "Composition: 1 Hive Tyrant\nLoadout: This model is equipped with: monstrous bonesword and lash whip; monstrous scything talons.\nCosts: 1 model = 195 pts\nELIGIBLE_ENH:99b3-cde0-2aff-efe7,5c96-67d8-62fb-53be,1208-c42b-dd35-a713,ec30-baae-88a4-f761,0d5b-f0fe-9244-49e4,be2f-a741-d16f-5ee9,90d0-40da-0cb9-15c6,2ac8-e271-9282-f17e,f886-dba8-2f3e-c22f,4653-675f-f269-8a4d,415a-9c85-e6f2-9684,6613-a685-3402-6f89,4fab-4e65-7886-c665,496d-290b-41e7-06bf,11db-a57f-8e10-913c,0ea2-f0c7-ba9c-55ff,a25b-497a-db29-0057,36ce-ef1d-b892-fbe5,8726-ed8d-60c0-61c4,8d3a-6eff-afa9-0541,9a83-709e-da97-c4dd,e11f-f9a9-47da-3867,e68e-858c-a01e-5552,7db1-c59f-9075-2b28,4686-d0b1-1bc1-0e6b"
       },
       {
         "name": "Hormagaunts",
@@ -10692,7 +10692,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Ravener Prime; 4 Raveners\nLoadout: The Ravener Prime is equipped with: Prime claws and talons. 3 Raveners are equipped with: Ravener heavy claws and talons. 1 Ravener is equipped with: venom bolt; Ravener heavy claws and talons.\nCosts: 5 models = 165 pts; 5 models = 175 pts"
+        "comment": "Composition: 1 Ravener Prime; 4 Raveners\nLoadout: The Ravener Prime is equipped with: Prime claws and talons. 3 Raveners are equipped with: Ravener heavy claws and talons. 1 Ravener is equipped with: venom bolt; Ravener heavy claws and talons.\nCosts: 5 models = 165 pts; 5 models = 175 pts\nELIGIBLE_ENH:99b3-cde0-2aff-efe7,5c96-67d8-62fb-53be,1208-c42b-dd35-a713,ec30-baae-88a4-f761,f886-dba8-2f3e-c22f,4653-675f-f269-8a4d,415a-9c85-e6f2-9684,6613-a685-3402-6f89,4fab-4e65-7886-c665,496d-290b-41e7-06bf,11db-a57f-8e10-913c,0ea2-f0c7-ba9c-55ff,a25b-497a-db29-0057,bccd-95e0-2d12-5a12,2c55-c52d-6fdd-54b0,36ce-ef1d-b892-fbe5,8d3a-6eff-afa9-0541,9a83-709e-da97-c4dd,e11f-f9a9-47da-3867,e68e-858c-a01e-5552,7db1-c59f-9075-2b28,4686-d0b1-1bc1-0e6b"
       },
       {
         "name": "Lictor",
@@ -10958,7 +10958,18 @@
             "type": "rule"
           }
         ],
-        "comment": "Composition: 1 Lictor\nLoadout: This model is equipped with: Lictor claws and talons.\nCosts: 1 model = 60 pts"
+        "entryLinks": [
+          {
+            "name": "Enhancements",
+            "id": "3154-d143-07f8-9936",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "353c-756a-fec9-b4d4",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "comment": "Composition: 1 Lictor\nLoadout: This model is equipped with: Lictor claws and talons.\nCosts: 1 model = 60 pts\nELIGIBLE_ENH:dfe4-99ce-a03f-d0fa"
       },
       {
         "name": "Malanthrope [Legends]",
@@ -11310,7 +11321,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Malanthrope\nLoadout: This model is equipped with: grasping tail.\nCosts: 1 model = 75 pts"
+        "comment": "Composition: 1 Malanthrope\nLoadout: This model is equipped with: grasping tail.\nCosts: 1 model = 75 pts\nELIGIBLE_ENH:99b3-cde0-2aff-efe7,5c96-67d8-62fb-53be,1208-c42b-dd35-a713,ec30-baae-88a4-f761,f886-dba8-2f3e-c22f,4653-675f-f269-8a4d,415a-9c85-e6f2-9684,6613-a685-3402-6f89,4fab-4e65-7886-c665,496d-290b-41e7-06bf,11db-a57f-8e10-913c,0ea2-f0c7-ba9c-55ff,a25b-497a-db29-0057,36ce-ef1d-b892-fbe5,8d3a-6eff-afa9-0541,9a83-709e-da97-c4dd,e11f-f9a9-47da-3867,e68e-858c-a01e-5552,7db1-c59f-9075-2b28,4686-d0b1-1bc1-0e6b"
       },
       {
         "name": "Maleceptor",
@@ -13103,7 +13114,18 @@
             "type": "rule"
           }
         ],
-        "comment": "Composition: 1 Neurolictor\nLoadout: This model is equipped with: piercing claws and talons.\nCosts: 1 model = 80 pts; 1 model = 90 pts"
+        "entryLinks": [
+          {
+            "name": "Enhancements",
+            "id": "b413-8a48-67ed-9f00",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "353c-756a-fec9-b4d4",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "comment": "Composition: 1 Neurolictor\nLoadout: This model is equipped with: piercing claws and talons.\nCosts: 1 model = 80 pts; 1 model = 90 pts\nELIGIBLE_ENH:dfe4-99ce-a03f-d0fa"
       },
       {
         "name": "Neurotyrant",
@@ -13506,7 +13528,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Neurotyrant\nLoadout: This model is equipped with: Psychic Scream; Neurotyrant claws and lashes.\nCosts: 1 model = 120 pts"
+        "comment": "Composition: 1 Neurotyrant\nLoadout: This model is equipped with: Psychic Scream; Neurotyrant claws and lashes.\nCosts: 1 model = 120 pts\nELIGIBLE_ENH:99b3-cde0-2aff-efe7,5c96-67d8-62fb-53be,1208-c42b-dd35-a713,ec30-baae-88a4-f761,0d5b-f0fe-9244-49e4,be2f-a741-d16f-5ee9,90d0-40da-0cb9-15c6,2ac8-e271-9282-f17e,f886-dba8-2f3e-c22f,4653-675f-f269-8a4d,415a-9c85-e6f2-9684,6613-a685-3402-6f89,4fab-4e65-7886-c665,496d-290b-41e7-06bf,11db-a57f-8e10-913c,0ea2-f0c7-ba9c-55ff,a25b-497a-db29-0057,36ce-ef1d-b892-fbe5,8726-ed8d-60c0-61c4,8d3a-6eff-afa9-0541,9a83-709e-da97-c4dd,e11f-f9a9-47da-3867,e68e-858c-a01e-5552,7db1-c59f-9075-2b28,4686-d0b1-1bc1-0e6b"
       },
       {
         "name": "Norn Assimilator",
@@ -13920,7 +13942,18 @@
             "type": "rule"
           }
         ],
-        "comment": "Composition: 1 Norn Assimilator\nLoadout: This model is equipped with: toxinjector harpoon; monstrous scything talons.\nCosts: 1 model = 250 pts; 1 model = 270 pts"
+        "entryLinks": [
+          {
+            "name": "Enhancements",
+            "id": "3a6c-9c39-33a0-b93d",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "353c-756a-fec9-b4d4",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "comment": "Composition: 1 Norn Assimilator\nLoadout: This model is equipped with: toxinjector harpoon; monstrous scything talons.\nCosts: 1 model = 250 pts; 1 model = 270 pts\nELIGIBLE_ENH:4928-33dc-6c13-5793"
       },
       {
         "name": "Norn Emissary",
@@ -14408,7 +14441,18 @@
             "type": "rule"
           }
         ],
-        "comment": "Composition: 1 Norn Emissary\nLoadout: This model is equipped with: Psychic Tendril; monstrous scything talons; monstrous rending claws.\nCosts: 1 model = 250 pts; 1 model = 270 pts"
+        "entryLinks": [
+          {
+            "name": "Enhancements",
+            "id": "58d2-c36f-4fc6-0c07",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "353c-756a-fec9-b4d4",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "comment": "Composition: 1 Norn Emissary\nLoadout: This model is equipped with: Psychic Tendril; monstrous scything talons; monstrous rending claws.\nCosts: 1 model = 250 pts; 1 model = 270 pts\nELIGIBLE_ENH:e384-2c48-4d78-67fd"
       },
       {
         "name": "Old One Eye",
@@ -15094,7 +15138,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Parasite of Mortrex\nLoadout: This model is equipped with: barbed ovipositor; clawed limbs.\nCosts: 1 model = 65 pts"
+        "comment": "Composition: 1 Parasite of Mortrex\nLoadout: This model is equipped with: barbed ovipositor; clawed limbs.\nCosts: 1 model = 65 pts\nELIGIBLE_ENH:99b3-cde0-2aff-efe7,5c96-67d8-62fb-53be,1208-c42b-dd35-a713,ec30-baae-88a4-f761,f886-dba8-2f3e-c22f,4653-675f-f269-8a4d,415a-9c85-e6f2-9684,6613-a685-3402-6f89,4fab-4e65-7886-c665,496d-290b-41e7-06bf,11db-a57f-8e10-913c,0ea2-f0c7-ba9c-55ff,a25b-497a-db29-0057,bccd-95e0-2d12-5a12,2c55-c52d-6fdd-54b0,36ce-ef1d-b892-fbe5,8d3a-6eff-afa9-0541,9a83-709e-da97-c4dd,e11f-f9a9-47da-3867,e68e-858c-a01e-5552,7db1-c59f-9075-2b28,4686-d0b1-1bc1-0e6b"
       },
       {
         "name": "Psychophage",
@@ -19836,7 +19880,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Tervigon\nLoadout: This model is equipped with: stinger salvoes; massive scything talons.\nCosts: 1 model = 150 pts"
+        "comment": "Composition: 1 Tervigon\nLoadout: This model is equipped with: stinger salvoes; massive scything talons.\nCosts: 1 model = 150 pts\nELIGIBLE_ENH:99b3-cde0-2aff-efe7,5c96-67d8-62fb-53be,1208-c42b-dd35-a713,ec30-baae-88a4-f761,0d5b-f0fe-9244-49e4,be2f-a741-d16f-5ee9,90d0-40da-0cb9-15c6,2ac8-e271-9282-f17e,f886-dba8-2f3e-c22f,4653-675f-f269-8a4d,415a-9c85-e6f2-9684,6613-a685-3402-6f89,4fab-4e65-7886-c665,496d-290b-41e7-06bf,11db-a57f-8e10-913c,0ea2-f0c7-ba9c-55ff,a25b-497a-db29-0057,36ce-ef1d-b892-fbe5,8726-ed8d-60c0-61c4,8d3a-6eff-afa9-0541,9a83-709e-da97-c4dd,e11f-f9a9-47da-3867,e68e-858c-a01e-5552,7db1-c59f-9075-2b28,4686-d0b1-1bc1-0e6b"
       },
       {
         "name": "The Red Terror",
@@ -21116,7 +21160,18 @@
             "type": "rule"
           }
         ],
-        "comment": "Composition: 1 Trygon\nLoadout: This model is equipped with: bio-electric pulse; Trygon scything talons.\nCosts: 1 model = 135 pts"
+        "entryLinks": [
+          {
+            "name": "Enhancements",
+            "id": "fc25-40ac-1890-5274",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "353c-756a-fec9-b4d4",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "comment": "Composition: 1 Trygon\nLoadout: This model is equipped with: bio-electric pulse; Trygon scything talons.\nCosts: 1 model = 135 pts\nELIGIBLE_ENH:258e-8871-7ed1-8c15\nWARLORD_DETS:a650-3fca-5949-0645"
       },
       {
         "name": "Tyranid Prime with Lash Whip",
@@ -21567,7 +21622,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Tyranid Prime with Lash Whip\nLoadout: This model is equipped with: 1 rending claw; 1 lash whip; 1 scything talons.\nCosts: 1 model = 75 pts"
+        "comment": "Composition: 1 Tyranid Prime with Lash Whip\nLoadout: This model is equipped with: 1 rending claw; 1 lash whip; 1 scything talons.\nCosts: 1 model = 75 pts\nELIGIBLE_ENH:99b3-cde0-2aff-efe7,5c96-67d8-62fb-53be,1208-c42b-dd35-a713,ec30-baae-88a4-f761,f886-dba8-2f3e-c22f,4653-675f-f269-8a4d,415a-9c85-e6f2-9684,6613-a685-3402-6f89,4fab-4e65-7886-c665,496d-290b-41e7-06bf,11db-a57f-8e10-913c,0ea2-f0c7-ba9c-55ff,a25b-497a-db29-0057,36ce-ef1d-b892-fbe5,8d3a-6eff-afa9-0541,9a83-709e-da97-c4dd,e11f-f9a9-47da-3867,008b-9bd4-df8f-4965,d5c6-b318-f138-ec3a,e68e-858c-a01e-5552,7db1-c59f-9075-2b28,4686-d0b1-1bc1-0e6b"
       },
       {
         "name": "Tyranid Warriors With Melee Bio-weapons",
@@ -24957,6 +25012,17 @@
             "type": "rule"
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Enhancements",
+            "id": "f2d0-b1d0-0ddf-a3a5",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "353c-756a-fec9-b4d4",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "selectionEntryGroups": [
           {
             "name": "Unit Size",
@@ -25084,7 +25150,7 @@
             ]
           }
         ],
-        "comment": "Composition: 3-6 Von Ryan's Leapers\nLoadout: Every model is equipped with: Leaper's talons.\nCosts: 3 models = 55 pts; 6 models = 105 pts"
+        "comment": "Composition: 3-6 Von Ryan's Leapers\nLoadout: Every model is equipped with: Leaper's talons.\nCosts: 3 models = 55 pts; 6 models = 105 pts\nELIGIBLE_ENH:dfe4-99ce-a03f-d0fa,3f22-765f-45d8-bd10"
       },
       {
         "name": "Winged Hive Tyrant",
@@ -25808,7 +25874,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Winged Hive Tyrant\nLoadout: This model is equipped with: monstrous bonesword and lash whip; Tyrant talons.\nCosts: 1 model = 185 pts"
+        "comment": "Composition: 1 Winged Hive Tyrant\nLoadout: This model is equipped with: monstrous bonesword and lash whip; Tyrant talons.\nCosts: 1 model = 185 pts\nELIGIBLE_ENH:99b3-cde0-2aff-efe7,5c96-67d8-62fb-53be,1208-c42b-dd35-a713,ec30-baae-88a4-f761,0d5b-f0fe-9244-49e4,be2f-a741-d16f-5ee9,90d0-40da-0cb9-15c6,2ac8-e271-9282-f17e,f886-dba8-2f3e-c22f,4653-675f-f269-8a4d,415a-9c85-e6f2-9684,6613-a685-3402-6f89,4fab-4e65-7886-c665,496d-290b-41e7-06bf,11db-a57f-8e10-913c,0ea2-f0c7-ba9c-55ff,a25b-497a-db29-0057,bccd-95e0-2d12-5a12,2c55-c52d-6fdd-54b0,36ce-ef1d-b892-fbe5,8726-ed8d-60c0-61c4,8d3a-6eff-afa9-0541,9a83-709e-da97-c4dd,e11f-f9a9-47da-3867,e68e-858c-a01e-5552,7db1-c59f-9075-2b28,4686-d0b1-1bc1-0e6b"
       },
       {
         "name": "Winged Tyranid Prime",
@@ -26167,7 +26233,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Winged Tyranid Prime\nLoadout: This model is equipped with: Prime talons.\nCosts: 1 model = 65 pts"
+        "comment": "Composition: 1 Winged Tyranid Prime\nLoadout: This model is equipped with: Prime talons.\nCosts: 1 model = 65 pts\nELIGIBLE_ENH:99b3-cde0-2aff-efe7,5c96-67d8-62fb-53be,1208-c42b-dd35-a713,ec30-baae-88a4-f761,f886-dba8-2f3e-c22f,4653-675f-f269-8a4d,415a-9c85-e6f2-9684,6613-a685-3402-6f89,4fab-4e65-7886-c665,496d-290b-41e7-06bf,11db-a57f-8e10-913c,0ea2-f0c7-ba9c-55ff,a25b-497a-db29-0057,bccd-95e0-2d12-5a12,2c55-c52d-6fdd-54b0,36ce-ef1d-b892-fbe5,8d3a-6eff-afa9-0541,9a83-709e-da97-c4dd,e11f-f9a9-47da-3867,a91e-eece-7ddc-c726,110a-b410-cfbf-19c0,364e-5f4d-b886-b84a,adf1-b64a-28fb-0bc0,008b-9bd4-df8f-4965,d5c6-b318-f138-ec3a,e68e-858c-a01e-5552,7db1-c59f-9075-2b28,4686-d0b1-1bc1-0e6b"
       },
       {
         "name": "Zoanthropes",
@@ -28439,7 +28505,8 @@
                       }
                     ]
                   }
-                ]
+                ],
+                "comment": "UNIT_UPGRADE"
               },
               {
                 "name": "Encircling Horrors",
@@ -28516,7 +28583,8 @@
                       }
                     ]
                   }
-                ]
+                ],
+                "comment": "UNIT_UPGRADE"
               }
             ]
           },
@@ -30451,7 +30519,8 @@
                       }
                     ]
                   }
-                ]
+                ],
+                "comment": "UNIT_UPGRADE"
               },
               {
                 "name": "Synaptoprescience",
@@ -30528,7 +30597,8 @@
                       }
                     ]
                   }
-                ]
+                ],
+                "comment": "UNIT_UPGRADE"
               }
             ]
           },

@@ -81,6 +81,7 @@ class BuildStats:
     wargear_notes: int = 0
     tiered_cost_units: int = 0
     multi_size_units: int = 0
+    stub_units: int = 0
 
 
 class DatasetIndex:
@@ -90,7 +91,32 @@ class DatasetIndex:
         self.ds = ds
         self.sources_by_id = {r["id"]: r for r in ds.sources}
         self.abilities_by_id = {r["id"]: r for r in ds.abilities}
-        self.datasheets_by_id = {r["id"]: r for r in ds.datasheets}
+        self.datasheets_by_id = {r["id"]: r for r in ds.datasheets if r.get("id")}
+
+        full_factions_by_name: dict[str, set[str]] = collections.defaultdict(set)
+        for r in ds.datasheets:
+            norm_name = normalize_key(normalize_quotes(r.get("name") or "").strip())
+            if not norm_name:
+                continue
+            if (r.get("legend") or "").strip():
+                fid = (r.get("faction_id") or "").strip()
+                if fid:
+                    full_factions_by_name[norm_name].add(fid)
+
+        self.stub_datasheet_ids: set[str] = set()
+        for r in ds.datasheets:
+            ds_id = r.get("id")
+            if not ds_id:
+                continue
+            if (r.get("legend") or "").strip():
+                continue
+            norm_name = normalize_key(normalize_quotes(r.get("name") or "").strip())
+            if not norm_name:
+                continue
+            own_faction = (r.get("faction_id") or "").strip()
+            full_factions = full_factions_by_name.get(norm_name)
+            if full_factions and any(fid != own_faction for fid in full_factions):
+                self.stub_datasheet_ids.add(ds_id)
 
         self.models_by_ds: dict[str, list[dict[str, str]]] = collections.defaultdict(list)
         for r in ds.datasheets_models:
@@ -165,6 +191,10 @@ class DatasetIndex:
         src = self.sources_by_id.get(datasheet.get("source_id", ""), {})
         blob = f"{src.get('name', '')} {src.get('type', '')}".lower()
         return "legend" in blob
+
+    def is_stub(self, datasheet: dict[str, str]) -> bool:
+        ds_id = datasheet.get("id")
+        return bool(ds_id) and ds_id in self.stub_datasheet_ids
 
     def sm_chapter_of_datasheet(self, datasheet_id: str) -> str | None:
         chapter_norms = {normalize_key(c): c for c in SM_CHAPTER_KEYWORDS}
@@ -1202,12 +1232,15 @@ class CatalogueBuilder:
     ) -> dict[str, Any]:
         ds_id = ds["id"]
         is_legends = self.data.is_legends(ds)
+        is_stub = self.data.is_stub(ds)
         raw_name = normalize_quotes(ds["name"]).strip()
         unit_name = f"{raw_name} [Legends]" if is_legends and "[Legends]" not in raw_name else raw_name
         unit_bs_id = unit_id_by_ds[ds_id]
 
         if is_legends:
             self.stats.legends_units += 1
+        if is_stub:
+            self.stats.stub_units += 1
 
         # 1. Costs & Unit Composition
         cost_rows = self.data.costs_by_ds.get(ds_id, [])
@@ -1258,6 +1291,12 @@ class CatalogueBuilder:
 
         if ds.get("is_support", "").lower() == "true":
             cname, cid = self._ensure_category("Support", is_faction=False)
+            if cid not in seen_cat_ids:
+                seen_cat_ids.add(cid)
+                non_faction_cats.append((cname, cid))
+
+        if is_stub:
+            cname, cid = self._ensure_category("Allied Stub", is_faction=False)
             if cid not in seen_cat_ids:
                 seen_cat_ids.add(cid)
                 non_faction_cats.append((cname, cid))

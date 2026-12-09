@@ -8,7 +8,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from tools.wahapedia_sync.builder import build_catalogues
+from tools.wahapedia_sync.builder import DatasetIndex, build_catalogues
 from tools.wahapedia_sync.config import GAME_SYSTEM_FILENAME
 from tools.wahapedia_sync.fetcher import WahapediaDataset, _http_get_bytes
 from tools.wahapedia_sync.ids import GameSystemIndex, det_id
@@ -320,6 +320,196 @@ class TestBuilderAndValidator(unittest.TestCase):
             data = _http_get_bytes("https://example.invalid/test.csv", retries=3, backoff=0.0)
         self.assertEqual(data, b"ok")
         self.assertEqual(calls["n"], 2)
+
+    def test_build_marks_allied_stub_category_and_stats(self) -> None:
+        gs = GameSystemIndex.from_file(REPO_DIR / GAME_SYSTEM_FILENAME)
+        ds = WahapediaDataset(
+            last_update="2026-11-22 19:48:33",
+            factions=[
+                {"id": "ORK", "name": "Orks", "link": ""},
+                {"id": "CSM", "name": "Chaos Space Marines", "link": ""},
+            ],
+            sources=[
+                {"id": "S1", "name": "Orks", "type": "App", "edition": "11", "version": "1", "errata_date": "", "errata_link": ""},
+                {"id": "S2", "name": "Chaos Space Marines", "type": "App", "edition": "11", "version": "1", "errata_date": "", "errata_link": ""},
+            ],
+            datasheets=[
+                {
+                    "id": "DS_STUB", "name": "Legionaries", "faction_id": "ORK", "source_id": "S1",
+                    "legend": "", "role": "Battleline",
+                    "loadout": "Every model is equipped with: 1 Boltgun.",
+                    "transport": "", "virtual": "false", "is_support": "false",
+                    "leader_head": "", "leader_footer": "",
+                    "damaged_w": "", "damaged_description": "", "link": "",
+                },
+                {
+                    "id": "DS_NATIVE", "name": "Boyz", "faction_id": "ORK", "source_id": "S1",
+                    "legend": "", "role": "Battleline",
+                    "loadout": "Every Boy is equipped with: 1 Choppa; 1 Shoota.",
+                    "transport": "", "virtual": "false", "is_support": "false",
+                    "leader_head": "", "leader_footer": "",
+                    "damaged_w": "", "damaged_description": "", "link": "",
+                },
+                {
+                    "id": "DS_HOME", "name": "Legionaries", "faction_id": "CSM", "source_id": "S2",
+                    "legend": "Traitor Astartes veterans of the Long War.", "role": "Battleline",
+                    "loadout": "Every model is equipped with: 1 Boltgun.",
+                    "transport": "", "virtual": "false", "is_support": "false",
+                    "leader_head": "", "leader_footer": "",
+                    "damaged_w": "", "damaged_description": "", "link": "",
+                },
+            ],
+            datasheets_abilities=[],
+            datasheets_keywords=[
+                {"datasheet_id": "DS_STUB", "keyword": "Battleline", "model": "", "is_faction_keyword": "false"},
+                {"datasheet_id": "DS_STUB", "keyword": "Infantry", "model": "", "is_faction_keyword": "false"},
+                {"datasheet_id": "DS_STUB", "keyword": "Orks", "model": "", "is_faction_keyword": "true"},
+                {"datasheet_id": "DS_NATIVE", "keyword": "Battleline", "model": "", "is_faction_keyword": "false"},
+                {"datasheet_id": "DS_NATIVE", "keyword": "Infantry", "model": "", "is_faction_keyword": "false"},
+                {"datasheet_id": "DS_NATIVE", "keyword": "Orks", "model": "", "is_faction_keyword": "true"},
+            ],
+            datasheets_models=[
+                {"datasheet_id": "DS_STUB", "line": "1", "name": "Legionary", "M": '6"', "T": "4", "Sv": "3+", "inv_sv": "-", "inv_sv_descr": "", "W": "2", "Ld": "6+", "OC": "2", "base_size": "32mm", "base_size_descr": ""},
+                {"datasheet_id": "DS_NATIVE", "line": "1", "name": "Boy", "M": '6"', "T": "5", "Sv": "5+", "inv_sv": "-", "inv_sv_descr": "", "W": "1", "Ld": "7+", "OC": "2", "base_size": "32mm", "base_size_descr": ""},
+            ],
+            datasheets_options=[],
+            datasheets_wargear=[],
+            datasheets_unit_composition=[
+                {"datasheet_id": "DS_STUB", "line": "1", "description": "5 Legionary models"},
+                {"datasheet_id": "DS_NATIVE", "line": "1", "description": "10 Boy models"},
+            ],
+            datasheets_models_cost=[
+                {"datasheet_id": "DS_STUB", "line": "1", "description": "5 models", "cost": "90"},
+                {"datasheet_id": "DS_NATIVE", "line": "1", "description": "10 models", "cost": "85"},
+            ],
+            datasheets_stratagems=[],
+            datasheets_enhancements=[],
+            datasheets_detachment_abilities=[],
+            datasheets_leader=[],
+            stratagems=[],
+            abilities=[],
+            enhancements=[],
+            enhancements_wargear=[],
+            detachment_abilities=[],
+            detachments=[],
+            detachments_chapter_dp=[],
+        )
+
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp)
+            shutil.copy(REPO_DIR / GAME_SYSTEM_FILENAME, p / GAME_SYSTEM_FILENAME)
+            shutil.copy(REPO_DIR / "Unaligned Forces.json", p / "Unaligned Forces.json")
+            stats = build_catalogues(ds, p, gs, filter_filenames={"Orks.json"}, write=True)
+
+            self.assertEqual(len(stats), 1)
+            self.assertEqual(stats[0].units, 2)
+            self.assertEqual(stats[0].stub_units, 1)
+
+            results = validate_catalogues(p, gs, filenames=["Orks.json"])
+            self.assertEqual(results[0].errors, [])
+
+            cat = json.loads((p / "Orks.json").read_text(encoding="utf-8"))["catalogue"]
+            cat_entry_names = {ce["name"] for ce in cat.get("categoryEntries", [])}
+            self.assertIn("Allied Stub", cat_entry_names)
+
+            stub_entry = next(e for e in cat["sharedSelectionEntries"] if e["name"] == "Legionaries")
+            native_entry = next(e for e in cat["sharedSelectionEntries"] if e["name"] == "Boyz")
+
+            stub_links = {cl["name"]: cl for cl in stub_entry["categoryLinks"]}
+            self.assertIn("Allied Stub", stub_links)
+            self.assertFalse(stub_links["Allied Stub"]["primary"])
+
+            native_link_names = {cl["name"] for cl in native_entry["categoryLinks"]}
+            self.assertNotIn("Allied Stub", native_link_names)
+
+
+class TestStubClassification(unittest.TestCase):
+    def _minimal_dataset(self, datasheets: list[dict[str, str]]) -> WahapediaDataset:
+        return WahapediaDataset(
+            last_update="2026-11-22 19:48:33",
+            factions=[],
+            sources=[],
+            datasheets=datasheets,
+            datasheets_abilities=[],
+            datasheets_keywords=[],
+            datasheets_models=[],
+            datasheets_options=[],
+            datasheets_wargear=[],
+            datasheets_unit_composition=[],
+            datasheets_models_cost=[],
+            datasheets_stratagems=[],
+            datasheets_enhancements=[],
+            datasheets_detachment_abilities=[],
+            datasheets_leader=[],
+            stratagems=[],
+            abilities=[],
+            enhancements=[],
+            enhancements_wargear=[],
+            detachment_abilities=[],
+            detachments=[],
+            detachments_chapter_dp=[],
+        )
+
+    def test_stub_detected_for_empty_legend_with_foreign_home(self) -> None:
+        stub_row = {"id": "DS_CD", "name": "Legionaries", "faction_id": "CD", "legend": ""}
+        home_row = {"id": "DS_CSM", "name": "Legionaries", "faction_id": "CSM", "legend": "Traitor Astartes veterans."}
+        stub_quoted = {"id": "DS_CD_Q", "name": "Khorne\u2019s Chosen", "faction_id": "CD", "legend": ""}
+        home_quoted = {"id": "DS_CSM_Q", "name": "khorne's chosen", "faction_id": "CSM", "legend": "Champions of Khorne."}
+        idx = DatasetIndex(self._minimal_dataset([stub_row, home_row, stub_quoted, home_quoted]))
+
+        self.assertTrue(idx.is_stub(stub_row))
+        self.assertFalse(idx.is_stub(home_row))
+        self.assertTrue(idx.is_stub(stub_quoted))
+        self.assertFalse(idx.is_stub(home_quoted))
+
+    def test_empty_legend_without_home_stays_native(self) -> None:
+        anggrath = {"id": "DS_ANG", "name": "An'ggrath the Unbound", "faction_id": "CD", "legend": ""}
+        idx = DatasetIndex(self._minimal_dataset([anggrath]))
+
+        self.assertFalse(idx.is_stub(anggrath))
+
+    def test_full_cross_faction_rows_are_not_stubs(self) -> None:
+        bl_cd = {"id": "DS_BL_CD", "name": "Bloodletters", "faction_id": "CD", "legend": "Lesser Daemons of Khorne."}
+        bl_we = {"id": "DS_BL_WE", "name": "Bloodletters", "faction_id": "WE", "legend": "Lesser Daemons of Khorne."}
+        idx = DatasetIndex(self._minimal_dataset([bl_cd, bl_we]))
+
+        self.assertFalse(idx.is_stub(bl_cd))
+        self.assertFalse(idx.is_stub(bl_we))
+
+    def test_missing_keys_and_missing_home_do_not_crash(self) -> None:
+        orphan = {"id": "DS_ORPHAN", "name": "Unlisted Unit", "faction_id": "CD"}
+        missing_id = {"name": "Legionaries", "faction_id": "CD", "legend": ""}
+        home_row = {"id": "DS_CSM", "name": "Legionaries", "faction_id": "CSM", "legend": "Traitor Astartes."}
+        idx = DatasetIndex(self._minimal_dataset([orphan, missing_id, home_row, {}]))
+
+        self.assertFalse(idx.is_stub(orphan))
+        self.assertFalse(idx.is_stub(missing_id))
+        self.assertFalse(idx.is_stub({}))
+        self.assertFalse(idx.is_stub({"id": "NON_EXISTENT"}))
+
+    def test_distinct_names_not_matched_as_stub(self) -> None:
+        firearms = {"id": "DS_CMF", "name": "Cultist Mob with Firearms", "faction_id": "CD", "legend": ""}
+        mob = {"id": "DS_CM", "name": "Cultist Mob", "faction_id": "CSM", "legend": "Mortal fanatics."}
+        idx = DatasetIndex(self._minimal_dataset([firearms, mob]))
+
+        self.assertFalse(idx.is_stub(firearms))
+        self.assertFalse(idx.is_stub(mob))
+
+    def test_whitespace_only_legend_counts_as_empty(self) -> None:
+        ws_stub = {"id": "DS_WS", "name": "Legionaries", "faction_id": "CD", "legend": "   \t\n  "}
+        home_row = {"id": "DS_CSM", "name": "Legionaries", "faction_id": "CSM", "legend": "Traitor Astartes."}
+        idx = DatasetIndex(self._minimal_dataset([ws_stub, home_row]))
+
+        self.assertTrue(idx.is_stub(ws_stub))
+        self.assertFalse(idx.is_stub(home_row))
+
+    def test_same_faction_full_row_is_not_stub(self) -> None:
+        same_empty = {"id": "DS_E", "name": "Cultist Mob", "faction_id": "CSM", "legend": ""}
+        same_full = {"id": "DS_F", "name": "Cultist Mob", "faction_id": "CSM", "legend": "Mortal fanatics."}
+        idx = DatasetIndex(self._minimal_dataset([same_empty, same_full]))
+
+        self.assertFalse(idx.is_stub(same_empty))
+        self.assertFalse(idx.is_stub(same_full))
 
 
 if __name__ == "__main__":

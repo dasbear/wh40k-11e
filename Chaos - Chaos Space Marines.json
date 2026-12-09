@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 27,
+    "revision": 28,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1311,9 +1311,9 @@
       },
       {
         "name": "Agent of Discord",
-        "id": "68cc-5a54-7844-275d",
+        "id": "43b7-5b03-f70b-bb67",
         "hidden": false,
-        "description": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a stratagem, you can use this ability. If you do increase the CP cost of tht use of that stratagem by 1CP."
+        "description": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a stratagem, you can use this ability. If you do increase the CP cost of that use of that stratagem by 1CP."
       },
       {
         "name": "Airborne Predator",
@@ -25901,8 +25901,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "98d1-0c84-20af-8450",
-                    "childName": "Accursed Cultists",
+                    "childId": "9019-fe53-0d77-ca83",
+                    "childName": "Cultist Mob with Firearms",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -25910,8 +25910,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "9019-fe53-0d77-ca83",
-                    "childName": "Cultist Mob with Firearms",
+                    "childId": "98d1-0c84-20af-8450",
+                    "childName": "Accursed Cultists",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -28158,9 +28158,9 @@
           },
           {
             "name": "Agent of Discord",
-            "id": "d7e2-5570-0e96-bbd7",
+            "id": "dbe6-2a60-5df5-52e1",
             "hidden": false,
-            "targetId": "68cc-5a54-7844-275d",
+            "targetId": "43b7-5b03-f70b-bb67",
             "type": "rule"
           },
           {
@@ -28574,8 +28574,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "49e2-50ae-a67a-7c87",
-                    "childName": "Cultist Mob",
+                    "childId": "9019-fe53-0d77-ca83",
+                    "childName": "Cultist Mob with Firearms",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -28583,8 +28583,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "9019-fe53-0d77-ca83",
-                    "childName": "Cultist Mob with Firearms",
+                    "childId": "49e2-50ae-a67a-7c87",
+                    "childName": "Cultist Mob",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -29237,8 +29237,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "9019-fe53-0d77-ca83",
-                    "childName": "Cultist Mob with Firearms",
+                    "childId": "23a3-b791-3024-6f9a",
+                    "childName": "Negavolt Cultists",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -29246,8 +29246,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "23a3-b791-3024-6f9a",
-                    "childName": "Negavolt Cultists",
+                    "childId": "9019-fe53-0d77-ca83",
+                    "childName": "Cultist Mob with Firearms",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -78996,20 +78996,6 @@
                 ]
               },
               {
-                "name": "Stratagem: PREY ON THE WEAK (1CP)",
-                "id": "83ff-aa92-6d5e-aac2",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Nightmare Hunt Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: Your Shooting phase or the Fight phase.\n\nTARGET: One Heretic Astartes Infantry unit from your army that has not been selected to shoot or fight this phase.\n\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is Battle-shocked and/or Below Half-strength, you can re-roll the Hit roll.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: SADISTIC DISPLAY (1CP)",
                 "id": "1f14-8b68-f712-a78e",
                 "hidden": false,
@@ -79019,6 +79005,20 @@
                   {
                     "name": "Description",
                     "$text": "[Nightmare Hunt Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, just after a HERETIC ASTARTES unit from your army destroys an enemy unit.\n\nTARGET: That HERETIC ASTARTES unit.\n\nEFFECT: Each enemy unit within 6\" of and visible to your unit (excluding MONSTER and VEHICLE units) must take a Battle-shock test.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: PREY ON THE WEAK (1CP)",
+                "id": "83ff-aa92-6d5e-aac2",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Nightmare Hunt Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: Your Shooting phase or the Fight phase.\n\nTARGET: One Heretic Astartes Infantry unit from your army that has not been selected to shoot or fight this phase.\n\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is Battle-shocked and/or Below Half-strength, you can re-roll the Hit roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -79756,15 +79756,15 @@
                 ]
               },
               {
-                "name": "Stratagem: PREDATORY PURSUIT (1CP)",
-                "id": "c9e3-77e8-c7cd-b72e",
+                "name": "Stratagem: GLUT OF SOULS (1CP)",
+                "id": "4614-4d9c-cb31-cb03",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Soulforged Warpack - Strategic Ploy Stratagem | Opponent's turn | Movement phase]\nWHEN: Your opponent's Movement phase, just after an enemy unit ends a Normal, Advance or Fall back move.\n\nTARGET: One HERETIC ASTARTES DAEMON VEHICLE or Vashtorr the Arkifane unit from your army that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units.\n\nEFFECT: Your unit can make a Normal move of up to 6\", but must end that move as close as possible to that enemy unit.",
+                    "$text": "[Soulforged Warpack - Strategic Ploy Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase.\n\nTARGET: One HERETIC ASTARTES DAEMON VEHICLE unit from your army (excluding Titanic units) that has not been selected to fight this phase.\n\nEFFECT: Until the end of the phase, if your unit invokes its contract, each time it makes an attack that destroys an enemy model, roll one D6: on 5+, your unit regains 1 lost wound after all of its attacks have been resolved (to a maximum of 6 wound).",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -79778,21 +79778,21 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Soulforged Warpack - Strategic Ploy Stratagem | Opponent's turn | Movement phase]\nWHEN: Your opponent's Movement phase, when an enemy unit (excluding MONSTER and VEHICLES) is selected to Fall Back.\n\nTARGET: One HERETIC ASTARTES DAEMON VEHICLE or Vashtorr the Arkifane unit from your army that is within Engagement Range of that enemy unit.\n\nEFFECT: Until the end of the phase, each time an enemy unit (excluding MONSTERS and VEHICLES) that is within Engagement Range of your unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, of that enemy unit is Battle-shocked, substract 1 from each of those tests.",
+                    "$text": "[Soulforged Warpack - Strategic Ploy Stratagem | Opponent's turn | Movement phase]\nWHEN: Your opponent's Movement phase, when an enemy unit (excluding MONSTER and VEHICLES) is selected to Fall Back.\n\nTARGET: One HERETIC ASTARTES DAEMON VEHICLE or Vashtorr the Arkifane unit from your army that is within Engagement Range of that enemy unit.\n\nEFFECT: Until the end of the phase, each time an enemy unit (excluding MONSTERS and VEHICLES) that is within Engagement Range of your unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, substract 1 from each of those tests.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
               },
               {
-                "name": "Stratagem: GLUT OF SOULS (1CP)",
-                "id": "4614-4d9c-cb31-cb03",
+                "name": "Stratagem: PREDATORY PURSUIT (1CP)",
+                "id": "c9e3-77e8-c7cd-b72e",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Soulforged Warpack - Strategic Ploy Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase.\n\nTARGET: One HERETIC ASTARTES DAEMON VEHICLE unit from your army (excluding Titanic units) that has not been selected to fight this phase.\n\nEFFECT: Until the end of the phase, if your unit invokes its contract, each time it makes an attack that destroys an enemy model, roll one D6: on 5+, your unit regains 1 lost wound after all of its attacks have been resolved (to a maximum of 6 wound).",
+                    "$text": "[Soulforged Warpack - Strategic Ploy Stratagem | Opponent's turn | Movement phase]\nWHEN: Your opponent's Movement phase, just after an enemy unit ends a Normal, Advance or Fall back move.\n\nTARGET: One HERETIC ASTARTES DAEMON VEHICLE or Vashtorr the Arkifane unit from your army that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units.\n\nEFFECT: Your unit can make a Normal move of up to 6\", but must end that move as close as possible to that enemy unit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

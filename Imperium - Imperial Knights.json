@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 6,
+    "revision": 8,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -619,7 +619,7 @@
         "name": "Ion Aegis (Aura)",
         "id": "a082-c00f-a82f-61bd",
         "hidden": false,
-        "description": "While a friendly Armiger model is within 6\" of this model, each time a ranged attack targets that model, it has the Benefit of Cover against that attack."
+        "description": "Friendly ARMIGER units within 6\" of this unit have Feel No Pain 6+."
       },
       {
         "name": "Lancer's Duty (Bondsman)",
@@ -763,7 +763,7 @@
         "name": "Super-heavy Walker",
         "id": "906e-b9a1-4b7f-b16d",
         "hidden": false,
-        "description": "Each time a model with this ability makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC models) and sections of terrain features that are 4\" or less in height. When doing so:\n\n- It can move within Engagement Range of enemy models, but cannot end that move within Engagement Range of them.\n- It can also move through sections of terrain features that are more than 4\" in height, but if it does, after it has moved, roll one D6: on a 1, that model is Battle-shocked."
+        "description": "Each time a unit with this ability makes a Normal, Advance or Fall Back move: Models in that unit can move through enemy models (including MONSTER/VEHICLE models, but excluding TITANIC models) and can move horizontally through sections of terrain features that are 4\" or less in height. Before moving that unit, you can select for all models in that unit to have the MOBILE keyword until that move ends. If you do, when that move ends, roll one D6: on a 1, that unit suffers D3 mortal wounds."
       },
       {
         "name": "Suppression Protocols",
@@ -5679,7 +5679,7 @@
               },
               {
                 "name": "A",
-                "$text": "2D6",
+                "$text": "D6+6",
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
@@ -5689,12 +5689,12 @@
               },
               {
                 "name": "S",
-                "$text": "8",
+                "$text": "10",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "-1",
+                "$text": "-2",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
@@ -5704,7 +5704,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "ignores cover, torrent",
+                "$text": "torrent",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -6782,7 +6782,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "twin-linked",
+                "$text": "ignores cover, twin-linked",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -7504,7 +7504,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 425
+            "value": 435
           },
           {
             "name": "Crusade Points",
@@ -7648,7 +7648,7 @@
             "characteristics": [
               {
                 "name": "Range",
-                "$text": "48\"",
+                "$text": "36\"",
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
@@ -7663,7 +7663,7 @@
               },
               {
                 "name": "S",
-                "$text": "8",
+                "$text": "9",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
@@ -7692,7 +7692,7 @@
             "characteristics": [
               {
                 "name": "Range",
-                "$text": "48\"",
+                "$text": "36\"",
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
@@ -7707,7 +7707,7 @@
               },
               {
                 "name": "S",
-                "$text": "9",
+                "$text": "10",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
@@ -9660,7 +9660,7 @@
               },
               {
                 "name": "S",
-                "$text": "8",
+                "$text": "9",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
@@ -9704,7 +9704,7 @@
               },
               {
                 "name": "S",
-                "$text": "9",
+                "$text": "10",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
@@ -11888,7 +11888,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -11932,7 +11932,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "12",
+                            "$text": "15",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -12027,7 +12027,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -12071,7 +12071,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "8",
+                            "$text": "10",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -14113,7 +14113,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -14157,7 +14157,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "12",
+                            "$text": "15",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -14252,7 +14252,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -14296,7 +14296,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "8",
+                            "$text": "10",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -15451,7 +15451,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -15495,7 +15495,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "12",
+                            "$text": "15",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -15590,7 +15590,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -15634,7 +15634,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "8",
+                            "$text": "10",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -16042,7 +16042,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 390
+            "value": 400
           },
           {
             "name": "Crusade Points",
@@ -16191,7 +16191,7 @@
               },
               {
                 "name": "A",
-                "$text": "3D6",
+                "$text": "D6+6",
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
@@ -16201,12 +16201,12 @@
               },
               {
                 "name": "S",
-                "$text": "8",
+                "$text": "10",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "-1",
+                "$text": "-2",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
@@ -16216,7 +16216,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "ignores cover, torrent",
+                "$text": "torrent",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -17505,7 +17505,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -17549,7 +17549,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "12",
+                            "$text": "15",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -17644,7 +17644,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -17688,7 +17688,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "8",
+                            "$text": "10",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {

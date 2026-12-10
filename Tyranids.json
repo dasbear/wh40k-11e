@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 7,
+    "revision": 9,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1014,7 +1014,7 @@
         "name": "Foul Spores (Aura)",
         "id": "4d1f-aacd-fc32-91cd",
         "hidden": false,
-        "description": "Friendly TYRANIDS units within 6\" of this unit have Stealth."
+        "description": "While a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded:\n\nWhile a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot."
       },
       {
         "name": "Frenzied Metabolism",
@@ -1050,7 +1050,7 @@
         "name": "Hive Commander",
         "id": "2c3c-2c50-1af5-2831",
         "hidden": false,
-        "description": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP."
+        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP."
       },
       {
         "name": "Hive Defences",
@@ -1308,7 +1308,7 @@
         "name": "Will of the Hive Mind",
         "id": "5ecb-92f3-bba6-c65f",
         "hidden": false,
-        "description": "Once per battle round, one model from your army with this ability can use it when a friendly TYRANIDS unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that Stratagem by 1CP."
+        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP."
       },
       {
         "name": "Winged Swarm",
@@ -2648,7 +2648,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -2803,7 +2803,7 @@
               },
               {
                 "name": "D",
-                "$text": "2",
+                "$text": "3",
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
@@ -3091,7 +3091,7 @@
               },
               {
                 "name": "WS",
-                "$text": "4+",
+                "$text": "3+",
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
@@ -3135,7 +3135,7 @@
               },
               {
                 "name": "WS",
-                "$text": "4+",
+                "$text": "3+",
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
@@ -3638,7 +3638,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D3",
+                            "$text": "2",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -3648,22 +3648,22 @@
                           },
                           {
                             "name": "S",
-                            "$text": "9",
+                            "$text": "12",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-2",
+                            "$text": "-3",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
                             "name": "D",
-                            "$text": "3",
+                            "$text": "D3+3",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
                             "name": "Keywords",
-                            "$text": "blast",
+                            "$text": "-",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -3733,7 +3733,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D6+1",
+                            "$text": "4",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -3743,12 +3743,12 @@
                           },
                           {
                             "name": "S",
-                            "$text": "7",
+                            "$text": "8",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-1",
+                            "$text": "-2",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -3758,7 +3758,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "blast",
+                            "$text": "blast 2",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -3833,7 +3833,7 @@
                           },
                           {
                             "name": "WS",
-                            "$text": "4+",
+                            "$text": "3+",
                             "typeId": "95d1-95f-45b4-11d6"
                           },
                           {
@@ -4126,7 +4126,7 @@
                           },
                           {
                             "name": "WS",
-                            "$text": "4+",
+                            "$text": "3+",
                             "typeId": "95d1-95f-45b4-11d6"
                           },
                           {
@@ -4932,7 +4932,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 145
           },
           {
             "name": "Crusade Points",
@@ -5077,7 +5077,7 @@
               },
               {
                 "name": "S",
-                "$text": "9",
+                "$text": "10",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
@@ -5695,7 +5695,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -5826,7 +5826,7 @@
               },
               {
                 "name": "S",
-                "$text": "4",
+                "$text": "6",
                 "typeId": "ab33-d393-96ce-ccba"
               },
               {
@@ -6014,7 +6014,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 65
+                    "value": 70
                   },
                   {
                     "name": "Crusade Points",
@@ -6112,7 +6112,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 185
+            "value": 175
           },
           {
             "name": "Crusade Points",
@@ -6459,22 +6459,22 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D6+1",
+                            "$text": "4",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
                             "name": "BS",
-                            "$text": "2+",
+                            "$text": "4+",
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
                             "name": "S",
-                            "$text": "7",
+                            "$text": "8",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-1",
+                            "$text": "-2",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -6484,7 +6484,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "blast, twin-linked",
+                            "$text": "blast 2, twin-linked",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -6554,32 +6554,32 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D3",
+                            "$text": "2",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
                             "name": "BS",
-                            "$text": "3+",
+                            "$text": "4+",
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
                             "name": "S",
-                            "$text": "9",
+                            "$text": "12",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-2",
+                            "$text": "-3",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
                             "name": "D",
-                            "$text": "3",
+                            "$text": "D3+3",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
                             "name": "Keywords",
-                            "$text": "blast, twin-linked",
+                            "$text": "twin-linked",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -9276,7 +9276,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D3",
+                            "$text": "2",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -9286,22 +9286,22 @@
                           },
                           {
                             "name": "S",
-                            "$text": "9",
+                            "$text": "12",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-2",
+                            "$text": "-3",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
                             "name": "D",
-                            "$text": "3",
+                            "$text": "D3+3",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
                             "name": "Keywords",
-                            "$text": "blast",
+                            "$text": "-",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -9371,7 +9371,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D6+1",
+                            "$text": "4",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -9381,12 +9381,12 @@
                           },
                           {
                             "name": "S",
-                            "$text": "7",
+                            "$text": "8",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-1",
+                            "$text": "-2",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -9396,7 +9396,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "blast",
+                            "$text": "blast 2",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -9683,7 +9683,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D3",
+                            "$text": "2",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -9693,22 +9693,22 @@
                           },
                           {
                             "name": "S",
-                            "$text": "9",
+                            "$text": "12",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-2",
+                            "$text": "-3",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
                             "name": "D",
-                            "$text": "3",
+                            "$text": "D3+3",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
                             "name": "Keywords",
-                            "$text": "blast",
+                            "$text": "-",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -9778,7 +9778,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D6+1",
+                            "$text": "4",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -9788,12 +9788,12 @@
                           },
                           {
                             "name": "S",
-                            "$text": "7",
+                            "$text": "8",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-1",
+                            "$text": "-2",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -9803,7 +9803,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "blast",
+                            "$text": "blast 2",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -13867,7 +13867,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 20,
+            "value": 40,
             "conditionGroups": [
               {
                 "type": "and",
@@ -14366,7 +14366,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 20,
+            "value": 30,
             "conditionGroups": [
               {
                 "type": "and",
@@ -14502,7 +14502,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 140
           },
           {
             "name": "Crusade Points",
@@ -14642,7 +14642,7 @@
               },
               {
                 "name": "WS",
-                "$text": "3+",
+                "$text": "2+",
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
@@ -14686,7 +14686,7 @@
               },
               {
                 "name": "WS",
-                "$text": "3+",
+                "$text": "2+",
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
@@ -14701,7 +14701,7 @@
               },
               {
                 "name": "D",
-                "$text": "1",
+                "$text": "2",
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
@@ -24439,7 +24439,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 55
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -25647,7 +25647,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D3",
+                            "$text": "2",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -25657,22 +25657,22 @@
                           },
                           {
                             "name": "S",
-                            "$text": "9",
+                            "$text": "12",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-2",
+                            "$text": "-3",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
                             "name": "D",
-                            "$text": "3",
+                            "$text": "D3+3",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
                             "name": "Keywords",
-                            "$text": "blast",
+                            "$text": "-",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -25742,7 +25742,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D6+1",
+                            "$text": "4",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -25752,12 +25752,12 @@
                           },
                           {
                             "name": "S",
-                            "$text": "7",
+                            "$text": "8",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-1",
+                            "$text": "-2",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -25767,7 +25767,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "blast",
+                            "$text": "blast 2",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -27198,7 +27198,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Crusher Stampede - Epic Deed Stratagem | Your turn | Charge phase]\nWHEN: Your Charge phase, just after a Tyranids Monster model from your army ends a Charge move.\n\nTARGET: That TYRANIDS MONSTER model.\n\nEFFECT: Select one enemy unit within Engagement Range of your model and roll six D6: for each 4+, that enemy unit suffers 1 mortal wound.",
+                    "$text": "WHEN: Your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly TYRANIDS MONSTER unit.\n\nTARGET: That TYRANIDS MONSTER unit.\n\nEFFECT: Attacks that target your unit have -1 D until that enemy unit has attacked.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -27226,7 +27226,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Crusher Stampede - Strategic Ploy Stratagem | Your turn | Movement phase]\nWHEN: Your Movement phase.\n\nTARGET: One Tyranids Monster unit from your army that has not been selected to move this phase.\n\nEFFECT: Until the end of the phase, each time a model in your unit makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC models) and sections of terrain features that are 4\" or less in height. When doing so:\n\n- It can move within Engagement Range of enemy models, but cannot end that move within Engagement Range of them.\n- It can also move through sections of terrain features that are more than 4\" in height, but if it does, after its unit has moved, roll one D6: on a 1, your unit is Battle-shocked.",
+                    "$text": "WHEN: Your Movement/Charge phase, when a friendly TYRANIDS MONSTER unit is selected to move or declares a charge.\n\nTARGET: That TYRANIDS MONSTER unit.\n\nEFFECT: Your unit has MOBILE.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -29070,7 +29070,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Tyranids Monster model only. If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 3+, do not remove it from play. It can fight after the attacking model's unit has finished making its attacks, and is then removed from play.",
+                        "$text": "TYRANIDS MONSTER model only. If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 2+, do not remove it from play. It can fight after the attacking model's unit has finished making its attacks, and is then removed from play.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]

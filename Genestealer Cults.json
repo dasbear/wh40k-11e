@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 9,
+    "revision": 11,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -2130,7 +2130,7 @@
         "name": "Battlefield Analysis",
         "id": "f1fb-8403-5517-6cfe",
         "hidden": false,
-        "description": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP."
+        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP."
       },
       {
         "name": "Battlefield Control",
@@ -2256,19 +2256,19 @@
         "name": "Crossfire",
         "id": "a971-fedf-cef5-fce2",
         "hidden": false,
-        "description": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the end of the turn, each time a friendly GENESTEALER CULTS unit makes an attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per turn."
+        "description": "In your Shooting phase, after this unit has shot, select one enemy unit targeted by one or more ranged weapons this model has. Until the end of the turn, each time a friendly GENESTEALER CULTS unit makes an attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per turn."
       },
       {
         "name": "Cult Ambush",
         "id": "5d81-b3ba-7045-bd97",
         "hidden": false,
-        "description": "If your Army Faction is GENESTEALER CULTS, you start the battle with a number of Resurgence points, depending on the battle size, as shown below.\n\n- Incursion: 6 Resurgence points\n- Strike Force: 10 Resurgence points\n- Onslaught: 14 Resurgence points\n\nEach time a unit from your army is destroyed, if every model (excluding CHARACTER models) in that unit has this ability, you can spend the relevant number of Resurgence points shown below based on that unit's Starting Strength (not including attached CHARACTER models).\n\nAberrants\n5 models4 Resurgence points\n10 models8 Resurgence points\n\nAcolyte Hybrids with Autopistols, Acolyte Hybrids with Hand Flamers, Hybrid Metamorphs\n5 models2 Resurgence points\n10 models4 Resurgence points\n\nAtalan Jackals\n5 models2 Resurgence points\n10 models6 Resurgence points\n\nNeophyte Hybrids\n10 models3 Resurgence points\n20 models6 Resurgence points\n\nPurestrain Genestealers\n5 models2 Resurgence points\n10 models6 Resurgence points\n\nIf you do:\n\n- Add a new unit to your army identical to your destroyed unit (excluding CHARACTER models), in Cult Ambush, at its Starting Strength, with all of its wounds remaining and any [ONE SHOT] weapons those models are equipped with considered as not having been shot.\n- Place one Cult Ambush marker (see below) anywhere on the battlefield that is more than 8\" horizontally away from all enemy units (if this is not possible, no marker is placed).\n\nUnits in Cult Ambush\nCult Ambush is a type of Strategic Reserves. Units in Cult Ambush cannot be targeted with the Rapid Ingress Stratagem, but can be set up on the battlefield using a Cult Ambush marker as described below, or by following the rules for Strategic Reserves in a subsequent turn. Units in Cult Ambush are not automically destroyed at the end of the third battle round.\n\nCult Ambush Markers\nUse a circular 32mm diameter marker for Cult Ambush markers. If an enemy model (excluding AIRCRAFT) ends any kind of move within 8\" of a Cult Ambush marker you placed, that Cult Ambush marker is removed from the battlefield. At the end of your opponent's next Movement phase, for each of your Cult Ambush markers still on the battlefield, you can select one unit from your army that is in Cult Ambush to make an ingress move. For that ingress move, set that unit up with at least one model in that unit in base contact with that Cult Ambush marker and all other models placed wholly within 3\" of that Cult Ambush marker (that Cult Ambush marker is then removed from the battlefield). Units in Cult Ambush can make an ingress move in the first battle round using this rule."
+        "description": "If your Army Faction is GENESTEALER CULTS, you start the battle with a number of Resurgence points, depending on the battle size, as shown below.\n\n- Incursion: 6 Resurgence points\n- Strike Force: 10 Resurgence points\n- Onslaught: 14 Resurgence points\n\nEach time a unit from your army is destroyed, if every model (excluding CHARACTER models) in that unit has this ability, you can spend the relevant number of Resurgence points shown below based on that unit's Starting Strength (not including attached CHARACTER models).\n\nAberrants\n5 models3 Resurgence points\n10 models6 Resurgence points\n\nAcolyte Hybrids with Autopistols, Acolyte Hybrids with Hand Flamers, Hybrid Metamorphs\n5 models2 Resurgence points\n10 models3 Resurgence points\n\nAtalan Jackals\n5 models2 Resurgence points\n9 models5 Resurgence points\n10 models5 Resurgence points\n\nNeophyte Hybrids\n10 models2 Resurgence points\n20 models5 Resurgence points\n\nPurestrain Genestealers\n5 models2 Resurgence points\n10 models5 Resurgence points\n\nIf you do:\n\n- Add a new unit to your army identical to your destroyed unit (excluding CHARACTER models), in Cult Ambush, at its Starting Strength, with all of its wounds remaining and any [ONE SHOT] weapons those models are equipped with considered as not having been shot.\n- Place one Cult Ambush marker (see below) anywhere on the battlefield that is more than 8\" horizontally away from all enemy units (if this is not possible, no marker is placed).\n\nUnits in Cult Ambush\nCult Ambush is a type of Strategic Reserves. Units in Cult Ambush cannot be targeted with the Rapid Ingress Stratagem, but can be set up on the battlefield using a Cult Ambush marker as described below, or by following the rules for Strategic Reserves in a subsequent turn (including in your first turn). Units in Cult Ambush are not automatically destroyed at the end of the third battle round.\n\nCult Ambush Markers\nUse a circular 32mm diameter marker for Cult Ambush markers. If an enemy model (excluding AIRCRAFT) ends any kind of move within 8\" of a Cult Ambush marker you placed, that Cult Ambush marker is removed from the battlefield. At the end of your opponent's next Movement phase, for each of your Cult Ambush markers still on the battlefield, you can select one unit from your army that is in Cult Ambush to make an ingress move. For that ingress move, set that unit up with at least one model in that unit in base contact with that Cult Ambush marker and all other models placed wholly within 3\" of that Cult Ambush marker (that Cult Ambush marker is then removed from the battlefield). Units in Cult Ambush can make an ingress move in the first battle round using this rule."
       },
       {
         "name": "Cult Demagogue",
         "id": "7350-ad9e-4e74-5012",
         "hidden": false,
-        "description": "While this model is leading a unit, each time a model in that unit makes an attack, you can add 1 to the Hit roll."
+        "description": "While this model is leading a unit, each time a model in that unit makes an attack, you can re-roll the Hit roll."
       },
       {
         "name": "Cult Infiltration",
@@ -2466,7 +2466,7 @@
         "name": "Grinding Line-breaker",
         "id": "bbbb-3396-e6b4-cee1",
         "hidden": false,
-        "description": "Each time an enemy unit (excluding MONSTERS and VEHICLES) that is within Engagement Range of this model Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests."
+        "description": "Grinding Line-breaker (Once per phase, per unit): You can target this unit with the Crushing Impact stratagem, regardless of any other uses of that stratagem this phase. If you do: That use is -1 CP. That use does not prevent any uses of that stratagem on other units this phase."
       },
       {
         "name": "Gung-ho Command",
@@ -3281,7 +3281,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 150
           },
           {
             "name": "Crusade Points",
@@ -3402,7 +3402,7 @@
               },
               {
                 "name": "A",
-                "$text": "3",
+                "$text": "4",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -3427,7 +3427,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "-",
+                "$text": "lance",
                 "typeId": "893f-9000-ccf7-648e"
               }
             ]
@@ -3607,7 +3607,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 140
+                    "value": 150
                   },
                   {
                     "name": "Crusade Points",
@@ -3693,7 +3693,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 95
           },
           {
             "name": "Crusade Points",
@@ -3848,12 +3848,12 @@
               },
               {
                 "name": "D",
-                "$text": "D6+1",
+                "$text": "D3+3",
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
                 "name": "Keywords",
-                "$text": "-",
+                "$text": "lance",
                 "typeId": "893f-9000-ccf7-648e"
               }
             ]
@@ -4173,7 +4173,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "The bearer's ranged weapons have a Ballistic Skill characteristic of 3+.",
+                "$text": "The bearer's ranged weapons have a Ballistic Skill characteristic of 3+. In your Shooting phase, when this unit is selected to shoot, select up to one enemy unit within 24\" of this unit. That enemy unit has +6\" detection range until this unit has shot.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -4187,7 +4187,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time the bearer's unit has shot, select one enemy unit that was hit by one or more attacks made by the bearer this phase. Until the end of the phase, each time a friendly GENESTEALER CULTS model makes an attack against that unit, that attack has the [IGNORES COVER] ability.",
+                "$text": "In your Shooting phase, after this unit has shot, select one enemy unit targeted by one or more ranged weapons this model has. Until the end of the phase, each time a friendly GENESTEALER CULTS model makes an attack against that unit, that attack has the [IGNORES COVER] ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -5575,7 +5575,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "-",
+                            "$text": "anti-monster 4+, anti-vehicle 4+",
                             "typeId": "893f-9000-ccf7-648e"
                           }
                         ]
@@ -5650,7 +5650,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "2",
+                        "$text": "3",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
@@ -5675,7 +5675,7 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "anti-vehicle 4+",
+                        "$text": "anti-monster 4+, anti-vehicle 4+",
                         "typeId": "893f-9000-ccf7-648e"
                       }
                     ]
@@ -90145,7 +90145,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -90314,7 +90314,7 @@
               },
               {
                 "name": "D",
-                "$text": "2",
+                "$text": "3",
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
@@ -91617,7 +91617,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 60
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -92035,7 +92035,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -92166,7 +92166,7 @@
               },
               {
                 "name": "S",
-                "$text": "4",
+                "$text": "6",
                 "typeId": "ab33-d393-96ce-ccba"
               },
               {
@@ -92372,7 +92372,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 65
+                    "value": 70
                   },
                   {
                     "name": "Crusade Points",
@@ -118325,7 +118325,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Add 1 to Charge rolls made for AbERRANTS, BIOPHAgUS and PURESTRAIN GENESTEALERS units from your army. In addition, each time such a unit is selected to fight, if it made a Charge move this turn, until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by models in that unit.",
+                    "$text": "Add 1 to Charge rolls made for Aberrants, Biophagus and Purestrain Genestealers units from your army. In addition, each time such a unit is selected to fight, if it made a Charge move this turn, until the end of the phase, that unit's melee attacks have [SUSTAINED HITS 1].",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -119003,7 +119003,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Host of Ascension - Battle Tactic Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: Your Shooting phase or the Fight phase.\n\nTARGET: One GENESTEALER CULTS units from your army that has not been selected to shoot or fight this phase.\n\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, a Critical Hit is scored on an unmodified Hit roll of 5+, instead of only a 6.",
+                    "$text": "[Host of Ascension - Battle Tactic Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: Your Shooting phase or the Fight phase, when a friendly GENESTEALER CULTS unit is selected to attack.\n\nTARGET: That GENESTEALER CULTS unit.\n\nEFFECT: Your unit's attacks have +1 S.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -119186,7 +119186,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Outlander Claw - Battle Tactic Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One Genestealer Cults Mounted or Genestealer Cults Vehicle unit from your army that has not been selected to shoot this phase.\n\nEFFECT: Until the end of the phase, ranged weapons equipped by models in your unit have the [LETHAL HITS] ability while targeting an enemy unit within 18\".",
+                    "$text": "[Outlander Claw - Battle Tactic Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase, when a friendly GENESTEALER CULTS MOUNTED/VEHICLE unit is selected to shoot.\n\nTARGET: That GENESTEALER CULTS MOUNTED/VEHICLE unit.\n\nEFFECT: Your unit's ranged attacks that target an enemy unit within 18\" have: [LETHAL HITS]. [SUSTAINED HITS 1].",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -121902,7 +121902,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "PATRIARCH model only. This unit's attacks can re-roll wound rolls of 1.",
+                        "$text": "PATRIARCH model only. This unit's attacks can: Re-roll hit rolls of 1. Re-roll wound rolls of 1.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]

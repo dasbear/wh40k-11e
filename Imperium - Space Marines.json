@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 23,
+    "revision": 28,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -2839,7 +2839,7 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "CLOSE-QUARTERS, Twin-linked",
+                        "$text": "Twin-linked",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -20541,7 +20541,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Twin-linked, Rapid Fire 2",
+                "$text": "Twin-linked, ASSAULT, Rapid Fire 2",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -20645,6 +20645,46 @@
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "dfaf-05eb-5024-f80e",
+                        "childName": "Chaplain On Bike",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -41834,7 +41874,7 @@
                       },
                       {
                         "name": "D",
-                        "$text": "D3+3",
+                        "$text": "D3+2",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
@@ -43940,6 +43980,46 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8684-0bfd-959c-6208",
+                        "childName": "Land Speeder",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -45274,6 +45354,46 @@
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "f9fb-c860-fea3-0c30",
+                        "childName": "Librarian In Phobos Armour",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -50188,7 +50308,7 @@
               },
               {
                 "name": "BS",
-                "$text": "2+",
+                "$text": "3+",
                 "typeId": "94d-8a98-cf90-183e"
               },
               {
@@ -71103,7 +71223,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 5
+                    "value": 10
                   },
                   {
                     "name": "Crusade Points",
@@ -86225,7 +86345,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 10
+                    "value": 15
                   },
                   {
                     "name": "Crusade Points",
@@ -91802,7 +91922,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 15
+                    "value": 25
                   },
                   {
                     "name": "Crusade Points",

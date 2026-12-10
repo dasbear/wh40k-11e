@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 22,
+    "revision": 26,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -726,7 +726,7 @@
         "name": "Destroyer of Futures (Once per phase, per unit)",
         "id": "72a3-abae-78ed-a755",
         "hidden": false,
-        "description": "You can target this unit with the Counter-offensive stratagem, regardless of any other uses of that stratagem this phase. If you do:\n\n- That use is ‐1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase."
+        "description": "When you use the Fire Overwatch/Counteroffensive stratagem, if you target this unit with that stratagem, that use is -1 CP."
       },
       {
         "name": "Devoted to Destruction",
@@ -768,7 +768,7 @@
         "name": "Glamour of Tzeentch (Aura, Psychic)",
         "id": "1705-387f-9dd6-62fc",
         "hidden": false,
-        "description": "While a friendly Thousand Sons Infantry unit is within 6\" of this model, models in that unit have the Stealth ability."
+        "description": "While a friendly THOUSAND SONS INFANTRY unit is within 6\" of this unit, that unit is shrouded: When an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that enemy unit has shot."
       },
       {
         "name": "Glimpse of Eternity (Psychic)",
@@ -1169,7 +1169,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 95
           },
           {
             "name": "Crusade Points",
@@ -7978,7 +7978,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 185
+            "value": 175
           },
           {
             "name": "Crusade Points",
@@ -8657,7 +8657,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 185
           },
           {
             "name": "Crusade Points",
@@ -9091,7 +9091,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 160
           },
           {
             "name": "Crusade Points",
@@ -9396,7 +9396,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 10,
+            "value": 0,
             "conditionGroups": [
               {
                 "type": "and",
@@ -9409,6 +9409,46 @@
                     "scope": "parent",
                     "type": "atLeast",
                     "value": 1,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8c02-0e78-6102-7eed",
+                        "childName": "Daemon Prince of Tzeentch with Wings",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 20,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
                     "conditions": [
                       {
                         "childId": "any",
@@ -10410,7 +10450,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       },
                       {
                         "name": "Crusade Points",
@@ -10861,7 +10901,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       },
                       {
                         "name": "Crusade Points",
@@ -11752,7 +11792,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -13474,7 +13514,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -14990,7 +15030,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 160
           },
           {
             "name": "Crusade Points",
@@ -16505,7 +16545,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -16982,7 +17022,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 305
+            "value": 285
           },
           {
             "name": "Crusade Points",
@@ -17366,7 +17406,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 320
+            "value": 310
           },
           {
             "name": "Crusade Points",
@@ -18042,7 +18082,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 455
+            "value": 440
           },
           {
             "name": "Crusade Points",
@@ -19535,7 +19575,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -20244,7 +20284,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -20746,7 +20786,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 95
+                    "value": 85
                   },
                   {
                     "name": "Crusade Points",
@@ -21345,7 +21385,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 200
+            "value": 190
           },
           {
             "name": "Crusade Points",
@@ -21752,7 +21792,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 225
+                    "value": 235
                   },
                   {
                     "name": "Crusade Points",
@@ -23478,7 +23518,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 95
           },
           {
             "name": "Crusade Points",
@@ -27131,7 +27171,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Certain areas of the battlefield are within your army's Flow of Magic, as follows:\n\n- Your deployment zone is always within your army's Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within No Man's Land, until the end of that phase, No Man's Land is within your army's Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within your opponent's deployment zone, until the end of that phase, your opponent's deployment zone is within your army's Flow of Magic.\n\nEach time a THOUSAND SONS model from your army makes a Psychic Attack, re-roll a Wound roll of 1. If such a model is wholly within your army's Flow of Magic, each time it makes a Psychic Attack, add 1 to the Wound roll instead.",
+                    "$text": "Certain areas of the battlefield are within your army's Flow of Magic, as follows:\n\n- Your deployment zone is always within your army's Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within No Man's Land, until the end of that phase, No Man's Land is within your army's Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within your opponent's deployment zone, until the end of that phase, your opponent's deployment zone is within your army's Flow of Magic.\n\nEach time a THOUSAND SONS model from your army makes a Psychic Attack, re-roll a Wound roll of 1. If a THOUSAND SONS model (excluding VEHICLE models) is wholly within your army's Flow of Magic, each time it makes a Psychic Attack, add 1 to the Wound roll instead.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -28216,7 +28256,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 15
                   },
                   {
                     "name": "Crusade Points",
@@ -28731,7 +28771,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 15
                   },
                   {
                     "name": "Crusade Points",
@@ -28856,7 +28896,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "THOUSAND SONS model only. (Once per battle, per army) In your Command phase, if this unit is unengaged, you can use this ability. If you do:\n\n- Place this unit in strategic reserves.\n- This unit has Deep Strike until the start of your next Shooting phase.\n- This unit must make an ingress move in your next Movement phase (including in your first turn).",
+                        "$text": "THOUSAND SONS model only. (Once per battle, per army) In your Command phase, if this unit is unengaged, you can use this ability. If you do:\n\n- If this unit is on the battlefield, place this unit in strategic reserves.\n- This unit has Deep Strike until the start of your next Shooting phase.\n- This unit must make an ingress move in your next Movement phase (including in your first turn).",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -29299,7 +29339,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 30
                   },
                   {
                     "name": "Crusade Points",
@@ -29737,7 +29777,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 15
                   },
                   {
                     "name": "Crusade Points",

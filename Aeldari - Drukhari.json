@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 6,
+    "revision": 8,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -844,7 +844,7 @@
         "name": "Devious Mastermind",
         "id": "7eff-e17f-76e5-1234",
         "hidden": false,
-        "description": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP."
+        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP."
       },
       {
         "name": "Devoted to Pain",
@@ -1084,7 +1084,7 @@
         "name": "Power from Pain",
         "id": "9daa-fbf7-12aa-fe4c",
         "hidden": false,
-        "description": "Pain Abilities\nAll Drukhari units have a Pain ability, tagged with the word 'Pain'. Pain abilities only apply to a unit while it is Empowered. If your Army Faction is DRUKHARI, you can Empower units from your army with Pain abilities by spending Pain tokens (see below).\n\nDesigner's Note: You can also spend Pain tokens to activate additional effects in certain other rules such as Enhancements and Stratagems.\n\nGaining Pain Tokens\nIf your Army Faction is DRUKHARI, you gain Pain tokens as follows:\n\n- 1 Pain token at the start of your Command phase.\n- 1 Pain token each time an enemy unit is destroyed.\n- 1 Pain token each time an enemy unit fails a Battle-shock test.\nEach time you gain a Pain token, keep it to one side - this is your Pain token pool. Each time you spend a Pain token, reduce your Pain token pool by the same amount.\n\nEmpowered Through Pain\nEach Pain ability will state when you can spend Pain tokens to Empower that unit. When you do, until the end of the phase, that unit is Empowered and all Pain abilities it has take effect. While an Attached unit is Empowered, the Pain abilities of all Leader and Bodyguard units in that unit take effect - you do not need to spend additional Pain tokens to activate each of those Pain abilities.\n\nExample: At the start of your Charge phase, you spend 1 Pain token to Empower a unit of Wyches. The unit becomes Empowered, and so its Acrobatic Gladiators ability takes effect until the end of the phase. A Succubus is leading the unit, and so its Lithe Agility ability also takes effect until the end of the phase (no additional Pain token is required to activate that ability as well)."
+        "description": "Pain Abilities\nAll Drukhari units have a Pain ability, tagged with the word 'Pain'. Pain abilities only apply to a unit while it is Empowered. If your Army Faction is DRUKHARI, you can Empower units from your army with Pain abilities by spending Pain tokens (see below).\n\nDesigner's Note: You can also spend Pain tokens to activate additional effects in certain other rules such as Enhancements and Stratagems.\n\nGaining Pain Tokens\nIf your Army Faction is DRUKHARI, you gain Pain tokens as follows:\n\n- 2 Pain tokens at the start of the battle.\n- 1 Pain token at the start of your Command phase.\n- 1 Pain token each time an enemy unit is destroyed.\n- 1 Pain token each time an enemy unit fails a Battle-shock test.\nEach time you gain a Pain token, keep it to one side - this is your Pain token pool. Each time you spend a Pain token, reduce your Pain token pool by the same amount.\n\nEmpowered Through Pain\nEach Pain ability will state when you can spend Pain tokens to Empower that unit. When you do, until the end of the phase, that unit is Empowered and all Pain abilities it has take effect. While an Attached unit is Empowered, the Pain abilities of all Leader and Bodyguard units in that unit take effect - you do not need to spend additional Pain tokens to activate each of those Pain abilities.\n\nExample: At the start of your Charge phase, you spend 1 Pain token to Empower a unit of Wyches. The unit becomes Empowered, and so its Acrobatic Gladiators ability takes effect until the end of the phase. A Succubus is leading the unit, and so its Lithe Agility ability also takes effect until the end of the phase (no additional Pain token is required to activate that ability as well)."
       },
       {
         "name": "Precognisant",
@@ -12000,7 +12000,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -13216,7 +13216,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -16818,7 +16818,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -19180,7 +19180,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -19564,7 +19564,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 80
+                    "value": 75
                   },
                   {
                     "name": "Crusade Points",
@@ -21470,7 +21470,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 155
           },
           {
             "name": "Crusade Points",
@@ -24589,7 +24589,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -32147,7 +32147,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 245
+            "value": 225
           },
           {
             "name": "Crusade Points",
@@ -35421,7 +35421,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Friendly WYCH CULT units' melee attacks have [LETHAL HITS: non-MONSTER/VEHICLE].\n\nThis detachment has the WYCH CULT tag and cannot be taken with another WYCH CULT detachment.",
+                    "$text": "Friendly WYCH CULT units' melee attacks have [LETHAL HITS: non-MONSTER/VEHICLE].\n\nIf a friendly WYCH CULT unit made a charge move this turn, that unit's melee attacks have +1 S.\n\nThis detachment has the WYCH CULT tag and cannot be taken with another WYCH CULT detachment.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -35435,7 +35435,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Exhibition of Slaughter Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, when an enemy unit targets a friendly WYCH CULT unit.\n\nTARGET: That WYCH CULT unit.\n\nEFFECT: Your unit has 5+ InSv.",
+                    "$text": "[Exhibition of Slaughter Stratagem | Your turn | Charge phase]\nWHEN: Your Charge phase, when a friendly WYCH CULT unit ends a charge move.\n\nTARGET: That WYCH CULT unit.\n\nEFFECT: Select one enemy MONSTER/VEHICLE unit engaged with your unit and roll six D6: For each 4+, that enemy unit suffers 1 mortal wound.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -35548,7 +35548,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Friendly BLADES FOR HIRE/KABAL units' ranged attacks have [SUSTAINED HITS 1: non-MONSTER/VEHICLE].\n\nThis detachment has the KABAL tag and cannot be taken with another KABAL detachment.",
+                    "$text": "Friendly BLADES FOR HIRE/KABAL units' ranged attacks have [SUSTAINED HITS 1: non-MONSTER/VEHICLE].\n\nIf a friendly BLADES FOR HIRE/KABAL unit made a charge move this turn, that unit's melee attacks have +1 S.\n\nThis detachment has the KABAL tag and cannot be taken with another KABAL detachment.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -35745,7 +35745,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Kabalite Cartel - Strategic Ploy Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, just after an enemy unit has selected its targets.\n\nTARGET: One Kabal or Blades for Hire unit from your army that was selected as the target of one or more of the attacking unit's attacks, and one friendly Drukhari unit (excluding Vehicles).\n\nEFFECT: Until the end of the phase, each time you would allocate an attack to a model in your KABAL or BLADES FOR HIRE unit, if your DRUKHARI unit is within Engagement Range of the attacking model, no saving throw is made for that attack; instead, your DRUKHARI unit suffers a number of mortal wounds equal to the Damage characteristic of that attack.",
+                    "$text": "[Kabalite Cartel - Strategic Ploy Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, just after an enemy unit has selected its targets.\n\nTARGET: One Kabal or Blades for Hire unit from your army that was selected as the target of one or more of the attacking unit's attacks, and one friendly Drukhari unit (excluding Vehicles).\n\nEFFECT: When an enemy unit is making attacks, at the end of the Wound Rolls step, if those attacks target that KABAL or BLADES FOR HIRE unit and if your DRUKHARI unit is engaged with the attacking unit, your opponent does the following: Select one wound. End the attack sequence for that wound. Your DRUKHARI unit suffers a number of mortal wounds equal to that attack's D. Your opponent repeats these steps until there are no wounds to resolve, or until your DRUKHARI unit is destroyed (whichever happens first). When your DRUKHARI unit is destroyed, the attack sequence continues for any remaining attacks.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -36534,7 +36534,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Attacks that target friendly CRONOS/TALOS units with a S greater than that unit's T have -1 to wound rolls.\n\nThis detachment has the COVENS tag and cannot be taken with another COVENS detachment.",
+                    "$text": "Friendly CRONOS/TALOS units have +2 T.\n\nIf a friendly HAEMONCULUS COVENS unit made a charge move this turn, that unit's melee attacks have +1 S.\n\nThis detachment has the COVENS tag and cannot be taken with another COVENS detachment.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -36548,7 +36548,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Tools of Torment Stratagem | Your turn | Movement phase]\nWHEN: Your Movement phase, when a friendly HAEMONCULUS COVENS unit is selected to make a fall-back move.\n\nTARGET: That HAEMONCULUS COVENS unit.\n\nEFFECT: That move does not prevent your unit from being eligible to declare a charge.",
+                    "$text": "[Tools of Torment Stratagem | Your turn | Movement phase]\nWHEN: Your Movement phase, when a friendly HAEMONCULUS COVENS unit is selected to make a fall-back move.\n\nTARGET: That HAEMONCULUS COVENS unit.\n\nEFFECT: That move does not prevent your unit from being eligible to shoot and eligible to declare a charge.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -36562,7 +36562,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Tools of Torment Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, when a friendly CRONOS/TALOS unit is selected to fight.\n\nTARGET: That CRONOS/TALOS unit.\n\nEFFECT: Your unit's attacks that target a battle-shocked unit have [DEVASTATING WOUNDS].",
+                    "$text": "[Tools of Torment Stratagem | Opponent's turn | Shooting phase or Fight phase]\nWHEN: Your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly HAEMONCULUS COVENS unit.\n\nTARGET: That HAEMONCULUS COVENS unit.\n\nEFFECT: Attacks that target your unit have -1 AP until that enemy unit has attacked.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -37161,7 +37161,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "SUCCUBUS model only. Enemy units cannot target this unit with snap shooting attacks.",
+                        "$text": "Prelude Performer\n\nSUCCUBUS model only. This unit has Scouts 8\".",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -38090,7 +38090,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Archon model only. At the start of your Command phase, if the bearer is on the battlefield, you can do one of the following:\n\n- Spend 1 Pain token and gain 1CP.\n- Roll one D6: on a 4+, you gain 1CP.",
+                        "$text": "ARCHON model only. This unit's ranged attacks have [ASSAULT]. When this unit is selected to make an advance/fall-back move, that advance/fall-back move does not prevent this unit from being: Eligible to shoot. Eligible to declare a charge. Eligible to start an action.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]

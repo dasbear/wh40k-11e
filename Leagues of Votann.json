@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 10,
+    "revision": 12,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -484,7 +484,7 @@
         "name": "Grim Efficiency",
         "id": "6bae-5cd9-5a52-52e9",
         "hidden": false,
-        "description": "Once per battle round, when a friendly Leagues of Votann unit within 12\" of this model is targeted with a Stratagem, this model can use this ability. If it does, reduce the CP cost of that use of that Stratagem by 1CP."
+        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP."
       },
       {
         "name": "Grimnyr's Regard",
@@ -13382,7 +13382,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -15376,7 +15376,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -16596,7 +16596,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the end of your Command phase, you gain 1YP for each objective marker you control that is not within your deployment zone and has one or more Iron-master and/or Memnyr Strategist models from your army within range of it (to a maximum of 2YP gained from this Detachment rule per turn).\n\nIn your Shooting phase, each time a Brôkhyr, Ironkin Steeljacks or Arkanyst Evaluator unit from your army is selected to shoot, you can spend 1YP. If you do, until the end of the phase, each time a model in that unit makes an attack, re-roll a Hit roll of 1.",
+                    "$text": "At the end of your Command phase, you gain 1YP for each objective marker you control that is not within your deployment zone.\n\nFriendly BRÔKHYR/IRONKIN STEELJACKS/ARKANYST EVALUATOR units' attacks can re-roll hit rolls of 1.\n\nIn your Shooting phase, when a friendly LEAGUES OF VOTANN unit is selected to shoot, you can spend 1YP. If you do, that unit's attacks can re-roll hit rolls of 1.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -16624,7 +16624,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Hearthfyre Arsenal - Battle Tactic Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One Brôkhyr Thunderkyn unit from your army that has not been selected to shoot this phase.\n\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack's Ballistic Skill characteristic; the Hit roll; the Wound roll; that attack's Armour Penetration characteristic.",
+                    "$text": "WHEN: Your Shooting phase, when a friendly BRÔKHYR/IRONKIN STEELJACKS unit is selected to shoot.\n\nTARGET: That BRÔKHYR/IRONKIN STEELJACKS unit.\n\nEFFECT: Your unit's attacks can ignore modifiers to:\nBS.\nHit rolls.\nIf you spend 1YP, wound rolls.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -16652,7 +16652,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Hearthfyre Arsenal - Strategic Ploy Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase, just after a Brôkhyr, Ironkin Steeljacks or Arkanyst Evaluator unit from your army has shot.\n\nTARGET: That BRÔKHYR, IRONKIN STEELJACKS or ARKANYST EVALUATOR unit.\n\nEFFECT: If your unit Remained Stationary in your Movement phase this turn, it can make a Normal move.",
+                    "$text": "WHEN: Your Shooting phase, when a friendly BRÔKHYR/IRONKIN STEELJACKS unit has shot.\n\nTARGET: That BRÔKHYR/IRONKIN STEELJACKS unit.\n\nEFFECT: If your unit is unengaged, your unit can make a normal move of up to 5\", and must end that move within range of an objective. Your unit is not eligible to declare a charge or embark within a TRANSPORT until the end of the turn.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -17230,7 +17230,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Leagues of Votann units from your army have the following ability:\n\nGuerrilla Adepts: In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding MONSTERS and VEHICLES). Until the end of the phase, attacks made by models in this unit can only target that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements and Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
+                    "$text": "Friendly HERNKYN units have the following ability:\nGuerrilla Adepts: In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That enemy unit is assailed: Friendly LEAGUES OF VOTANN units' ranged attacks that target an assailed enemy unit have [IGNORES COVER].",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -17286,7 +17286,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Persecution Prospect - Strategic Ploy Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has selected its targets.\n\nTARGET: One Leagues of Votann Infantry or Leagues of Votann Mounted unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, your unit has the Stealth ability and each time a ranged attack targets your unit, models in your unit have the Benefit of Cover against that attack.",
+                    "$text": "WHEN: Your Shooting phase, when a friendly LEAGUES OF VOTANN unit has shot.\n\nTARGET: That LEAGUES OF VOTANN unit.\n\nEFFECT: Those attacks do not prevent your unit from being eligible to start an action.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -19068,7 +19068,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 5
+                    "value": 10
                   },
                   {
                     "name": "Crusade Points",
@@ -19116,7 +19116,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Iron-master model only. In your Shooting phase, after the bearer has shot, and in the Fight phase, after the bearer has fought, select one enemy MONSTER or VEHICLE unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+                        "$text": "LEAGUES OF VOTANN model only. In any phase, when this unit has attacked, you can select one enemy unit hit by those attacks. That enemy unit is suppressed until the start of your next Command phase: While a unit is suppressed, that unit has -1 to hit rolls.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -19145,7 +19145,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 10
+                    "value": 15
                   },
                   {
                     "name": "Crusade Points",
@@ -19193,7 +19193,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Memnyr Strategist model only. Each time the bearer's unit is selected to shoot, if you spend YP using the Optimal Application Detachment rule when doing so, you can roll one D6: on a 2+, you gain 1YP.",
+                        "$text": "IRON-MASTER/MEMNYR STRATEGIST model only. This unit's ranged attacks have [IGNORES COVER].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -20406,7 +20406,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "LEAGUES OF VOTANN model only. In your Shooting phase, after the bearer's unit has shot, select one MONSTER or VEHICLE unit hit by one or more of those attacks; until the start of your next Shooting phase, that unit is pinned.",
+                        "$text": "LEAGUES OF VOTANN model only. In your Shooting phase, after the bearer's unit has shot, select one enemy unit hit by those attacks. That enemy unit is assailed.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -20435,7 +20435,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 10
+                    "value": 20
                   },
                   {
                     "name": "Crusade Points",
@@ -20483,7 +20483,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "LEAGUES OF VOTANN model only. In your Shooting phase, after the bearer's unit has shot, you gain 1YP for each assailed enemy unit hit by one or more of those attacks (to a maximum of 3YP).",
+                        "$text": "LEAGUES OF VOTANN model only. While your army is in Hostile Acquisition, this unit's ranged attacks have [ASSAULT].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]

@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 10,
+    "revision": 11,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1012,9 +1012,9 @@
       },
       {
         "name": "Foul Spores (Aura)",
-        "id": "4d1f-aacd-fc32-91cd",
+        "id": "99e6-23c3-3aa9-050e",
         "hidden": false,
-        "description": "Friendly TYRANIDS units within 6\" of this unit have Stealth."
+        "description": "While a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded:\n\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot."
       },
       {
         "name": "Frenzied Metabolism",
@@ -1045,12 +1045,6 @@
         "id": "4a5d-e6b5-b22f-55f0",
         "hidden": false,
         "description": "Once per turn, when an enemy unit within Engagement Range of this model is selected to Fall Back, roll one D6: on a 2+, that unit suffers D6 mortal wounds."
-      },
-      {
-        "name": "Hive Commander",
-        "id": "2c3c-2c50-1af5-2831",
-        "hidden": false,
-        "description": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP."
       },
       {
         "name": "Hive Defences",
@@ -1239,6 +1233,12 @@
         "description": "Each time this model makes a Normal, Advance or Fall Back move, it can move over models (excluding TITANIC models) and terrain features that are 4\" or less in height as if they were not there."
       },
       {
+        "name": "Strategic Commander",
+        "id": "a3ec-327f-abd0-1496",
+        "hidden": false,
+        "description": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1 CP."
+      },
+      {
         "name": "Subterranean Hunter",
         "id": "1969-a7aa-35bc-7aba",
         "hidden": false,
@@ -1267,6 +1267,12 @@
         "id": "f79f-bbc2-137a-e81c",
         "hidden": false,
         "description": "If your Army Faction is TYRANIDS, while a TYRANIDS unit from your army is within 6\" of one or more friendly Synapse models, that TYRANIDS unit is said to be within Synapse Range of that model and of your army. While a TYRANIDS unit from your army is within Synapse Range of your army:\n\n- Each time that unit takes a Battle-shock test, take that test on 3D6 instead of 2D6.\n- Each time a model in that unit makes a melee attack, add 1 to the Strength characteristic of that attack."
+      },
+      {
+        "name": "Tactical Leader (Once per battle round, per army)",
+        "id": "55d3-fac2-0446-88c9",
+        "hidden": false,
+        "description": "When you target this unit with a core stratagem, that use is -1 CP."
       },
       {
         "name": "Terror From The Deep",
@@ -1303,12 +1309,6 @@
         "id": "8d93-438c-0c1d-bda1",
         "hidden": false,
         "description": "While a friendly Tyranids unit is within 6\" of this unit, models in that unit have a 6+ invulnerable save."
-      },
-      {
-        "name": "Will of the Hive Mind",
-        "id": "5ecb-92f3-bba6-c65f",
-        "hidden": false,
-        "description": "Once per battle round, one model from your army with this ability can use it when a friendly TYRANIDS unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that Stratagem by 1CP."
       },
       {
         "name": "Winged Swarm",
@@ -1435,16 +1435,16 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Monster",
+            "id": "c14a-3bfd-a31b-7496",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
             "name": "Frame",
             "id": "9559-04ef-51b1-d339",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Barbed Hierodule",
-            "id": "3afe-7436-d493-2bef",
-            "primary": false,
-            "targetId": "b025-1788-3508-6aef"
           },
           {
             "name": "Great Devourer",
@@ -1453,10 +1453,10 @@
             "targetId": "7850-cc5a-c191-b80d"
           },
           {
-            "name": "Monster",
-            "id": "c14a-3bfd-a31b-7496",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
+            "name": "Barbed Hierodule",
+            "id": "3afe-7436-d493-2bef",
+            "primary": false,
+            "targetId": "b025-1788-3508-6aef"
           },
           {
             "name": "Faction: Tyranids",
@@ -1748,10 +1748,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Great Devourer",
-            "id": "d134-2f69-4ec8-fb77",
-            "primary": false,
-            "targetId": "7850-cc5a-c191-b80d"
+            "name": "Infantry",
+            "id": "879c-5762-1037-2b77",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Barbgaunts",
@@ -1760,10 +1760,10 @@
             "targetId": "6474-4fcf-340b-cf77"
           },
           {
-            "name": "Infantry",
-            "id": "879c-5762-1037-2b77",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Great Devourer",
+            "id": "d134-2f69-4ec8-fb77",
+            "primary": false,
+            "targetId": "7850-cc5a-c191-b80d"
           },
           {
             "name": "Faction: Tyranids",
@@ -2150,16 +2150,16 @@
             "targetId": "6935-2851-78e9-be77"
           },
           {
-            "name": "Infantry",
-            "id": "de5f-dd88-c5c9-9782",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Great Devourer",
             "id": "648a-d981-2f7a-7aef",
             "primary": false,
             "targetId": "7850-cc5a-c191-b80d"
+          },
+          {
+            "name": "Infantry",
+            "id": "de5f-dd88-c5c9-9782",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Tyranids",
@@ -2602,18 +2602,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "2837-f8bf-11cd-eb59",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Broodlord",
-            "id": "8761-083f-43aa-88eb",
-            "primary": false,
-            "targetId": "b9ac-4ad0-cfa8-5edc"
-          },
-          {
             "name": "Vanguard Invader",
             "id": "a101-f0f5-c9bf-bc26",
             "primary": false,
@@ -2626,10 +2614,22 @@
             "targetId": "401d-ff12-f864-1a96"
           },
           {
+            "name": "Broodlord",
+            "id": "8761-083f-43aa-88eb",
+            "primary": false,
+            "targetId": "b9ac-4ad0-cfa8-5edc"
+          },
+          {
             "name": "Great Devourer",
             "id": "e259-e507-54a1-9a38",
             "primary": false,
             "targetId": "7850-cc5a-c191-b80d"
+          },
+          {
+            "name": "Infantry",
+            "id": "2837-f8bf-11cd-eb59",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Psyker",
@@ -2648,7 +2648,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -2803,7 +2803,7 @@
               },
               {
                 "name": "D",
-                "$text": "2",
+                "$text": "3",
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
@@ -2927,7 +2927,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Broodlord\nLoadout: This model is equipped with: Broodlord claws and talons.\nCosts: 1 model = 80 pts\nELIGIBLE_ENH:99b3-cde0-2aff-efe7,5c96-67d8-62fb-53be,1208-c42b-dd35-a713,ec30-baae-88a4-f761,f886-dba8-2f3e-c22f,4653-675f-f269-8a4d,415a-9c85-e6f2-9684,6613-a685-3402-6f89,4fab-4e65-7886-c665,496d-290b-41e7-06bf,11db-a57f-8e10-913c,0ea2-f0c7-ba9c-55ff,a25b-497a-db29-0057,bccd-95e0-2d12-5a12,2c55-c52d-6fdd-54b0,36ce-ef1d-b892-fbe5,8726-ed8d-60c0-61c4,8d3a-6eff-afa9-0541,9a83-709e-da97-c4dd,e11f-f9a9-47da-3867,dacd-abf3-9b65-df23,f610-eeb4-e6ae-81ab,7d6e-7ba9-7bd4-d83b,5676-a4a7-4f24-949d,e68e-858c-a01e-5552,7db1-c59f-9075-2b28,4686-d0b1-1bc1-0e6b"
+        "comment": "Composition: 1 Broodlord\nLoadout: This model is equipped with: Broodlord claws and talons.\nCosts: 1 model = 85 pts\nELIGIBLE_ENH:99b3-cde0-2aff-efe7,5c96-67d8-62fb-53be,1208-c42b-dd35-a713,ec30-baae-88a4-f761,f886-dba8-2f3e-c22f,4653-675f-f269-8a4d,415a-9c85-e6f2-9684,6613-a685-3402-6f89,4fab-4e65-7886-c665,496d-290b-41e7-06bf,11db-a57f-8e10-913c,0ea2-f0c7-ba9c-55ff,a25b-497a-db29-0057,bccd-95e0-2d12-5a12,2c55-c52d-6fdd-54b0,36ce-ef1d-b892-fbe5,8726-ed8d-60c0-61c4,8d3a-6eff-afa9-0541,9a83-709e-da97-c4dd,e11f-f9a9-47da-3867,dacd-abf3-9b65-df23,f610-eeb4-e6ae-81ab,7d6e-7ba9-7bd4-d83b,5676-a4a7-4f24-949d,e68e-858c-a01e-5552,7db1-c59f-9075-2b28,4686-d0b1-1bc1-0e6b"
       },
       {
         "name": "Carnifexes",
@@ -2943,16 +2943,16 @@
             "targetId": "ce7d-facb-a2ef-9499"
           },
           {
-            "name": "Monster",
-            "id": "2087-4282-09fb-13c1",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
             "name": "Great Devourer",
             "id": "ea7b-f5c7-ff9f-667f",
             "primary": false,
             "targetId": "7850-cc5a-c191-b80d"
+          },
+          {
+            "name": "Monster",
+            "id": "2087-4282-09fb-13c1",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Faction: Tyranids",
@@ -3091,7 +3091,7 @@
               },
               {
                 "name": "WS",
-                "$text": "4+",
+                "$text": "3+",
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
@@ -3135,7 +3135,7 @@
               },
               {
                 "name": "WS",
-                "$text": "4+",
+                "$text": "3+",
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
@@ -3245,6 +3245,17 @@
             "hidden": false,
             "targetId": "22c8-184e-083b-17ac",
             "type": "rule"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Enhancements",
+            "id": "efa8-db14-69a5-354e",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "353c-756a-fec9-b4d4",
+            "type": "selectionEntryGroup"
           }
         ],
         "selectionEntryGroups": [
@@ -3585,7 +3596,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 0
+                        "value": 5
                       },
                       {
                         "name": "Crusade Points",
@@ -3638,7 +3649,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D3",
+                            "$text": "2",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -3648,22 +3659,22 @@
                           },
                           {
                             "name": "S",
-                            "$text": "9",
+                            "$text": "12",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-2",
+                            "$text": "-3",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
                             "name": "D",
-                            "$text": "3",
+                            "$text": "D3+3",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
                             "name": "Keywords",
-                            "$text": "blast",
+                            "$text": "-",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -3733,7 +3744,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D6+1",
+                            "$text": "4",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -3743,12 +3754,12 @@
                           },
                           {
                             "name": "S",
-                            "$text": "7",
+                            "$text": "8",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-1",
+                            "$text": "-2",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -3758,7 +3769,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "blast",
+                            "$text": "blast 2",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -3833,7 +3844,7 @@
                           },
                           {
                             "name": "WS",
-                            "$text": "4+",
+                            "$text": "3+",
                             "typeId": "95d1-95f-45b4-11d6"
                           },
                           {
@@ -4126,7 +4137,7 @@
                           },
                           {
                             "name": "WS",
-                            "$text": "4+",
+                            "$text": "3+",
                             "typeId": "95d1-95f-45b4-11d6"
                           },
                           {
@@ -4352,7 +4363,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1-2 Carnifexes\nLoadout: Every model is equipped with: Carnifex scything talons; Carnifex extra scything talons; chitinous claws and teeth.\nCosts: 1 model = 90 pts; 2 models = 180 pts"
+        "comment": "Composition: 1-2 Carnifexes\nLoadout: Every model is equipped with: Carnifex scything talons; Carnifex extra scything talons; chitinous claws and teeth.\nCosts: 1 model = 90 pts; 2 models = 180 pts; per Heavy venom cannon = 5 pts\nELIGIBLE_ENH:90d0-40da-0cb9-15c6"
       },
       {
         "name": "Deathleaper",
@@ -4368,22 +4379,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Deathleaper",
-            "id": "2caf-f5dc-2e0b-440c",
-            "primary": false,
-            "targetId": "d173-cb93-5cb0-b57a"
-          },
-          {
             "name": "Infantry",
             "id": "9a3f-ebb4-3729-17d5",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Vanguard Invader",
-            "id": "d837-13e3-8f8b-d3b0",
+            "name": "Character",
+            "id": "0f39-f95b-0e0b-7aeb",
             "primary": false,
-            "targetId": "f069-a608-a533-eb16"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Great Devourer",
@@ -4392,10 +4397,16 @@
             "targetId": "7850-cc5a-c191-b80d"
           },
           {
-            "name": "Character",
-            "id": "0f39-f95b-0e0b-7aeb",
+            "name": "Vanguard Invader",
+            "id": "d837-13e3-8f8b-d3b0",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "f069-a608-a533-eb16"
+          },
+          {
+            "name": "Deathleaper",
+            "id": "2caf-f5dc-2e0b-440c",
+            "primary": false,
+            "targetId": "d173-cb93-5cb0-b57a"
           },
           {
             "name": "Faction: Tyranids",
@@ -4635,18 +4646,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Great Devourer",
-            "id": "559e-778d-ed0c-135a",
-            "primary": false,
-            "targetId": "7850-cc5a-c191-b80d"
-          },
-          {
-            "name": "Dimachaeron",
-            "id": "8a3d-44b1-60ba-6056",
-            "primary": false,
-            "targetId": "7d52-2ab2-750e-367f"
-          },
-          {
             "name": "Monster",
             "id": "b51f-0a93-e18f-e577",
             "primary": true,
@@ -4657,6 +4656,18 @@
             "id": "b6c4-bebe-7a7f-e6b5",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Dimachaeron",
+            "id": "8a3d-44b1-60ba-6056",
+            "primary": false,
+            "targetId": "7d52-2ab2-750e-367f"
+          },
+          {
+            "name": "Great Devourer",
+            "id": "559e-778d-ed0c-135a",
+            "primary": false,
+            "targetId": "7850-cc5a-c191-b80d"
           },
           {
             "name": "Faction: Tyranids",
@@ -4904,12 +4915,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Monster",
-            "id": "0464-d025-87e4-d0e3",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
             "name": "Great Devourer",
             "id": "80b5-caab-b6e4-d7d3",
             "primary": false,
@@ -4922,6 +4927,12 @@
             "targetId": "7a5e-735d-590f-d4c8"
           },
           {
+            "name": "Monster",
+            "id": "0464-d025-87e4-d0e3",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
             "name": "Faction: Tyranids",
             "id": "172d-d5a9-290f-ad19",
             "primary": false,
@@ -4932,7 +4943,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 145
           },
           {
             "name": "Crusade Points",
@@ -5077,7 +5088,7 @@
               },
               {
                 "name": "S",
-                "$text": "9",
+                "$text": "10",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
@@ -5224,7 +5235,7 @@
             "type": "rule"
           }
         ],
-        "comment": "Composition: 1 Exocrine\nLoadout: This model is equipped with: bio-plasmic cannon; powerful limbs.\nCosts: 1 model = 135 pts; 1 model = 145 pts"
+        "comment": "Composition: 1 Exocrine\nLoadout: This model is equipped with: bio-plasmic cannon; powerful limbs.\nCosts: 1 model = 145 pts; 1 model = 155 pts"
       },
       {
         "name": "Gargoyles",
@@ -5246,16 +5257,16 @@
             "targetId": "6763-3050-b765-2970"
           },
           {
-            "name": "Endless Multitude",
-            "id": "f7a9-54ca-3477-c0b5",
-            "primary": false,
-            "targetId": "ecb4-d3cc-893c-d0e0"
-          },
-          {
             "name": "Great Devourer",
             "id": "fb5d-bde3-61c8-a5d6",
             "primary": false,
             "targetId": "7850-cc5a-c191-b80d"
+          },
+          {
+            "name": "Infantry",
+            "id": "81f0-ecd4-2b64-8402",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Fly",
@@ -5264,10 +5275,10 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Infantry",
-            "id": "81f0-ecd4-2b64-8402",
+            "name": "Endless Multitude",
+            "id": "f7a9-54ca-3477-c0b5",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "ecb4-d3cc-893c-d0e0"
           },
           {
             "name": "Vanguard Invader",
@@ -5667,6 +5678,12 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
+            "name": "Great Devourer",
+            "id": "d059-9698-d969-6200",
+            "primary": false,
+            "targetId": "7850-cc5a-c191-b80d"
+          },
+          {
             "name": "Vanguard Invader",
             "id": "4a37-d709-20bc-d696",
             "primary": false,
@@ -5679,12 +5696,6 @@
             "targetId": "d16f-1be6-bf7e-8e7c"
           },
           {
-            "name": "Great Devourer",
-            "id": "d059-9698-d969-6200",
-            "primary": false,
-            "targetId": "7850-cc5a-c191-b80d"
-          },
-          {
             "name": "Faction: Tyranids",
             "id": "9d93-a26f-5db8-dffe",
             "primary": false,
@@ -5695,7 +5706,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -5826,7 +5837,7 @@
               },
               {
                 "name": "S",
-                "$text": "4",
+                "$text": "6",
                 "typeId": "ab33-d393-96ce-ccba"
               },
               {
@@ -6014,7 +6025,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 65
+                    "value": 70
                   },
                   {
                     "name": "Crusade Points",
@@ -6056,7 +6067,7 @@
             ]
           }
         ],
-        "comment": "Composition: 5-10 Genestealers\nLoadout: Every model is equipped with: Genestealer claws and talons.\nCosts: 5 models = 75 pts; 10 models = 140 pts; 5 models = 85 pts; 10 models = 150 pts"
+        "comment": "Composition: 5-10 Genestealers\nLoadout: Every model is equipped with: Genestealer claws and talons.\nCosts: 5 models = 80 pts; 10 models = 150 pts; 5 models = 90 pts; 10 models = 160 pts"
       },
       {
         "name": "Harpy",
@@ -6072,10 +6083,10 @@
             "targetId": "7850-cc5a-c191-b80d"
           },
           {
-            "name": "Monster",
-            "id": "e104-e4e9-0040-d0a0",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
+            "name": "Aircraft",
+            "id": "8d1a-9fe2-d466-5689",
+            "primary": false,
+            "targetId": "63f1-e6e8-f6f6-a4f0"
           },
           {
             "name": "Fly",
@@ -6084,10 +6095,10 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Aircraft",
-            "id": "8d1a-9fe2-d466-5689",
-            "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
+            "name": "Monster",
+            "id": "e104-e4e9-0040-d0a0",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Vanguard Invader",
@@ -6112,7 +6123,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 185
+            "value": 175
           },
           {
             "name": "Crusade Points",
@@ -6459,22 +6470,22 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D6+1",
+                            "$text": "4",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
                             "name": "BS",
-                            "$text": "2+",
+                            "$text": "4+",
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
                             "name": "S",
-                            "$text": "7",
+                            "$text": "8",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-1",
+                            "$text": "-2",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -6484,7 +6495,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "blast, twin-linked",
+                            "$text": "blast 2, twin-linked",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -6554,32 +6565,32 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D3",
+                            "$text": "2",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
                             "name": "BS",
-                            "$text": "3+",
+                            "$text": "4+",
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
                             "name": "S",
-                            "$text": "9",
+                            "$text": "12",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-2",
+                            "$text": "-3",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
                             "name": "D",
-                            "$text": "3",
+                            "$text": "D3+3",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
                             "name": "Keywords",
-                            "$text": "blast, twin-linked",
+                            "$text": "twin-linked",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -6591,7 +6602,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Harpy\nLoadout: This model is equipped with: stinger salvoes; twin stranglethorn cannon; scything wings.\nCosts: 1 model = 185 pts"
+        "comment": "Composition: 1 Harpy\nLoadout: This model is equipped with: stinger salvoes; twin stranglethorn cannon; scything wings.\nCosts: 1 model = 175 pts"
       },
       {
         "name": "Harridan",
@@ -6601,28 +6612,22 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Harridan",
-            "id": "38a4-167a-f1d5-a5d4",
-            "primary": false,
-            "targetId": "4300-af37-62cb-c761"
-          },
-          {
             "name": "Great Devourer",
             "id": "614e-2551-a09a-8ec3",
             "primary": false,
             "targetId": "7850-cc5a-c191-b80d"
           },
           {
-            "name": "Transport",
-            "id": "0b03-07ec-0cef-144c",
+            "name": "Harridan",
+            "id": "38a4-167a-f1d5-a5d4",
             "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
+            "targetId": "4300-af37-62cb-c761"
           },
           {
-            "name": "Fly",
-            "id": "4bfd-1a43-4e8d-9ae0",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "name": "Monster",
+            "id": "b658-0f7d-1568-58dc",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Titanic",
@@ -6631,10 +6636,16 @@
             "targetId": "5929-ad51-d006-e008"
           },
           {
-            "name": "Monster",
-            "id": "b658-0f7d-1568-58dc",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
+            "name": "Fly",
+            "id": "4bfd-1a43-4e8d-9ae0",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Transport",
+            "id": "0b03-07ec-0cef-144c",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Faction: Tyranids",
@@ -6970,6 +6981,12 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Harvester",
+            "id": "6445-b6cf-35ff-d350",
+            "primary": false,
+            "targetId": "4ab8-3e09-fe0b-8212"
+          },
+          {
             "name": "Monster",
             "id": "1451-ab70-9a40-c815",
             "primary": true,
@@ -6980,12 +6997,6 @@
             "id": "3bb3-dd60-20a9-6717",
             "primary": false,
             "targetId": "7850-cc5a-c191-b80d"
-          },
-          {
-            "name": "Harvester",
-            "id": "6445-b6cf-35ff-d350",
-            "primary": false,
-            "targetId": "4ab8-3e09-fe0b-8212"
           },
           {
             "name": "Haruspex",
@@ -7350,16 +7361,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Transport",
-            "id": "a6a8-e0ab-6f73-d863",
+            "name": "Titanic",
+            "id": "4fad-7198-f450-4052",
             "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
-            "name": "Great Devourer",
-            "id": "9639-0806-2cfa-b0b4",
-            "primary": false,
-            "targetId": "7850-cc5a-c191-b80d"
+            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Hierophant",
@@ -7368,28 +7373,34 @@
             "targetId": "b011-5d28-f994-6034"
           },
           {
+            "name": "Great Devourer",
+            "id": "9639-0806-2cfa-b0b4",
+            "primary": false,
+            "targetId": "7850-cc5a-c191-b80d"
+          },
+          {
+            "name": "Transport",
+            "id": "a6a8-e0ab-6f73-d863",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
             "name": "Frame",
             "id": "37ef-514f-7f89-780e",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Monster",
-            "id": "7d5c-f4c6-807d-0cc4",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
-            "name": "Titanic",
-            "id": "4fad-7198-f450-4052",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
             "name": "Towering",
             "id": "0cf5-245f-1270-48e3",
             "primary": false,
             "targetId": "d666-e2c9-b6cc-5716"
+          },
+          {
+            "name": "Monster",
+            "id": "7d5c-f4c6-807d-0cc4",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Faction: Tyranids",
@@ -7813,28 +7824,16 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Hive Crone",
+            "id": "2b97-b8a3-8f77-d3ee",
+            "primary": false,
+            "targetId": "2fea-be08-90eb-e507"
+          },
+          {
             "name": "Vanguard Invader",
             "id": "445c-4156-6d89-83a2",
             "primary": false,
             "targetId": "f069-a608-a533-eb16"
-          },
-          {
-            "name": "Monster",
-            "id": "77a5-1ccd-e6e0-49ab",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
-            "name": "Fly",
-            "id": "39de-e53a-9f77-da7a",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Aircraft",
-            "id": "3839-6f9f-3f50-2a00",
-            "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
           },
           {
             "name": "Great Devourer",
@@ -7843,10 +7842,22 @@
             "targetId": "7850-cc5a-c191-b80d"
           },
           {
-            "name": "Hive Crone",
-            "id": "2b97-b8a3-8f77-d3ee",
+            "name": "Aircraft",
+            "id": "3839-6f9f-3f50-2a00",
             "primary": false,
-            "targetId": "2fea-be08-90eb-e507"
+            "targetId": "63f1-e6e8-f6f6-a4f0"
+          },
+          {
+            "name": "Fly",
+            "id": "39de-e53a-9f77-da7a",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Monster",
+            "id": "77a5-1ccd-e6e0-49ab",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Faction: Tyranids",
@@ -8259,16 +8270,16 @@
             "targetId": "7850-cc5a-c191-b80d"
           },
           {
-            "name": "Infantry",
-            "id": "0633-a9f6-4328-6637",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Hive Guard",
             "id": "3097-afd3-cb69-f7fb",
             "primary": false,
             "targetId": "d06e-9522-4e12-7ab5"
+          },
+          {
+            "name": "Infantry",
+            "id": "0633-a9f6-4328-6637",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Tyranids",
@@ -8799,10 +8810,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Psyker",
-            "id": "1dee-277a-96e9-5092",
+            "name": "Hive Tyrant",
+            "id": "bd44-a28a-d2ad-3163",
             "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
+            "targetId": "b1c5-2814-71f3-8821"
           },
           {
             "name": "Monster",
@@ -8811,22 +8822,22 @@
             "targetId": "9693-cf84-fe69-37a9"
           },
           {
-            "name": "Synapse",
-            "id": "15f3-e31f-be40-3a6b",
+            "name": "Psyker",
+            "id": "1dee-277a-96e9-5092",
             "primary": false,
-            "targetId": "401d-ff12-f864-1a96"
-          },
-          {
-            "name": "Hive Tyrant",
-            "id": "bd44-a28a-d2ad-3163",
-            "primary": false,
-            "targetId": "b1c5-2814-71f3-8821"
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Great Devourer",
             "id": "2fbd-976e-324a-a8d7",
             "primary": false,
             "targetId": "7850-cc5a-c191-b80d"
+          },
+          {
+            "name": "Synapse",
+            "id": "15f3-e31f-be40-3a6b",
+            "primary": false,
+            "targetId": "401d-ff12-f864-1a96"
           },
           {
             "name": "Faction: Tyranids",
@@ -9098,15 +9109,22 @@
             "type": "rule"
           },
           {
-            "name": "Will of the Hive Mind",
-            "id": "b874-b628-c1f6-6c5c",
+            "name": "Strategic Commander",
+            "id": "2788-a54b-f3ab-6cd7",
             "hidden": false,
-            "targetId": "5ecb-92f3-bba6-c65f",
+            "targetId": "a3ec-327f-abd0-1496",
+            "type": "rule"
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "e683-5169-f081-8e78",
+            "hidden": false,
+            "targetId": "55d3-fac2-0446-88c9",
             "type": "rule"
           },
           {
             "name": "Onslaught (Aura, Psychic)",
-            "id": "39e2-0475-c230-857e",
+            "id": "1f14-214e-a9d0-851c",
             "hidden": false,
             "targetId": "c99e-9bc4-12fa-fdb6",
             "type": "rule"
@@ -9223,7 +9241,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 0
+                        "value": 10
                       },
                       {
                         "name": "Crusade Points",
@@ -9276,7 +9294,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D3",
+                            "$text": "2",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -9286,22 +9304,22 @@
                           },
                           {
                             "name": "S",
-                            "$text": "9",
+                            "$text": "12",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-2",
+                            "$text": "-3",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
                             "name": "D",
-                            "$text": "3",
+                            "$text": "D3+3",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
                             "name": "Keywords",
-                            "$text": "blast",
+                            "$text": "-",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -9371,7 +9389,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D6+1",
+                            "$text": "4",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -9381,12 +9399,12 @@
                           },
                           {
                             "name": "S",
-                            "$text": "7",
+                            "$text": "8",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-1",
+                            "$text": "-2",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -9396,7 +9414,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "blast",
+                            "$text": "blast 2",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -9630,7 +9648,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 0
+                        "value": 10
                       },
                       {
                         "name": "Crusade Points",
@@ -9683,7 +9701,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D3",
+                            "$text": "2",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -9693,22 +9711,22 @@
                           },
                           {
                             "name": "S",
-                            "$text": "9",
+                            "$text": "12",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-2",
+                            "$text": "-3",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
                             "name": "D",
-                            "$text": "3",
+                            "$text": "D3+3",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
                             "name": "Keywords",
-                            "$text": "blast",
+                            "$text": "-",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -9778,7 +9796,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D6+1",
+                            "$text": "4",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -9788,12 +9806,12 @@
                           },
                           {
                             "name": "S",
-                            "$text": "7",
+                            "$text": "8",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-1",
+                            "$text": "-2",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -9803,7 +9821,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "blast",
+                            "$text": "blast 2",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -9815,7 +9833,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Hive Tyrant\nLoadout: This model is equipped with: monstrous bonesword and lash whip; monstrous scything talons.\nCosts: 1 model = 195 pts\nELIGIBLE_ENH:99b3-cde0-2aff-efe7,5c96-67d8-62fb-53be,1208-c42b-dd35-a713,ec30-baae-88a4-f761,0d5b-f0fe-9244-49e4,be2f-a741-d16f-5ee9,90d0-40da-0cb9-15c6,2ac8-e271-9282-f17e,f886-dba8-2f3e-c22f,4653-675f-f269-8a4d,415a-9c85-e6f2-9684,6613-a685-3402-6f89,4fab-4e65-7886-c665,496d-290b-41e7-06bf,11db-a57f-8e10-913c,0ea2-f0c7-ba9c-55ff,a25b-497a-db29-0057,36ce-ef1d-b892-fbe5,8726-ed8d-60c0-61c4,8d3a-6eff-afa9-0541,9a83-709e-da97-c4dd,e11f-f9a9-47da-3867,e68e-858c-a01e-5552,7db1-c59f-9075-2b28,4686-d0b1-1bc1-0e6b"
+        "comment": "Composition: 1 Hive Tyrant\nLoadout: This model is equipped with: monstrous bonesword and lash whip; monstrous scything talons.\nCosts: 1 model = 195 pts; per Heavy venom cannon = 10 pts\nELIGIBLE_ENH:99b3-cde0-2aff-efe7,5c96-67d8-62fb-53be,1208-c42b-dd35-a713,ec30-baae-88a4-f761,0d5b-f0fe-9244-49e4,be2f-a741-d16f-5ee9,2ac8-e271-9282-f17e,f886-dba8-2f3e-c22f,4653-675f-f269-8a4d,415a-9c85-e6f2-9684,6613-a685-3402-6f89,4fab-4e65-7886-c665,496d-290b-41e7-06bf,11db-a57f-8e10-913c,0ea2-f0c7-ba9c-55ff,a25b-497a-db29-0057,36ce-ef1d-b892-fbe5,8726-ed8d-60c0-61c4,8d3a-6eff-afa9-0541,9a83-709e-da97-c4dd,e11f-f9a9-47da-3867,e68e-858c-a01e-5552,7db1-c59f-9075-2b28,4686-d0b1-1bc1-0e6b"
       },
       {
         "name": "Hormagaunts",
@@ -9831,18 +9849,6 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Hormagaunts",
-            "id": "4418-a486-8397-7120",
-            "primary": false,
-            "targetId": "1218-d98f-1248-1940"
-          },
-          {
-            "name": "Infantry",
-            "id": "e2a9-82bb-7a05-0cde",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Endless Multitude",
             "id": "a522-d5f5-0b5b-5d8b",
             "primary": false,
@@ -9853,6 +9859,18 @@
             "id": "aa2a-44f6-5506-051c",
             "primary": false,
             "targetId": "7850-cc5a-c191-b80d"
+          },
+          {
+            "name": "Infantry",
+            "id": "e2a9-82bb-7a05-0cde",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Hormagaunts",
+            "id": "4418-a486-8397-7120",
+            "primary": false,
+            "targetId": "1218-d98f-1248-1940"
           },
           {
             "name": "Faction: Tyranids",
@@ -10702,6 +10720,18 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Infantry",
+            "id": "b7fd-096e-de85-e9b1",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Great Devourer",
+            "id": "c0cb-ebaf-1d99-83bb",
+            "primary": false,
+            "targetId": "7850-cc5a-c191-b80d"
+          },
+          {
             "name": "Vanguard Invader",
             "id": "7d5b-8b27-c578-4825",
             "primary": false,
@@ -10712,18 +10742,6 @@
             "id": "652a-485d-e222-a31d",
             "primary": false,
             "targetId": "206e-7445-dadb-d183"
-          },
-          {
-            "name": "Great Devourer",
-            "id": "c0cb-ebaf-1d99-83bb",
-            "primary": false,
-            "targetId": "7850-cc5a-c191-b80d"
-          },
-          {
-            "name": "Infantry",
-            "id": "b7fd-096e-de85-e9b1",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Tyranids",
@@ -10985,6 +11003,12 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Synapse",
+            "id": "f295-7b34-c17b-d557",
+            "primary": false,
+            "targetId": "401d-ff12-f864-1a96"
+          },
+          {
             "name": "Infantry",
             "id": "5d91-4c6d-00e3-bcd2",
             "primary": false,
@@ -11001,12 +11025,6 @@
             "id": "4708-8eba-bcb0-d5b7",
             "primary": false,
             "targetId": "7850-cc5a-c191-b80d"
-          },
-          {
-            "name": "Synapse",
-            "id": "f295-7b34-c17b-d557",
-            "primary": false,
-            "targetId": "401d-ff12-f864-1a96"
           },
           {
             "name": "Malanthrope",
@@ -11337,16 +11355,10 @@
             "targetId": "2b53-674f-cb48-130f"
           },
           {
-            "name": "Monster",
-            "id": "561b-2e39-e1a7-e2fe",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
-            "name": "Psyker",
-            "id": "ee85-59a6-415c-d942",
+            "name": "Synapse",
+            "id": "1a5e-f95f-6ef2-439c",
             "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
+            "targetId": "401d-ff12-f864-1a96"
           },
           {
             "name": "Great Devourer",
@@ -11355,10 +11367,16 @@
             "targetId": "7850-cc5a-c191-b80d"
           },
           {
-            "name": "Synapse",
-            "id": "1a5e-f95f-6ef2-439c",
+            "name": "Psyker",
+            "id": "ee85-59a6-415c-d942",
             "primary": false,
-            "targetId": "401d-ff12-f864-1a96"
+            "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
+            "name": "Monster",
+            "id": "561b-2e39-e1a7-e2fe",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Faction: Tyranids",
@@ -11724,18 +11742,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Burrower",
-            "id": "5961-4208-d945-5b44",
-            "primary": false,
-            "targetId": "b8df-0cff-b90b-98b1"
-          },
-          {
-            "name": "Mawloc",
-            "id": "d0c4-1d4d-3fe3-e0c7",
-            "primary": false,
-            "targetId": "8de1-1faa-bbac-a43a"
-          },
-          {
             "name": "Vanguard Invader",
             "id": "c35a-e7cc-76be-07b9",
             "primary": false,
@@ -11752,6 +11758,18 @@
             "id": "0aba-0716-96e2-3336",
             "primary": false,
             "targetId": "7850-cc5a-c191-b80d"
+          },
+          {
+            "name": "Mawloc",
+            "id": "d0c4-1d4d-3fe3-e0c7",
+            "primary": false,
+            "targetId": "8de1-1faa-bbac-a43a"
+          },
+          {
+            "name": "Burrower",
+            "id": "5961-4208-d945-5b44",
+            "primary": false,
+            "targetId": "b8df-0cff-b90b-98b1"
           },
           {
             "name": "Faction: Tyranids",
@@ -12026,18 +12044,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Mucolid Spores",
-            "id": "efa8-5d8e-f924-85d2",
-            "primary": false,
-            "targetId": "de9c-2b45-6eb2-3641"
-          },
-          {
-            "name": "Great Devourer",
-            "id": "cbd4-c914-10d5-955a",
-            "primary": false,
-            "targetId": "7850-cc5a-c191-b80d"
-          },
-          {
             "name": "Beast",
             "id": "27f9-3151-f68c-4f7e",
             "primary": true,
@@ -12048,6 +12054,18 @@
             "id": "479f-acb3-2a1d-519c",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Great Devourer",
+            "id": "cbd4-c914-10d5-955a",
+            "primary": false,
+            "targetId": "7850-cc5a-c191-b80d"
+          },
+          {
+            "name": "Mucolid Spores",
+            "id": "efa8-5d8e-f924-85d2",
+            "primary": false,
+            "targetId": "de9c-2b45-6eb2-3641"
           },
           {
             "name": "Faction: Tyranids",
@@ -12811,6 +12829,12 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
+            "name": "Neurolictor",
+            "id": "7618-fc8d-99f8-d36e",
+            "primary": false,
+            "targetId": "c7a3-813d-f767-6d58"
+          },
+          {
             "name": "Great Devourer",
             "id": "1603-c72d-3201-cea1",
             "primary": false,
@@ -12827,12 +12851,6 @@
             "id": "23df-2f18-c27d-58eb",
             "primary": false,
             "targetId": "401d-ff12-f864-1a96"
-          },
-          {
-            "name": "Neurolictor",
-            "id": "7618-fc8d-99f8-d36e",
-            "primary": false,
-            "targetId": "c7a3-813d-f767-6d58"
           },
           {
             "name": "Faction: Tyranids",
@@ -13141,24 +13159,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Fly",
-            "id": "89bd-1808-1883-c820",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Monster",
-            "id": "1445-8832-3188-6390",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
-            "name": "Neurotyrant",
-            "id": "9f7a-d97f-164b-a4e0",
-            "primary": false,
-            "targetId": "1602-ea8c-6586-a057"
-          },
-          {
             "name": "Synapse",
             "id": "851e-b017-44b6-5f7f",
             "primary": false,
@@ -13169,6 +13169,24 @@
             "id": "705c-528e-065c-be1e",
             "primary": false,
             "targetId": "7850-cc5a-c191-b80d"
+          },
+          {
+            "name": "Neurotyrant",
+            "id": "9f7a-d97f-164b-a4e0",
+            "primary": false,
+            "targetId": "1602-ea8c-6586-a057"
+          },
+          {
+            "name": "Monster",
+            "id": "1445-8832-3188-6390",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
+            "name": "Fly",
+            "id": "89bd-1808-1883-c820",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Psyker",
@@ -13414,8 +13432,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d746-8fd2-7a06-a366",
-                    "childName": "Zoanthropes",
+                    "childId": "5277-bbe5-b11e-50a2",
+                    "childName": "Tyrant Guard",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -13423,8 +13441,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "5277-bbe5-b11e-50a2",
-                    "childName": "Tyrant Guard",
+                    "childId": "d746-8fd2-7a06-a366",
+                    "childName": "Zoanthropes",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -13528,7 +13546,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Neurotyrant\nLoadout: This model is equipped with: Psychic Scream; Neurotyrant claws and lashes.\nCosts: 1 model = 120 pts\nELIGIBLE_ENH:99b3-cde0-2aff-efe7,5c96-67d8-62fb-53be,1208-c42b-dd35-a713,ec30-baae-88a4-f761,0d5b-f0fe-9244-49e4,be2f-a741-d16f-5ee9,90d0-40da-0cb9-15c6,2ac8-e271-9282-f17e,f886-dba8-2f3e-c22f,4653-675f-f269-8a4d,415a-9c85-e6f2-9684,6613-a685-3402-6f89,4fab-4e65-7886-c665,496d-290b-41e7-06bf,11db-a57f-8e10-913c,0ea2-f0c7-ba9c-55ff,a25b-497a-db29-0057,36ce-ef1d-b892-fbe5,8726-ed8d-60c0-61c4,8d3a-6eff-afa9-0541,9a83-709e-da97-c4dd,e11f-f9a9-47da-3867,e68e-858c-a01e-5552,7db1-c59f-9075-2b28,4686-d0b1-1bc1-0e6b"
+        "comment": "Composition: 1 Neurotyrant\nLoadout: This model is equipped with: Psychic Scream; Neurotyrant claws and lashes.\nCosts: 1 model = 120 pts\nELIGIBLE_ENH:99b3-cde0-2aff-efe7,5c96-67d8-62fb-53be,1208-c42b-dd35-a713,ec30-baae-88a4-f761,0d5b-f0fe-9244-49e4,be2f-a741-d16f-5ee9,2ac8-e271-9282-f17e,f886-dba8-2f3e-c22f,4653-675f-f269-8a4d,415a-9c85-e6f2-9684,6613-a685-3402-6f89,4fab-4e65-7886-c665,496d-290b-41e7-06bf,11db-a57f-8e10-913c,0ea2-f0c7-ba9c-55ff,a25b-497a-db29-0057,36ce-ef1d-b892-fbe5,8726-ed8d-60c0-61c4,8d3a-6eff-afa9-0541,9a83-709e-da97-c4dd,e11f-f9a9-47da-3867,e68e-858c-a01e-5552,7db1-c59f-9075-2b28,4686-d0b1-1bc1-0e6b"
       },
       {
         "name": "Norn Assimilator",
@@ -13537,6 +13555,18 @@
         "import": true,
         "type": "model",
         "categoryLinks": [
+          {
+            "name": "Norn Assimilator",
+            "id": "cd0b-8b4a-b191-7769",
+            "primary": false,
+            "targetId": "9e52-c7f5-ceab-d098"
+          },
+          {
+            "name": "Harvester",
+            "id": "a969-5bef-7237-4723",
+            "primary": false,
+            "targetId": "4ab8-3e09-fe0b-8212"
+          },
           {
             "name": "Monster",
             "id": "de95-c01d-fa55-f070",
@@ -13554,18 +13584,6 @@
             "id": "48dc-36cf-7755-d2b2",
             "primary": false,
             "targetId": "401d-ff12-f864-1a96"
-          },
-          {
-            "name": "Harvester",
-            "id": "a969-5bef-7237-4723",
-            "primary": false,
-            "targetId": "4ab8-3e09-fe0b-8212"
-          },
-          {
-            "name": "Norn Assimilator",
-            "id": "cd0b-8b4a-b191-7769",
-            "primary": false,
-            "targetId": "9e52-c7f5-ceab-d098"
           },
           {
             "name": "Faction: Tyranids",
@@ -13867,7 +13885,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 20,
+            "value": 40,
             "conditionGroups": [
               {
                 "type": "and",
@@ -13953,7 +13971,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Norn Assimilator\nLoadout: This model is equipped with: toxinjector harpoon; monstrous scything talons.\nCosts: 1 model = 250 pts; 1 model = 270 pts\nELIGIBLE_ENH:4928-33dc-6c13-5793"
+        "comment": "Composition: 1 Norn Assimilator\nLoadout: This model is equipped with: toxinjector harpoon; monstrous scything talons.\nCosts: 1 model = 250 pts; 1 model = 290 pts\nELIGIBLE_ENH:4928-33dc-6c13-5793"
       },
       {
         "name": "Norn Emissary",
@@ -13969,10 +13987,10 @@
             "targetId": "401d-ff12-f864-1a96"
           },
           {
-            "name": "Monster",
-            "id": "df5c-0213-f1a2-5c7a",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
+            "name": "Great Devourer",
+            "id": "e0d5-6370-e295-65c4",
+            "primary": false,
+            "targetId": "7850-cc5a-c191-b80d"
           },
           {
             "name": "Psyker",
@@ -13981,10 +13999,10 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
-            "name": "Great Devourer",
-            "id": "e0d5-6370-e295-65c4",
-            "primary": false,
-            "targetId": "7850-cc5a-c191-b80d"
+            "name": "Monster",
+            "id": "df5c-0213-f1a2-5c7a",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Norn Emissary",
@@ -14366,7 +14384,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 20,
+            "value": 30,
             "conditionGroups": [
               {
                 "type": "and",
@@ -14452,7 +14470,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Norn Emissary\nLoadout: This model is equipped with: Psychic Tendril; monstrous scything talons; monstrous rending claws.\nCosts: 1 model = 250 pts; 1 model = 270 pts\nELIGIBLE_ENH:e384-2c48-4d78-67fd"
+        "comment": "Composition: 1 Norn Emissary\nLoadout: This model is equipped with: Psychic Tendril; monstrous scything talons; monstrous rending claws.\nCosts: 1 model = 250 pts; 1 model = 280 pts\nELIGIBLE_ENH:e384-2c48-4d78-67fd"
       },
       {
         "name": "Old One Eye",
@@ -14468,10 +14486,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Monster",
-            "id": "0af1-9dda-b5c5-5285",
+            "name": "Old One Eye",
+            "id": "7278-88c4-161b-b13b",
             "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
+            "targetId": "6a0f-52de-9d95-ae79"
           },
           {
             "name": "Great Devourer",
@@ -14480,16 +14498,16 @@
             "targetId": "7850-cc5a-c191-b80d"
           },
           {
-            "name": "Old One Eye",
-            "id": "7278-88c4-161b-b13b",
-            "primary": false,
-            "targetId": "6a0f-52de-9d95-ae79"
-          },
-          {
             "name": "Character",
             "id": "69f9-f5b7-3bba-a5c9",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Monster",
+            "id": "0af1-9dda-b5c5-5285",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Faction: Tyranids",
@@ -14502,7 +14520,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 140
           },
           {
             "name": "Crusade Points",
@@ -14642,7 +14660,7 @@
               },
               {
                 "name": "WS",
-                "$text": "3+",
+                "$text": "2+",
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
@@ -14686,7 +14704,7 @@
               },
               {
                 "name": "WS",
-                "$text": "3+",
+                "$text": "2+",
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
@@ -14701,7 +14719,7 @@
               },
               {
                 "name": "D",
-                "$text": "1",
+                "$text": "2",
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
@@ -14790,7 +14808,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Old One Eye - EPIC HERO\nLoadout: This model is equipped with: Old One Eye's claws and talons.\nCosts: 1 model = 130 pts"
+        "comment": "Composition: 1 Old One Eye - EPIC HERO\nLoadout: This model is equipped with: Old One Eye's claws and talons.\nCosts: 1 model = 140 pts"
       },
       {
         "name": "Parasite Of Mortrex",
@@ -14812,12 +14830,6 @@
             "targetId": "7850-cc5a-c191-b80d"
           },
           {
-            "name": "Parasite of Mortrex",
-            "id": "61f3-3524-f735-214e",
-            "primary": false,
-            "targetId": "6e97-5f3e-0340-54d7"
-          },
-          {
             "name": "Infantry",
             "id": "5478-5ff2-7954-c362",
             "primary": false,
@@ -14830,16 +14842,22 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
+            "name": "Synapse",
+            "id": "2048-c93f-c2cc-bf9b",
+            "primary": false,
+            "targetId": "401d-ff12-f864-1a96"
+          },
+          {
             "name": "Vanguard Invader",
             "id": "c5f3-f7bd-8b4d-267f",
             "primary": false,
             "targetId": "f069-a608-a533-eb16"
           },
           {
-            "name": "Synapse",
-            "id": "2048-c93f-c2cc-bf9b",
+            "name": "Parasite of Mortrex",
+            "id": "61f3-3524-f735-214e",
             "primary": false,
-            "targetId": "401d-ff12-f864-1a96"
+            "targetId": "6e97-5f3e-0340-54d7"
           },
           {
             "name": "Faction: Tyranids",
@@ -15148,12 +15166,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Great Devourer",
-            "id": "b5a9-a1b7-6e32-d06b",
-            "primary": false,
-            "targetId": "7850-cc5a-c191-b80d"
-          },
-          {
             "name": "Psychophage",
             "id": "e82b-90a8-f926-6ea3",
             "primary": false,
@@ -15166,16 +15178,22 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
+            "name": "Harvester",
+            "id": "0441-5e00-3f3a-205b",
+            "primary": false,
+            "targetId": "4ab8-3e09-fe0b-8212"
+          },
+          {
             "name": "Monster",
             "id": "425d-9792-55d6-7104",
             "primary": true,
             "targetId": "9693-cf84-fe69-37a9"
           },
           {
-            "name": "Harvester",
-            "id": "0441-5e00-3f3a-205b",
+            "name": "Great Devourer",
+            "id": "b5a9-a1b7-6e32-d06b",
             "primary": false,
-            "targetId": "4ab8-3e09-fe0b-8212"
+            "targetId": "7850-cc5a-c191-b80d"
           },
           {
             "name": "Faction: Tyranids",
@@ -15450,10 +15468,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Great Devourer",
-            "id": "3198-9611-cb88-17bd",
+            "name": "Pyrovores",
+            "id": "58b9-af4f-21cc-5d17",
             "primary": false,
-            "targetId": "7850-cc5a-c191-b80d"
+            "targetId": "01eb-5b7d-8328-80b7"
           },
           {
             "name": "Harvester",
@@ -15462,10 +15480,10 @@
             "targetId": "4ab8-3e09-fe0b-8212"
           },
           {
-            "name": "Pyrovores",
-            "id": "58b9-af4f-21cc-5d17",
+            "name": "Great Devourer",
+            "id": "3198-9611-cb88-17bd",
             "primary": false,
-            "targetId": "01eb-5b7d-8328-80b7"
+            "targetId": "7850-cc5a-c191-b80d"
           },
           {
             "name": "Infantry",
@@ -15948,6 +15966,24 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Raveners",
+            "id": "06f6-036d-7511-4f6b",
+            "primary": false,
+            "targetId": "4bd9-1f04-8b20-a5fc"
+          },
+          {
+            "name": "Burrowers",
+            "id": "bebf-3ca1-773a-789f",
+            "primary": false,
+            "targetId": "32e3-7810-f31c-975b"
+          },
+          {
+            "name": "Vanguard Invader",
+            "id": "5696-990c-7a59-7e97",
+            "primary": false,
+            "targetId": "f069-a608-a533-eb16"
+          },
+          {
             "name": "Infantry",
             "id": "1f68-bdfe-056b-ba89",
             "primary": true,
@@ -15958,24 +15994,6 @@
             "id": "5173-3458-100b-824e",
             "primary": false,
             "targetId": "7850-cc5a-c191-b80d"
-          },
-          {
-            "name": "Vanguard Invader",
-            "id": "5696-990c-7a59-7e97",
-            "primary": false,
-            "targetId": "f069-a608-a533-eb16"
-          },
-          {
-            "name": "Burrowers",
-            "id": "bebf-3ca1-773a-789f",
-            "primary": false,
-            "targetId": "32e3-7810-f31c-975b"
-          },
-          {
-            "name": "Raveners",
-            "id": "06f6-036d-7511-4f6b",
-            "primary": false,
-            "targetId": "4bd9-1f04-8b20-a5fc"
           },
           {
             "name": "Faction: Tyranids",
@@ -16232,18 +16250,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Swarm",
-            "id": "f24f-7161-deb5-af2d",
-            "primary": true,
-            "targetId": "b00b-5bae-444f-964e"
-          },
-          {
-            "name": "Great Devourer",
-            "id": "8c19-567e-7cb6-afe4",
-            "primary": false,
-            "targetId": "7850-cc5a-c191-b80d"
-          },
-          {
             "name": "Ripper Swarms",
             "id": "5c69-62dc-14e4-f2b7",
             "primary": false,
@@ -16254,6 +16260,18 @@
             "id": "7921-9bc8-4191-051b",
             "primary": false,
             "targetId": "4ab8-3e09-fe0b-8212"
+          },
+          {
+            "name": "Great Devourer",
+            "id": "8c19-567e-7cb6-afe4",
+            "primary": false,
+            "targetId": "7850-cc5a-c191-b80d"
+          },
+          {
+            "name": "Swarm",
+            "id": "f24f-7161-deb5-af2d",
+            "primary": true,
+            "targetId": "b00b-5bae-444f-964e"
           },
           {
             "name": "Faction: Tyranids",
@@ -16750,10 +16768,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Monster",
-            "id": "59c4-cd44-b0c7-49ce",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
+            "name": "Screamer-Killer",
+            "id": "2471-f50d-58cc-3497",
+            "primary": false,
+            "targetId": "82c9-6435-2fc1-88a7"
           },
           {
             "name": "Great Devourer",
@@ -16762,10 +16780,10 @@
             "targetId": "7850-cc5a-c191-b80d"
           },
           {
-            "name": "Screamer-Killer",
-            "id": "2471-f50d-58cc-3497",
-            "primary": false,
-            "targetId": "82c9-6435-2fc1-88a7"
+            "name": "Monster",
+            "id": "59c4-cd44-b0c7-49ce",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Faction: Tyranids",
@@ -17072,6 +17090,12 @@
             "targetId": "9693-cf84-fe69-37a9"
           },
           {
+            "name": "Scythed Hierodule",
+            "id": "6474-5518-5fbe-3714",
+            "primary": false,
+            "targetId": "bbd7-a066-defd-06f7"
+          },
+          {
             "name": "Frame",
             "id": "c40c-189c-cb7c-1531",
             "primary": false,
@@ -17082,12 +17106,6 @@
             "id": "abd9-0f72-1d47-fd15",
             "primary": false,
             "targetId": "7850-cc5a-c191-b80d"
-          },
-          {
-            "name": "Scythed Hierodule",
-            "id": "6474-5518-5fbe-3714",
-            "primary": false,
-            "targetId": "bbd7-a066-defd-06f7"
           },
           {
             "name": "Faction: Tyranids",
@@ -17379,16 +17397,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Sky-slasher Swarms",
-            "id": "c05d-df54-fd72-b64d",
+            "name": "Fly",
+            "id": "0bee-abae-e6f7-03c3",
             "primary": false,
-            "targetId": "5f0e-c47f-dd53-0b63"
-          },
-          {
-            "name": "Swarm",
-            "id": "bf36-9b3e-67f2-93d7",
-            "primary": true,
-            "targetId": "b00b-5bae-444f-964e"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Great Devourer",
@@ -17397,10 +17409,16 @@
             "targetId": "7850-cc5a-c191-b80d"
           },
           {
-            "name": "Fly",
-            "id": "0bee-abae-e6f7-03c3",
+            "name": "Swarm",
+            "id": "bf36-9b3e-67f2-93d7",
+            "primary": true,
+            "targetId": "b00b-5bae-444f-964e"
+          },
+          {
+            "name": "Sky-slasher Swarms",
+            "id": "c05d-df54-fd72-b64d",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "5f0e-c47f-dd53-0b63"
           },
           {
             "name": "Faction: Tyranids",
@@ -17740,28 +17758,28 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Fly",
-            "id": "4346-f61d-1463-e619",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
             "name": "Beast",
             "id": "a203-a017-5816-74e2",
             "primary": true,
             "targetId": "4c3e-9310-a516-3590"
           },
           {
-            "name": "Spore Mines",
-            "id": "2718-1f21-e115-741c",
+            "name": "Fly",
+            "id": "4346-f61d-1463-e619",
             "primary": false,
-            "targetId": "6ae0-e29f-17a9-18dd"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Great Devourer",
             "id": "ae9a-9db0-56dd-c468",
             "primary": false,
             "targetId": "7850-cc5a-c191-b80d"
+          },
+          {
+            "name": "Spore Mines",
+            "id": "2718-1f21-e115-741c",
+            "primary": false,
+            "targetId": "6ae0-e29f-17a9-18dd"
           },
           {
             "name": "Faction: Tyranids",
@@ -18112,12 +18130,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Monster",
-            "id": "f5c1-b03a-3f3b-42b4",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
             "name": "Sporocyst",
             "id": "78de-4c00-9f7b-d45a",
             "primary": false,
@@ -18128,6 +18140,12 @@
             "id": "9315-9ca9-136f-3308",
             "primary": false,
             "targetId": "7850-cc5a-c191-b80d"
+          },
+          {
+            "name": "Monster",
+            "id": "f5c1-b03a-3f3b-42b4",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Faction: Tyranids",
@@ -18401,10 +18419,10 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Great Devourer",
-            "id": "0914-3c70-0d2e-8587",
+            "name": "Termagants",
+            "id": "1699-4ed5-90bf-e7dc",
             "primary": false,
-            "targetId": "7850-cc5a-c191-b80d"
+            "targetId": "954d-29b5-d4bd-9f64"
           },
           {
             "name": "Endless Multitude",
@@ -18413,16 +18431,16 @@
             "targetId": "ecb4-d3cc-893c-d0e0"
           },
           {
-            "name": "Termagants",
-            "id": "1699-4ed5-90bf-e7dc",
-            "primary": false,
-            "targetId": "954d-29b5-d4bd-9f64"
-          },
-          {
             "name": "Infantry",
             "id": "69ec-c54d-040b-485b",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Great Devourer",
+            "id": "0914-3c70-0d2e-8587",
+            "primary": false,
+            "targetId": "7850-cc5a-c191-b80d"
           },
           {
             "name": "Faction: Tyranids",
@@ -19327,16 +19345,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Synapse",
+            "id": "9f72-25a8-6aef-184f",
+            "primary": false,
+            "targetId": "401d-ff12-f864-1a96"
+          },
+          {
             "name": "Tervigon",
             "id": "2f13-14ec-9033-6f7c",
             "primary": false,
             "targetId": "73c3-22a0-9224-bad2"
-          },
-          {
-            "name": "Great Devourer",
-            "id": "792a-febc-57be-a94b",
-            "primary": false,
-            "targetId": "7850-cc5a-c191-b80d"
           },
           {
             "name": "Psyker",
@@ -19345,16 +19363,16 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
-            "name": "Synapse",
-            "id": "9f72-25a8-6aef-184f",
-            "primary": false,
-            "targetId": "401d-ff12-f864-1a96"
-          },
-          {
             "name": "Monster",
             "id": "d4a4-6c07-c3e6-c2eb",
             "primary": false,
             "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
+            "name": "Great Devourer",
+            "id": "792a-febc-57be-a94b",
+            "primary": false,
+            "targetId": "7850-cc5a-c191-b80d"
           },
           {
             "name": "Faction: Tyranids",
@@ -19575,15 +19593,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "e739-c535-29c9-01ef",
+            "hidden": false,
+            "targetId": "a3ec-327f-abd0-1496",
+            "type": "rule"
+          },
+          {
             "name": "Spawn Termagants",
-            "id": "73bd-df1f-ce87-2010",
+            "id": "bc3a-bf25-6c92-95da",
             "hidden": false,
             "targetId": "7cb2-3b31-18e8-0fbd",
             "type": "rule"
           },
           {
             "name": "Brood Progenitor (Aura, Psychic)",
-            "id": "ece0-5a02-58c3-aea1",
+            "id": "590c-ccbf-1fca-c091",
             "hidden": false,
             "targetId": "5eed-8793-78ec-642f",
             "type": "rule"
@@ -19880,7 +19905,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Tervigon\nLoadout: This model is equipped with: stinger salvoes; massive scything talons.\nCosts: 1 model = 150 pts\nELIGIBLE_ENH:99b3-cde0-2aff-efe7,5c96-67d8-62fb-53be,1208-c42b-dd35-a713,ec30-baae-88a4-f761,0d5b-f0fe-9244-49e4,be2f-a741-d16f-5ee9,90d0-40da-0cb9-15c6,2ac8-e271-9282-f17e,f886-dba8-2f3e-c22f,4653-675f-f269-8a4d,415a-9c85-e6f2-9684,6613-a685-3402-6f89,4fab-4e65-7886-c665,496d-290b-41e7-06bf,11db-a57f-8e10-913c,0ea2-f0c7-ba9c-55ff,a25b-497a-db29-0057,36ce-ef1d-b892-fbe5,8726-ed8d-60c0-61c4,8d3a-6eff-afa9-0541,9a83-709e-da97-c4dd,e11f-f9a9-47da-3867,e68e-858c-a01e-5552,7db1-c59f-9075-2b28,4686-d0b1-1bc1-0e6b"
+        "comment": "Composition: 1 Tervigon\nLoadout: This model is equipped with: stinger salvoes; massive scything talons.\nCosts: 1 model = 150 pts\nELIGIBLE_ENH:99b3-cde0-2aff-efe7,5c96-67d8-62fb-53be,1208-c42b-dd35-a713,ec30-baae-88a4-f761,0d5b-f0fe-9244-49e4,be2f-a741-d16f-5ee9,2ac8-e271-9282-f17e,f886-dba8-2f3e-c22f,4653-675f-f269-8a4d,415a-9c85-e6f2-9684,6613-a685-3402-6f89,4fab-4e65-7886-c665,496d-290b-41e7-06bf,11db-a57f-8e10-913c,0ea2-f0c7-ba9c-55ff,a25b-497a-db29-0057,36ce-ef1d-b892-fbe5,8726-ed8d-60c0-61c4,8d3a-6eff-afa9-0541,9a83-709e-da97-c4dd,e11f-f9a9-47da-3867,e68e-858c-a01e-5552,7db1-c59f-9075-2b28,4686-d0b1-1bc1-0e6b"
       },
       {
         "name": "The Red Terror",
@@ -20221,10 +20246,10 @@
             "targetId": "eda2-05c8-ef4d-b430"
           },
           {
-            "name": "Synapse",
-            "id": "20ef-fb93-7b4f-6ebf",
+            "name": "Monster",
+            "id": "bccf-689e-5d98-4554",
             "primary": false,
-            "targetId": "401d-ff12-f864-1a96"
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Hive Tyrant",
@@ -20233,10 +20258,10 @@
             "targetId": "b1c5-2814-71f3-8821"
           },
           {
-            "name": "Great Devourer",
-            "id": "7d61-6447-f1f6-a7c9",
+            "name": "Character",
+            "id": "d93e-71a7-759d-710f",
             "primary": false,
-            "targetId": "7850-cc5a-c191-b80d"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Psyker",
@@ -20245,16 +20270,16 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
-            "name": "Character",
-            "id": "d93e-71a7-759d-710f",
+            "name": "Great Devourer",
+            "id": "7d61-6447-f1f6-a7c9",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "7850-cc5a-c191-b80d"
           },
           {
-            "name": "Monster",
-            "id": "bccf-689e-5d98-4554",
+            "name": "Synapse",
+            "id": "20ef-fb93-7b4f-6ebf",
             "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
+            "targetId": "401d-ff12-f864-1a96"
           },
           {
             "name": "Faction: Tyranids",
@@ -20537,22 +20562,29 @@
             "type": "rule"
           },
           {
-            "name": "Hive Commander",
-            "id": "2921-3d50-c1b0-3cba",
+            "name": "Strategic Commander",
+            "id": "6962-2487-9b4c-f569",
             "hidden": false,
-            "targetId": "2c3c-2c50-1af5-2831",
+            "targetId": "a3ec-327f-abd0-1496",
+            "type": "rule"
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "b272-f166-0bfd-e4ca",
+            "hidden": false,
+            "targetId": "55d3-fac2-0446-88c9",
             "type": "rule"
           },
           {
             "name": "Malign Presence (Aura)",
-            "id": "d052-66ca-8e54-b634",
+            "id": "fdd2-4881-80d2-ea4f",
             "hidden": false,
             "targetId": "26b0-6e90-5b12-af21",
             "type": "rule"
           },
           {
             "name": "Domination of the Hive Mind (Aura)",
-            "id": "7b95-9006-7956-1848",
+            "id": "d016-32a2-e728-9c3a",
             "hidden": false,
             "targetId": "9ef4-5983-66a8-ade9",
             "type": "rule"
@@ -20579,28 +20611,28 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Toxicrene",
-            "id": "6cbc-973f-87e0-f0c3",
-            "primary": false,
-            "targetId": "d34f-433c-9b35-2083"
-          },
-          {
             "name": "Monster",
             "id": "e5b3-0edd-a39c-b39c",
             "primary": true,
             "targetId": "9693-cf84-fe69-37a9"
           },
           {
-            "name": "Great Devourer",
-            "id": "41db-e0b9-f628-f9b6",
+            "name": "Toxicrene",
+            "id": "6cbc-973f-87e0-f0c3",
             "primary": false,
-            "targetId": "7850-cc5a-c191-b80d"
+            "targetId": "d34f-433c-9b35-2083"
           },
           {
             "name": "Frame",
             "id": "e3e5-2209-3759-db2a",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Great Devourer",
+            "id": "41db-e0b9-f628-f9b6",
+            "primary": false,
+            "targetId": "7850-cc5a-c191-b80d"
           },
           {
             "name": "Faction: Tyranids",
@@ -20874,18 +20906,6 @@
             "targetId": "7850-cc5a-c191-b80d"
           },
           {
-            "name": "Monster",
-            "id": "dbc1-d93d-570b-2e06",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
-            "name": "Trygon",
-            "id": "149c-eb23-010c-8e24",
-            "primary": false,
-            "targetId": "b7c6-49ab-63c5-dfd7"
-          },
-          {
             "name": "Vanguard Invader",
             "id": "62ca-bf7d-cb78-4c6a",
             "primary": false,
@@ -20896,6 +20916,18 @@
             "id": "71a1-0aa7-71a7-be10",
             "primary": false,
             "targetId": "b8df-0cff-b90b-98b1"
+          },
+          {
+            "name": "Monster",
+            "id": "dbc1-d93d-570b-2e06",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
+            "name": "Trygon",
+            "id": "149c-eb23-010c-8e24",
+            "primary": false,
+            "targetId": "b7c6-49ab-63c5-dfd7"
           },
           {
             "name": "Faction: Tyranids",
@@ -21506,17 +21538,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "1218-d98f-1248-1940",
-                    "childName": "Hormagaunts",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "954d-29b5-d4bd-9f64",
-                    "childName": "Termagants",
+                    "childId": "449c-6424-1924-0974",
+                    "childName": "Tyranid Warriors With Melee Bio-weapons",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -21533,8 +21556,17 @@
                     "value": 1
                   },
                   {
-                    "childId": "449c-6424-1924-0974",
-                    "childName": "Tyranid Warriors With Melee Bio-weapons",
+                    "childId": "1218-d98f-1248-1940",
+                    "childName": "Hormagaunts",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "954d-29b5-d4bd-9f64",
+                    "childName": "Termagants",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -21632,6 +21664,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Tyranid Warriors With Melee Bio-weapons",
+            "id": "92ba-319c-3ab6-f561",
+            "primary": false,
+            "targetId": "449c-6424-1924-0974"
+          },
+          {
             "name": "Great Devourer",
             "id": "a54f-0b9c-125d-e49d",
             "primary": false,
@@ -21648,12 +21686,6 @@
             "id": "4458-a719-d06e-4d59",
             "primary": false,
             "targetId": "401d-ff12-f864-1a96"
-          },
-          {
-            "name": "Tyranid Warriors With Melee Bio-weapons",
-            "id": "92ba-319c-3ab6-f561",
-            "primary": false,
-            "targetId": "449c-6424-1924-0974"
           },
           {
             "name": "Faction: Tyranids",
@@ -22003,16 +22035,16 @@
             "targetId": "e199-3d39-74dd-6830"
           },
           {
-            "name": "Great Devourer",
-            "id": "a764-cbf9-6b2c-91e0",
-            "primary": false,
-            "targetId": "7850-cc5a-c191-b80d"
-          },
-          {
             "name": "Infantry",
             "id": "8453-1645-cf8c-bcaf",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Great Devourer",
+            "id": "a764-cbf9-6b2c-91e0",
+            "primary": false,
+            "targetId": "7850-cc5a-c191-b80d"
           },
           {
             "name": "Synapse",
@@ -22838,12 +22870,6 @@
             "targetId": "9693-cf84-fe69-37a9"
           },
           {
-            "name": "Great Devourer",
-            "id": "b985-4500-d055-30ac",
-            "primary": false,
-            "targetId": "7850-cc5a-c191-b80d"
-          },
-          {
             "name": "Fly",
             "id": "d853-27e2-da36-e4bc",
             "primary": false,
@@ -22856,12 +22882,6 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Vanguard Invader",
-            "id": "1294-3829-1a49-c51d",
-            "primary": false,
-            "targetId": "f069-a608-a533-eb16"
-          },
-          {
             "name": "Tyrannocyte",
             "id": "95e3-d5a1-caa3-a48e",
             "primary": false,
@@ -22872,6 +22892,18 @@
             "id": "4dbe-ae37-a799-1592",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Great Devourer",
+            "id": "b985-4500-d055-30ac",
+            "primary": false,
+            "targetId": "7850-cc5a-c191-b80d"
+          },
+          {
+            "name": "Vanguard Invader",
+            "id": "1294-3829-1a49-c51d",
+            "primary": false,
+            "targetId": "f069-a608-a533-eb16"
           },
           {
             "name": "Faction: Tyranids",
@@ -23193,10 +23225,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Monster",
-            "id": "7383-0cb0-60d1-212f",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
+            "name": "Frame",
+            "id": "2b0c-b1ee-60f7-b82b",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Great Devourer",
@@ -23205,10 +23237,10 @@
             "targetId": "7850-cc5a-c191-b80d"
           },
           {
-            "name": "Frame",
-            "id": "2b0c-b1ee-60f7-b82b",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "name": "Monster",
+            "id": "7383-0cb0-60d1-212f",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Tyrannofex",
@@ -23851,10 +23883,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "065b-d434-c297-ec8f",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Tyrant Guard",
+            "id": "611b-c300-50e4-b073",
+            "primary": false,
+            "targetId": "5277-bbe5-b11e-50a2"
           },
           {
             "name": "Great Devourer",
@@ -23863,10 +23895,10 @@
             "targetId": "7850-cc5a-c191-b80d"
           },
           {
-            "name": "Tyrant Guard",
-            "id": "611b-c300-50e4-b073",
-            "primary": false,
-            "targetId": "5277-bbe5-b11e-50a2"
+            "name": "Infantry",
+            "id": "065b-d434-c297-ec8f",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Tyranids",
@@ -24405,28 +24437,28 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Fly",
-            "id": "a080-1729-975a-ef49",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
             "name": "Great Devourer",
             "id": "f8b5-f256-ed91-4605",
             "primary": false,
             "targetId": "7850-cc5a-c191-b80d"
           },
           {
-            "name": "Venomthropes",
-            "id": "3077-e949-dcba-2ef0",
+            "name": "Fly",
+            "id": "a080-1729-975a-ef49",
             "primary": false,
-            "targetId": "f3ac-741a-821d-560c"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Infantry",
             "id": "25e6-638a-dd17-4c9d",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Venomthropes",
+            "id": "3077-e949-dcba-2ef0",
+            "primary": false,
+            "targetId": "f3ac-741a-821d-560c"
           },
           {
             "name": "Faction: Tyranids",
@@ -24439,7 +24471,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 55
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -24627,9 +24659,9 @@
           },
           {
             "name": "Foul Spores (Aura)",
-            "id": "ea12-ba8d-5740-943f",
+            "id": "d55f-27a3-2852-4d6c",
             "hidden": false,
-            "targetId": "4d1f-aacd-fc32-91cd",
+            "targetId": "99e6-23c3-3aa9-050e",
             "type": "rule"
           }
         ],
@@ -24760,7 +24792,7 @@
             ]
           }
         ],
-        "comment": "Composition: 3-6 Venomthropes\nLoadout: Every model is equipped with: toxic lashes.\nCosts: 3 models = 55 pts; 6 models = 110 pts"
+        "comment": "Composition: 3-6 Venomthropes\nLoadout: Every model is equipped with: toxic lashes.\nCosts: 3 models = 85 pts; 6 models = 140 pts"
       },
       {
         "name": "Von Ryan's Leapers",
@@ -24770,16 +24802,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "b578-2d08-d23f-8459",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Great Devourer",
-            "id": "cd51-c991-2880-fc5c",
+            "name": "Von Ryan's Leapers",
+            "id": "1656-c812-583b-5000",
             "primary": false,
-            "targetId": "7850-cc5a-c191-b80d"
+            "targetId": "5af2-21fc-04a7-9bfc"
           },
           {
             "name": "Vanguard Invader",
@@ -24788,10 +24814,16 @@
             "targetId": "f069-a608-a533-eb16"
           },
           {
-            "name": "Von Ryan's Leapers",
-            "id": "1656-c812-583b-5000",
+            "name": "Great Devourer",
+            "id": "cd51-c991-2880-fc5c",
             "primary": false,
-            "targetId": "5af2-21fc-04a7-9bfc"
+            "targetId": "7850-cc5a-c191-b80d"
+          },
+          {
+            "name": "Infantry",
+            "id": "b578-2d08-d23f-8459",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Tyranids",
@@ -25166,6 +25198,12 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Vanguard Invader",
+            "id": "9987-bef7-2f3f-2f9e",
+            "primary": false,
+            "targetId": "f069-a608-a533-eb16"
+          },
+          {
             "name": "Winged Hive Tyrant",
             "id": "b295-f3f0-7199-49f8",
             "primary": false,
@@ -25188,12 +25226,6 @@
             "id": "053d-d480-8cf9-2dc7",
             "primary": false,
             "targetId": "7850-cc5a-c191-b80d"
-          },
-          {
-            "name": "Vanguard Invader",
-            "id": "9987-bef7-2f3f-2f9e",
-            "primary": false,
-            "targetId": "f069-a608-a533-eb16"
           },
           {
             "name": "Fly",
@@ -25469,15 +25501,22 @@
             "type": "rule"
           },
           {
-            "name": "Will of the Hive Mind",
-            "id": "78dd-8019-b72c-d7c9",
+            "name": "Strategic Commander",
+            "id": "eaa3-8732-b385-34a6",
             "hidden": false,
-            "targetId": "5ecb-92f3-bba6-c65f",
+            "targetId": "a3ec-327f-abd0-1496",
+            "type": "rule"
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "ea41-e091-ed98-e4d5",
+            "hidden": false,
+            "targetId": "55d3-fac2-0446-88c9",
             "type": "rule"
           },
           {
             "name": "Paroxysm (Psychic)",
-            "id": "cd29-0db4-21df-ac81",
+            "id": "2eee-19a4-d980-e55a",
             "hidden": false,
             "targetId": "6bb8-94fd-f3a2-53de",
             "type": "rule"
@@ -25647,7 +25686,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D3",
+                            "$text": "2",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -25657,22 +25696,22 @@
                           },
                           {
                             "name": "S",
-                            "$text": "9",
+                            "$text": "12",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-2",
+                            "$text": "-3",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
                             "name": "D",
-                            "$text": "3",
+                            "$text": "D3+3",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
                             "name": "Keywords",
-                            "$text": "blast",
+                            "$text": "-",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -25742,7 +25781,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D6+1",
+                            "$text": "4",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -25752,12 +25791,12 @@
                           },
                           {
                             "name": "S",
-                            "$text": "7",
+                            "$text": "8",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-1",
+                            "$text": "-2",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -25767,7 +25806,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "blast",
+                            "$text": "blast 2",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -25874,7 +25913,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Winged Hive Tyrant\nLoadout: This model is equipped with: monstrous bonesword and lash whip; Tyrant talons.\nCosts: 1 model = 185 pts\nELIGIBLE_ENH:99b3-cde0-2aff-efe7,5c96-67d8-62fb-53be,1208-c42b-dd35-a713,ec30-baae-88a4-f761,0d5b-f0fe-9244-49e4,be2f-a741-d16f-5ee9,90d0-40da-0cb9-15c6,2ac8-e271-9282-f17e,f886-dba8-2f3e-c22f,4653-675f-f269-8a4d,415a-9c85-e6f2-9684,6613-a685-3402-6f89,4fab-4e65-7886-c665,496d-290b-41e7-06bf,11db-a57f-8e10-913c,0ea2-f0c7-ba9c-55ff,a25b-497a-db29-0057,bccd-95e0-2d12-5a12,2c55-c52d-6fdd-54b0,36ce-ef1d-b892-fbe5,8726-ed8d-60c0-61c4,8d3a-6eff-afa9-0541,9a83-709e-da97-c4dd,e11f-f9a9-47da-3867,e68e-858c-a01e-5552,7db1-c59f-9075-2b28,4686-d0b1-1bc1-0e6b"
+        "comment": "Composition: 1 Winged Hive Tyrant\nLoadout: This model is equipped with: monstrous bonesword and lash whip; Tyrant talons.\nCosts: 1 model = 185 pts\nELIGIBLE_ENH:99b3-cde0-2aff-efe7,5c96-67d8-62fb-53be,1208-c42b-dd35-a713,ec30-baae-88a4-f761,0d5b-f0fe-9244-49e4,be2f-a741-d16f-5ee9,2ac8-e271-9282-f17e,f886-dba8-2f3e-c22f,4653-675f-f269-8a4d,415a-9c85-e6f2-9684,6613-a685-3402-6f89,4fab-4e65-7886-c665,496d-290b-41e7-06bf,11db-a57f-8e10-913c,0ea2-f0c7-ba9c-55ff,a25b-497a-db29-0057,bccd-95e0-2d12-5a12,2c55-c52d-6fdd-54b0,36ce-ef1d-b892-fbe5,8726-ed8d-60c0-61c4,8d3a-6eff-afa9-0541,9a83-709e-da97-c4dd,e11f-f9a9-47da-3867,e68e-858c-a01e-5552,7db1-c59f-9075-2b28,4686-d0b1-1bc1-0e6b"
       },
       {
         "name": "Winged Tyranid Prime",
@@ -25890,28 +25929,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Fly",
-            "id": "057c-f673-be85-a475",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Infantry",
-            "id": "73d9-c3ed-1f89-b8de",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Great Devourer",
             "id": "3bfc-c0f8-9b17-429e",
             "primary": false,
             "targetId": "7850-cc5a-c191-b80d"
           },
           {
-            "name": "Winged Tyranid Prime",
-            "id": "5a04-0e40-4466-f17c",
+            "name": "Fly",
+            "id": "057c-f673-be85-a475",
             "primary": false,
-            "targetId": "9520-10cf-ce61-508d"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Vanguard Invader",
@@ -25920,10 +25947,22 @@
             "targetId": "f069-a608-a533-eb16"
           },
           {
+            "name": "Infantry",
+            "id": "73d9-c3ed-1f89-b8de",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Synapse",
             "id": "f18f-70b8-f344-8f40",
             "primary": false,
             "targetId": "401d-ff12-f864-1a96"
+          },
+          {
+            "name": "Winged Tyranid Prime",
+            "id": "5a04-0e40-4466-f17c",
+            "primary": false,
+            "targetId": "9520-10cf-ce61-508d"
           },
           {
             "name": "Faction: Tyranids",
@@ -26119,8 +26158,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "e199-3d39-74dd-6830",
-                    "childName": "Tyranid Warriors With Ranged Bio-weapons",
+                    "childId": "6763-3050-b765-2970",
+                    "childName": "Gargoyles",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -26128,8 +26167,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "6763-3050-b765-2970",
-                    "childName": "Gargoyles",
+                    "childId": "e199-3d39-74dd-6830",
+                    "childName": "Tyranid Warriors With Ranged Bio-weapons",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -26243,6 +26282,30 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Infantry",
+            "id": "5c43-b6b5-ba31-055e",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Psyker",
+            "id": "ff16-d4e8-cb4d-747d",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
+            "name": "Fly",
+            "id": "9ab6-7cbd-634a-207c",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Great Devourer",
+            "id": "29a8-51cc-4ac6-7119",
+            "primary": false,
+            "targetId": "7850-cc5a-c191-b80d"
+          },
+          {
             "name": "Synapse",
             "id": "1c45-6e64-fed3-a902",
             "primary": false,
@@ -26253,30 +26316,6 @@
             "id": "6804-5ff3-671d-39af",
             "primary": false,
             "targetId": "d746-8fd2-7a06-a366"
-          },
-          {
-            "name": "Psyker",
-            "id": "ff16-d4e8-cb4d-747d",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
-            "name": "Great Devourer",
-            "id": "29a8-51cc-4ac6-7119",
-            "primary": false,
-            "targetId": "7850-cc5a-c191-b80d"
-          },
-          {
-            "name": "Fly",
-            "id": "9ab6-7cbd-634a-207c",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Infantry",
-            "id": "5c43-b6b5-ba31-055e",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Tyranids",
@@ -27190,7 +27229,7 @@
                 ]
               },
               {
-                "name": "Stratagem: MASSIVE IMPACT (1CP)",
+                "name": "Stratagem: SUBDERMAL CYSTS (2CP)",
                 "id": "81d7-cec0-decd-cd5c",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
@@ -27198,7 +27237,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Crusher Stampede - Epic Deed Stratagem | Your turn | Charge phase]\nWHEN: Your Charge phase, just after a Tyranids Monster model from your army ends a Charge move.\n\nTARGET: That TYRANIDS MONSTER model.\n\nEFFECT: Select one enemy unit within Engagement Range of your model and roll six D6: for each 4+, that enemy unit suffers 1 mortal wound.",
+                    "$text": "[Crusher Stampede - Epic Deed Stratagem | Opponent's turn | Shooting or Fight phase]\nWHEN: Your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly TYRANIDS MONSTER unit.\n\nTARGET: That TYRANIDS MONSTER unit.\n\nEFFECT: Attacks that target your unit have -1 D until that enemy unit has attacked.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -27226,7 +27265,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Crusher Stampede - Strategic Ploy Stratagem | Your turn | Movement phase]\nWHEN: Your Movement phase.\n\nTARGET: One Tyranids Monster unit from your army that has not been selected to move this phase.\n\nEFFECT: Until the end of the phase, each time a model in your unit makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC models) and sections of terrain features that are 4\" or less in height. When doing so:\n\n- It can move within Engagement Range of enemy models, but cannot end that move within Engagement Range of them.\n- It can also move through sections of terrain features that are more than 4\" in height, but if it does, after its unit has moved, roll one D6: on a 1, your unit is Battle-shocked.",
+                    "$text": "[Crusher Stampede - Strategic Ploy Stratagem | Your turn | Movement or Charge phase]\nWHEN: Your Movement/Charge phase, when a friendly TYRANIDS MONSTER unit is selected to move or declares a charge.\n\nTARGET: That TYRANIDS MONSTER unit.\n\nEFFECT: Your unit has MOBILE.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -27294,18 +27333,18 @@
             ],
             "categoryLinks": [
               {
-                "name": "Priority Assets",
-                "id": "f443-db40-5446-6175",
-                "hidden": false,
-                "primary": false,
-                "targetId": "0936-9767-1cc7-52ae"
-              },
-              {
                 "name": "Take and Hold",
                 "id": "98de-0f9f-215f-cf90",
                 "hidden": false,
                 "primary": false,
                 "targetId": "1cc1-f11a-4e8f-1bcc"
+              },
+              {
+                "name": "Priority Assets",
+                "id": "f443-db40-5446-6175",
+                "hidden": false,
+                "primary": false,
+                "targetId": "0936-9767-1cc7-52ae"
               },
               {
                 "name": "3DP Detachment",
@@ -27477,18 +27516,18 @@
             ],
             "categoryLinks": [
               {
-                "name": "Reconnaissance",
-                "id": "1b14-f19f-b4d8-a835",
-                "hidden": false,
-                "primary": false,
-                "targetId": "b4a7-5083-fe94-4d24"
-              },
-              {
                 "name": "Disruption",
                 "id": "a061-6990-8809-3dc8",
                 "hidden": false,
                 "primary": false,
                 "targetId": "ecf8-cf72-7d5b-1b5b"
+              },
+              {
+                "name": "Reconnaissance",
+                "id": "1b14-f19f-b4d8-a835",
+                "hidden": false,
+                "primary": false,
+                "targetId": "b4a7-5083-fe94-4d24"
               },
               {
                 "name": "3DP Detachment",
@@ -27946,7 +27985,7 @@
               {
                 "name": "Detachment Points",
                 "typeId": "82ae-1066-5107-6ae0",
-                "value": 2
+                "value": 1
               },
               {
                 "name": "Enhancements",
@@ -29001,6 +29040,84 @@
             ],
             "selectionEntries": [
               {
+                "name": "Enhanced Senses",
+                "id": "90d0-40da-0cb9-15c6",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "cf47-0927-00f8-048d",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 10
+                  },
+                  {
+                    "name": "Crusade Points",
+                    "typeId": "b03b-c239-15a5-da55",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade: Battle Honours",
+                    "typeId": "75bb-ded1-c86d-bdf0",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade: Experience",
+                    "typeId": "a623-fe74-1d33-cddf",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade: Weapon Modifications",
+                    "typeId": "716d-91b7-d55a-1022",
+                    "value": 0
+                  },
+                  {
+                    "name": "Blackstone Fragments",
+                    "typeId": "ac6b-ced3-9b5e-9a6e",
+                    "value": 0
+                  },
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 0
+                  },
+                  {
+                    "name": "Enhancements",
+                    "typeId": "f759-1bc4-cb3a-f0d2",
+                    "value": 1
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Enhanced Senses",
+                    "id": "8721-1a28-89e6-b4bc",
+                    "hidden": false,
+                    "typeId": "9cc3-6d83-4dd3-9b64",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "CARNIFEXES unit only. This unit has +1 BS.",
+                        "typeId": "9b8f-694b-e5e-b573"
+                      }
+                    ]
+                  }
+                ],
+                "comment": "UNIT_UPGRADE"
+              },
+              {
                 "name": "Enraged Reserves",
                 "id": "be2f-a741-d16f-5ee9",
                 "hidden": false,
@@ -29070,7 +29187,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Tyranids Monster model only. If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 3+, do not remove it from play. It can fight after the attacking model's unit has finished making its attacks, and is then removed from play.",
+                        "$text": "Tyranids Monster model only. If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 2+, do not remove it from play. It can fight after the attacking model's unit has finished making its attacks, and is then removed from play.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -29148,83 +29265,6 @@
                       {
                         "name": "Description",
                         "$text": "Tyranids Monster model only. Each time the bearer makes a melee attack that targets a MONSTER or VEHICLE unit, add 1 to the Wound roll.",
-                        "typeId": "9b8f-694b-e5e-b573"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Null Nodules",
-                "id": "90d0-40da-0cb9-15c6",
-                "hidden": false,
-                "import": true,
-                "type": "upgrade",
-                "constraints": [
-                  {
-                    "id": "cf47-0927-00f8-048d",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 10
-                  },
-                  {
-                    "name": "Crusade Points",
-                    "typeId": "b03b-c239-15a5-da55",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Battle Honours",
-                    "typeId": "75bb-ded1-c86d-bdf0",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Experience",
-                    "typeId": "a623-fe74-1d33-cddf",
-                    "value": 0
-                  },
-                  {
-                    "name": "Crusade: Weapon Modifications",
-                    "typeId": "716d-91b7-d55a-1022",
-                    "value": 0
-                  },
-                  {
-                    "name": "Blackstone Fragments",
-                    "typeId": "ac6b-ced3-9b5e-9a6e",
-                    "value": 0
-                  },
-                  {
-                    "name": "Detachment Points",
-                    "typeId": "82ae-1066-5107-6ae0",
-                    "value": 0
-                  },
-                  {
-                    "name": "Enhancements",
-                    "typeId": "f759-1bc4-cb3a-f0d2",
-                    "value": 1
-                  }
-                ],
-                "profiles": [
-                  {
-                    "name": "Null Nodules",
-                    "id": "8721-1a28-89e6-b4bc",
-                    "hidden": false,
-                    "typeId": "9cc3-6d83-4dd3-9b64",
-                    "typeName": "Abilities",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "$text": "Tyranids Monster model only. Once per battle, when a Psychic Attack is allocated to the bearer, it can use this ability. If it does, until the end of the phase, the bearer has the Feel No Pain 5+ ability against Psychic Attacks.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]

@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 27,
+    "revision": 28,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1117,6 +1117,12 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Mounted",
+            "id": "43fe-9ad7-0d97-2d6b",
+            "primary": false,
+            "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
             "name": "Fly",
             "id": "602b-b681-dc06-c2b7",
             "primary": false,
@@ -1147,22 +1153,16 @@
             "targetId": "ae27-ddb6-fc0b-c2e8"
           },
           {
-            "name": "Infantry",
-            "id": "d88b-080e-2e94-f19c",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Character",
             "id": "538e-f66b-bde7-f475",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Mounted",
-            "id": "43fe-9ad7-0d97-2d6b",
+            "name": "Infantry",
+            "id": "d88b-080e-2e94-f19c",
             "primary": false,
-            "targetId": "14a0-40c9-2748-ae6e"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -1979,10 +1979,22 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Land Raider",
-            "id": "265e-8cd6-dbc5-9ba5",
+            "name": "Tzeentch",
+            "id": "1ee7-f174-ee78-89e7",
             "primary": false,
-            "targetId": "de0c-3cdd-f607-0370"
+            "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
+            "name": "Chaos",
+            "id": "8bf5-473d-4a6d-b429",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Smoke",
+            "id": "3102-9ec3-8056-bde5",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Frame",
@@ -2003,22 +2015,10 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Smoke",
-            "id": "3102-9ec3-8056-bde5",
+            "name": "Land Raider",
+            "id": "265e-8cd6-dbc5-9ba5",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Chaos",
-            "id": "8bf5-473d-4a6d-b429",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "1ee7-f174-ee78-89e7",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
+            "targetId": "de0c-3cdd-f607-0370"
           },
           {
             "name": "Chaos Land Raider",
@@ -5367,12 +5367,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "b2a4-85a8-b657-451d",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Frame",
             "id": "9b92-cbf4-2991-393f",
             "primary": false,
@@ -5383,6 +5377,12 @@
             "id": "c228-eaed-f0d1-47d2",
             "primary": false,
             "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Vehicle",
+            "id": "b2a4-85a8-b657-451d",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Chaos",
@@ -6260,30 +6260,6 @@
             "targetId": "50a2-5557-84bb-ca4d"
           },
           {
-            "name": "Frame",
-            "id": "025a-ba91-3a88-9758",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "3da0-ecb2-0c3e-3dd9",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
-            "name": "Chaos",
-            "id": "dc14-76ad-f50b-c9e8",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Smoke",
-            "id": "0737-9b47-cdce-32df",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
             "name": "Transport",
             "id": "8d31-d632-b196-05db",
             "primary": false,
@@ -6294,6 +6270,30 @@
             "id": "bc07-10b2-0deb-c75e",
             "primary": false,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Tzeentch",
+            "id": "3da0-ecb2-0c3e-3dd9",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
+            "name": "Frame",
+            "id": "025a-ba91-3a88-9758",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Smoke",
+            "id": "0737-9b47-cdce-32df",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Chaos",
+            "id": "dc14-76ad-f50b-c9e8",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Chaos Rhino",
@@ -6892,6 +6892,18 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Tzeentch",
+            "id": "0563-e369-7f2f-fb1a",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
+            "name": "Beast",
+            "id": "51ba-763d-175a-2e6a",
+            "primary": true,
+            "targetId": "4c3e-9310-a516-3590"
+          },
+          {
             "name": "Chaos",
             "id": "999d-8cd0-a814-6f0f",
             "primary": false,
@@ -6902,18 +6914,6 @@
             "id": "17cc-363c-6e40-97df",
             "primary": false,
             "targetId": "cac5-a148-ae91-7869"
-          },
-          {
-            "name": "Beast",
-            "id": "51ba-763d-175a-2e6a",
-            "primary": true,
-            "targetId": "4c3e-9310-a516-3590"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "0563-e369-7f2f-fb1a",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
           },
           {
             "name": "Chaos Spawn",
@@ -8618,24 +8618,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Daemon",
-            "id": "b74e-b4ba-dd49-e5e3",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Daemon Prince",
-            "id": "a8c3-4a05-280b-2c34",
-            "primary": false,
-            "targetId": "4f09-0141-6c70-6c5a"
-          },
-          {
-            "name": "Psyker",
-            "id": "24f9-e58b-59ff-5e1c",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
             "name": "Chaos",
             "id": "e3db-e43d-9bb0-f705",
             "primary": false,
@@ -8646,6 +8628,24 @@
             "id": "9c65-01a3-d2ad-d54e",
             "primary": false,
             "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
+            "name": "Psyker",
+            "id": "24f9-e58b-59ff-5e1c",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
+            "name": "Daemon",
+            "id": "b74e-b4ba-dd49-e5e3",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Daemon Prince",
+            "id": "a8c3-4a05-280b-2c34",
+            "primary": false,
+            "targetId": "4f09-0141-6c70-6c5a"
           },
           {
             "name": "Monster",
@@ -9528,12 +9528,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Defiler",
-            "id": "e65c-9b5b-cdc5-c690",
-            "primary": false,
-            "targetId": "35c0-8428-6266-5fac"
-          },
-          {
             "name": "Vehicle",
             "id": "c941-6546-ddcc-a4aa",
             "primary": true,
@@ -9562,6 +9556,12 @@
             "id": "0d33-b384-8dbf-4a38",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Defiler",
+            "id": "e65c-9b5b-cdc5-c690",
+            "primary": false,
+            "targetId": "35c0-8428-6266-5fac"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -11728,10 +11728,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Psyker",
-            "id": "797b-ca4f-f49c-2efc",
+            "name": "Chaos",
+            "id": "987f-80a9-b734-fb87",
             "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Exalted Sorcerer",
@@ -11746,10 +11746,10 @@
             "targetId": "b188-114f-6ba5-79a1"
           },
           {
-            "name": "Chaos",
-            "id": "987f-80a9-b734-fb87",
+            "name": "Psyker",
+            "id": "797b-ca4f-f49c-2efc",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Grenades",
@@ -14985,28 +14985,22 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Heldrake",
-            "id": "9228-3fcc-46a5-3600",
-            "primary": false,
-            "targetId": "7693-6747-488d-5f4d"
-          },
-          {
             "name": "Tzeentch",
             "id": "eac9-5189-2386-739b",
             "primary": false,
             "targetId": "b188-114f-6ba5-79a1"
           },
           {
-            "name": "Chaos",
-            "id": "1b0f-45a3-62b3-08a5",
+            "name": "Heldrake",
+            "id": "9228-3fcc-46a5-3600",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "7693-6747-488d-5f4d"
           },
           {
-            "name": "Daemon",
-            "id": "56dd-3a56-01a9-9d14",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
+            "name": "Vehicle",
+            "id": "b501-1f5a-f65c-0a39",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Fly",
@@ -15015,10 +15009,16 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Vehicle",
-            "id": "b501-1f5a-f65c-0a39",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Daemon",
+            "id": "56dd-3a56-01a9-9d14",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Chaos",
+            "id": "1b0f-45a3-62b3-08a5",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -16500,24 +16500,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Chaos",
-            "id": "6b43-5125-dde3-90c7",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Infernal Master",
-            "id": "d56e-bea4-6273-1726",
-            "primary": false,
-            "targetId": "017a-c546-31dd-a2b1"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "0b43-c6ba-9ccd-e008",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
             "name": "Infantry",
             "id": "6d97-1aeb-467d-071f",
             "primary": false,
@@ -16534,6 +16516,24 @@
             "id": "b406-0136-8c66-b5d1",
             "primary": false,
             "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
+            "name": "Chaos",
+            "id": "6b43-5125-dde3-90c7",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Tzeentch",
+            "id": "0b43-c6ba-9ccd-e008",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
+            "name": "Infernal Master",
+            "id": "d56e-bea4-6273-1726",
+            "primary": false,
+            "targetId": "017a-c546-31dd-a2b1"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -18019,6 +18019,18 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Chaos",
+            "id": "6c88-d65d-4d63-e3f7",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Magnus the Red",
+            "id": "c4e7-0ddb-17b2-4201",
+            "primary": false,
+            "targetId": "a9ab-7caa-df42-f56f"
+          },
+          {
             "name": "Psyker",
             "id": "cb91-824b-adf7-1df4",
             "primary": false,
@@ -18049,28 +18061,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Magnus the Red",
-            "id": "c4e7-0ddb-17b2-4201",
-            "primary": false,
-            "targetId": "a9ab-7caa-df42-f56f"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "c377-b01b-e676-1556",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
             "name": "Fly",
             "id": "0e18-e20e-3020-17bd",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Chaos",
-            "id": "6c88-d65d-4d63-e3f7",
+            "name": "Tzeentch",
+            "id": "c377-b01b-e676-1556",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "b188-114f-6ba5-79a1"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -20246,18 +20246,6 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Infantry",
-            "id": "c038-3a5c-a3e1-4822",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Chaos",
-            "id": "e5d1-fbec-a776-0d9d",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Tzeentch",
             "id": "abfa-bf5b-19b0-a0bd",
             "primary": false,
@@ -20270,16 +20258,28 @@
             "targetId": "0cf5-324f-4149-52b7"
           },
           {
+            "name": "Psyker",
+            "id": "053b-7bdf-ba18-ccdc",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
             "name": "Rubric Marines",
             "id": "ec87-8fbc-d013-b0d6",
             "primary": false,
             "targetId": "f8a7-164f-ca76-c947"
           },
           {
-            "name": "Psyker",
-            "id": "053b-7bdf-ba18-ccdc",
+            "name": "Chaos",
+            "id": "e5d1-fbec-a776-0d9d",
             "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Infantry",
+            "id": "c038-3a5c-a3e1-4822",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -24051,10 +24051,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Tzeentch",
-            "id": "f64d-909f-e80e-5202",
+            "name": "Chaos",
+            "id": "5130-1d3a-46f3-a71d",
             "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Infantry",
@@ -24075,10 +24075,10 @@
             "targetId": "740a-892c-8958-defa"
           },
           {
-            "name": "Chaos",
-            "id": "5130-1d3a-46f3-a71d",
+            "name": "Tzeentch",
+            "id": "f64d-909f-e80e-5202",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "b188-114f-6ba5-79a1"
           },
           {
             "name": "Sorcerer",
@@ -24696,16 +24696,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Mounted",
-            "id": "2a97-ecb7-79b3-2beb",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
             "name": "Fly",
             "id": "774a-419b-b3d1-274a",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Mounted",
+            "id": "2a97-ecb7-79b3-2beb",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Chaos",

@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 13,
+    "revision": 14,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -481,12 +481,6 @@
         "description": "Up to twice per battle, in your Shooting phase, when this unit is selected to shoot, it can use this ability. If it does, until the end of the phase, each time a model in this unit makes an attack with its breacher ordnance, you can re-roll the Wound roll.\n\nDesigner's Note: Place two breacher ordnance tokens next to the unit, removing one each time this unit uses this ability."
       },
       {
-        "name": "Grim Efficiency",
-        "id": "6bae-5cd9-5a52-52e9",
-        "hidden": false,
-        "description": "Once per battle round, when a friendly Leagues of Votann unit within 12\" of this model is targeted with a Stratagem, this model can use this ability. If it does, reduce the CP cost of that use of that Stratagem by 1CP."
-      },
-      {
         "name": "Grimnyr's Regard",
         "id": "b7e2-1145-e266-f71e",
         "hidden": false,
@@ -607,10 +601,22 @@
         "description": "Once per phase, one model from your army with this ability can use it when its unit destroys an enemy unit. If it does, you gain 1YP."
       },
       {
+        "name": "Strategic Commander",
+        "id": "fbfd-ee31-393d-c6d2",
+        "hidden": false,
+        "description": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1 CP."
+      },
+      {
         "name": "Subterranean Explosives",
         "id": "56fd-9e08-b8b8-b268",
         "hidden": false,
         "description": "In your Shooting phase, after this unit has shot, select one enemy unit (excluding MONSTERS and VEHICLES) hit by one or more of those attacks made with a mole grenade launcher. Until the start of your next Shooting phase, that enemy unit cannot be targeted with the Fire Overwatch Stratagem.\n\nDesigner's Note: We recommend placing a Mole Grenade token next to that enemy unit as a reminder."
+      },
+      {
+        "name": "Tactical Leader (Once per battle round, per army)",
+        "id": "4f4a-2d38-af42-c73c",
+        "hidden": false,
+        "description": "When you target this unit with a core stratagem, that use is -1 CP."
       },
       {
         "name": "Unhinged Vengeance",
@@ -1132,7 +1138,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Arkanyst Evaluator\nLoadout: This model is equipped with: transmatter inverter; close combat weapon.\nCosts: 1 model = 70 pts\nELIGIBLE_ENH:9315-9530-9062-8277,3d87-c9c2-91d6-71ea,39cf-b154-8a4b-5f6c,2d7a-d4d3-097e-595a,2f7d-e9a9-6af8-58d8,1842-a685-ef1e-0ed5,ba6e-100b-c7a3-98ce,f5c6-816a-f7ee-04f4,68a6-740b-f085-10fa,1992-584b-939d-0e84,9dd1-82f6-c73e-103d,2753-ff9f-a1c0-2e52,da3c-725a-4eeb-401a,1af4-fe90-131b-f774,c417-a52d-4cfd-d6ad,12a2-6edd-d988-9eac,5691-c884-940a-1c57"
+        "comment": "Composition: 1 Arkanyst Evaluator\nLoadout: This model is equipped with: transmatter inverter; close combat weapon.\nCosts: 1 model = 70 pts\nELIGIBLE_ENH:9315-9530-9062-8277,3d87-c9c2-91d6-71ea,39cf-b154-8a4b-5f6c,2d7a-d4d3-097e-595a,2f7d-e9a9-6af8-58d8,1842-a685-ef1e-0ed5,ba6e-100b-c7a3-98ce,f5c6-816a-f7ee-04f4,68a6-740b-f085-10fa,1992-584b-939d-0e84,9dd1-82f6-c73e-103d,2753-ff9f-a1c0-2e52,da3c-725a-4eeb-401a,1af4-fe90-131b-f774,c417-a52d-4cfd-d6ad,01d9-a840-bfe7-75f6,12a2-6edd-d988-9eac,5691-c884-940a-1c57"
       },
       {
         "name": "Berehk Stornbröw",
@@ -1489,15 +1495,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "4cc5-0b58-8fb5-71d9",
+            "hidden": false,
+            "targetId": "fbfd-ee31-393d-c6d2",
+            "type": "rule"
+          },
+          {
             "name": "Break the Foe",
-            "id": "8516-3bd0-c72e-3eb4",
+            "id": "13f6-b231-529a-f854",
             "hidden": false,
             "targetId": "7cce-f7af-a43d-c96d",
             "type": "rule"
           },
           {
             "name": "Relentless Avalanche",
-            "id": "2eb9-c7f2-5759-e82e",
+            "id": "ceaf-2a6b-2b5d-8dd3",
             "hidden": false,
             "targetId": "995c-ff26-6052-5061",
             "type": "rule"
@@ -1530,6 +1543,12 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Iron-master",
+            "id": "0711-55f2-495f-7e15",
+            "primary": false,
+            "targetId": "fdf8-990a-bbd3-9207"
+          },
+          {
             "name": "Infantry",
             "id": "eab1-884a-eb41-845a",
             "primary": false,
@@ -1540,12 +1559,6 @@
             "id": "be73-f5d0-0e93-a5f1",
             "primary": false,
             "targetId": "5d46-a08d-72f6-7a1b"
-          },
-          {
-            "name": "Iron-master",
-            "id": "0711-55f2-495f-7e15",
-            "primary": false,
-            "targetId": "fdf8-990a-bbd3-9207"
           },
           {
             "name": "Brôkhyr Iron-master",
@@ -2099,8 +2112,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "376c-d092-6830-4d42",
-                    "childName": "Hearthkyn Warriors",
+                    "childId": "02a5-8bb2-9391-95be",
+                    "childName": "Brôkhyr Thunderkyn",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -2108,8 +2121,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "02a5-8bb2-9391-95be",
-                    "childName": "Brôkhyr Thunderkyn",
+                    "childId": "376c-d092-6830-4d42",
+                    "childName": "Hearthkyn Warriors",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -2197,7 +2210,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Brôkhyr Iron-master; 1 Ironkin Assistant; 3 E-COGs*\nLoadout: * If this unit's Brôkhyr Iron-master model is ever destroyed, all of this unit's remaining E-COG models are also destroyed. While embarking within a Transport and while embarked within a TRANSPORT, each E-COG model takes up the space of 0 models. The Brôkhyr Iron-master is equipped with: graviton rifle; graviton hammer. The Ironkin Assistant is equipped with: las-beam cutter; close combat weapon. One E-COG is equipped with: Autoch-pattern bolt pistol; close combat weapon. One other E-COG is equipped with: plasma torch. One other E-COG is equipped with: manipulator arms.\nCosts: 5 models = 70 pts\nELIGIBLE_ENH:1515-cf57-9fcd-e029,00ee-325c-c3e6-8899,9315-9530-9062-8277,3d87-c9c2-91d6-71ea,39cf-b154-8a4b-5f6c,2d7a-d4d3-097e-595a,2f7d-e9a9-6af8-58d8,1842-a685-ef1e-0ed5,ba6e-100b-c7a3-98ce,f5c6-816a-f7ee-04f4,68a6-740b-f085-10fa,1992-584b-939d-0e84,9dd1-82f6-c73e-103d,2753-ff9f-a1c0-2e52,da3c-725a-4eeb-401a,1af4-fe90-131b-f774,c417-a52d-4cfd-d6ad,51be-ee20-6c7e-e473,dc40-e3c7-beac-f7b8,fb83-7188-b59f-c685,01d9-a840-bfe7-75f6,12a2-6edd-d988-9eac,5691-c884-940a-1c57"
+        "comment": "Composition: 1 Brôkhyr Iron-master; 1 Ironkin Assistant; 3 E-COGs*\nLoadout: * If this unit's Brôkhyr Iron-master model is ever destroyed, all of this unit's remaining E-COG models are also destroyed. While embarking within a Transport and while embarked within a TRANSPORT, each E-COG model takes up the space of 0 models. The Brôkhyr Iron-master is equipped with: graviton rifle; graviton hammer. The Ironkin Assistant is equipped with: las-beam cutter; close combat weapon. One E-COG is equipped with: Autoch-pattern bolt pistol; close combat weapon. One other E-COG is equipped with: plasma torch. One other E-COG is equipped with: manipulator arms.\nCosts: 5 models = 70 pts\nELIGIBLE_ENH:1515-cf57-9fcd-e029,00ee-325c-c3e6-8899,9315-9530-9062-8277,3d87-c9c2-91d6-71ea,39cf-b154-8a4b-5f6c,2d7a-d4d3-097e-595a,2f7d-e9a9-6af8-58d8,1842-a685-ef1e-0ed5,ba6e-100b-c7a3-98ce,f5c6-816a-f7ee-04f4,68a6-740b-f085-10fa,1992-584b-939d-0e84,9dd1-82f6-c73e-103d,2753-ff9f-a1c0-2e52,da3c-725a-4eeb-401a,1af4-fe90-131b-f774,c417-a52d-4cfd-d6ad,51be-ee20-6c7e-e473,dc40-e3c7-beac-f7b8,fb83-7188-b59f-c685,06cc-f23d-0d7e-862b,01d9-a840-bfe7-75f6,12a2-6edd-d988-9eac,5691-c884-940a-1c57"
       },
       {
         "name": "Brôkhyr Thunderkyn",
@@ -3166,15 +3179,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "3376-e6c1-3f6a-a7a5",
+            "hidden": false,
+            "targetId": "fbfd-ee31-393d-c6d2",
+            "type": "rule"
+          },
+          {
             "name": "Grudge-fuelled Fortitude",
-            "id": "3add-2a33-5a8f-5517",
+            "id": "1da8-8970-5241-e856",
             "hidden": false,
             "targetId": "762b-6723-e8f6-670b",
             "type": "rule"
           },
           {
             "name": "Unhinged Vengeance",
-            "id": "b897-9883-a016-865a",
+            "id": "6c8f-fb9d-c198-24aa",
             "hidden": false,
             "targetId": "afcf-3eb7-c389-d867",
             "type": "rule"
@@ -3201,10 +3221,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Beserks",
-            "id": "7b9d-2e12-b814-4871",
+            "name": "Cthonian",
+            "id": "9233-55bb-6655-5e0f",
             "primary": false,
-            "targetId": "e8ac-dd8a-a5d1-4b49"
+            "targetId": "6029-9a33-fd92-6e8d"
           },
           {
             "name": "Infantry",
@@ -3213,10 +3233,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Cthonian",
-            "id": "9233-55bb-6655-5e0f",
+            "name": "Beserks",
+            "id": "7b9d-2e12-b814-4871",
             "primary": false,
-            "targetId": "6029-9a33-fd92-6e8d"
+            "targetId": "e8ac-dd8a-a5d1-4b49"
           },
           {
             "name": "Cthonian Beserks",
@@ -4353,16 +4373,16 @@
             "targetId": "6257-e3d7-c8df-02fe"
           },
           {
-            "name": "Einhyr Champion",
-            "id": "92cb-4941-9cd4-cf77",
-            "primary": false,
-            "targetId": "8447-9e9a-c998-4dc8"
-          },
-          {
             "name": "Infantry",
             "id": "efa5-ca0c-62b6-7ca1",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Einhyr Champion",
+            "id": "92cb-4941-9cd4-cf77",
+            "primary": false,
+            "targetId": "8447-9e9a-c998-4dc8"
           },
           {
             "name": "Faction: Leagues of Votann",
@@ -5020,7 +5040,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Einhyr Champion\nLoadout: This model is equipped with: Autoch-pattern combi-bolter; mass hammer; weavefield crest.\nCosts: 1 model = 65 pts\nELIGIBLE_ENH:1515-cf57-9fcd-e029,00ee-325c-c3e6-8899,8299-f099-617c-845e,16b4-6f05-b6b5-2a35,9315-9530-9062-8277,3d87-c9c2-91d6-71ea,39cf-b154-8a4b-5f6c,2d7a-d4d3-097e-595a,2f7d-e9a9-6af8-58d8,1842-a685-ef1e-0ed5,ba6e-100b-c7a3-98ce,f5c6-816a-f7ee-04f4,68a6-740b-f085-10fa,1992-584b-939d-0e84,9dd1-82f6-c73e-103d,2753-ff9f-a1c0-2e52,da3c-725a-4eeb-401a,1af4-fe90-131b-f774,c417-a52d-4cfd-d6ad,12a2-6edd-d988-9eac,5691-c884-940a-1c57"
+        "comment": "Composition: 1 Einhyr Champion\nLoadout: This model is equipped with: Autoch-pattern combi-bolter; mass hammer; weavefield crest.\nCosts: 1 model = 65 pts\nELIGIBLE_ENH:1515-cf57-9fcd-e029,00ee-325c-c3e6-8899,8299-f099-617c-845e,16b4-6f05-b6b5-2a35,9315-9530-9062-8277,3d87-c9c2-91d6-71ea,39cf-b154-8a4b-5f6c,2d7a-d4d3-097e-595a,2f7d-e9a9-6af8-58d8,1842-a685-ef1e-0ed5,ba6e-100b-c7a3-98ce,f5c6-816a-f7ee-04f4,68a6-740b-f085-10fa,1992-584b-939d-0e84,9dd1-82f6-c73e-103d,2753-ff9f-a1c0-2e52,da3c-725a-4eeb-401a,1af4-fe90-131b-f774,c417-a52d-4cfd-d6ad,01d9-a840-bfe7-75f6,12a2-6edd-d988-9eac,5691-c884-940a-1c57"
       },
       {
         "name": "Einhyr Hearthguard",
@@ -5030,16 +5050,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Einhyr Hearthguard",
-            "id": "1e49-2b74-25f0-9d24",
-            "primary": false,
-            "targetId": "df77-65b4-ae88-1118"
-          },
-          {
             "name": "Exoarmour",
             "id": "e26d-3bb0-3158-e274",
             "primary": false,
             "targetId": "6257-e3d7-c8df-02fe"
+          },
+          {
+            "name": "Einhyr Hearthguard",
+            "id": "1e49-2b74-25f0-9d24",
+            "primary": false,
+            "targetId": "df77-65b4-ae88-1118"
           },
           {
             "name": "Infantry",
@@ -6555,7 +6575,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Grimnyr; 2 CORVs*\nLoadout: * If this unit's Grimnyr model is ever destroyed, all of this unit's remaining CORV models are also destroyed. While embarking within a Transport and while embarked within a TRANSPORT, each CORV model takes up the space of 0 models. The Grimnyr is equipped with: Ancestral Wrath; ancestral ward stave. Every CORV is equipped with: Autoch-pattern bolter; close combat weapon.\nCosts: 3 models = 65 pts\nELIGIBLE_ENH:1515-cf57-9fcd-e029,00ee-325c-c3e6-8899,9315-9530-9062-8277,3d87-c9c2-91d6-71ea,39cf-b154-8a4b-5f6c,2d7a-d4d3-097e-595a,2f7d-e9a9-6af8-58d8,1842-a685-ef1e-0ed5,ba6e-100b-c7a3-98ce,f5c6-816a-f7ee-04f4,68a6-740b-f085-10fa,1992-584b-939d-0e84,9dd1-82f6-c73e-103d,2753-ff9f-a1c0-2e52,da3c-725a-4eeb-401a,1af4-fe90-131b-f774,c417-a52d-4cfd-d6ad,12a2-6edd-d988-9eac,5691-c884-940a-1c57"
+        "comment": "Composition: 1 Grimnyr; 2 CORVs*\nLoadout: * If this unit's Grimnyr model is ever destroyed, all of this unit's remaining CORV models are also destroyed. While embarking within a Transport and while embarked within a TRANSPORT, each CORV model takes up the space of 0 models. The Grimnyr is equipped with: Ancestral Wrath; ancestral ward stave. Every CORV is equipped with: Autoch-pattern bolter; close combat weapon.\nCosts: 3 models = 65 pts\nELIGIBLE_ENH:1515-cf57-9fcd-e029,00ee-325c-c3e6-8899,9315-9530-9062-8277,3d87-c9c2-91d6-71ea,39cf-b154-8a4b-5f6c,2d7a-d4d3-097e-595a,2f7d-e9a9-6af8-58d8,1842-a685-ef1e-0ed5,ba6e-100b-c7a3-98ce,f5c6-816a-f7ee-04f4,68a6-740b-f085-10fa,1992-584b-939d-0e84,9dd1-82f6-c73e-103d,2753-ff9f-a1c0-2e52,da3c-725a-4eeb-401a,1af4-fe90-131b-f774,c417-a52d-4cfd-d6ad,01d9-a840-bfe7-75f6,12a2-6edd-d988-9eac,5691-c884-940a-1c57"
       },
       {
         "name": "Hearthkyn Warriors",
@@ -6571,6 +6591,12 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
+            "name": "Hearthkyn Warriors",
+            "id": "8d34-12a9-7703-4ea9",
+            "primary": false,
+            "targetId": "376c-d092-6830-4d42"
+          },
+          {
             "name": "Grenades",
             "id": "8f29-0d5f-ae9a-e4f2",
             "primary": false,
@@ -6581,12 +6607,6 @@
             "id": "0e8f-970c-334a-883f",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Hearthkyn Warriors",
-            "id": "8d34-12a9-7703-4ea9",
-            "primary": false,
-            "targetId": "376c-d092-6830-4d42"
           },
           {
             "name": "Faction: Leagues of Votann",
@@ -8033,10 +8053,10 @@
             "targetId": "143e-1b05-a3d0-7647"
           },
           {
-            "name": "Frame",
-            "id": "4477-770e-01ec-6ba7",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "name": "Vehicle",
+            "id": "7520-3a40-2e4b-83b4",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Transport",
@@ -8045,10 +8065,10 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Vehicle",
-            "id": "7520-3a40-2e4b-83b4",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Frame",
+            "id": "4477-770e-01ec-6ba7",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Faction: Leagues of Votann",
@@ -9274,16 +9294,10 @@
             "targetId": "14a0-40c9-2748-ae6e"
           },
           {
-            "name": "Grenades",
-            "id": "ec4a-b64a-fe91-ac54",
+            "name": "Pioneers",
+            "id": "a7b3-c65b-9af5-f232",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Fly",
-            "id": "fcc3-f660-6a71-ace3",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "cbd4-4a5e-4f95-2fa7"
           },
           {
             "name": "Hernkyn",
@@ -9292,10 +9306,16 @@
             "targetId": "8343-861a-bd06-9f8a"
           },
           {
-            "name": "Pioneers",
-            "id": "a7b3-c65b-9af5-f232",
+            "name": "Fly",
+            "id": "fcc3-f660-6a71-ace3",
             "primary": false,
-            "targetId": "cbd4-4a5e-4f95-2fa7"
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Grenades",
+            "id": "ec4a-b64a-fe91-ac54",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Hernkyn Pioneers",
@@ -13360,16 +13380,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Kâhl",
-            "id": "a7a4-47e6-bfa7-0fad",
-            "primary": false,
-            "targetId": "2cfe-f060-8089-346e"
-          },
-          {
             "name": "Infantry",
             "id": "4fc4-7e7e-7ce0-b209",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Kâhl",
+            "id": "a7a4-47e6-bfa7-0fad",
+            "primary": false,
+            "targetId": "2cfe-f060-8089-346e"
           },
           {
             "name": "Faction: Leagues of Votann",
@@ -13382,7 +13402,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -13491,7 +13511,7 @@
           },
           {
             "name": "Rampart Crest",
-            "id": "90d9-ffff-2d3d-c057",
+            "id": "b5b7-501c-0a63-358e",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -13505,7 +13525,7 @@
           },
           {
             "name": "Teleport Crest",
-            "id": "d498-2194-9786-28f7",
+            "id": "31a3-a355-d780-7da6",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -13650,15 +13670,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "1c03-29f5-8173-21bd",
+            "hidden": false,
+            "targetId": "fbfd-ee31-393d-c6d2",
+            "type": "rule"
+          },
+          {
             "name": "Kindred Hero",
-            "id": "1f22-695b-37b2-83f4",
+            "id": "8ba1-a71c-1039-42a2",
             "hidden": false,
             "targetId": "9d94-4553-3c2b-280d",
             "type": "rule"
           },
           {
             "name": "Seized Opportunity",
-            "id": "a060-04dd-6ed4-617e",
+            "id": "2dcf-346c-abc4-40a2",
             "hidden": false,
             "targetId": "1a8c-341f-9dfc-960b",
             "type": "rule"
@@ -14207,7 +14234,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Kâhl\nLoadout: This model is equipped with: Autoch-pattern combi-bolter; forgewrought plasma axe; rampart crest.\nCosts: 1 model = 65 pts\nELIGIBLE_ENH:1515-cf57-9fcd-e029,00ee-325c-c3e6-8899,9315-9530-9062-8277,23a4-ed3f-7f50-b6be,3d87-c9c2-91d6-71ea,f55e-d6da-d8d8-9b12,39cf-b154-8a4b-5f6c,2d7a-d4d3-097e-595a,2f7d-e9a9-6af8-58d8,1842-a685-ef1e-0ed5,ba6e-100b-c7a3-98ce,f5c6-816a-f7ee-04f4,68a6-740b-f085-10fa,1992-584b-939d-0e84,9dd1-82f6-c73e-103d,2753-ff9f-a1c0-2e52,da3c-725a-4eeb-401a,1af4-fe90-131b-f774,a19d-a8b9-ec21-bd28,c417-a52d-4cfd-d6ad,2679-2dd8-3a96-a393,6fcf-89c8-c20d-24af,12a2-6edd-d988-9eac,5691-c884-940a-1c57,93f2-7394-0413-dfac,2e90-1e50-9578-7fd5"
+        "comment": "Composition: 1 Kâhl\nLoadout: This model is equipped with: Autoch-pattern combi-bolter; forgewrought plasma axe; rampart crest.\nCosts: 1 model = 75 pts\nELIGIBLE_ENH:1515-cf57-9fcd-e029,00ee-325c-c3e6-8899,9315-9530-9062-8277,23a4-ed3f-7f50-b6be,3d87-c9c2-91d6-71ea,f55e-d6da-d8d8-9b12,39cf-b154-8a4b-5f6c,2d7a-d4d3-097e-595a,2f7d-e9a9-6af8-58d8,1842-a685-ef1e-0ed5,ba6e-100b-c7a3-98ce,f5c6-816a-f7ee-04f4,68a6-740b-f085-10fa,1992-584b-939d-0e84,9dd1-82f6-c73e-103d,2753-ff9f-a1c0-2e52,da3c-725a-4eeb-401a,1af4-fe90-131b-f774,a19d-a8b9-ec21-bd28,c417-a52d-4cfd-d6ad,2679-2dd8-3a96-a393,01d9-a840-bfe7-75f6,6fcf-89c8-c20d-24af,12a2-6edd-d988-9eac,5691-c884-940a-1c57,93f2-7394-0413-dfac,2e90-1e50-9578-7fd5"
       },
       {
         "name": "Memnyr Strategist",
@@ -14472,8 +14499,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "0821-e7d3-8898-cde8",
-                    "childName": "Ironkin Steeljacks with Melee Weapons",
+                    "childId": "0183-1291-4c49-06f3",
+                    "childName": "Ironkin Steeljacks with Heavy Volkanite Disintegrators",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -14481,8 +14508,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "0183-1291-4c49-06f3",
-                    "childName": "Ironkin Steeljacks with Heavy Volkanite Disintegrators",
+                    "childId": "0821-e7d3-8898-cde8",
+                    "childName": "Ironkin Steeljacks with Melee Weapons",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -14563,7 +14590,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Memnyr Strategist\nLoadout: This model is equipped with: Autoch-pattern bolt pistol; close combat weapon.\nCosts: 1 model = 45 pts\nELIGIBLE_ENH:9315-9530-9062-8277,3d87-c9c2-91d6-71ea,39cf-b154-8a4b-5f6c,2d7a-d4d3-097e-595a,2f7d-e9a9-6af8-58d8,1842-a685-ef1e-0ed5,ba6e-100b-c7a3-98ce,f5c6-816a-f7ee-04f4,68a6-740b-f085-10fa,1992-584b-939d-0e84,9dd1-82f6-c73e-103d,2753-ff9f-a1c0-2e52,da3c-725a-4eeb-401a,1af4-fe90-131b-f774,c417-a52d-4cfd-d6ad,dc40-e3c7-beac-f7b8,fb83-7188-b59f-c685,06cc-f23d-0d7e-862b,f8fc-39e8-459a-37a8,12a2-6edd-d988-9eac,5691-c884-940a-1c57"
+        "comment": "Composition: 1 Memnyr Strategist\nLoadout: This model is equipped with: Autoch-pattern bolt pistol; close combat weapon.\nCosts: 1 model = 45 pts\nELIGIBLE_ENH:9315-9530-9062-8277,3d87-c9c2-91d6-71ea,39cf-b154-8a4b-5f6c,2d7a-d4d3-097e-595a,2f7d-e9a9-6af8-58d8,1842-a685-ef1e-0ed5,ba6e-100b-c7a3-98ce,f5c6-816a-f7ee-04f4,68a6-740b-f085-10fa,1992-584b-939d-0e84,9dd1-82f6-c73e-103d,2753-ff9f-a1c0-2e52,da3c-725a-4eeb-401a,1af4-fe90-131b-f774,c417-a52d-4cfd-d6ad,dc40-e3c7-beac-f7b8,fb83-7188-b59f-c685,06cc-f23d-0d7e-862b,01d9-a840-bfe7-75f6,f8fc-39e8-459a-37a8,12a2-6edd-d988-9eac,5691-c884-940a-1c57"
       },
       {
         "name": "Sagitaur",
@@ -14577,6 +14604,12 @@
             "id": "31ce-e4ef-e279-e638",
             "primary": true,
             "targetId": "ba07-411c-2832-1f79"
+          },
+          {
+            "name": "Sagitaur",
+            "id": "560e-4bd7-bfe4-3ab4",
+            "primary": false,
+            "targetId": "f36b-7025-d932-9c89"
           },
           {
             "name": "Transport",
@@ -14595,12 +14628,6 @@
             "id": "5a31-2361-2e0a-c19b",
             "primary": false,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Sagitaur",
-            "id": "560e-4bd7-bfe4-3ab4",
-            "primary": false,
-            "targetId": "f36b-7025-d932-9c89"
           },
           {
             "name": "Faction: Leagues of Votann",
@@ -15342,18 +15369,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Infantry",
-            "id": "31bd-9a17-1802-0c58",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Kâhl",
-            "id": "5d80-7359-fe1c-73d6",
-            "primary": false,
-            "targetId": "2cfe-f060-8089-346e"
-          },
-          {
             "name": "Character",
             "id": "a665-434b-4b6a-afd4",
             "primary": false,
@@ -15366,6 +15381,18 @@
             "targetId": "5b51-64c0-34d6-2f0d"
           },
           {
+            "name": "Kâhl",
+            "id": "5d80-7359-fe1c-73d6",
+            "primary": false,
+            "targetId": "2cfe-f060-8089-346e"
+          },
+          {
+            "name": "Infantry",
+            "id": "31bd-9a17-1802-0c58",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Faction: Leagues of Votann",
             "id": "3836-d7ad-2221-d7c3",
             "primary": false,
@@ -15376,7 +15403,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -15485,7 +15512,7 @@
           },
           {
             "name": "Rampart Crest",
-            "id": "7ae9-d928-6109-4bb1",
+            "id": "aba4-7395-1931-cf99",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -15655,17 +15682,24 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "8503-2bb6-e012-4b8d",
+            "hidden": false,
+            "targetId": "fbfd-ee31-393d-c6d2",
+            "type": "rule"
+          },
+          {
             "name": "Ancestral Fortune",
-            "id": "1a56-bbef-695a-f988",
+            "id": "e248-e81a-3be2-4c49",
             "hidden": false,
             "targetId": "8735-4331-eee0-4e50",
             "type": "rule"
           },
           {
-            "name": "Grim Efficiency",
-            "id": "1541-15ee-178c-5533",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "a58e-465c-5ce2-983e",
             "hidden": false,
-            "targetId": "6bae-5cd9-5a52-52e9",
+            "targetId": "4f4a-2d38-af42-c73c",
             "type": "rule"
           }
         ],
@@ -15680,7 +15714,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Ûthar the Destined - EPIC HERO\nLoadout: This model is equipped with: volkanite disintegrator; Blade of the Ancestors; rampart crest.\nCosts: 1 model = 100 pts"
+        "comment": "Composition: 1 Ûthar the Destined - EPIC HERO\nLoadout: This model is equipped with: volkanite disintegrator; Blade of the Ancestors; rampart crest.\nCosts: 1 model = 80 pts"
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -16396,18 +16430,18 @@
             ],
             "categoryLinks": [
               {
-                "name": "Reconnaissance",
-                "id": "977b-5790-c9dd-6b51",
-                "hidden": false,
-                "primary": false,
-                "targetId": "b4a7-5083-fe94-4d24"
-              },
-              {
                 "name": "Priority Assets",
                 "id": "a7da-10d9-7093-b96f",
                 "hidden": false,
                 "primary": false,
                 "targetId": "0936-9767-1cc7-52ae"
+              },
+              {
+                "name": "Reconnaissance",
+                "id": "977b-5790-c9dd-6b51",
+                "hidden": false,
+                "primary": false,
+                "targetId": "b4a7-5083-fe94-4d24"
               },
               {
                 "name": "3DP Detachment",
@@ -16596,7 +16630,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the end of your Command phase, you gain 1YP for each objective marker you control that is not within your deployment zone and has one or more Iron-master and/or Memnyr Strategist models from your army within range of it (to a maximum of 2YP gained from this Detachment rule per turn).\n\nIn your Shooting phase, each time a Brôkhyr, Ironkin Steeljacks or Arkanyst Evaluator unit from your army is selected to shoot, you can spend 1YP. If you do, until the end of the phase, each time a model in that unit makes an attack, re-roll a Hit roll of 1.",
+                    "$text": "- At the end of your Command phase, you gain 1YP for each objective marker you control that is not within your deployment zone.\n- Friendly BRÔKHYR/IRONKIN STEELJACKS/ARKANYST EVALUATOR units' attacks can re-roll hit rolls of 1.\n- In your Shooting phase, when a friendly LEAGUES OF VOTANN unit is selected to shoot, you can spend 1YP. If you do, that unit's attacks can re-roll hit rolls of 1.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -16616,7 +16650,7 @@
                 ]
               },
               {
-                "name": "Stratagem: UNWAVERING ACCURACY (2CP)",
+                "name": "Stratagem: UNWAVERING ACCURACY (1CP)",
                 "id": "7443-2cbc-2940-1909",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
@@ -16624,7 +16658,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Hearthfyre Arsenal - Battle Tactic Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One Brôkhyr Thunderkyn unit from your army that has not been selected to shoot this phase.\n\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack's Ballistic Skill characteristic; the Hit roll; the Wound roll; that attack's Armour Penetration characteristic.",
+                    "$text": "[Hearthfyre Arsenal - Battle Tactic Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase, when a friendly BRÔKHYR/IRONKIN STEELJACKS unit is selected to shoot.\n\nTARGET: That BRÔKHYR/IRONKIN STEELJACKS unit.\n\nEFFECT: Your unit's attacks can ignore modifiers to:\n\n- BS.\n- Hit rolls.\n- If you spend 1YP, wound rolls.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -16644,20 +16678,6 @@
                 ]
               },
               {
-                "name": "Stratagem: FIRST CONCERN (1CP)",
-                "id": "1436-5b7a-22e6-f1f6",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Hearthfyre Arsenal - Strategic Ploy Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase, just after a Brôkhyr, Ironkin Steeljacks or Arkanyst Evaluator unit from your army has shot.\n\nTARGET: That BRÔKHYR, IRONKIN STEELJACKS or ARKANYST EVALUATOR unit.\n\nEFFECT: If your unit Remained Stationary in your Movement phase this turn, it can make a Normal move.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: PREVENTATIVE PURGE (1CP)",
                 "id": "7af4-fc6e-dcb7-c075",
                 "hidden": false,
@@ -16667,6 +16687,20 @@
                   {
                     "name": "Description",
                     "$text": "[Hearthfyre Arsenal - Strategic Ploy Stratagem | Opponent's turn | Movement phase]\nWHEN: Your opponent's Movement phase, just after an enemy unit ends a Fall Back move.\n\nTARGET: One Brôkhyr Thunderkyn or Ironkin Steeljacks unit from your army.\n\nEFFECT: Your unit can shoot as if it were your Shooting phase. When doing so, models in your unit can only target that enemy unit (and only if it is an eligible target) and each time a model in your unit makes an attack, subtract 1 from the Hit roll.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: FIRST CONCERN (1CP)",
+                "id": "1436-5b7a-22e6-f1f6",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Hearthfyre Arsenal - Strategic Ploy Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase, when a friendly BRÔKHYR/IRONKIN STEELJACKS unit has shot.\n\nTARGET: That BRÔKHYR/IRONKIN STEELJACKS unit.\n\nEFFECT:\n\n- If your unit is unengaged, your unit can make a normal move of up to 5\", and must end that move within range of an objective.\n- Your unit is not eligible to declare a charge or embark within a TRANSPORT until the end of the turn.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -17230,7 +17264,21 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Leagues of Votann units from your army have the following ability:\n\nGuerrilla Adepts: In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding MONSTERS and VEHICLES). Until the end of the phase, attacks made by models in this unit can only target that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements and Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
+                    "$text": "Friendly HERNKYN units have the following ability:\n\nGuerrilla Adepts: In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That enemy unit is assailed:\n\n- Friendly LEAGUES OF VOTANN units' ranged attacks that target an assailed enemy unit have [IGNORES COVER].",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: RANGER TACTICS (1CP)",
+                "id": "253c-51de-3518-0ebd",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Persecution Prospect - Battle Tactic Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One LEAGUES OF VOTANN unit from your army that has not been selected to shoot this phase.\n\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, if that attack targets an assailed unit and/or if your unit has the Hernkyn keyword, you can re-roll the Hit roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -17264,15 +17312,15 @@
                 ]
               },
               {
-                "name": "Stratagem: RANGER TACTICS (1CP)",
-                "id": "253c-51de-3518-0ebd",
+                "name": "Stratagem: CLAIMSTAKER REFLEX (1CP)",
+                "id": "cf21-1752-8f8a-38e9",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Persecution Prospect - Battle Tactic Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One LEAGUES OF VOTANN unit from your army that has not been selected to shoot this phase.\n\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, if that attack targets an assailed unit and/or if your unit has the Hernkyn keyword, you can re-roll the Hit roll.",
+                    "$text": "[Persecution Prospect - Strategic Ploy Stratagem | Opponent's turn | Movement phase]\nWHEN: Your opponent's Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.\n\nTARGET: One LEAGUES OF VOTANN unit from your army (excluding Artillery and Vehicle units) that is within 8\" of that enemy unit.\n\nEFFECT: Each time you use this Stratagem, you can spend 2YP. Your unit can make a Normal move of up to D6\". If you spent YP during this use of this Stratagem, your unit can make a Normal move of up to 6\" instead.\n\nRESTRICTIONS: A unit cannot embark within a Transport as part of this move.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -17286,21 +17334,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Persecution Prospect - Strategic Ploy Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has selected its targets.\n\nTARGET: One Leagues of Votann Infantry or Leagues of Votann Mounted unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, your unit has the Stealth ability and each time a ranged attack targets your unit, models in your unit have the Benefit of Cover against that attack.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
-                "name": "Stratagem: CLAIMSTAKER REFLEX (1CP)",
-                "id": "cf21-1752-8f8a-38e9",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Persecution Prospect - Strategic Ploy Stratagem | Opponent's turn | Movement phase]\nWHEN: Your opponent's Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.\n\nTARGET: One LEAGUES OF VOTANN unit from your army (excluding Artillery and Vehicle units) that is within 8\" of that enemy unit.\n\nEFFECT: Each time you use this Stratagem, you can spend 2YP. Your unit can make a Normal move of up to D6\". If you spent YP during this use of this Stratagem, your unit can make a Normal move of up to 6\" instead.\n\nRESTRICTIONS: A unit cannot embark within a Transport as part of this move.",
+                    "$text": "[Persecution Prospect - Strategic Ploy Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your Shooting phase,when a friendly LEAGUES OF VOTANN unit has shot.\n\nTARGET: That LEAGUES OF VOTANN unit.\n\nEFFECT: Those attacks do not prevent your unit from being eligible to start an action.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -19068,7 +19102,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 5
+                    "value": 10
                   },
                   {
                     "name": "Crusade Points",
@@ -19116,7 +19150,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Iron-master model only. In your Shooting phase, after the bearer has shot, and in the Fight phase, after the bearer has fought, select one enemy MONSTER or VEHICLE unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+                        "$text": "LEAGUES OF VOTANN model only. In any phase, when this unit has attacked, you can select one enemy unit hit by those attacks. That enemy unit is suppressed until the start of your next Command phase:\n\n- While a unit is suppressed, that unit has -1 to hit rolls.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -19145,7 +19179,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 10
+                    "value": 15
                   },
                   {
                     "name": "Crusade Points",
@@ -19193,7 +19227,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Memnyr Strategist model only. Each time the bearer's unit is selected to shoot, if you spend YP using the Optimal Application Detachment rule when doing so, you can roll one D6: on a 2+, you gain 1YP.",
+                        "$text": "IRON-MASTER/MEMNYR STRATEGIST model only. This unit's ranged attacks have [IGNORES COVER].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -20406,7 +20440,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "LEAGUES OF VOTANN model only. In your Shooting phase, after the bearer's unit has shot, select one MONSTER or VEHICLE unit hit by one or more of those attacks; until the start of your next Shooting phase, that unit is pinned.",
+                        "$text": "LEAGUES OF VOTANN model only. In your Shooting phase, after the bearer's unit has shot, select one enemy unit hit by those attacks. That enemy unit is assailed.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -20435,7 +20469,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 10
+                    "value": 20
                   },
                   {
                     "name": "Crusade Points",
@@ -20483,7 +20517,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "LEAGUES OF VOTANN model only. In your Shooting phase, after the bearer's unit has shot, you gain 1YP for each assailed enemy unit hit by one or more of those attacks (to a maximum of 3YP).",
+                        "$text": "LEAGUES OF VOTANN model only. While your army is in Hostile Acquisition, this unit's ranged attacks have [ASSAULT].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]

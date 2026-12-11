@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 19,
+    "revision": 20,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -555,6 +555,12 @@
         "id": "0202-001d-e761-b4bc",
         "hidden": false,
         "description": "Each time an attack is allocated to this model, subtract 1 from the Damage characteristic of that attack."
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "1717-4052-bba5-6820",
+        "hidden": false,
+        "description": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1 CP."
       },
       {
         "name": "Terrifying Crescendo",
@@ -1513,7 +1519,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -2092,7 +2098,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Chaos Rhino\nLoadout: This model is equipped with: combi-bolter; armoured tracks.\nCosts: 1 model = 70 pts; 1 model = 80 pts"
+        "comment": "Composition: 1 Chaos Rhino\nLoadout: This model is equipped with: combi-bolter; armoured tracks.\nCosts: 1 model = 75 pts; 1 model = 85 pts"
       },
       {
         "name": "Chaos Spawn",
@@ -3629,29 +3635,36 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "755a-cb51-d06b-2bca",
+            "hidden": false,
+            "targetId": "1717-4052-bba5-6820",
+            "type": "rule"
+          },
+          {
             "name": "Thrill Seekers",
-            "id": "fac8-ad7a-59a8-9bc6",
+            "id": "3fc5-ca4e-17dc-59f5",
             "hidden": false,
             "targetId": "7291-0a4c-99eb-94a1",
             "type": "rule"
           },
           {
             "name": "Lord of Excess",
-            "id": "5a66-4412-2d6b-c401",
+            "id": "f4d8-0a50-2b9e-cfa4",
             "hidden": false,
             "targetId": "de3d-c1c6-19f5-0a9d",
             "type": "rule"
           },
           {
             "name": "Excessive Vigour (Aura)",
-            "id": "a232-0c32-1810-ed1d",
+            "id": "8c17-a969-bd69-6c44",
             "hidden": false,
             "targetId": "cafa-ccb9-855a-ef98",
             "type": "rule"
           },
           {
             "name": "Ecstatic Death",
-            "id": "13c8-fa41-4cbb-c409",
+            "id": "9e04-b30e-c929-662f",
             "hidden": false,
             "targetId": "32a0-9d2c-6428-9b58",
             "type": "rule"
@@ -3745,7 +3758,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 205
+            "value": 190
           },
           {
             "name": "Crusade Points",
@@ -4060,22 +4073,29 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "53a9-33d7-13c3-947d",
+            "hidden": false,
+            "targetId": "1717-4052-bba5-6820",
+            "type": "rule"
+          },
+          {
             "name": "Thrill Seekers",
-            "id": "bf97-f178-3c86-55f6",
+            "id": "13d3-bbfc-3672-a3eb",
             "hidden": false,
             "targetId": "7291-0a4c-99eb-94a1",
             "type": "rule"
           },
           {
             "name": "Daemonic Destruction",
-            "id": "15fb-9cb6-0cf7-f021",
+            "id": "b474-b0a8-255d-e8a8",
             "hidden": false,
             "targetId": "a583-ce88-1134-e8cd",
             "type": "rule"
           },
           {
             "name": "Stimulated by Pain",
-            "id": "5e6e-87dd-0207-e9fa",
+            "id": "58bf-a753-ec02-1602",
             "hidden": false,
             "targetId": "0202-001d-e761-b4bc",
             "type": "rule"
@@ -4101,7 +4121,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Daemon Prince of Slaanesh with Wings\nLoadout: This model is equipped with: infernal cannon; hellforged weapons.\nCosts: 1 model = 205 pts; 1 model = 225 pts\nELIGIBLE_ENH:707b-8a6b-4222-45c0,c479-286f-628b-d88a,7671-a39e-4cd4-4b99,5c1c-9d28-3375-9a0c,755c-a945-1d04-7dd2,4477-c6f0-a8dc-c0ec,dd5a-a7b0-ec3b-0e7d,28b8-3d88-f378-e4af,54f5-1888-bd4e-cd87,7823-dcf1-150a-2848,3bb6-0324-bb50-bccc,c199-d313-b8ee-c5a7,397c-5446-57aa-9e20,aebc-eb30-e3f6-bad4,b777-77c2-dfe2-6092,6ec8-51b8-0400-2165,5ce5-51ff-dda4-7391,91a9-6a0d-c563-614c,3798-69b1-ce65-c51f,a8f5-d3d3-f72a-d341"
+        "comment": "Composition: 1 Daemon Prince of Slaanesh with Wings\nLoadout: This model is equipped with: infernal cannon; hellforged weapons.\nCosts: 1 model = 190 pts; 1 model = 210 pts\nELIGIBLE_ENH:707b-8a6b-4222-45c0,c479-286f-628b-d88a,7671-a39e-4cd4-4b99,5c1c-9d28-3375-9a0c,755c-a945-1d04-7dd2,4477-c6f0-a8dc-c0ec,dd5a-a7b0-ec3b-0e7d,28b8-3d88-f378-e4af,54f5-1888-bd4e-cd87,7823-dcf1-150a-2848,3bb6-0324-bb50-bccc,c199-d313-b8ee-c5a7,397c-5446-57aa-9e20,aebc-eb30-e3f6-bad4,b777-77c2-dfe2-6092,6ec8-51b8-0400-2165,5ce5-51ff-dda4-7391,91a9-6a0d-c563-614c,3798-69b1-ce65-c51f,a8f5-d3d3-f72a-d341"
       },
       {
         "name": "Daemonettes",
@@ -4163,7 +4183,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -4539,7 +4559,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Alluress; 9 Daemonettes\nLoadout: Every model is equipped with: slashing claws.\nCosts: 10 models = 100 pts"
+        "comment": "Composition: 1 Alluress; 9 Daemonettes\nLoadout: Every model is equipped with: slashing claws.\nCosts: 10 models = 90 pts"
       },
       {
         "name": "Defiler",
@@ -5465,7 +5485,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       },
                       {
                         "name": "Crusade Points",
@@ -5916,7 +5936,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       },
                       {
                         "name": "Crusade Points",
@@ -6196,7 +6216,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Defiler\nLoadout: This model is equipped with: 1 Hades battle cannon; 2 excruciator cannons; 1 heavy missile launcher; 1 heavy baleflamer; 1 shearing claws\nCosts: 1 model = 300 pts; 1 model = 350 pts; per Hades lascannon = 15 pts; per Heavy reaper autocannon = 15 pts"
+        "comment": "Composition: 1 Defiler\nLoadout: This model is equipped with: 1 Hades battle cannon; 2 excruciator cannons; 1 heavy missile launcher; 1 heavy baleflamer; 1 shearing claws\nCosts: 1 model = 300 pts; 1 model = 350 pts; per Hades lascannon = 10 pts; per Heavy reaper autocannon = 15 pts"
       },
       {
         "name": "Fiends",
@@ -6548,7 +6568,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 100
+                    "value": 90
                   },
                   {
                     "name": "Crusade Points",
@@ -6590,7 +6610,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Blissbringer; 2-5 Fiends\nLoadout: Every model is equipped with: barbed tail and dissecting claws.\nCosts: 3 models = 90 pts; 6 models = 190 pts"
+        "comment": "Composition: 1 Blissbringer; 2-5 Fiends\nLoadout: Every model is equipped with: barbed tail and dissecting claws.\nCosts: 3 models = 90 pts; 6 models = 180 pts"
       },
       {
         "name": "Flawless Blades",
@@ -7089,7 +7109,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 340
+            "value": 315
           },
           {
             "name": "Crusade Points",
@@ -7212,7 +7232,7 @@
           },
           {
             "name": "Beguiling Form",
-            "id": "591e-6aee-eefd-cb00",
+            "id": "c3a7-1ded-4ae0-fe72",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -7226,7 +7246,7 @@
           },
           {
             "name": "Daemonic Speed",
-            "id": "1cab-ab7a-dd37-f1e7",
+            "id": "b46b-3591-bb33-4d80",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -7240,7 +7260,7 @@
           },
           {
             "name": "Enthralling Hypnosis (Aura)",
-            "id": "7c9c-2706-8540-d027",
+            "id": "2515-526f-920b-224e",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -7254,7 +7274,7 @@
           },
           {
             "name": "SUPREME COMMANDER",
-            "id": "20d9-4af9-8e84-b187",
+            "id": "52d3-0d41-a638-15c8",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -7459,22 +7479,29 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "c347-2ca2-64ed-dbac",
+            "hidden": false,
+            "targetId": "1717-4052-bba5-6820",
+            "type": "rule"
+          },
+          {
             "name": "Thrill Seekers",
-            "id": "8938-77ff-c7bb-fe1e",
+            "id": "1092-644a-48b7-3494",
             "hidden": false,
             "targetId": "7291-0a4c-99eb-94a1",
             "type": "rule"
           },
           {
             "name": "Daemonic Poisons",
-            "id": "32e1-0ae5-1e48-c3fd",
+            "id": "f9e8-63b5-3d30-5c2f",
             "hidden": false,
             "targetId": "a3a4-22e5-b333-1e8e",
             "type": "rule"
           },
           {
             "name": "Daemon Primarch of Slaanesh",
-            "id": "9bcf-c0be-3fe4-cd44",
+            "id": "d743-6ede-8df4-7fb5",
             "hidden": false,
             "targetId": "f766-2a47-3ac7-f918",
             "type": "rule"
@@ -7491,7 +7518,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Fulgrim - EPIC HERO\nLoadout: This model is equipped with: malefic lash; daemonic blades; serpentine tail.\nCosts: 1 model = 340 pts"
+        "comment": "Composition: 1 Fulgrim - EPIC HERO\nLoadout: This model is equipped with: malefic lash; daemonic blades; serpentine tail.\nCosts: 1 model = 315 pts"
       },
       {
         "name": "Heldrake",
@@ -7547,7 +7574,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 155
           },
           {
             "name": "Crusade Points",
@@ -7989,7 +8016,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Heldrake\nLoadout: This model is equipped with: Hades autocannon; Heldrake claws.\nCosts: 1 model = 175 pts"
+        "comment": "Composition: 1 Heldrake\nLoadout: This model is equipped with: Hades autocannon; Heldrake claws.\nCosts: 1 model = 155 pts"
       },
       {
         "name": "Infractors",
@@ -8045,7 +8072,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -8338,7 +8365,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 80
+                    "value": 85
                   },
                   {
                     "name": "Crusade Points",
@@ -8928,7 +8955,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Obsessionist; 4-9 Infractors\nLoadout: The Obsessionist is equipped with: bolt pistol; power sword. Every Infractor is equipped with: bolt pistol; duelling sabre.\nCosts: 5 models = 95 pts; 10 models = 175 pts"
+        "comment": "Composition: 1 Obsessionist; 4-9 Infractors\nLoadout: The Obsessionist is equipped with: bolt pistol; power sword. Every Infractor is equipped with: bolt pistol; duelling sabre.\nCosts: 5 models = 90 pts; 10 models = 175 pts"
       },
       {
         "name": "Keeper of Secrets",
@@ -9864,7 +9891,7 @@
           },
           {
             "name": "LORD OF THE HOST",
-            "id": "deb2-b765-cd6e-ad96",
+            "id": "d2bd-ff04-9505-b546",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -10086,22 +10113,29 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "0c1d-9cbb-ae08-c7f9",
+            "hidden": false,
+            "targetId": "1717-4052-bba5-6820",
+            "type": "rule"
+          },
+          {
             "name": "Thrill Seekers",
-            "id": "7ec4-a8dd-2d4e-a340",
+            "id": "04f1-3c41-397e-2780",
             "hidden": false,
             "targetId": "7291-0a4c-99eb-94a1",
             "type": "rule"
           },
           {
             "name": "Perfectionists",
-            "id": "22cd-e660-2627-b6cf",
+            "id": "ba50-5075-ba9b-71bb",
             "hidden": false,
             "targetId": "704a-86de-0e7a-ae49",
             "type": "rule"
           },
           {
             "name": "Euphoric Strikes",
-            "id": "95bf-0dd6-5929-fb93",
+            "id": "a23e-1fb5-5ebf-5765",
             "hidden": false,
             "targetId": "de4b-389c-503a-71e3",
             "type": "rule"
@@ -11000,8 +11034,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "4a37-87b7-c62d-2f98",
-                    "childName": "Noise Marines",
+                    "childId": "ca8d-33e7-1181-24f1",
+                    "childName": "Chaos Terminators",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -11009,8 +11043,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "ca8d-33e7-1181-24f1",
-                    "childName": "Chaos Terminators",
+                    "childId": "4a37-87b7-c62d-2f98",
+                    "childName": "Noise Marines",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -11681,22 +11715,29 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "d1a3-10bb-820c-b87b",
+            "hidden": false,
+            "targetId": "1717-4052-bba5-6820",
+            "type": "rule"
+          },
+          {
             "name": "Thrill Seekers",
-            "id": "ecb0-4a28-3e32-7d8e",
+            "id": "e8fb-e581-34a3-f92f",
             "hidden": false,
             "targetId": "7291-0a4c-99eb-94a1",
             "type": "rule"
           },
           {
             "name": "A Challenge Worthy of Skill",
-            "id": "597d-b3fb-c832-b2a0",
+            "id": "c7ba-04af-07bf-0e1d",
             "hidden": false,
             "targetId": "fbb2-d9c4-d760-a040",
             "type": "rule"
           },
           {
             "name": "Duellist's Hubris",
-            "id": "24e3-7573-d2ae-3f59",
+            "id": "cc41-9506-38e0-29c5",
             "hidden": false,
             "targetId": "6844-659b-22b7-d7f2",
             "type": "rule"
@@ -12288,7 +12329,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 150
           },
           {
             "name": "Crusade Points",
@@ -12888,7 +12929,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Disharmonist; 5 Noise Marines\nLoadout: Every model is equipped with: sonic blaster; close combat weapon.\nCosts: 6 models = 160 pts; 6 models = 175 pts"
+        "comment": "Composition: 1 Disharmonist; 5 Noise Marines\nLoadout: Every model is equipped with: sonic blaster; close combat weapon.\nCosts: 6 models = 150 pts; 6 models = 165 pts"
       },
       {
         "name": "Seekers",
@@ -14347,8 +14388,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "051d-ebc7-cbc1-c502",
-                    "childName": "Infractors",
+                    "childId": "4a37-87b7-c62d-2f98",
+                    "childName": "Noise Marines",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -14356,8 +14397,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "4a37-87b7-c62d-2f98",
-                    "childName": "Noise Marines",
+                    "childId": "051d-ebc7-cbc1-c502",
+                    "childName": "Infractors",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -15801,18 +15842,18 @@
             ],
             "categoryLinks": [
               {
-                "name": "Priority Assets",
-                "id": "a389-773d-1142-b8b1",
-                "hidden": false,
-                "primary": false,
-                "targetId": "0936-9767-1cc7-52ae"
-              },
-              {
                 "name": "Disruption",
                 "id": "b188-7f94-a695-749f",
                 "hidden": false,
                 "primary": false,
                 "targetId": "ecf8-cf72-7d5b-1b5b"
+              },
+              {
+                "name": "Priority Assets",
+                "id": "a389-773d-1142-b8b1",
+                "hidden": false,
+                "primary": false,
+                "targetId": "0936-9767-1cc7-52ae"
               },
               {
                 "name": "3DP Detachment",
@@ -17135,20 +17176,6 @@
                 ]
               },
               {
-                "name": "Stratagem: REFUSAL TO BE OUTDONE (1CP)",
-                "id": "77a4-e8be-2f1a-66fa",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Slaanesh's Chosen - Battle Tactic Stratagem | Your turn | Charge phase]\nWHEN: Your Charge phase, when a friendly EMPEROR'S CHILDREN CHARACTER unit within 12\" of an engaged enemy unit declares a charge.\n\nTARGET: That EMPEROR'S CHILDREN CHARACTER unit.\n\nEFFECT: Your unit can re-roll charge rolls. Your unit must end that charge move engaged with one or more of those enemy units.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: HEIGHTENED JEALOUSY (1CP)",
                 "id": "a3bc-022c-cae5-afad",
                 "hidden": false,
@@ -17177,6 +17204,20 @@
                 ]
               },
               {
+                "name": "Stratagem: REFUSAL TO BE OUTDONE (1CP)",
+                "id": "77a4-e8be-2f1a-66fa",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Slaanesh's Chosen - Battle Tactic Stratagem | Your turn | Charge phase]\nWHEN: Your Charge phase, when a friendly EMPEROR'S CHILDREN CHARACTER unit within 12\" of an engaged enemy unit declares a charge.\n\nTARGET: That EMPEROR'S CHILDREN CHARACTER unit.\n\nEFFECT: Your unit can re-roll charge rolls. Your unit must end that charge move engaged with one or more of those enemy units.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
                 "name": "Stratagem: DIABOLIC MAJESTY (1CP)",
                 "id": "ac46-ba5b-fbaf-0aff",
                 "hidden": false,
@@ -17191,20 +17232,6 @@
                 ]
               },
               {
-                "name": "Stratagem: VENGEFUL SURGE (1CP)",
-                "id": "e6e8-1555-07b5-3778",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Slaanesh's Chosen - Strategic Ploy Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, when an enemy unit that targeted a friendly unengaged EMPEROR'S CHILDREN CHARACTER unit this phase has shot.\n\nTARGET: That EMPEROR'S CHILDREN CHARACTER unit.\n\nEFFECT: Your unit can make a surge move of up to D6\". If your unit is not your army's Favoured Champions, you can re-roll the dice to determine the distance of that surge move.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: BEAUTIFUL DEATH (1CP)",
                 "id": "7e5a-6a93-222f-6d6c",
                 "hidden": false,
@@ -17214,6 +17241,20 @@
                   {
                     "name": "Description",
                     "$text": "[Slaanesh's Chosen - Strategic Ploy Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, just after an enemy unit has selected its targets.\n\nTARGET: One Emperor's Children Character unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if your unit is your army's Favoured Champions. On a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: VENGEFUL SURGE (1CP)",
+                "id": "e6e8-1555-07b5-3778",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Slaanesh's Chosen - Strategic Ploy Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, when an enemy unit that targeted a friendly unengaged EMPEROR'S CHILDREN CHARACTER unit this phase has shot.\n\nTARGET: That EMPEROR'S CHILDREN CHARACTER unit.\n\nEFFECT: Your unit can make a surge move of up to D6\". If your unit is not your army's Favoured Champions, you can re-roll the dice to determine the distance of that surge move.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

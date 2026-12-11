@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 10,
+    "revision": 11,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1025,7 +1025,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Keeper Of Secrets",
+        "name": "Keeper of Secrets",
         "id": "c16b-fbfd-4814-7a52",
         "hidden": false,
         "import": true,
@@ -2071,12 +2071,6 @@
         "description": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a stratagem, you can use this ability. If you do, increase the CP cost of the use of that stratagem by 1CP."
       },
       {
-        "name": "One Head Looks Forward",
-        "id": "75d6-67c0-e9bb-2478",
-        "hidden": false,
-        "description": "At the end of your Command phase, if this model is on the battlefield, take a Leadership test for this model; if that test is passed, you gain 1CP."
-      },
-      {
         "name": "P'tarix's Sorcerous Syphon (Aura)",
         "id": "8b69-c23d-de79-7c0f",
         "hidden": false,
@@ -2120,9 +2114,9 @@
       },
       {
         "name": "Prince of Darkness (Aura)",
-        "id": "50c6-af12-411c-9612",
+        "id": "ee41-7a5f-9575-f975",
         "hidden": false,
-        "description": "While a friendly Legiones Daemonica unit is within 6\" of this model, models in that unit have the Stealth ability."
+        "description": "While a friendly LEGIONES DAEMONICA unit is within 6\" of this unit, that unit is shrouded:\n\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot."
       },
       {
         "name": "Prince of Slaanesh",
@@ -2257,6 +2251,12 @@
         "description": "In your Shooting phase, after this model has shot, select one enemy Infantry unit hit by one or more of those attacks. That unit must take a Battle-shock test."
       },
       {
+        "name": "Strategic Commander",
+        "id": "ca0b-5a86-6fda-114e",
+        "hidden": false,
+        "description": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1 CP."
+      },
+      {
         "name": "Sullen Malevolence (Aura)",
         "id": "94be-ddd9-2ef8-dba2",
         "hidden": false,
@@ -2273,6 +2273,12 @@
         "id": "13e6-a996-ddc0-a06e",
         "hidden": false,
         "description": "At the end of your Movement phase, you can select one enemy unit that is Battle-shocked and within 12\" of this model. Until the end of the turn, each time a Slaanesh Legiones Daemonica model from your army makes an attack that targets that enemy unit, you can re-roll the Hit roll and you can re-roll the Wound roll."
+      },
+      {
+        "name": "Tactical Leader (Once per battle round, per army)",
+        "id": "2808-5335-ac9f-ae77",
+        "hidden": false,
+        "description": "When you target this unit with a core stratagem, that use is -1 CP."
       },
       {
         "name": "Tally of Pestilence",
@@ -3060,10 +3066,10 @@
             "targetId": "d666-e2c9-b6cc-5716"
           },
           {
-            "name": "Aetaos'rau'keres",
-            "id": "1727-c46e-2d13-0425",
+            "name": "Daemon",
+            "id": "0e71-67b4-1809-3488",
             "primary": false,
-            "targetId": "19d4-043f-48ca-457b"
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Chaos",
@@ -3078,6 +3084,12 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
+            "name": "Aetaos'rau'keres",
+            "id": "1727-c46e-2d13-0425",
+            "primary": false,
+            "targetId": "19d4-043f-48ca-457b"
+          },
+          {
             "name": "Titanic",
             "id": "3bf6-a491-8398-673b",
             "primary": false,
@@ -3090,6 +3102,12 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Tzeentch",
+            "id": "bf94-5548-43ce-b786",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
             "name": "Monster",
             "id": "5261-4fba-8aa1-f829",
             "primary": false,
@@ -3100,18 +3118,6 @@
             "id": "40dc-8975-1573-72c1",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "bf94-5548-43ce-b786",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
-            "name": "Daemon",
-            "id": "0e71-67b4-1809-3488",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -3505,12 +3511,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Towering",
-            "id": "c4ad-e7ba-8da3-6a29",
-            "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
-          },
-          {
             "name": "Monster",
             "id": "ccf1-2048-c339-22c9",
             "primary": false,
@@ -3527,6 +3527,12 @@
             "id": "1ed4-93f2-12ef-4d39",
             "primary": false,
             "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Towering",
+            "id": "c4ad-e7ba-8da3-6a29",
+            "primary": false,
+            "targetId": "d666-e2c9-b6cc-5716"
           },
           {
             "name": "Chaos",
@@ -3900,28 +3906,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Monster",
-            "id": "746c-5db8-3544-d78d",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
             "name": "Fly",
             "id": "8965-3821-71a0-080c",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Character",
-            "id": "d5fa-9e65-f962-1952",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Psyker",
-            "id": "3183-1aee-6be9-5594",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Shadow Legion",
@@ -3946,6 +3934,24 @@
             "id": "2c2c-edcc-d4e6-5ac8",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Psyker",
+            "id": "3183-1aee-6be9-5594",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
+            "name": "Monster",
+            "id": "746c-5db8-3544-d78d",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
+            "name": "Character",
+            "id": "d5fa-9e65-f962-1952",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -4081,7 +4087,7 @@
           },
           {
             "name": "SUPREME COMMANDER",
-            "id": "12ba-1188-2e67-5240",
+            "id": "0706-d8d6-a790-596a",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -4095,7 +4101,7 @@
           },
           {
             "name": "Wreathed in Shadows (Aura, Psychic)",
-            "id": "3ae9-77b1-cb45-579b",
+            "id": "3e1b-fa50-84ce-a73e",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -4109,7 +4115,7 @@
           },
           {
             "name": "Pall of Despair (Aura, Psychic)",
-            "id": "35ac-d600-2cf4-79f0",
+            "id": "6936-7be9-e07a-4de8",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -4123,7 +4129,7 @@
           },
           {
             "name": "Shadow Lord (Aura, Psychic)",
-            "id": "bd46-48da-9672-a71c",
+            "id": "f41b-12c9-fbe4-da61",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -4335,22 +4341,29 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "851d-10df-5e55-4aef",
+            "hidden": false,
+            "targetId": "ca0b-5a86-6fda-114e",
+            "type": "rule"
+          },
+          {
             "name": "The Shadow of Chaos",
-            "id": "feb5-dd97-13d9-ddef",
+            "id": "7a43-6074-d895-7390",
             "hidden": false,
             "targetId": "a053-ec2b-e364-4a2b",
             "type": "rule"
           },
           {
             "name": "The Dark Master (Aura)",
-            "id": "cf7a-e335-63cd-9f12",
+            "id": "599f-d98e-cc26-773a",
             "hidden": false,
             "targetId": "0473-1a29-1aa0-37ec",
             "type": "rule"
           },
           {
             "name": "Shadow Form Abilities",
-            "id": "0d62-18e3-375b-a182",
+            "id": "884f-e59d-db0a-4828",
             "hidden": false,
             "targetId": "fd18-81d5-64e7-c044",
             "type": "rule"
@@ -4376,12 +4389,6 @@
         "import": true,
         "type": "unit",
         "categoryLinks": [
-          {
-            "name": "Chaos",
-            "id": "302c-03d6-620d-0666",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
           {
             "name": "Daemon",
             "id": "3b3a-80c8-95d6-3b9d",
@@ -4411,6 +4418,12 @@
             "id": "0250-1530-a0aa-5799",
             "primary": true,
             "targetId": "4c3e-9310-a516-3590"
+          },
+          {
+            "name": "Chaos",
+            "id": "302c-03d6-620d-0666",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -4774,10 +4787,10 @@
             "targetId": "a573-05c0-13d2-1de8"
           },
           {
-            "name": "Khorne",
-            "id": "4ec3-db1b-9b68-2e5b",
+            "name": "Shadow Legion",
+            "id": "1a97-e8b5-8292-cdc0",
             "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
+            "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
             "name": "Daemon",
@@ -4792,16 +4805,16 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
+            "name": "Khorne",
+            "id": "4ec3-db1b-9b68-2e5b",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
             "name": "Mounted",
             "id": "8586-eec5-4d5a-d3ba",
             "primary": true,
             "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
-            "name": "Shadow Legion",
-            "id": "1a97-e8b5-8292-cdc0",
-            "primary": false,
-            "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -5402,10 +5415,16 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Shadow Legion",
-            "id": "7af2-4db0-e034-18ba",
+            "name": "Chaos",
+            "id": "e109-c47f-a79e-26c7",
             "primary": false,
-            "targetId": "0a9c-1dec-c474-dcfd"
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Khorne",
+            "id": "fd7a-1b58-0f20-879e",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
             "name": "Bloodletters",
@@ -5420,22 +5439,16 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Chaos",
-            "id": "e109-c47f-a79e-26c7",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Infantry",
             "id": "2538-34c6-8f3f-5393",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Khorne",
-            "id": "fd7a-1b58-0f20-879e",
+            "name": "Shadow Legion",
+            "id": "7af2-4db0-e034-18ba",
             "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
+            "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -5448,7 +5461,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -5811,7 +5824,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Bloodreaper; 9 Bloodletters\nLoadout: Every model is equipped with: hellblade.\nCosts: 10 models = 110 pts\nELIGIBLE_ENH:cfb6-dcd3-201f-3143,53e3-bd48-42e5-e913"
+        "comment": "Composition: 1 Bloodreaper; 9 Bloodletters\nLoadout: Every model is equipped with: hellblade.\nCosts: 10 models = 100 pts\nELIGIBLE_ENH:cfb6-dcd3-201f-3143,53e3-bd48-42e5-e913"
       },
       {
         "name": "Bloodmaster",
@@ -5839,10 +5852,10 @@
             "targetId": "ab7b-4df9-c3f2-d53c"
           },
           {
-            "name": "Khorne",
-            "id": "802c-f90e-182a-0642",
+            "name": "Daemon",
+            "id": "376f-aa03-fcfd-9fbe",
             "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Chaos",
@@ -5857,10 +5870,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Daemon",
-            "id": "376f-aa03-fcfd-9fbe",
+            "name": "Khorne",
+            "id": "802c-f90e-182a-0642",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
+            "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -5873,7 +5886,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 55
           },
           {
             "name": "Crusade Points",
@@ -6145,7 +6158,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Bloodmaster\nLoadout: This model is equipped with: blade of blood.\nCosts: 1 model = 65 pts\nELIGIBLE_ENH:8480-f890-d1ca-ffb7,e802-2a1f-b0d4-4619,69a1-a272-02e4-965d,0c08-eb3f-502a-aaab,f92d-baf8-825f-09ff,e43f-5aab-aaf7-5f0c,9724-35b0-2e11-c650,c40a-b8ac-5ac4-3d6a,0ac5-2caa-abd6-ff72,2c52-4541-1059-3337,f34a-329d-57e5-554e,7271-0735-f760-c80d"
+        "comment": "Composition: 1 Bloodmaster\nLoadout: This model is equipped with: blade of blood.\nCosts: 1 model = 55 pts\nELIGIBLE_ENH:8480-f890-d1ca-ffb7,e802-2a1f-b0d4-4619,69a1-a272-02e4-965d,0c08-eb3f-502a-aaab,f92d-baf8-825f-09ff,e43f-5aab-aaf7-5f0c,9724-35b0-2e11-c650,c40a-b8ac-5ac4-3d6a,0ac5-2caa-abd6-ff72,2c52-4541-1059-3337,f34a-329d-57e5-554e,7271-0735-f760-c80d"
       },
       {
         "name": "Bloodthirster",
@@ -6161,6 +6174,36 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Shadow Legion",
+            "id": "3826-6265-e7a0-28ac",
+            "primary": false,
+            "targetId": "0a9c-1dec-c474-dcfd"
+          },
+          {
+            "name": "Bloodthirster",
+            "id": "fa14-91de-c7ef-3aba",
+            "primary": false,
+            "targetId": "e1a7-8aa5-9a13-fba5"
+          },
+          {
+            "name": "Khorne",
+            "id": "f9ad-33f6-db92-c876",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Daemon",
+            "id": "86c7-49f2-153d-ad10",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Monster",
+            "id": "2750-5837-0fdb-ac7e",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
             "name": "Fly",
             "id": "2eee-7275-b579-6fd7",
             "primary": false,
@@ -6173,36 +6216,6 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Daemon",
-            "id": "86c7-49f2-153d-ad10",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Khorne",
-            "id": "f9ad-33f6-db92-c876",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
-          },
-          {
-            "name": "Bloodthirster",
-            "id": "fa14-91de-c7ef-3aba",
-            "primary": false,
-            "targetId": "e1a7-8aa5-9a13-fba5"
-          },
-          {
-            "name": "Shadow Legion",
-            "id": "3826-6265-e7a0-28ac",
-            "primary": false,
-            "targetId": "0a9c-1dec-c474-dcfd"
-          },
-          {
-            "name": "Monster",
-            "id": "2750-5837-0fdb-ac7e",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
             "name": "Faction: Legiones Daemonica",
             "id": "9d0b-492c-9e48-e145",
             "primary": false,
@@ -6213,7 +6226,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 320
+            "value": 310
           },
           {
             "name": "Crusade Points",
@@ -6732,29 +6745,36 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "b7c3-6465-2ee3-fe86",
+            "hidden": false,
+            "targetId": "ca0b-5a86-6fda-114e",
+            "type": "rule"
+          },
+          {
             "name": "The Shadow of Chaos",
-            "id": "5c40-d531-3f1f-e602",
+            "id": "c3c4-1fb6-5ea7-4978",
             "hidden": false,
             "targetId": "a053-ec2b-e364-4a2b",
             "type": "rule"
           },
           {
             "name": "Daemon Lord of Khorne (Aura)",
-            "id": "1dc9-702c-2131-d3d1",
+            "id": "3c59-3383-b4de-5d88",
             "hidden": false,
             "targetId": "fc1f-0ab0-1f17-bda1",
             "type": "rule"
           },
           {
             "name": "Relentless Carnage",
-            "id": "ef53-2c93-3c4b-2fcd",
+            "id": "e6f9-be00-be80-a4a5",
             "hidden": false,
             "targetId": "0d12-282a-25e8-bd70",
             "type": "rule"
           },
           {
             "name": "Greater Daemon of Khorne (Aura)",
-            "id": "f137-eb97-4c83-c059",
+            "id": "ee3d-fe28-1951-f74a",
             "hidden": false,
             "targetId": "9b63-237e-1f18-de0e",
             "type": "rule"
@@ -6780,7 +6800,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Bloodthirster\nLoadout: This model is equipped with: hellfire breath; great axe of Khorne\nCosts: 1 model = 320 pts; 1 model = 335 pts\nELIGIBLE_ENH:8480-f890-d1ca-ffb7,e802-2a1f-b0d4-4619,69a1-a272-02e4-965d,e43f-5aab-aaf7-5f0c,1f5b-e834-3709-84e6,9724-35b0-2e11-c650,1fa1-290e-bd00-30fd,c40a-b8ac-5ac4-3d6a,0ac5-2caa-abd6-ff72,2c52-4541-1059-3337,f34a-329d-57e5-554e"
+        "comment": "Composition: 1 Bloodthirster\nLoadout: This model is equipped with: hellfire breath; great axe of Khorne\nCosts: 1 model = 310 pts; 1 model = 325 pts\nELIGIBLE_ENH:8480-f890-d1ca-ffb7,e802-2a1f-b0d4-4619,69a1-a272-02e4-965d,e43f-5aab-aaf7-5f0c,1f5b-e834-3709-84e6,9724-35b0-2e11-c650,1fa1-290e-bd00-30fd,c40a-b8ac-5ac4-3d6a,0ac5-2caa-abd6-ff72,2c52-4541-1059-3337,f34a-329d-57e5-554e"
       },
       {
         "name": "Blue Horrors",
@@ -6796,16 +6816,16 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
+            "name": "Daemon",
+            "id": "6aec-94b9-835a-72df",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
             "name": "Infantry",
             "id": "4bca-7a3f-489e-6cec",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Brimstone",
-            "id": "5c85-319f-1e7c-e0f8",
-            "primary": false,
-            "targetId": "9092-1d63-7d97-464f"
           },
           {
             "name": "Shadow Legion",
@@ -6814,22 +6834,22 @@
             "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
-            "name": "Horrors",
-            "id": "e739-64d5-3f51-d4bd",
-            "primary": false,
-            "targetId": "9f54-37ea-6b90-474b"
-          },
-          {
             "name": "Tzeentch",
             "id": "6cc1-3465-6f41-a5bb",
             "primary": false,
             "targetId": "b188-114f-6ba5-79a1"
           },
           {
-            "name": "Daemon",
-            "id": "6aec-94b9-835a-72df",
+            "name": "Horrors",
+            "id": "e739-64d5-3f51-d4bd",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
+            "targetId": "9f54-37ea-6b90-474b"
+          },
+          {
+            "name": "Chaos",
+            "id": "0fd8-6291-bfed-fdf5",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Blue",
@@ -6838,10 +6858,10 @@
             "targetId": "215b-b757-5025-4473"
           },
           {
-            "name": "Chaos",
-            "id": "0fd8-6291-bfed-fdf5",
+            "name": "Brimstone",
+            "id": "5c85-319f-1e7c-e0f8",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "9092-1d63-7d97-464f"
           },
           {
             "name": "Blue Horrors",
@@ -6860,7 +6880,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 125
+            "value": 115
           },
           {
             "name": "Crusade Points",
@@ -7218,7 +7238,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 10 Blue Horrors\nLoadout: Every Blue Horror is equipped with: Coruscating Blue Flames; blue claws. Every Brimstone Horror added to this unit using the Split ability is equipped with: Coruscating Yellow Flames; yellow claws.\nCosts: 10 models = 125 pts\nELIGIBLE_ENH:cfb6-dcd3-201f-3143,53e3-bd48-42e5-e913"
+        "comment": "Composition: 10 Blue Horrors\nLoadout: Every Blue Horror is equipped with: Coruscating Blue Flames; blue claws. Every Brimstone Horror added to this unit using the Split ability is equipped with: Coruscating Yellow Flames; yellow claws.\nCosts: 10 models = 115 pts\nELIGIBLE_ENH:cfb6-dcd3-201f-3143,53e3-bd48-42e5-e913"
       },
       {
         "name": "Burning Chariot",
@@ -7228,22 +7248,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Chaos",
-            "id": "3e67-1647-dfda-7e09",
+            "name": "Shadow Legion",
+            "id": "b1e2-cd87-98ae-8491",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Mounted",
-            "id": "eccc-74cb-9bde-2f14",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
-            "name": "Fly",
-            "id": "468b-2c1f-c722-d600",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
             "name": "Daemon",
@@ -7252,22 +7260,34 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Tzeentch",
-            "id": "f6b3-6b50-24b5-9d7f",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
             "name": "Burning Chariot",
             "id": "94a8-30c9-6b31-236d",
             "primary": false,
             "targetId": "78c5-1d1f-77b3-5bda"
           },
           {
-            "name": "Shadow Legion",
-            "id": "b1e2-cd87-98ae-8491",
+            "name": "Tzeentch",
+            "id": "f6b3-6b50-24b5-9d7f",
             "primary": false,
-            "targetId": "0a9c-1dec-c474-dcfd"
+            "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
+            "name": "Fly",
+            "id": "468b-2c1f-c722-d600",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Mounted",
+            "id": "eccc-74cb-9bde-2f14",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
+            "name": "Chaos",
+            "id": "3e67-1647-dfda-7e09",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -7280,7 +7300,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -7617,7 +7637,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Burning Chariot\nLoadout: This model is equipped with: Fire of Tzeentch; Flamer mouths; Screamer bites.\nCosts: 1 model = 115 pts\nELIGIBLE_ENH:0bf4-4841-19fc-e6d6,60cc-7ff6-2543-9624"
+        "comment": "Composition: 1 Burning Chariot\nLoadout: This model is equipped with: Fire of Tzeentch; Flamer mouths; Screamer bites.\nCosts: 1 model = 105 pts\nELIGIBLE_ENH:0bf4-4841-19fc-e6d6,60cc-7ff6-2543-9624"
       },
       {
         "name": "Changecaster",
@@ -7633,16 +7653,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Daemon",
-            "id": "8df4-ac1b-2dc3-7aac",
+            "name": "Infantry",
+            "id": "5527-668c-8ee0-a351",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "966d-0555-9ee1-a2cc",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Shadow Legion",
@@ -7657,22 +7671,28 @@
             "targetId": "ddc0-74f8-99d8-4372"
           },
           {
-            "name": "Infantry",
-            "id": "5527-668c-8ee0-a351",
+            "name": "Tzeentch",
+            "id": "966d-0555-9ee1-a2cc",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "b188-114f-6ba5-79a1"
           },
           {
-            "name": "Psyker",
-            "id": "b8e8-0f71-cfa4-1d78",
+            "name": "Daemon",
+            "id": "8df4-ac1b-2dc3-7aac",
             "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Chaos",
             "id": "2da8-d54e-4f3a-5e07",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Psyker",
+            "id": "b8e8-0f71-cfa4-1d78",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -7956,8 +7976,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "7cab-aab9-87b6-4d7f",
-                    "childName": "Pink Horrors",
+                    "childId": "93fe-5208-4e42-6f36",
+                    "childName": "Blue Horrors",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -7965,8 +7985,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "93fe-5208-4e42-6f36",
-                    "childName": "Blue Horrors",
+                    "childId": "7cab-aab9-87b6-4d7f",
+                    "childName": "Pink Horrors",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -8267,8 +8287,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "a707-0022-1811-a6aa",
-                    "childName": "Chosen",
+                    "childId": "7c13-2409-7640-1fdd",
+                    "childName": "Legionaries",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -8276,8 +8296,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "7c13-2409-7640-1fdd",
-                    "childName": "Legionaries",
+                    "childId": "a707-0022-1811-a6aa",
+                    "childName": "Chosen",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -10340,8 +10360,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "a707-0022-1811-a6aa",
-                    "childName": "Chosen",
+                    "childId": "7c13-2409-7640-1fdd",
+                    "childName": "Legionaries",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -10349,8 +10369,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "7c13-2409-7640-1fdd",
-                    "childName": "Legionaries",
+                    "childId": "a707-0022-1811-a6aa",
+                    "childName": "Chosen",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -14061,8 +14081,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "a707-0022-1811-a6aa",
-                    "childName": "Chosen",
+                    "childId": "7c13-2409-7640-1fdd",
+                    "childName": "Legionaries",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -14070,8 +14090,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "7c13-2409-7640-1fdd",
-                    "childName": "Legionaries",
+                    "childId": "a707-0022-1811-a6aa",
+                    "childName": "Chosen",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -20719,16 +20739,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Infantry",
+            "id": "bbf2-7816-c9b0-e41c",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Psyker",
             "id": "1ffb-8a18-e1b3-ba7f",
             "primary": false,
             "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
-            "name": "Slaanesh",
-            "id": "e2ce-83d9-838c-17d9",
-            "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
             "name": "Chaos",
@@ -20737,22 +20757,22 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Infantry",
-            "id": "bbf2-7816-c9b0-e41c",
+            "name": "Slaanesh",
+            "id": "e2ce-83d9-838c-17d9",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Shadow Legion",
-            "id": "e391-20a1-c8ef-d79e",
-            "primary": false,
-            "targetId": "0a9c-1dec-c474-dcfd"
+            "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
             "name": "Contorted Epitome",
             "id": "9988-4fdb-0796-6e86",
             "primary": false,
             "targetId": "244c-fe72-d0f2-c302"
+          },
+          {
+            "name": "Shadow Legion",
+            "id": "e391-20a1-c8ef-d79e",
+            "primary": false,
+            "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -20765,7 +20785,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -21128,7 +21148,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Contorted Epitome\nLoadout: This model is equipped with: coiled tentacles; ravaging claws.\nCosts: 1 model = 115 pts; 1 model = 125 pts\nELIGIBLE_ENH:49b7-c8a4-6fff-5c71,e802-2a1f-b0d4-4619,69a1-a272-02e4-965d,2e0c-4c1e-5117-0a10,0ff3-9151-6060-7434,4c8d-7f30-1205-8e97,22a9-0437-b4d9-73cf,c40a-b8ac-5ac4-3d6a,0ac5-2caa-abd6-ff72,2c52-4541-1059-3337,f34a-329d-57e5-554e,7271-0735-f760-c80d"
+        "comment": "Composition: 1 Contorted Epitome\nLoadout: This model is equipped with: coiled tentacles; ravaging claws.\nCosts: 1 model = 100 pts; 1 model = 110 pts\nELIGIBLE_ENH:49b7-c8a4-6fff-5c71,e802-2a1f-b0d4-4619,69a1-a272-02e4-965d,2e0c-4c1e-5117-0a10,0ff3-9151-6060-7434,4c8d-7f30-1205-8e97,22a9-0437-b4d9-73cf,c40a-b8ac-5ac4-3d6a,0ac5-2caa-abd6-ff72,2c52-4541-1059-3337,f34a-329d-57e5-554e,7271-0735-f760-c80d"
       },
       {
         "name": "Cultist Firebrand",
@@ -21435,8 +21455,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "3479-669b-272c-c365",
-                    "childName": "Cultist Mob",
+                    "childId": "4227-a38b-e04a-89ac",
+                    "childName": "Cultist Mob with Firearms",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -21444,8 +21464,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "4227-a38b-e04a-89ac",
-                    "childName": "Cultist Mob with Firearms",
+                    "childId": "3479-669b-272c-c365",
+                    "childName": "Cultist Mob",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -23450,10 +23470,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Daemon Prince of Chaos",
-            "id": "0c47-0fb4-af90-7285",
+            "name": "Monster",
+            "id": "5ef6-87dd-4813-ebc3",
             "primary": false,
-            "targetId": "9d44-66fc-dbb2-5fb3"
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Shadow Legion",
@@ -23462,10 +23482,10 @@
             "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
-            "name": "Chaos",
-            "id": "b800-baa1-56f0-0c90",
+            "name": "Daemon Prince of Chaos",
+            "id": "0c47-0fb4-af90-7285",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "9d44-66fc-dbb2-5fb3"
           },
           {
             "name": "Daemon",
@@ -23474,10 +23494,10 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Monster",
-            "id": "5ef6-87dd-4813-ebc3",
+            "name": "Chaos",
+            "id": "b800-baa1-56f0-0c90",
             "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -23490,7 +23510,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 190
           },
           {
             "name": "Crusade Points",
@@ -23850,9 +23870,9 @@
           },
           {
             "name": "Prince of Darkness (Aura)",
-            "id": "9e5b-b063-f45d-9948",
+            "id": "951d-8578-4c07-92fb",
             "hidden": false,
-            "targetId": "50c6-af12-411c-9612",
+            "targetId": "ee41-7a5f-9575-f975",
             "type": "rule"
           },
           {
@@ -23883,7 +23903,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Daemon Prince of Chaos\nLoadout: This model is equipped with: infernal cannon; hellforged weapons.\nCosts: 1 model = 165 pts\nELIGIBLE_ENH:c40a-b8ac-5ac4-3d6a,0ac5-2caa-abd6-ff72,2c52-4541-1059-3337,f34a-329d-57e5-554e"
+        "comment": "Composition: 1 Daemon Prince of Chaos\nLoadout: This model is equipped with: infernal cannon; hellforged weapons.\nCosts: 1 model = 190 pts\nELIGIBLE_ENH:c40a-b8ac-5ac4-3d6a,0ac5-2caa-abd6-ff72,2c52-4541-1059-3337,f34a-329d-57e5-554e"
       },
       {
         "name": "Daemon Prince Of Chaos With Wings",
@@ -23905,16 +23925,10 @@
             "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
-            "name": "Fly",
-            "id": "1eef-85c9-464a-f59c",
+            "name": "Chaos",
+            "id": "00d5-dfdb-1d46-cc59",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Monster",
-            "id": "ca82-5d8e-5db7-2f4b",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Daemon Prince of Chaos with Wings",
@@ -23929,10 +23943,16 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Chaos",
-            "id": "00d5-dfdb-1d46-cc59",
+            "name": "Fly",
+            "id": "1eef-85c9-464a-f59c",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Monster",
+            "id": "ca82-5d8e-5db7-2f4b",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -23945,7 +23965,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 190
+            "value": 175
           },
           {
             "name": "Crusade Points",
@@ -24331,7 +24351,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Daemon Prince of Chaos with Wings\nLoadout: This model is equipped with: infernal cannon; hellforged weapons.\nCosts: 1 model = 190 pts\nELIGIBLE_ENH:c40a-b8ac-5ac4-3d6a,0ac5-2caa-abd6-ff72,2c52-4541-1059-3337,f34a-329d-57e5-554e"
+        "comment": "Composition: 1 Daemon Prince of Chaos with Wings\nLoadout: This model is equipped with: infernal cannon; hellforged weapons.\nCosts: 1 model = 175 pts\nELIGIBLE_ENH:c40a-b8ac-5ac4-3d6a,0ac5-2caa-abd6-ff72,2c52-4541-1059-3337,f34a-329d-57e5-554e"
       },
       {
         "name": "Daemonettes",
@@ -24345,12 +24365,6 @@
             "id": "c9a1-ccab-fa17-5f53",
             "primary": true,
             "targetId": "e338-111e-d0c6-b687"
-          },
-          {
-            "name": "Slaanesh",
-            "id": "bbf7-c2f8-83ac-d6e6",
-            "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
             "name": "Daemonettes",
@@ -24383,6 +24397,12 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
+            "name": "Slaanesh",
+            "id": "bbf7-c2f8-83ac-d6e6",
+            "primary": false,
+            "targetId": "b2a9-ede5-7a83-4da8"
+          },
+          {
             "name": "Faction: Legiones Daemonica",
             "id": "3a0e-a9b1-d6a1-4084",
             "primary": false,
@@ -24393,7 +24413,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -24763,7 +24783,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Alluress; 9 Daemonettes\nLoadout: Every model is equipped with: slashing claws.\nCosts: 10 models = 100 pts\nELIGIBLE_ENH:cfb6-dcd3-201f-3143,53e3-bd48-42e5-e913"
+        "comment": "Composition: 1 Alluress; 9 Daemonettes\nLoadout: Every model is equipped with: slashing claws.\nCosts: 10 models = 90 pts\nELIGIBLE_ENH:cfb6-dcd3-201f-3143,53e3-bd48-42e5-e913"
       },
       {
         "name": "Dark Apostle",
@@ -25152,17 +25172,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "4227-a38b-e04a-89ac",
-                    "childName": "Cultist Mob with Firearms",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "a707-0022-1811-a6aa",
-                    "childName": "Chosen",
+                    "childId": "3479-669b-272c-c365",
+                    "childName": "Cultist Mob",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -25188,8 +25199,17 @@
                     "value": 1
                   },
                   {
-                    "childId": "3479-669b-272c-c365",
-                    "childName": "Cultist Mob",
+                    "childId": "a707-0022-1811-a6aa",
+                    "childName": "Chosen",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4227-a38b-e04a-89ac",
+                    "childName": "Cultist Mob with Firearms",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -25847,8 +25867,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "4227-a38b-e04a-89ac",
-                    "childName": "Cultist Mob with Firearms",
+                    "childId": "3479-669b-272c-c365",
+                    "childName": "Cultist Mob",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -25856,8 +25876,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "3479-669b-272c-c365",
-                    "childName": "Cultist Mob",
+                    "childId": "4227-a38b-e04a-89ac",
+                    "childName": "Cultist Mob with Firearms",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -26002,16 +26022,22 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Epidemius",
+            "id": "112c-aeb9-13be-99e7",
+            "primary": false,
+            "targetId": "0ef9-cb91-bff3-24cf"
+          },
+          {
             "name": "Daemon",
             "id": "6a27-d153-e6a1-35e9",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Nurgle",
-            "id": "1a60-6ed6-5f33-ca49",
+            "name": "Chaos",
+            "id": "f4c5-deb1-583d-0659",
             "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Infantry",
@@ -26020,16 +26046,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Epidemius",
-            "id": "112c-aeb9-13be-99e7",
+            "name": "Nurgle",
+            "id": "1a60-6ed6-5f33-ca49",
             "primary": false,
-            "targetId": "0ef9-cb91-bff3-24cf"
-          },
-          {
-            "name": "Chaos",
-            "id": "f4c5-deb1-583d-0659",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "ed0d-8e2a-225c-2340"
           },
           {
             "name": "Character",
@@ -26308,28 +26328,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Daemon",
-            "id": "261e-a240-6826-5cf1",
+            "name": "Exalted Flamer",
+            "id": "21e2-6188-df13-cf1e",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Infantry",
-            "id": "440f-6a39-cbce-bb76",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Fly",
-            "id": "cfb2-c44c-3a52-e61a",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Chaos",
-            "id": "5a16-8d0b-0856-3068",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "5a64-5bce-0489-c161"
           },
           {
             "name": "Shadow Legion",
@@ -26344,10 +26346,28 @@
             "targetId": "b188-114f-6ba5-79a1"
           },
           {
-            "name": "Exalted Flamer",
-            "id": "21e2-6188-df13-cf1e",
+            "name": "Chaos",
+            "id": "5a16-8d0b-0856-3068",
             "primary": false,
-            "targetId": "5a64-5bce-0489-c161"
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Daemon",
+            "id": "261e-a240-6826-5cf1",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Fly",
+            "id": "cfb2-c44c-3a52-e61a",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Infantry",
+            "id": "440f-6a39-cbce-bb76",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -26730,40 +26750,22 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Psyker",
+            "id": "d2cd-c9e7-1be4-a108",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
             "name": "Fly",
             "id": "ef01-102b-d97e-f5e5",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Daemon",
-            "id": "9466-f917-829d-ecad",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
             "name": "Tzeentch",
             "id": "c7d2-5644-2aca-eb01",
             "primary": false,
             "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
-            "name": "Fateskimmer",
-            "id": "6db7-aeb2-620a-2ea9",
-            "primary": false,
-            "targetId": "1351-ef69-23ca-cbb5"
-          },
-          {
-            "name": "Shadow Legion",
-            "id": "893d-a599-bd68-c8f5",
-            "primary": false,
-            "targetId": "0a9c-1dec-c474-dcfd"
-          },
-          {
-            "name": "Psyker",
-            "id": "d2cd-c9e7-1be4-a108",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Chaos",
@@ -26776,6 +26778,24 @@
             "id": "d65e-a910-9a77-14bb",
             "primary": false,
             "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
+            "name": "Shadow Legion",
+            "id": "893d-a599-bd68-c8f5",
+            "primary": false,
+            "targetId": "0a9c-1dec-c474-dcfd"
+          },
+          {
+            "name": "Fateskimmer",
+            "id": "6db7-aeb2-620a-2ea9",
+            "primary": false,
+            "targetId": "1351-ef69-23ca-cbb5"
+          },
+          {
+            "name": "Daemon",
+            "id": "9466-f917-829d-ecad",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -28367,12 +28387,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Beast",
-            "id": "4e8b-91e4-6fa7-138d",
-            "primary": true,
-            "targetId": "4c3e-9310-a516-3590"
-          },
-          {
             "name": "Shadow Legion",
             "id": "9114-cb4c-724d-8fef",
             "primary": false,
@@ -28401,6 +28415,12 @@
             "id": "35de-46d3-b734-5f90",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Beast",
+            "id": "4e8b-91e4-6fa7-138d",
+            "primary": true,
+            "targetId": "4c3e-9310-a516-3590"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -28732,7 +28752,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 100
+                    "value": 90
                   },
                   {
                     "name": "Crusade Points",
@@ -28774,7 +28794,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Blissbringer; 2-5 Fiends\nLoadout: Every model is equipped with: barbed tail and dissecting claws.\nCosts: 3 models = 90 pts; 6 models = 190 pts; 3 models = 115 pts; 6 models = 215 pts"
+        "comment": "Composition: 1 Blissbringer; 2-5 Fiends\nLoadout: Every model is equipped with: barbed tail and dissecting claws.\nCosts: 3 models = 90 pts; 6 models = 180 pts; 3 models = 115 pts; 6 models = 205 pts"
       },
       {
         "name": "Flamers",
@@ -28784,34 +28804,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "a32f-7c60-7308-3c7b",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Fly",
             "id": "52a3-d897-d4df-b5f7",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Chaos",
-            "id": "b4a3-eb0a-eeb5-2730",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "bafd-ec6e-2cb8-1f17",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
-            "name": "Flamers",
-            "id": "72bb-3e26-e5c0-ddd9",
-            "primary": false,
-            "targetId": "d0a3-c772-08e7-a3b4"
           },
           {
             "name": "Shadow Legion",
@@ -28820,10 +28816,34 @@
             "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
+            "name": "Infantry",
+            "id": "a32f-7c60-7308-3c7b",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Flamers",
+            "id": "72bb-3e26-e5c0-ddd9",
+            "primary": false,
+            "targetId": "d0a3-c772-08e7-a3b4"
+          },
+          {
+            "name": "Tzeentch",
+            "id": "bafd-ec6e-2cb8-1f17",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
             "name": "Daemon",
             "id": "68ef-7530-c059-f2b0",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Chaos",
+            "id": "b4a3-eb0a-eeb5-2730",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -29217,22 +29237,16 @@
             "targetId": "4c3e-9310-a516-3590"
           },
           {
-            "name": "Flesh Hounds",
-            "id": "a6c2-664b-c816-cc73",
-            "primary": false,
-            "targetId": "3246-d6e5-6a78-651b"
-          },
-          {
             "name": "Shadow Legion",
             "id": "ed7f-ae69-1eb7-b4e0",
             "primary": false,
             "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
-            "name": "Khorne",
-            "id": "0e3a-7bfb-314e-1950",
+            "name": "Chaos",
+            "id": "539a-9057-6d42-05f1",
             "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Daemon",
@@ -29241,10 +29255,16 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Chaos",
-            "id": "539a-9057-6d42-05f1",
+            "name": "Khorne",
+            "id": "0e3a-7bfb-314e-1950",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Flesh Hounds",
+            "id": "a6c2-664b-c816-cc73",
+            "primary": false,
+            "targetId": "3246-d6e5-6a78-651b"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -29652,34 +29672,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Shadow Legion",
-            "id": "6691-cdfe-e8f0-1fca",
+            "name": "Daemon",
+            "id": "192a-aa96-b613-7833",
             "primary": false,
-            "targetId": "0a9c-1dec-c474-dcfd"
-          },
-          {
-            "name": "Mounted",
-            "id": "e818-3ce0-b508-0d1a",
-            "primary": false,
-            "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
-            "name": "Fly",
-            "id": "32a4-ecb5-64b5-5983",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Psyker",
-            "id": "cde9-05b2-5d4b-9f79",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
-            "name": "Chaos",
-            "id": "bbdf-f848-4b28-1c6b",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Tzeentch",
@@ -29688,16 +29684,40 @@
             "targetId": "b188-114f-6ba5-79a1"
           },
           {
-            "name": "Daemon",
-            "id": "192a-aa96-b613-7833",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
             "name": "Fluxmaster",
             "id": "75ab-1c25-c313-581e",
             "primary": false,
             "targetId": "6e87-b88c-6b70-955e"
+          },
+          {
+            "name": "Shadow Legion",
+            "id": "6691-cdfe-e8f0-1fca",
+            "primary": false,
+            "targetId": "0a9c-1dec-c474-dcfd"
+          },
+          {
+            "name": "Chaos",
+            "id": "bbdf-f848-4b28-1c6b",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Psyker",
+            "id": "cde9-05b2-5d4b-9f79",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
+            "name": "Fly",
+            "id": "32a4-ecb5-64b5-5983",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Mounted",
+            "id": "e818-3ce0-b508-0d1a",
+            "primary": false,
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -30089,16 +30109,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Daemon",
-            "id": "efce-983d-a75c-bd81",
+            "name": "Shadow Legion",
+            "id": "0559-8a6c-644b-920d",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Fly",
-            "id": "c265-f147-b3a5-4337",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
             "name": "Furies",
@@ -30107,10 +30121,16 @@
             "targetId": "d10d-faad-e7ff-a804"
           },
           {
-            "name": "Shadow Legion",
-            "id": "0559-8a6c-644b-920d",
+            "name": "Fly",
+            "id": "c265-f147-b3a5-4337",
             "primary": false,
-            "targetId": "0a9c-1dec-c474-dcfd"
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Daemon",
+            "id": "efce-983d-a75c-bd81",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Infantry",
@@ -30925,16 +30945,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Giant Chaos Spawn",
-            "id": "d6de-8a5c-bba2-4b50",
-            "primary": false,
-            "targetId": "5a3e-e9cf-8705-4be1"
-          },
-          {
             "name": "Chaos",
             "id": "d59e-108d-9658-7b26",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Giant Chaos Spawn",
+            "id": "d6de-8a5c-bba2-4b50",
+            "primary": false,
+            "targetId": "5a3e-e9cf-8705-4be1"
           },
           {
             "name": "Shadow Legion",
@@ -31263,22 +31283,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Psyker",
-            "id": "f747-8e2f-5868-81ee",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
             "name": "Monster",
             "id": "c8d5-6d9b-c3ab-7050",
             "primary": false,
             "targetId": "9693-cf84-fe69-37a9"
           },
           {
-            "name": "Shadow Legion",
-            "id": "e7bc-e3de-9cc7-55d5",
+            "name": "Psyker",
+            "id": "f747-8e2f-5868-81ee",
             "primary": false,
-            "targetId": "0a9c-1dec-c474-dcfd"
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Great Unclean One",
@@ -31287,10 +31301,16 @@
             "targetId": "547e-f265-f73c-be03"
           },
           {
-            "name": "Nurgle",
-            "id": "f58a-177e-e5d0-ccab",
+            "name": "Shadow Legion",
+            "id": "e7bc-e3de-9cc7-55d5",
             "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
+            "targetId": "0a9c-1dec-c474-dcfd"
+          },
+          {
+            "name": "Chaos",
+            "id": "cfe0-0e2f-975a-b862",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Daemon",
@@ -31299,10 +31319,10 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Chaos",
-            "id": "cfe0-0e2f-975a-b862",
+            "name": "Nurgle",
+            "id": "f58a-177e-e5d0-ccab",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "ed0d-8e2a-225c-2340"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -31315,7 +31335,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 265
+            "value": 255
           },
           {
             "name": "Crusade Points",
@@ -31438,7 +31458,7 @@
           },
           {
             "name": "Reverberating Summons",
-            "id": "ff6c-cc10-816c-2734",
+            "id": "c2d8-3430-17a5-3ae2",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -31577,29 +31597,36 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "6584-db65-4078-b9b9",
+            "hidden": false,
+            "targetId": "ca0b-5a86-6fda-114e",
+            "type": "rule"
+          },
+          {
             "name": "The Shadow of Chaos",
-            "id": "d702-8eb6-4c05-2b51",
+            "id": "c3c7-d5e9-4467-7b86",
             "hidden": false,
             "targetId": "a053-ec2b-e364-4a2b",
             "type": "rule"
           },
           {
             "name": "Greater Daemon of Nurgle (Aura)",
-            "id": "6773-cb85-d4de-7b92",
+            "id": "0e97-070b-258b-efa1",
             "hidden": false,
             "targetId": "c900-5845-e9d9-29be",
             "type": "rule"
           },
           {
             "name": "Daemon Lord of Nurgle (Aura)",
-            "id": "a70a-fc51-36d0-a95f",
+            "id": "b4f0-ba14-4794-4fd3",
             "hidden": false,
             "targetId": "0d3b-b736-279a-9c4d",
             "type": "rule"
           },
           {
             "name": "Nurgle's Rot (Psychic)",
-            "id": "3e56-2184-4917-df6b",
+            "id": "ec1f-c538-80b5-2c90",
             "hidden": false,
             "targetId": "bd49-5039-7187-c9a1",
             "type": "rule"
@@ -32113,7 +32140,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Great Unclean One\nLoadout: This model is equipped with: plague flail; putrid vomit; bilesword.\nCosts: 1 model = 265 pts; 1 model = 280 pts\nELIGIBLE_ENH:86be-2424-d7d6-1ad4,e802-2a1f-b0d4-4619,69a1-a272-02e4-965d,bb82-ed46-5445-f9ad,c1e1-7149-cbbd-2705,860b-9f27-a5fa-3915,35db-a741-527b-9495,c40a-b8ac-5ac4-3d6a,0ac5-2caa-abd6-ff72,2c52-4541-1059-3337,f34a-329d-57e5-554e"
+        "comment": "Composition: 1 Great Unclean One\nLoadout: This model is equipped with: plague flail; putrid vomit; bilesword.\nCosts: 1 model = 255 pts; 1 model = 270 pts\nELIGIBLE_ENH:86be-2424-d7d6-1ad4,e802-2a1f-b0d4-4619,69a1-a272-02e4-965d,bb82-ed46-5445-f9ad,c1e1-7149-cbbd-2705,860b-9f27-a5fa-3915,35db-a741-527b-9495,c40a-b8ac-5ac4-3d6a,0ac5-2caa-abd6-ff72,2c52-4541-1059-3337,f34a-329d-57e5-554e"
       },
       {
         "name": "Havocs",
@@ -34058,12 +34085,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Hellflayers",
-            "id": "f87c-0881-54d3-6eca",
-            "primary": false,
-            "targetId": "5828-6897-ae64-ad7e"
-          },
-          {
             "name": "Daemon",
             "id": "33f1-958f-f2bd-012f",
             "primary": false,
@@ -34086,6 +34107,12 @@
             "id": "b167-8f25-cfc3-22ab",
             "primary": false,
             "targetId": "b2a9-ede5-7a83-4da8"
+          },
+          {
+            "name": "Hellflayers",
+            "id": "f87c-0881-54d3-6eca",
+            "primary": false,
+            "targetId": "5828-6897-ae64-ad7e"
           },
           {
             "name": "Shadow Legion",
@@ -34584,10 +34611,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Chaos",
-            "id": "1b87-7a8d-bf82-2e7e",
+            "name": "Herald of Slaanesh",
+            "id": "69f8-6ce3-437b-e0f9",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "4dbc-f478-a464-55dc"
           },
           {
             "name": "Slaanesh",
@@ -34596,22 +34623,22 @@
             "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
-            "name": "Herald of Slaanesh",
-            "id": "69f8-6ce3-437b-e0f9",
-            "primary": false,
-            "targetId": "4dbc-f478-a464-55dc"
-          },
-          {
-            "name": "Shadow Legion",
-            "id": "4f49-fcfd-0508-2563",
-            "primary": false,
-            "targetId": "0a9c-1dec-c474-dcfd"
-          },
-          {
             "name": "Daemon",
             "id": "85fc-a9b2-1638-bbe2",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Chaos",
+            "id": "1b87-7a8d-bf82-2e7e",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Psyker",
+            "id": "5e64-c874-e3b2-5df3",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Mounted",
@@ -34620,10 +34647,10 @@
             "targetId": "14a0-40c9-2748-ae6e"
           },
           {
-            "name": "Psyker",
-            "id": "5e64-c874-e3b2-5df3",
+            "name": "Shadow Legion",
+            "id": "4f49-fcfd-0508-2563",
             "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
+            "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
             "name": "Herald Of Slaanesh On Steed Of Slaanesh",
@@ -35271,15 +35298,6 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "03ef-02db-a1fc-acc9",
-                    "childName": "Beasts of Nurgle",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "1176-ddfb-8c9d-241a",
                     "childName": "Plague Toads",
                     "field": "selections",
@@ -35291,6 +35309,15 @@
                   {
                     "childId": "68e9-24ed-fdd3-c5d7",
                     "childName": "Pox Riders",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "03ef-02db-a1fc-acc9",
+                    "childName": "Beasts of Nurgle",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -35366,22 +35393,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Slaanesh",
-            "id": "b53f-d392-1e7a-a9a1",
+            "name": "Daemon",
+            "id": "0ed0-9b74-0f37-f659",
             "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
-          },
-          {
-            "name": "Infernal Enrapturess",
-            "id": "0fa3-2012-ad09-4635",
-            "primary": false,
-            "targetId": "5cfe-ca69-e24d-c749"
-          },
-          {
-            "name": "Infantry",
-            "id": "4405-d9da-bed9-6700",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Chaos",
@@ -35390,16 +35405,28 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Daemon",
-            "id": "0ed0-9b74-0f37-f659",
+            "name": "Infernal Enrapturess",
+            "id": "0fa3-2012-ad09-4635",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
+            "targetId": "5cfe-ca69-e24d-c749"
           },
           {
             "name": "Shadow Legion",
             "id": "a14f-d66c-fbc1-a88c",
             "primary": false,
             "targetId": "0a9c-1dec-c474-dcfd"
+          },
+          {
+            "name": "Slaanesh",
+            "id": "b53f-d392-1e7a-a9a1",
+            "primary": false,
+            "targetId": "b2a9-ede5-7a83-4da8"
+          },
+          {
+            "name": "Infantry",
+            "id": "4405-d9da-bed9-6700",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -35795,34 +35822,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Monster",
+            "id": "4a45-aaf0-9e76-cfd7",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
             "name": "Character",
             "id": "038a-139f-4540-a740",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Psyker",
-            "id": "6c26-6aa3-85e9-55cc",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
-            "name": "Chaos",
-            "id": "04aa-7b31-e6c1-2efc",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Daemon",
-            "id": "3b4f-2ed5-cd08-9cd0",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "2b88-5c89-8202-fbff",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
           },
           {
             "name": "Kairos Fateweaver",
@@ -35831,16 +35840,34 @@
             "targetId": "fb92-faab-f8f0-72e7"
           },
           {
+            "name": "Tzeentch",
+            "id": "2b88-5c89-8202-fbff",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
+            "name": "Daemon",
+            "id": "3b4f-2ed5-cd08-9cd0",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Chaos",
+            "id": "04aa-7b31-e6c1-2efc",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Psyker",
+            "id": "6c26-6aa3-85e9-55cc",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
             "name": "Fly",
             "id": "5123-3915-2ef0-d047",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Monster",
-            "id": "4a45-aaf0-9e76-cfd7",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -35853,7 +35880,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 305
+            "value": 285
           },
           {
             "name": "Crusade Points",
@@ -36123,29 +36150,36 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "fcb7-812f-da0c-85c1",
+            "hidden": false,
+            "targetId": "ca0b-5a86-6fda-114e",
+            "type": "rule"
+          },
+          {
             "name": "The Shadow of Chaos",
-            "id": "32b6-b759-7683-6503",
+            "id": "6acb-3f1a-887f-114a",
             "hidden": false,
             "targetId": "a053-ec2b-e364-4a2b",
             "type": "rule"
           },
           {
             "name": "Greater Daemon of Tzeentch (Aura)",
-            "id": "d191-8929-986e-59d1",
+            "id": "012d-4310-4902-bf48",
             "hidden": false,
             "targetId": "42d6-3ac7-6113-8b5d",
             "type": "rule"
           },
           {
-            "name": "One Head Looks Forward",
-            "id": "1cd4-c813-bfb8-0558",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "17ee-84e8-1541-a90f",
             "hidden": false,
-            "targetId": "75d6-67c0-e9bb-2478",
+            "targetId": "2808-5335-ac9f-ae77",
             "type": "rule"
           },
           {
             "name": "One Head Looks Back",
-            "id": "e33b-c9ea-8048-cb76",
+            "id": "4503-b871-a66f-97d0",
             "hidden": false,
             "targetId": "891c-7dfe-f3df-71f4",
             "type": "rule"
@@ -36162,7 +36196,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Kairos Fateweaver - EPIC HERO\nLoadout: This model is equipped with: Infernal Gateway; Staff of Tomorrow.\nCosts: 1 model = 305 pts"
+        "comment": "Composition: 1 Kairos Fateweaver - EPIC HERO\nLoadout: This model is equipped with: Infernal Gateway; Staff of Tomorrow.\nCosts: 1 model = 285 pts"
       },
       {
         "name": "Karanak",
@@ -36178,10 +36212,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "76ad-1c59-d2ff-9e83",
+            "name": "Karanak",
+            "id": "dfd6-4061-f2c9-3257",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "389d-ea07-4590-5c7e"
+          },
+          {
+            "name": "Khorne",
+            "id": "cde5-31a6-1d66-e00c",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
             "name": "Chaos",
@@ -36190,22 +36230,16 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Karanak",
-            "id": "dfd6-4061-f2c9-3257",
+            "name": "Character",
+            "id": "76ad-1c59-d2ff-9e83",
             "primary": false,
-            "targetId": "389d-ea07-4590-5c7e"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Beast",
             "id": "f58f-8335-5db5-69a3",
             "primary": false,
             "targetId": "4c3e-9310-a516-3590"
-          },
-          {
-            "name": "Khorne",
-            "id": "cde5-31a6-1d66-e00c",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
             "name": "Daemon",
@@ -36529,7 +36563,7 @@
         "comment": "Composition: 1 Karanak - EPIC HERO\nLoadout: This model is equipped with: scalding roar; soul-rending fangs; Brass Collar of Bloody Vengeance.\nCosts: 1 model = 70 pts"
       },
       {
-        "name": "Keeper Of Secrets",
+        "name": "Keeper of Secrets",
         "id": "ea92-f4a8-88c0-69bb",
         "hidden": false,
         "import": true,
@@ -36548,6 +36582,18 @@
             "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
+            "name": "Daemon",
+            "id": "64da-d2a0-0fec-9f6f",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Chaos",
+            "id": "41f3-5612-956e-ddb2",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
             "name": "Monster",
             "id": "6482-7a77-f0e0-a6d2",
             "primary": false,
@@ -36564,18 +36610,6 @@
             "id": "1844-a91b-750d-f883",
             "primary": false,
             "targetId": "cfc3-5071-83c3-b1a4"
-          },
-          {
-            "name": "Daemon",
-            "id": "64da-d2a0-0fec-9f6f",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Chaos",
-            "id": "41f3-5612-956e-ddb2",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Psyker",
@@ -36717,7 +36751,7 @@
           },
           {
             "name": "Shining Aegis",
-            "id": "227f-1732-cfb5-6ead",
+            "id": "bae2-9426-1a40-2804",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -36951,7 +36985,7 @@
                       },
                       {
                         "childId": "ea92-f4a8-88c0-69bb",
-                        "childName": "Keeper Of Secrets",
+                        "childName": "Keeper of Secrets",
                         "field": "selections",
                         "scope": "self",
                         "shared": true,
@@ -36981,29 +37015,36 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "beba-d3ea-33f8-6f7b",
+            "hidden": false,
+            "targetId": "ca0b-5a86-6fda-114e",
+            "type": "rule"
+          },
+          {
             "name": "The Shadow of Chaos",
-            "id": "b59b-182e-05a9-663e",
+            "id": "fed9-b7fc-a5b7-c3fd",
             "hidden": false,
             "targetId": "a053-ec2b-e364-4a2b",
             "type": "rule"
           },
           {
             "name": "Daemon Lord of Slaanesh (Aura)",
-            "id": "eae5-a1ea-e42b-116a",
+            "id": "77ed-3f4e-d3f7-bf45",
             "hidden": false,
             "targetId": "dcde-e223-97c9-a1f2",
             "type": "rule"
           },
           {
             "name": "Mesmerising Form",
-            "id": "1e51-dbe1-0dc4-e3e9",
+            "id": "9006-5d25-678a-802b",
             "hidden": false,
             "targetId": "c4dc-7ea9-8017-49a8",
             "type": "rule"
           },
           {
             "name": "Greater Daemon of Slaanesh (Aura)",
-            "id": "e21b-4b38-7202-8a2f",
+            "id": "b9c8-1f08-f023-04d9",
             "hidden": false,
             "targetId": "7336-88c8-2dd2-7f8d",
             "type": "rule"
@@ -40476,10 +40517,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Shadow Legion",
-            "id": "6bbd-93af-aa74-0f9f",
+            "name": "Psyker",
+            "id": "2304-bd61-8c92-3b5e",
             "primary": false,
-            "targetId": "0a9c-1dec-c474-dcfd"
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Lord of Change",
@@ -40488,22 +40529,10 @@
             "targetId": "b2e2-6347-405c-57af"
           },
           {
-            "name": "Monster",
-            "id": "c64d-3f1c-160a-9438",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
             "name": "Fly",
             "id": "1f02-3f03-04cb-d91f",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Psyker",
-            "id": "2304-bd61-8c92-3b5e",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Chaos",
@@ -40524,6 +40553,18 @@
             "targetId": "b188-114f-6ba5-79a1"
           },
           {
+            "name": "Shadow Legion",
+            "id": "6bbd-93af-aa74-0f9f",
+            "primary": false,
+            "targetId": "0a9c-1dec-c474-dcfd"
+          },
+          {
+            "name": "Monster",
+            "id": "c64d-3f1c-160a-9438",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
             "name": "Faction: Legiones Daemonica",
             "id": "0062-e8fe-ed59-415c",
             "primary": false,
@@ -40534,7 +40575,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 320
+            "value": 310
           },
           {
             "name": "Crusade Points",
@@ -40863,29 +40904,36 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "cb4c-f962-63f8-5cc8",
+            "hidden": false,
+            "targetId": "ca0b-5a86-6fda-114e",
+            "type": "rule"
+          },
+          {
             "name": "The Shadow of Chaos",
-            "id": "a1e6-29d6-fa64-fd21",
+            "id": "0a93-a81d-dd76-5f3e",
             "hidden": false,
             "targetId": "a053-ec2b-e364-4a2b",
             "type": "rule"
           },
           {
             "name": "Daemon Lord of Tzeentch (Aura)",
-            "id": "8a93-6486-8b81-a886",
+            "id": "94a3-fe03-75d4-6a45",
             "hidden": false,
             "targetId": "f410-4618-32f6-4771",
             "type": "rule"
           },
           {
             "name": "Master of Magicks (Psychic)",
-            "id": "d622-755d-2234-fefc",
+            "id": "a168-8b88-f1b3-b669",
             "hidden": false,
             "targetId": "588b-02f6-41e5-3147",
             "type": "rule"
           },
           {
             "name": "Greater Daemon of Tzeentch (Aura)",
-            "id": "67cb-690f-fd90-30ce",
+            "id": "387d-fbb7-eb23-3084",
             "hidden": false,
             "targetId": "42d6-3ac7-6113-8b5d",
             "type": "rule"
@@ -41129,7 +41177,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Lord of Change\nLoadout: This model is equipped with: Bolt of Change; staff of Tzeentch.\nCosts: 1 model = 320 pts; 1 model = 340 pts\nELIGIBLE_ENH:a5d4-5adb-5f6e-9e24,e802-2a1f-b0d4-4619,69a1-a272-02e4-965d,cb91-3981-e7f5-bbcf,efdc-79e6-b8f9-6cf5,b085-ff50-bd40-29d6,6f8f-306f-7626-2d59,c40a-b8ac-5ac4-3d6a,0ac5-2caa-abd6-ff72,2c52-4541-1059-3337,f34a-329d-57e5-554e"
+        "comment": "Composition: 1 Lord of Change\nLoadout: This model is equipped with: Bolt of Change; staff of Tzeentch.\nCosts: 1 model = 310 pts; 1 model = 330 pts\nELIGIBLE_ENH:a5d4-5adb-5f6e-9e24,e802-2a1f-b0d4-4619,69a1-a272-02e4-965d,cb91-3981-e7f5-bbcf,efdc-79e6-b8f9-6cf5,b085-ff50-bd40-29d6,6f8f-306f-7626-2d59,c40a-b8ac-5ac4-3d6a,0ac5-2caa-abd6-ff72,2c52-4541-1059-3337,f34a-329d-57e5-554e"
       },
       {
         "name": "Master Of Possession",
@@ -41527,8 +41575,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "3d1c-7f16-1489-fac3",
-                    "childName": "Possessed",
+                    "childId": "a707-0022-1811-a6aa",
+                    "childName": "Chosen",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -41536,8 +41584,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "a707-0022-1811-a6aa",
-                    "childName": "Chosen",
+                    "childId": "3d1c-7f16-1489-fac3",
+                    "childName": "Possessed",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -42242,22 +42290,16 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Chaos",
-            "id": "2e60-0e1e-b73d-2a6c",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Daemon",
-            "id": "fabd-952e-8ab6-ad31",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
             "name": "Nurgle",
             "id": "222f-e5d6-a0ba-b964",
             "primary": false,
             "targetId": "ed0d-8e2a-225c-2340"
+          },
+          {
+            "name": "Shadow Legion",
+            "id": "f550-5335-6df4-4c45",
+            "primary": false,
+            "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
             "name": "Nurglings",
@@ -42266,16 +42308,22 @@
             "targetId": "9c3f-2c84-5488-e0ba"
           },
           {
+            "name": "Daemon",
+            "id": "fabd-952e-8ab6-ad31",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Chaos",
+            "id": "2e60-0e1e-b73d-2a6c",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
             "name": "Swarm",
             "id": "6668-de55-5678-ea33",
             "primary": false,
             "targetId": "b00b-5bae-444f-964e"
-          },
-          {
-            "name": "Shadow Legion",
-            "id": "f550-5335-6df4-4c45",
-            "primary": false,
-            "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -42288,7 +42336,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 45
+            "value": 40
           },
           {
             "name": "Crusade Points",
@@ -42585,7 +42633,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 45
+                    "value": 50
                   },
                   {
                     "name": "Crusade Points",
@@ -42627,7 +42675,7 @@
             ]
           }
         ],
-        "comment": "Composition: 3-6 Nurgling Swarms\nLoadout: Every model is equipped with: diseased claws and teeth.\nCosts: 3 models = 45 pts; 6 models = 90 pts\nELIGIBLE_ENH:cfb6-dcd3-201f-3143,53e3-bd48-42e5-e913"
+        "comment": "Composition: 3-6 Nurgling Swarms\nLoadout: Every model is equipped with: diseased claws and teeth.\nCosts: 3 models = 40 pts; 6 models = 90 pts\nELIGIBLE_ENH:cfb6-dcd3-201f-3143,53e3-bd48-42e5-e913"
       },
       {
         "name": "Pink Horrors",
@@ -42643,34 +42691,16 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Pink",
-            "id": "e20c-6b36-989e-bb50",
-            "primary": false,
-            "targetId": "2045-2372-e735-543d"
-          },
-          {
-            "name": "Horrors",
-            "id": "6e56-3ec3-ac60-bf85",
-            "primary": false,
-            "targetId": "9f54-37ea-6b90-474b"
-          },
-          {
             "name": "Tzeentch",
             "id": "b8f9-e702-092a-2edb",
             "primary": false,
             "targetId": "b188-114f-6ba5-79a1"
           },
           {
-            "name": "Daemon",
-            "id": "2413-1315-f42d-3aef",
+            "name": "Pink",
+            "id": "e20c-6b36-989e-bb50",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Chaos",
-            "id": "08a9-1ac6-38b6-62c0",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "2045-2372-e735-543d"
           },
           {
             "name": "Infantry",
@@ -42679,10 +42709,16 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Shadow Legion",
-            "id": "d55d-9781-ff6f-2700",
+            "name": "Blue",
+            "id": "dc82-2515-4864-e771",
             "primary": false,
-            "targetId": "0a9c-1dec-c474-dcfd"
+            "targetId": "215b-b757-5025-4473"
+          },
+          {
+            "name": "Horrors",
+            "id": "6e56-3ec3-ac60-bf85",
+            "primary": false,
+            "targetId": "9f54-37ea-6b90-474b"
           },
           {
             "name": "Brimstone",
@@ -42691,10 +42727,22 @@
             "targetId": "9092-1d63-7d97-464f"
           },
           {
-            "name": "Blue",
-            "id": "dc82-2515-4864-e771",
+            "name": "Shadow Legion",
+            "id": "d55d-9781-ff6f-2700",
             "primary": false,
-            "targetId": "215b-b757-5025-4473"
+            "targetId": "0a9c-1dec-c474-dcfd"
+          },
+          {
+            "name": "Chaos",
+            "id": "08a9-1ac6-38b6-62c0",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Daemon",
+            "id": "2413-1315-f42d-3aef",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Pink Horrors",
@@ -43364,10 +43412,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Chaos",
-            "id": "0e77-1f63-bb59-5ebc",
+            "name": "Mounted",
+            "id": "e023-8b57-9c5e-ae2c",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
+            "name": "Nurgle",
+            "id": "3ac1-748d-dd8d-86d2",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "ed0d-8e2a-225c-2340"
           },
           {
             "name": "Daemon",
@@ -43376,10 +43430,16 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Nurgle",
-            "id": "3ac1-748d-dd8d-86d2",
+            "name": "Fly",
+            "id": "75f1-1379-602b-4397",
             "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Chaos",
+            "id": "0e77-1f63-bb59-5ebc",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Shadow Legion",
@@ -43394,18 +43454,6 @@
             "targetId": "830a-e698-e57f-5df4"
           },
           {
-            "name": "Mounted",
-            "id": "e023-8b57-9c5e-ae2c",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
-            "name": "Fly",
-            "id": "75f1-1379-602b-4397",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
             "name": "Faction: Legiones Daemonica",
             "id": "35f8-554f-3eef-da93",
             "primary": false,
@@ -43416,7 +43464,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -43822,7 +43870,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 110
+                    "value": 100
                   },
                   {
                     "name": "Crusade Points",
@@ -43992,7 +44040,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Plaguebringer; 2-5 Plague Drones\nLoadout: Every model is equipped with: death's heads; foul mouthparts; plaguesword.\nCosts: 3 models = 110 pts; 6 models = 220 pts\nELIGIBLE_ENH:0bf4-4841-19fc-e6d6,60cc-7ff6-2543-9624"
+        "comment": "Composition: 1 Plaguebringer; 2-5 Plague Drones\nLoadout: Every model is equipped with: death's heads; foul mouthparts; plaguesword.\nCosts: 3 models = 100 pts; 6 models = 200 pts\nELIGIBLE_ENH:0bf4-4841-19fc-e6d6,60cc-7ff6-2543-9624"
       },
       {
         "name": "Plague Toads [Legends]",
@@ -44001,6 +44049,18 @@
         "import": true,
         "type": "unit",
         "categoryLinks": [
+          {
+            "name": "Shadow Legion",
+            "id": "eb04-8764-faff-d112",
+            "primary": false,
+            "targetId": "0a9c-1dec-c474-dcfd"
+          },
+          {
+            "name": "Daemon",
+            "id": "6ff9-1578-5d1c-16c5",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
           {
             "name": "Beast",
             "id": "b8bc-4c49-4616-b941",
@@ -44014,12 +44074,6 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Daemon",
-            "id": "6ff9-1578-5d1c-16c5",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
             "name": "Nurgle",
             "id": "9f54-9f75-c57a-2232",
             "primary": false,
@@ -44030,12 +44084,6 @@
             "id": "6195-1737-117e-db28",
             "primary": false,
             "targetId": "1176-ddfb-8c9d-241a"
-          },
-          {
-            "name": "Shadow Legion",
-            "id": "eb04-8764-faff-d112",
-            "primary": false,
-            "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -44333,28 +44381,22 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
+            "name": "Infantry",
+            "id": "baf4-8c1f-f298-a91e",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Nurgle",
             "id": "8f67-e877-d068-bf6b",
             "primary": false,
             "targetId": "ed0d-8e2a-225c-2340"
           },
           {
-            "name": "Daemon",
-            "id": "d34a-1b37-f793-1fcf",
+            "name": "Plaguebearers",
+            "id": "c83e-bb67-91fa-4d3b",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Chaos",
-            "id": "53d9-de03-623f-15bf",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Infantry",
-            "id": "baf4-8c1f-f298-a91e",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "4dee-05fa-1150-d33d"
           },
           {
             "name": "Shadow Legion",
@@ -44363,10 +44405,16 @@
             "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
-            "name": "Plaguebearers",
-            "id": "c83e-bb67-91fa-4d3b",
+            "name": "Chaos",
+            "id": "53d9-de03-623f-15bf",
             "primary": false,
-            "targetId": "4dee-05fa-1150-d33d"
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Daemon",
+            "id": "d34a-1b37-f793-1fcf",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -44379,7 +44427,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -44742,7 +44790,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Plagueridden; 9 Plaguebearers\nLoadout: Every model is equipped with: plaguesword.\nCosts: 10 models = 115 pts\nELIGIBLE_ENH:cfb6-dcd3-201f-3143,53e3-bd48-42e5-e913"
+        "comment": "Composition: 1 Plagueridden; 9 Plaguebearers\nLoadout: Every model is equipped with: plaguesword.\nCosts: 10 models = 105 pts\nELIGIBLE_ENH:cfb6-dcd3-201f-3143,53e3-bd48-42e5-e913"
       },
       {
         "name": "Possessed",
@@ -45273,16 +45321,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Nurgle",
-            "id": "3c38-fadd-0279-bcf4",
+            "name": "Pox Riders",
+            "id": "5ca5-d2e9-c86b-079e",
             "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
-          },
-          {
-            "name": "Shadow Legion",
-            "id": "7c3a-af06-09bb-5d4c",
-            "primary": false,
-            "targetId": "0a9c-1dec-c474-dcfd"
+            "targetId": "68e9-24ed-fdd3-c5d7"
           },
           {
             "name": "Mounted",
@@ -45297,16 +45339,22 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Pox Riders",
-            "id": "5ca5-d2e9-c86b-079e",
-            "primary": false,
-            "targetId": "68e9-24ed-fdd3-c5d7"
-          },
-          {
             "name": "Daemon",
             "id": "7e22-2a0a-d159-9154",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Nurgle",
+            "id": "3c38-fadd-0279-bcf4",
+            "primary": false,
+            "targetId": "ed0d-8e2a-225c-2340"
+          },
+          {
+            "name": "Shadow Legion",
+            "id": "7c3a-af06-09bb-5d4c",
+            "primary": false,
+            "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -48560,24 +48608,6 @@
             "targetId": "9f62-5e20-eaae-cb04"
           },
           {
-            "name": "Khorne",
-            "id": "f726-9a9a-d20a-1900",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
-          },
-          {
-            "name": "Daemon",
-            "id": "6b5c-3f92-d533-6fee",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Chaos",
-            "id": "ae01-f1ad-9323-d322",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Shadow Legion",
             "id": "8a64-631f-c694-7f71",
             "primary": false,
@@ -48588,6 +48618,24 @@
             "id": "aac3-e76f-8bae-2cd4",
             "primary": false,
             "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
+            "name": "Chaos",
+            "id": "ae01-f1ad-9323-d322",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Khorne",
+            "id": "f726-9a9a-d20a-1900",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Daemon",
+            "id": "6b5c-3f92-d533-6fee",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -49118,8 +49166,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "56d4-24a5-6339-19be",
-                    "childName": "Renegade Heavy Weapons Squad",
+                    "childId": "3fa4-03c4-363e-3cff",
+                    "childName": "Traitor Guardsmen Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -49127,8 +49175,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "3fa4-03c4-363e-3cff",
-                    "childName": "Traitor Guardsmen Squad",
+                    "childId": "56d4-24a5-6339-19be",
+                    "childName": "Renegade Heavy Weapons Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -52574,6 +52622,15 @@
                 "type": "or",
                 "conditions": [
                   {
+                    "childId": "cee4-56e0-930d-3e88",
+                    "childName": "Accursed Cultists",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "aecd-705f-54b0-892e",
                     "childName": "Negavolt Cultists",
                     "field": "selections",
@@ -52585,15 +52642,6 @@
                   {
                     "childId": "3479-669b-272c-c365",
                     "childName": "Cultist Mob",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "cee4-56e0-930d-3e88",
-                    "childName": "Accursed Cultists",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -52724,34 +52772,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Chaos",
-            "id": "3fe5-e358-3bfb-d7a3",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Daemon",
             "id": "27cf-c1b7-194b-3757",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Nurgle",
-            "id": "d222-e1c8-0867-21b7",
-            "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
-          },
-          {
-            "name": "Rotigus",
-            "id": "0f5a-0bd9-66c7-8787",
-            "primary": false,
-            "targetId": "c356-dfd9-0556-25fe"
-          },
-          {
-            "name": "Character",
-            "id": "b22c-ee36-2ceb-523f",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Monster",
@@ -52760,10 +52784,34 @@
             "targetId": "9693-cf84-fe69-37a9"
           },
           {
+            "name": "Rotigus",
+            "id": "0f5a-0bd9-66c7-8787",
+            "primary": false,
+            "targetId": "c356-dfd9-0556-25fe"
+          },
+          {
+            "name": "Nurgle",
+            "id": "d222-e1c8-0867-21b7",
+            "primary": false,
+            "targetId": "ed0d-8e2a-225c-2340"
+          },
+          {
+            "name": "Character",
+            "id": "b22c-ee36-2ceb-523f",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Psyker",
             "id": "1bc7-f363-2789-e884",
             "primary": false,
             "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
+            "name": "Chaos",
+            "id": "3fe5-e358-3bfb-d7a3",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -52776,7 +52824,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 280
+            "value": 270
           },
           {
             "name": "Crusade Points",
@@ -53053,29 +53101,36 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "051d-951e-7481-03cf",
+            "hidden": false,
+            "targetId": "ca0b-5a86-6fda-114e",
+            "type": "rule"
+          },
+          {
             "name": "The Shadow of Chaos",
-            "id": "66aa-fd1d-9a01-2e9e",
+            "id": "3cd7-47e0-a626-567e",
             "hidden": false,
             "targetId": "a053-ec2b-e364-4a2b",
             "type": "rule"
           },
           {
             "name": "Greater Daemon of Nurgle (Aura)",
-            "id": "e3ca-77cf-92c6-ca05",
+            "id": "0698-4478-028a-a1c4",
             "hidden": false,
             "targetId": "c900-5845-e9d9-29be",
             "type": "rule"
           },
           {
             "name": "Virulent Blessing (Psychic)",
-            "id": "198b-126a-ac2f-a9f8",
+            "id": "3f5d-fc39-06fb-051a",
             "hidden": false,
             "targetId": "d5d3-0c49-a67a-a25f",
             "type": "rule"
           },
           {
             "name": "Deluge of Nurgle (Aura)",
-            "id": "409e-c37e-9bdc-a733",
+            "id": "0ea6-1309-3c5f-5f8f",
             "hidden": false,
             "targetId": "d57b-87b1-d5dc-0d5d",
             "type": "rule"
@@ -53092,7 +53147,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Rotigus - EPIC HERO\nLoadout: This model is equipped with: streams of brackish filth; gnarlrod.\nCosts: 1 model = 280 pts"
+        "comment": "Composition: 1 Rotigus - EPIC HERO\nLoadout: This model is equipped with: streams of brackish filth; gnarlrod.\nCosts: 1 model = 270 pts"
       },
       {
         "name": "Scabeiathrax The Bloated [Legends]",
@@ -53108,16 +53163,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "43a9-467c-43cb-cd34",
+            "name": "Nurgle",
+            "id": "d701-9c8f-d0f3-e5b6",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Monster",
-            "id": "8512-0832-a7ef-674a",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
+            "targetId": "ed0d-8e2a-225c-2340"
           },
           {
             "name": "Scabeiathrax the Bloated",
@@ -53126,16 +53175,16 @@
             "targetId": "deb3-9457-0aab-a9ce"
           },
           {
-            "name": "Nurgle",
-            "id": "d701-9c8f-d0f3-e5b6",
+            "name": "Psyker",
+            "id": "2884-7a1d-4e82-9033",
             "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
-            "name": "Daemon",
-            "id": "1fd3-374b-a9f8-5ca3",
+            "name": "Monster",
+            "id": "8512-0832-a7ef-674a",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Chaos",
@@ -53144,10 +53193,16 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Psyker",
-            "id": "2884-7a1d-4e82-9033",
+            "name": "Daemon",
+            "id": "1fd3-374b-a9f8-5ca3",
             "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Character",
+            "id": "43a9-467c-43cb-cd34",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -53498,16 +53553,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Daemon",
-            "id": "fbeb-61a8-4ed3-e066",
+            "name": "Shadow Legion",
+            "id": "f375-f19d-2608-a9e5",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "0de3-264c-0690-a4ef",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
+            "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
             "name": "Screamers",
@@ -53516,16 +53565,16 @@
             "targetId": "291a-3c61-55bf-51ff"
           },
           {
-            "name": "Shadow Legion",
-            "id": "f375-f19d-2608-a9e5",
+            "name": "Daemon",
+            "id": "fbeb-61a8-4ed3-e066",
             "primary": false,
-            "targetId": "0a9c-1dec-c474-dcfd"
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Beast",
-            "id": "3772-a723-df5c-ea0d",
-            "primary": true,
-            "targetId": "4c3e-9310-a516-3590"
+            "name": "Chaos",
+            "id": "4cf2-fe8c-041c-673c",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Fly",
@@ -53534,10 +53583,16 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Chaos",
-            "id": "4cf2-fe8c-041c-673c",
+            "name": "Beast",
+            "id": "3772-a723-df5c-ea0d",
+            "primary": true,
+            "targetId": "4c3e-9310-a516-3590"
+          },
+          {
+            "name": "Tzeentch",
+            "id": "0de3-264c-0690-a4ef",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "b188-114f-6ba5-79a1"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -53881,22 +53936,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Daemon",
-            "id": "7f72-dcd1-0d82-1d73",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Slaanesh",
-            "id": "9140-2f74-f538-559a",
-            "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
-          },
-          {
             "name": "Seekers",
             "id": "d10b-a7f4-c2b2-f48a",
             "primary": false,
             "targetId": "6dcd-ea7b-422d-ad7e"
+          },
+          {
+            "name": "Mounted",
+            "id": "b83b-9582-fe20-ef4b",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Shadow Legion",
@@ -53905,16 +53954,22 @@
             "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
+            "name": "Slaanesh",
+            "id": "9140-2f74-f538-559a",
+            "primary": false,
+            "targetId": "b2a9-ede5-7a83-4da8"
+          },
+          {
+            "name": "Daemon",
+            "id": "7f72-dcd1-0d82-1d73",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
             "name": "Chaos",
             "id": "d3e3-6bfa-09c9-0083",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Mounted",
-            "id": "b83b-9582-fe20-ef4b",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -54482,24 +54537,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Psyker",
-            "id": "5406-9ceb-edb3-4ac6",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
-            "name": "Chaos",
-            "id": "42db-111f-bf25-830d",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Daemon",
-            "id": "a9e9-b400-fbd1-19a6",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
             "name": "Monster",
             "id": "260d-9919-5f65-02f9",
             "primary": false,
@@ -54518,10 +54555,28 @@
             "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
+            "name": "Daemon",
+            "id": "a9e9-b400-fbd1-19a6",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Chaos",
+            "id": "42db-111f-bf25-830d",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
             "name": "Character",
             "id": "9b9b-be49-b28c-fd69",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Psyker",
+            "id": "5406-9ceb-edb3-4ac6",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -54892,29 +54947,36 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "c0e5-50b8-eacf-4842",
+            "hidden": false,
+            "targetId": "ca0b-5a86-6fda-114e",
+            "type": "rule"
+          },
+          {
             "name": "The Shadow of Chaos",
-            "id": "6ce0-84e8-436f-4afd",
+            "id": "6bd1-a094-f637-b332",
             "hidden": false,
             "targetId": "a053-ec2b-e364-4a2b",
             "type": "rule"
           },
           {
             "name": "Greater Daemon of Slaanesh (Aura)",
-            "id": "191f-45b4-8597-1c3e",
+            "id": "10cd-2f7f-1ea6-0edd",
             "hidden": false,
             "targetId": "7336-88c8-2dd2-7f8d",
             "type": "rule"
           },
           {
             "name": "No Prey Can Evade",
-            "id": "a1b5-3c0b-12c7-976a",
+            "id": "4121-20fd-9456-ae4d",
             "hidden": false,
             "targetId": "98b2-5fc6-4175-f3f8",
             "type": "rule"
           },
           {
             "name": "Monarch of the Hunt",
-            "id": "12db-92de-018c-a8ab",
+            "id": "8535-0f05-c6e8-2d44",
             "hidden": false,
             "targetId": "a12e-49f3-d05a-11da",
             "type": "rule"
@@ -54947,22 +55009,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Daemon",
-            "id": "6c4c-8d74-d9e6-a124",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Chaos",
-            "id": "50a5-a359-afc0-89e8",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Character",
             "id": "6351-7fe2-3701-31b5",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Daemon",
+            "id": "6c4c-8d74-d9e6-a124",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Monster",
@@ -54981,6 +55037,12 @@
             "id": "cc7a-f723-ba5c-ef1d",
             "primary": false,
             "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Chaos",
+            "id": "50a5-a359-afc0-89e8",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -55263,29 +55325,36 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "4a46-a47d-3826-9053",
+            "hidden": false,
+            "targetId": "ca0b-5a86-6fda-114e",
+            "type": "rule"
+          },
+          {
             "name": "The Shadow of Chaos",
-            "id": "66eb-9f61-2612-d7f4",
+            "id": "2f33-1ae5-1846-de50",
             "hidden": false,
             "targetId": "a053-ec2b-e364-4a2b",
             "type": "rule"
           },
           {
             "name": "Greater Daemon of Khorne (Aura)",
-            "id": "1d46-9a75-3fe5-efd4",
+            "id": "dbff-dce7-c047-4031",
             "hidden": false,
             "targetId": "9b63-237e-1f18-de0e",
             "type": "rule"
           },
           {
             "name": "Rage Embodied (Aura)",
-            "id": "edee-f9b1-d8bb-b6d0",
+            "id": "c72d-d880-02e9-8dcc",
             "hidden": false,
             "targetId": "8a12-f87d-cbe4-a925",
             "type": "rule"
           },
           {
             "name": "Murderlust",
-            "id": "cb8e-9d62-34db-b2c4",
+            "id": "2f48-8de4-a670-e42f",
             "hidden": false,
             "targetId": "fa68-9230-0c79-4525",
             "type": "rule"
@@ -55318,10 +55387,10 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
-            "name": "Shadow Legion",
-            "id": "ae26-d45f-0b6e-031c",
+            "name": "Frame",
+            "id": "0314-3919-ae7d-d7a1",
             "primary": false,
-            "targetId": "0a9c-1dec-c474-dcfd"
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Skull Altar",
@@ -55330,16 +55399,16 @@
             "targetId": "6557-ac62-084b-4e0a"
           },
           {
-            "name": "Chaos",
-            "id": "9dd0-1b6c-5108-46ab",
+            "name": "Shadow Legion",
+            "id": "ae26-d45f-0b6e-031c",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
-            "name": "Frame",
-            "id": "0314-3919-ae7d-d7a1",
+            "name": "Khorne",
+            "id": "0b2a-c5ab-34ca-6621",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
             "name": "Daemon",
@@ -55348,10 +55417,10 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Khorne",
-            "id": "0b2a-c5ab-34ca-6621",
+            "name": "Chaos",
+            "id": "9dd0-1b6c-5108-46ab",
             "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -55582,22 +55651,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Shadow Legion",
-            "id": "4d82-1410-f07c-d90b",
+            "name": "Chaos",
+            "id": "3088-8b34-dc56-0cce",
             "primary": false,
-            "targetId": "0a9c-1dec-c474-dcfd"
-          },
-          {
-            "name": "Skull Cannon",
-            "id": "bea9-0228-cb1e-4dc7",
-            "primary": false,
-            "targetId": "22d2-8bec-46f0-1419"
-          },
-          {
-            "name": "Khorne",
-            "id": "d8da-08f7-e566-f099",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Daemon",
@@ -55606,16 +55663,28 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Chaos",
-            "id": "3088-8b34-dc56-0cce",
+            "name": "Skull Cannon",
+            "id": "bea9-0228-cb1e-4dc7",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "22d2-8bec-46f0-1419"
+          },
+          {
+            "name": "Shadow Legion",
+            "id": "4d82-1410-f07c-d90b",
+            "primary": false,
+            "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
             "name": "Mounted",
             "id": "1436-19de-40d5-71e7",
             "primary": true,
             "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
+            "name": "Khorne",
+            "id": "d8da-08f7-e566-f099",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -56315,6 +56384,12 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Chaos",
+            "id": "3ef2-e5c3-bb2d-c24e",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
             "name": "Character",
             "id": "cf5d-7c07-e7fa-43f9",
             "primary": false,
@@ -56327,28 +56402,22 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Daemon",
-            "id": "491b-d7d0-6073-ff56",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
             "name": "Khorne",
             "id": "df11-88d9-5e48-6fa9",
             "primary": false,
             "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
-            "name": "Chaos",
-            "id": "3ef2-e5c3-bb2d-c24e",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Skulltaker",
             "id": "dc8e-562b-cc65-ee33",
             "primary": false,
             "targetId": "6ee9-748e-580c-7bf5"
+          },
+          {
+            "name": "Daemon",
+            "id": "491b-d7d0-6073-ff56",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -57334,8 +57403,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "7c13-2409-7640-1fdd",
-                    "childName": "Legionaries",
+                    "childId": "a707-0022-1811-a6aa",
+                    "childName": "Chosen",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -57343,8 +57412,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "a707-0022-1811-a6aa",
-                    "childName": "Chosen",
+                    "childId": "7c13-2409-7640-1fdd",
+                    "childName": "Legionaries",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -58553,8 +58622,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "a707-0022-1811-a6aa",
-                    "childName": "Chosen",
+                    "childId": "7c13-2409-7640-1fdd",
+                    "childName": "Legionaries",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -58562,8 +58631,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "7c13-2409-7640-1fdd",
-                    "childName": "Legionaries",
+                    "childId": "a707-0022-1811-a6aa",
+                    "childName": "Chosen",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -59822,8 +59891,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "7c13-2409-7640-1fdd",
-                    "childName": "Legionaries",
+                    "childId": "a707-0022-1811-a6aa",
+                    "childName": "Chosen",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -59831,8 +59900,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "a707-0022-1811-a6aa",
-                    "childName": "Chosen",
+                    "childId": "7c13-2409-7640-1fdd",
+                    "childName": "Legionaries",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -61904,12 +61973,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Daemon",
-            "id": "68b0-9d92-d260-751b",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
             "name": "Chaos",
             "id": "511c-66e6-93bf-4074",
             "primary": false,
@@ -61928,16 +61991,22 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Shadow Legion",
-            "id": "527e-482c-d7eb-a5be",
+            "name": "Daemon",
+            "id": "68b0-9d92-d260-751b",
             "primary": false,
-            "targetId": "0a9c-1dec-c474-dcfd"
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Soul Grinder",
             "id": "2758-f358-7e39-c462",
             "primary": false,
             "targetId": "b35c-377c-83a8-db5a"
+          },
+          {
+            "name": "Shadow Legion",
+            "id": "527e-482c-d7eb-a5be",
+            "primary": false,
+            "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -62676,16 +62745,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Monster",
-            "id": "75ce-c2ec-da7e-f613",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
-            "name": "Chaos",
-            "id": "ef19-3cc0-a67f-7a82",
+            "name": "Spined Chaos Beast",
+            "id": "231a-09df-1538-50c0",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "38fc-1986-6a3f-b83d"
           },
           {
             "name": "Shadow Legion",
@@ -62694,10 +62757,16 @@
             "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
-            "name": "Spined Chaos Beast",
-            "id": "231a-09df-1538-50c0",
+            "name": "Chaos",
+            "id": "ef19-3cc0-a67f-7a82",
             "primary": false,
-            "targetId": "38fc-1986-6a3f-b83d"
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Monster",
+            "id": "75ce-c2ec-da7e-f613",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -63405,12 +63474,6 @@
             "targetId": "9693-cf84-fe69-37a9"
           },
           {
-            "name": "Character",
-            "id": "5a54-8237-45bc-feb4",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
             "name": "Slaanesh",
             "id": "c978-91af-f5dd-e1d6",
             "primary": false,
@@ -63421,6 +63484,12 @@
             "id": "90c2-b941-b6c9-be5b",
             "primary": false,
             "targetId": "3173-2c39-0e0d-d09c"
+          },
+          {
+            "name": "Daemon",
+            "id": "1bf3-282e-d0bd-4dab",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Chaos",
@@ -63435,10 +63504,10 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
-            "name": "Daemon",
-            "id": "1bf3-282e-d0bd-4dab",
+            "name": "Character",
+            "id": "5a54-8237-45bc-feb4",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -63887,10 +63956,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Chaos",
-            "id": "5261-f7d1-49db-6a43",
+            "name": "Tzeentch",
+            "id": "0c96-dd10-23e3-7c69",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "b188-114f-6ba5-79a1"
           },
           {
             "name": "Daemon",
@@ -63899,16 +63968,10 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Tzeentch",
-            "id": "0c96-dd10-23e3-7c69",
+            "name": "Chaos",
+            "id": "5261-f7d1-49db-6a43",
             "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
-            "name": "Mounted",
-            "id": "6d43-b355-ae86-65ae",
-            "primary": false,
-            "targetId": "14a0-40c9-2748-ae6e"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Character",
@@ -63917,16 +63980,22 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "The Blue Scribes",
-            "id": "82df-d4e6-fe54-7e0b",
+            "name": "Mounted",
+            "id": "6d43-b355-ae86-65ae",
             "primary": false,
-            "targetId": "3112-5fac-ebb5-fdf5"
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Fly",
             "id": "58b0-150b-45ef-ab12",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "The Blue Scribes",
+            "id": "82df-d4e6-fe54-7e0b",
+            "primary": false,
+            "targetId": "3112-5fac-ebb5-fdf5"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -64155,6 +64224,12 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Daemon",
+            "id": "f1b4-bd2b-3a6c-f515",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
             "name": "The Changeling",
             "id": "e34b-c141-b0ed-c0b3",
             "primary": false,
@@ -64167,22 +64242,10 @@
             "targetId": "b188-114f-6ba5-79a1"
           },
           {
-            "name": "Daemon",
-            "id": "f1b4-bd2b-3a6c-f515",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
             "name": "Chaos",
             "id": "b537-c5ad-498d-bcaa",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Psyker",
-            "id": "98f4-4f9a-eb75-b964",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Character",
@@ -64197,6 +64260,12 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
+            "name": "Psyker",
+            "id": "98f4-4f9a-eb75-b964",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
             "name": "Faction: Legiones Daemonica",
             "id": "6038-0e19-df9d-8223",
             "primary": false,
@@ -64207,7 +64276,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 95
           },
           {
             "name": "Crusade Points",
@@ -64502,7 +64571,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 The Changeling - EPIC HERO\nLoadout: This model is equipped with: Infernal Flames; the Trickster's Staff.\nCosts: 1 model = 105 pts"
+        "comment": "Composition: 1 The Changeling - EPIC HERO\nLoadout: This model is equipped with: Infernal Flames; the Trickster's Staff.\nCosts: 1 model = 95 pts"
       },
       {
         "name": "The Masque Of Slaanesh",
@@ -64518,6 +64587,18 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Infantry",
+            "id": "32c3-50c7-47ea-659c",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Fly",
+            "id": "7696-778e-fa7f-bec1",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
             "name": "The Masque of Slaanesh",
             "id": "b398-f51e-5269-121f",
             "primary": false,
@@ -64530,22 +64611,10 @@
             "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
-            "name": "Daemon",
-            "id": "b48c-86fe-70b0-4ce6",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
             "name": "Chaos",
             "id": "1f62-b1de-c2b0-4bff",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Fly",
-            "id": "7696-778e-fa7f-bec1",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Character",
@@ -64554,10 +64623,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "32c3-50c7-47ea-659c",
+            "name": "Daemon",
+            "id": "b48c-86fe-70b0-4ce6",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -64570,7 +64639,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -64777,7 +64846,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 The Masque of Slaanesh - EPIC HERO\nLoadout: This model is equipped with: serrated claws.\nCosts: 1 model = 95 pts"
+        "comment": "Composition: 1 The Masque of Slaanesh - EPIC HERO\nLoadout: This model is equipped with: serrated claws.\nCosts: 1 model = 85 pts"
       },
       {
         "name": "Tormentbringer",
@@ -67158,10 +67227,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Shadow Legion",
-            "id": "7e6e-44a8-42ff-c913",
+            "name": "Chaos",
+            "id": "bf3e-4784-5e23-3396",
             "primary": false,
-            "targetId": "0a9c-1dec-c474-dcfd"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Psyker",
@@ -67174,6 +67243,12 @@
             "id": "aff1-8667-7be2-9a50",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Shadow Legion",
+            "id": "7e6e-44a8-42ff-c913",
+            "primary": false,
+            "targetId": "0a9c-1dec-c474-dcfd"
           },
           {
             "name": "Tranceweaver",
@@ -67192,12 +67267,6 @@
             "id": "b774-9039-55ae-b6ba",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Chaos",
-            "id": "bf3e-4784-5e23-3396",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Legiones Daemonica",
@@ -69696,7 +69765,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Units from your army have the relevant abilities presented below.\n\nMURDERER'S COWL\nThe most murderous seek not to hide in the Dark Master's pall. The shadows extend before them, offering a rapid route to slaughter.\nSHADOW LEGION KHORNE units only. This unit is eligible to shoot and declare a charge in a turn in which it Advanced.\n\nPENUMBRAL PUPPETRY\nMutative agents of change, touched by the Dark Master's umbral aura, summon illusory magicks to confound and confuse their desperate foes.\nSHADOW LEGION TZEENTCH units only. This unit has Stealth. Each time a melee attack targets this unit, subtract 1 from the Hit roll.\n\nGLOAM ROT\nBorne upon the gloaming wisp of Be'lakor's shadow, this debilitating curse atrophies muscle and withers flesh, greatly weakening its victims.\nSHADOW LEGION NURGLE units only. Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit's Toughness characteristic, subtract 1 from the Wound roll.\n\nSHADOW'S CARESS\nThe Dark Master's shadow falls across his thralls, masking their approach.\nSHADOW LEGION SLAANESH units only. Enemy units cannot target this unit with snap shooting attacks.\n\nDISCIPLES OF BE'LAKOR\nBe'lakor's immortal ego draws into his orbit those as yet unclaimed by any one Chaos God. Their hate-filled pacts are made to the entire fell pantheon, and the dangerous boons they receive see them plunged along paths of perpetual night straight into the enemy's midst.\nSHADOW LEGION UNDIVIDED units only.\n\n- This unit has the Dark Pacts army rule, and can use it as described in Codex: Chaos Space Marines, even though your Army Faction is not HERETIC ASTARTES. If this unit is BE'LAKOR, it automatically passes the Leadership test required for Dark Pacts.\n- SHADOW LEGION HERETIC ASTARTES models in this unit have the Deep Strike ability.",
+                    "$text": "Units from your army have the relevant abilities presented below.\n\nMURDERER'S COWL\nThe most murderous seek not to hide in the Dark Master's pall. The shadows extend before them, offering a rapid route to slaughter.\nSHADOW LEGION KHORNE units only. This unit is eligible to shoot and declare a charge in a turn in which it Advanced.\n\nPENUMBRAL PUPPETRY\nMutative agents of change, touched by the Dark Master's umbral aura, summon illusory magicks to confound and confuse their desperate foes.\nSHADOW LEGION TZEENTCH units only.\n\n- In your opponent's Shooting phase, when an enemy unit is selected to shoot, friendly SHADOW LEGION TZEENTCH units more than 12\" from that enemy unit have Stealth until that unit has shot.\n- Melee attacks that target this unit have -1 to hit rolls.\n\nGLOAM ROT\nBorne upon the gloaming wisp of Be'lakor's shadow, this debilitating curse atrophies muscle and withers flesh, greatly weakening its victims.\nSHADOW LEGION NURGLE units only. Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit's Toughness characteristic, subtract 1 from the Wound roll.\n\nSHADOW'S CARESS\nThe Dark Master's shadow falls across his thralls, masking their approach.\nSHADOW LEGION SLAANESH units only. Enemy units cannot target this unit with snap shooting attacks.\n\nDISCIPLES OF BE'LAKOR\nBe'lakor's immortal ego draws into his orbit those as yet unclaimed by any one Chaos God. Their hate-filled pacts are made to the entire fell pantheon, and the dangerous boons they receive see them plunged along paths of perpetual night straight into the enemy's midst.\nSHADOW LEGION UNDIVIDED units only.\n\n- This unit has the Dark Pacts army rule, and can use it as described in Codex: Chaos Space Marines, even though your Army Faction is not HERETIC ASTARTES. If this unit is BE'LAKOR, it automatically passes the Leadership test required for Dark Pacts.\n- SHADOW LEGION HERETIC ASTARTES models in this unit have the Deep Strike ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

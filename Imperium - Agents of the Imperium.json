@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 23,
+    "revision": 24,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -4744,28 +4744,28 @@
             "targetId": "31c9-fe14-09de-34f3"
           },
           {
-            "name": "Infantry",
-            "id": "9eb3-9fcf-ff97-1a74",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Imperium",
-            "id": "1dbe-c031-4b81-7d71",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Retinue",
             "id": "735b-c3c9-6b0c-e63e",
             "primary": false,
             "targetId": "cc77-a53-fca8-f48e"
           },
           {
+            "name": "Infantry",
+            "id": "9eb3-9fcf-ff97-1a74",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Grenades",
             "id": "b31f-9743-018b-d55f",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Imperium",
+            "id": "1dbe-c031-4b81-7d71",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -10214,28 +10214,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "ddf4-cd90-6151-5f93",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Grenades",
-            "id": "0a13-454e-5bdf-52cc",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Imperium",
             "id": "ca6b-e1bd-9603-b7ae",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Retinue",
-            "id": "6a34-8c0d-8df6-948a",
+            "name": "Exaction Squad",
+            "id": "acba-275b-1db8-c7b6",
             "primary": false,
-            "targetId": "cc77-a53-fca8-f48e"
+            "targetId": "879d-115b-2e0c-d9fa"
           },
           {
             "name": "Adeptus Arbites",
@@ -10244,10 +10232,22 @@
             "targetId": "74ae-50c2-f856-7113"
           },
           {
-            "name": "Exaction Squad",
-            "id": "acba-275b-1db8-c7b6",
+            "name": "Retinue",
+            "id": "6a34-8c0d-8df6-948a",
             "primary": false,
-            "targetId": "879d-115b-2e0c-d9fa"
+            "targetId": "cc77-a53-fca8-f48e"
+          },
+          {
+            "name": "Grenades",
+            "id": "0a13-454e-5bdf-52cc",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Infantry",
+            "id": "ddf4-cd90-6151-5f93",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -13623,28 +13623,10 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Grenades",
-            "id": "28b5-f160-57d6-597e",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Smoke",
             "id": "b5cb-0ff2-3264-7a51",
             "primary": false,
             "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Voidfarers",
-            "id": "3848-2568-596e-3d1b",
-            "primary": false,
-            "targetId": "d768-6de1-3614-f571"
-          },
-          {
-            "name": "Retinue",
-            "id": "afb2-197e-0a85-0d4d",
-            "primary": false,
-            "targetId": "cc77-a53-fca8-f48e"
           },
           {
             "name": "Imperial Navy Breachers",
@@ -13653,10 +13635,28 @@
             "targetId": "510c-f19c-7887-3432"
           },
           {
+            "name": "Retinue",
+            "id": "afb2-197e-0a85-0d4d",
+            "primary": false,
+            "targetId": "cc77-a53-fca8-f48e"
+          },
+          {
+            "name": "Voidfarers",
+            "id": "3848-2568-596e-3d1b",
+            "primary": false,
+            "targetId": "d768-6de1-3614-f571"
+          },
+          {
             "name": "Imperium",
             "id": "ce97-da73-e1ef-2aa1",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Grenades",
+            "id": "28b5-f160-57d6-597e",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Infantry",
@@ -16712,6 +16712,12 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Imperium",
+            "id": "83be-aaec-6d97-2ee8",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Infantry",
             "id": "1349-650b-d6a1-df81",
             "primary": false,
@@ -16722,12 +16728,6 @@
             "id": "56ba-d8d9-9a5a-b692",
             "primary": false,
             "targetId": "afee-db66-8516-a017"
-          },
-          {
-            "name": "Imperium",
-            "id": "83be-aaec-6d97-2ee8",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Grenades",
@@ -18229,6 +18229,24 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Infantry",
+            "id": "e24b-a9f1-2d57-6ddf",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Character",
+            "id": "05af-40cb-faa2-197e",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Psyker",
+            "id": "29c4-88a4-109e-5ac5",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
             "name": "Grenades",
             "id": "8cdc-0eb9-5b8d-3f23",
             "primary": false,
@@ -18257,24 +18275,6 @@
             "id": "2e1b-5a71-c1e5-e5c0",
             "primary": false,
             "targetId": "594c-c134-1db0-bc46"
-          },
-          {
-            "name": "Psyker",
-            "id": "29c4-88a4-109e-5ac5",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
-            "name": "Infantry",
-            "id": "e24b-a9f1-2d57-6ddf",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Character",
-            "id": "05af-40cb-faa2-197e",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Inquisitor Draxus",
@@ -18756,28 +18756,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Ordo Xenos",
-            "id": "dda2-160c-a0bc-855b",
-            "primary": false,
-            "targetId": "b84a-7d32-6ba0-ac94"
-          },
-          {
-            "name": "Grenades",
-            "id": "d2dd-44a6-7632-6265",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Character",
             "id": "94e7-2b29-c99b-5574",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Infantry",
-            "id": "aefd-f5f1-5b89-17b5",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Psyker",
@@ -18786,10 +18768,28 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
+            "name": "Grenades",
+            "id": "d2dd-44a6-7632-6265",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
             "name": "Imperium",
             "id": "5bb2-dc51-bb16-a07c",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Ordo Xenos",
+            "id": "dda2-160c-a0bc-855b",
+            "primary": false,
+            "targetId": "b84a-7d32-6ba0-ac94"
+          },
+          {
+            "name": "Inquisitor",
+            "id": "c26a-450a-14f7-8727",
+            "primary": false,
+            "targetId": "afee-db66-8516-a017"
           },
           {
             "name": "Eisenhorn",
@@ -18798,10 +18798,10 @@
             "targetId": "c585-afaa-0505-07af"
           },
           {
-            "name": "Inquisitor",
-            "id": "c26a-450a-14f7-8727",
+            "name": "Infantry",
+            "id": "aefd-f5f1-5b89-17b5",
             "primary": false,
-            "targetId": "afee-db66-8516-a017"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Inquisitor Eisenhorn",
@@ -19338,16 +19338,16 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Imperium",
-            "id": "257d-439b-73e8-d70f",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Psyker",
             "id": "e388-1fa9-2bbf-d773",
             "primary": false,
             "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
+            "name": "Imperium",
+            "id": "257d-439b-73e8-d70f",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Inquisitor Greyfax",
@@ -19838,16 +19838,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Terminator",
+            "id": "c6da-e7ee-56cd-6387",
+            "primary": false,
+            "targetId": "740a-892c-8958-defa"
+          },
+          {
             "name": "Imperium",
             "id": "ab3d-f0a3-f214-5c85",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Inquisitor",
-            "id": "4425-561e-96c9-8add",
-            "primary": false,
-            "targetId": "afee-db66-8516-a017"
           },
           {
             "name": "Grenades",
@@ -19862,10 +19862,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Terminator",
-            "id": "c6da-e7ee-56cd-6387",
+            "name": "Inquisitor",
+            "id": "4425-561e-96c9-8add",
             "primary": false,
-            "targetId": "740a-892c-8958-defa"
+            "targetId": "afee-db66-8516-a017"
           },
           {
             "name": "Inquisitor In Terminator Armour",
@@ -22223,16 +22223,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "1a0f-244e-77eb-34a2",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Grenades",
             "id": "1d50-21cb-b0a3-1a9a",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Infantry",
+            "id": "1a0f-244e-77eb-34a2",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Imperium",
@@ -24690,22 +24690,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Infantry",
-            "id": "66d1-37b3-9194-0bc0",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Janus Draik",
             "id": "6120-33f4-fad7-81b1",
             "primary": false,
             "targetId": "9730-a2a6-67d3-837e"
-          },
-          {
-            "name": "Character",
-            "id": "c323-8745-1a4f-df56",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Voidfarers",
@@ -24714,16 +24702,28 @@
             "targetId": "d768-6de1-3614-f571"
           },
           {
-            "name": "Imperium",
-            "id": "8011-fc5d-8efb-a283",
+            "name": "Infantry",
+            "id": "66d1-37b3-9194-0bc0",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Grenades",
             "id": "2d38-8305-ddf7-b396",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Imperium",
+            "id": "8011-fc5d-8efb-a283",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Character",
+            "id": "c323-8745-1a4f-df56",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -27185,6 +27185,12 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
+            "name": "Infantry",
+            "id": "f880-a6fd-e0da-bc06",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Imperium",
             "id": "c52c-1db9-3a88-b51c",
             "primary": false,
@@ -27201,12 +27207,6 @@
             "id": "d8a2-c28d-2a94-7ea8",
             "primary": false,
             "targetId": "5531-8d89-58bb-7509"
-          },
-          {
-            "name": "Infantry",
-            "id": "f880-a6fd-e0da-bc06",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -27565,12 +27565,6 @@
             "targetId": "d768-6de1-3614-f571"
           },
           {
-            "name": "Infantry",
-            "id": "184b-e252-4cea-7a19",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Grenades",
             "id": "a962-0fd1-3e49-e6f0",
             "primary": false,
@@ -27587,6 +27581,12 @@
             "id": "df84-55fb-5770-a69a",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Infantry",
+            "id": "184b-e252-4cea-7a19",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -29723,12 +29723,6 @@
             "targetId": "d768-6de1-3614-f571"
           },
           {
-            "name": "Infantry",
-            "id": "770c-b5ea-4da4-afe0",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Imperium",
             "id": "6343-6fd3-d9a1-b267",
             "primary": false,
@@ -29739,6 +29733,12 @@
             "id": "3177-e8b3-51cc-420b",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Infantry",
+            "id": "770c-b5ea-4da4-afe0",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Rogue Trader Entourage",
@@ -35401,16 +35401,16 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Subductor Squad",
+            "id": "5c5e-d6d6-d99a-15cb",
+            "primary": false,
+            "targetId": "ea44-d9fd-4bc5-f37a"
+          },
+          {
             "name": "Retinue",
             "id": "36bc-f0b3-c2f4-e500",
             "primary": false,
             "targetId": "cc77-a53-fca8-f48e"
-          },
-          {
-            "name": "Adeptus Arbites",
-            "id": "a3b4-ece4-8655-0747",
-            "primary": false,
-            "targetId": "74ae-50c2-f856-7113"
           },
           {
             "name": "Imperium",
@@ -35419,10 +35419,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Subductor Squad",
-            "id": "5c5e-d6d6-d99a-15cb",
+            "name": "Grenades",
+            "id": "d40d-5728-e86d-e683",
             "primary": false,
-            "targetId": "ea44-d9fd-4bc5-f37a"
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Infantry",
@@ -35431,10 +35431,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Grenades",
-            "id": "d40d-5728-e86d-e683",
+            "name": "Adeptus Arbites",
+            "id": "a3b4-ece4-8655-0747",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "74ae-50c2-f856-7113"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -35836,16 +35836,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Infantry",
-            "id": "719c-49ac-09e9-0417",
+            "name": "Imperium",
+            "id": "2d5f-5f93-adb0-b73e",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "UR-025",
-            "id": "0d22-1df3-f1db-4b4a",
-            "primary": false,
-            "targetId": "994c-54b7-4f1b-aecc"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Character",
@@ -35854,10 +35848,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Imperium",
-            "id": "2d5f-5f93-adb0-b73e",
+            "name": "UR-025",
+            "id": "0d22-1df3-f1db-4b4a",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "994c-54b7-4f1b-aecc"
+          },
+          {
+            "name": "Infantry",
+            "id": "719c-49ac-09e9-0417",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -37095,22 +37095,10 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Adeptus Arbites",
-            "id": "a4cd-7489-f2b8-cc03",
+            "name": "Grenades",
+            "id": "159a-9052-f11b-8951",
             "primary": false,
-            "targetId": "74ae-50c2-f856-7113"
-          },
-          {
-            "name": "Retinue",
-            "id": "b04e-9545-2af0-5d53",
-            "primary": false,
-            "targetId": "cc77-a53-fca8-f48e"
-          },
-          {
-            "name": "Infantry",
-            "id": "43ae-dfa2-1ffc-a191",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Imperium",
@@ -37119,16 +37107,28 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Grenades",
-            "id": "159a-9052-f11b-8951",
+            "name": "Retinue",
+            "id": "b04e-9545-2af0-5d53",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "cc77-a53-fca8-f48e"
+          },
+          {
+            "name": "Adeptus Arbites",
+            "id": "a4cd-7489-f2b8-cc03",
+            "primary": false,
+            "targetId": "74ae-50c2-f856-7113"
           },
           {
             "name": "Vigilant Squad",
             "id": "7357-6f8e-992a-32a3",
             "primary": false,
             "targetId": "f4a0-7eed-6397-78ce"
+          },
+          {
+            "name": "Infantry",
+            "id": "43ae-dfa2-1ffc-a191",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -38359,6 +38359,18 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Infantry",
+            "id": "e5f8-70d9-e216-43b6",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Grenades",
+            "id": "e770-6a73-9171-eb96",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
             "name": "Imperium",
             "id": "67f0-6023-0354-6e4a",
             "primary": false,
@@ -38371,28 +38383,16 @@
             "targetId": "d768-6de1-3614-f571"
           },
           {
-            "name": "Retinue",
-            "id": "b6af-fe35-33cd-4843",
-            "primary": false,
-            "targetId": "cc77-a53-fca8-f48e"
-          },
-          {
             "name": "Voidsmen-at-arms",
             "id": "d41f-14ac-ca33-f717",
             "primary": false,
             "targetId": "9b67-2069-6ccc-03b9"
           },
           {
-            "name": "Infantry",
-            "id": "e5f8-70d9-e216-43b6",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Grenades",
-            "id": "e770-6a73-9171-eb96",
+            "name": "Retinue",
+            "id": "b6af-fe35-33cd-4843",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "cc77-a53-fca8-f48e"
           },
           {
             "name": "Faction: Agents of the Imperium",

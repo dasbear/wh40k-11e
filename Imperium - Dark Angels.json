@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 12,
+    "revision": 13,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -5826,24 +5826,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Imperium",
-            "id": "e853-ecb6-8ed6-f036",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Tacticus",
-            "id": "bb84-c870-6a3f-bdf7",
-            "primary": false,
-            "targetId": "135a-8a03-25a4-fb7c"
-          },
-          {
-            "name": "Character",
-            "id": "c1bf-c9f8-7a20-4bc6",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
             "name": "Infantry",
             "id": "8943-5a7e-261b-1554",
             "primary": false,
@@ -5856,10 +5838,28 @@
             "targetId": "2d7f-1892-2fd0-e29c"
           },
           {
+            "name": "Character",
+            "id": "c1bf-c9f8-7a20-4bc6",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Explosives",
             "id": "4548-bfc7-85fa-2d32",
             "primary": false,
             "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Imperium",
+            "id": "e853-ecb6-8ed6-f036",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Tacticus",
+            "id": "bb84-c870-6a3f-bdf7",
+            "primary": false,
+            "targetId": "135a-8a03-25a4-fb7c"
           },
           {
             "name": "Deathwing",
@@ -6248,6 +6248,24 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Character",
+            "id": "76cd-4a9c-08be-cee8",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Primarch",
+            "id": "3adc-1a7b-22ed-d249",
+            "primary": false,
+            "targetId": "6474-0ce3-6b5a-120c"
+          },
+          {
+            "name": "Monster",
+            "id": "d4cd-992e-487c-cdea",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
             "name": "Mobile",
             "id": "9992-fd27-0ad7-ce5b",
             "primary": false,
@@ -6258,24 +6276,6 @@
             "id": "0db0-e926-b517-d489",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Monster",
-            "id": "d4cd-992e-487c-cdea",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
-            "name": "Primarch",
-            "id": "3adc-1a7b-22ed-d249",
-            "primary": false,
-            "targetId": "6474-0ce3-6b5a-120c"
-          },
-          {
-            "name": "Character",
-            "id": "76cd-4a9c-08be-cee8",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Lion El'jonson",
@@ -8112,16 +8112,16 @@
             "targetId": "dbcd-c76e-7e0e-47dc"
           },
           {
-            "name": "Faction: Dark Angels",
-            "id": "7b94-f35f-78a6-bb19",
-            "primary": false,
-            "targetId": "aab1-4f05-fabe-5ba5"
-          },
-          {
             "name": "Faction: Adeptus Astartes",
             "id": "f9ec-3d5a-8ee7-8538",
             "primary": false,
             "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Faction: Dark Angels",
+            "id": "7b94-f35f-78a6-bb19",
+            "primary": false,
+            "targetId": "aab1-4f05-fabe-5ba5"
           }
         ],
         "costs": [
@@ -9765,40 +9765,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Imperium",
-            "id": "b8c6-03c6-b30f-1911",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Ravenwing",
             "id": "a864-d9b9-4f5a-b058",
             "primary": false,
             "targetId": "457f-a2c3-5fae-7b98"
           },
           {
-            "name": "Explosives",
-            "id": "7d88-ec6f-52c3-e733",
+            "name": "Imperium",
+            "id": "b8c6-03c6-b30f-1911",
             "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
-            "name": "Fly",
-            "id": "4c51-4ae3-d2cf-f6fd",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Frame",
-            "id": "f9ae-157b-b8f3-0d80",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Captain",
-            "id": "f77e-67e5-575c-7305",
-            "primary": false,
-            "targetId": "2d7f-1892-2fd0-e29c"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Character",
@@ -9813,22 +9789,46 @@
             "targetId": "14a0-40c9-2748-ae6e"
           },
           {
+            "name": "Captain",
+            "id": "f77e-67e5-575c-7305",
+            "primary": false,
+            "targetId": "2d7f-1892-2fd0-e29c"
+          },
+          {
+            "name": "Frame",
+            "id": "f9ae-157b-b8f3-0d80",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Fly",
+            "id": "4c51-4ae3-d2cf-f6fd",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Explosives",
+            "id": "7d88-ec6f-52c3-e733",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
             "name": "Sammael",
             "id": "d519-ded2-4c9c-27c3",
             "primary": false,
             "targetId": "20bc-5b4e-4709-100b"
           },
           {
-            "name": "Faction: Dark Angels",
-            "id": "7f49-244a-570b-4df9",
-            "primary": false,
-            "targetId": "aab1-4f05-fabe-5ba5"
-          },
-          {
             "name": "Faction: Adeptus Astartes",
             "id": "d62c-aac4-8ef7-b789",
             "primary": false,
             "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Faction: Dark Angels",
+            "id": "7f49-244a-570b-4df9",
+            "primary": false,
+            "targetId": "aab1-4f05-fabe-5ba5"
           }
         ],
         "costs": [

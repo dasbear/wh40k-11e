@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 15,
+    "revision": 16,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -359,16 +359,16 @@
             "targetId": "d59d-4f2a-bd25-ea37"
           },
           {
-            "name": "Faction: Deathwatch",
-            "id": "4b6a-3e7c-d4f9-a310",
-            "primary": false,
-            "targetId": "d39c-9989-db7f-d815"
-          },
-          {
             "name": "Faction: Adeptus Astartes",
             "id": "b832-f81d-ab0a-9582",
             "primary": false,
             "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Faction: Deathwatch",
+            "id": "4b6a-3e7c-d4f9-a310",
+            "primary": false,
+            "targetId": "d39c-9989-db7f-d815"
           }
         ],
         "costs": [
@@ -2727,10 +2727,10 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Imperium",
-            "id": "ae9d-afa9-c312-754e",
+            "name": "Infantry",
+            "id": "d9d2-aaf0-a002-a487",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Kill Team",
@@ -2745,10 +2745,10 @@
             "targetId": "e33d-891d-33aa-e9bf"
           },
           {
-            "name": "Infantry",
-            "id": "d9d2-aaf0-a002-a487",
+            "name": "Imperium",
+            "id": "ae9d-afa9-c312-754e",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Deathwatch Veterans",
@@ -2757,16 +2757,16 @@
             "targetId": "37c7-8ac2-c153-de03"
           },
           {
-            "name": "Faction: Deathwatch",
-            "id": "7433-bbbd-7082-eb15",
-            "primary": false,
-            "targetId": "d39c-9989-db7f-d815"
-          },
-          {
             "name": "Faction: Adeptus Astartes",
             "id": "979f-2fa1-567e-0055",
             "primary": false,
             "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Faction: Deathwatch",
+            "id": "7433-bbbd-7082-eb15",
+            "primary": false,
+            "targetId": "d39c-9989-db7f-d815"
           }
         ],
         "costs": [
@@ -6181,6 +6181,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Explosives",
+            "id": "1849-dc48-9718-d03c",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
             "name": "Kill Team",
             "id": "0f40-9711-2c05-9ca1",
             "primary": false,
@@ -6193,10 +6199,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Explosives",
-            "id": "1849-dc48-9718-d03c",
+            "name": "Tacticus",
+            "id": "332a-b230-656b-014c",
             "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
+            "targetId": "d546-dfc2-3a7a-8418"
           },
           {
             "name": "Imperium",
@@ -6205,28 +6211,22 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Tacticus",
-            "id": "332a-b230-656b-014c",
-            "primary": false,
-            "targetId": "d546-dfc2-3a7a-8418"
-          },
-          {
             "name": "Fortis Kill Team",
             "id": "f801-169c-d89d-bc7a",
             "primary": false,
             "targetId": "16b4-6d86-5fdd-3a73"
           },
           {
-            "name": "Faction: Deathwatch",
-            "id": "5856-c13c-3153-f62b",
-            "primary": false,
-            "targetId": "d39c-9989-db7f-d815"
-          },
-          {
             "name": "Faction: Adeptus Astartes",
             "id": "8918-53d0-ac60-338b",
             "primary": false,
             "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Faction: Deathwatch",
+            "id": "5856-c13c-3153-f62b",
+            "primary": false,
+            "targetId": "d39c-9989-db7f-d815"
           }
         ],
         "costs": [
@@ -8600,12 +8600,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Kill Team",
-            "id": "927d-a6b9-f3f4-37e2",
-            "primary": false,
-            "targetId": "81b0-a893-4fb7-c298"
-          },
-          {
             "name": "Explosives",
             "id": "4ea4-bddf-73cf-38d0",
             "primary": false,
@@ -8624,6 +8618,12 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
+            "name": "Kill Team",
+            "id": "927d-a6b9-f3f4-37e2",
+            "primary": false,
+            "targetId": "81b0-a893-4fb7-c298"
+          },
+          {
             "name": "Infantry",
             "id": "e823-2882-65c7-b71d",
             "primary": true,
@@ -8636,16 +8636,16 @@
             "targetId": "1fa4-8f67-3bb6-d814"
           },
           {
-            "name": "Faction: Deathwatch",
-            "id": "fd5f-1279-039c-3922",
-            "primary": false,
-            "targetId": "d39c-9989-db7f-d815"
-          },
-          {
             "name": "Faction: Adeptus Astartes",
             "id": "d93a-63bd-7e05-fb73",
             "primary": false,
             "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Faction: Deathwatch",
+            "id": "fd5f-1279-039c-3922",
+            "primary": false,
+            "targetId": "d39c-9989-db7f-d815"
           }
         ],
         "costs": [
@@ -10751,10 +10751,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Explosives",
-            "id": "670b-4c89-b8d9-c391",
+            "name": "Smoke",
+            "id": "9750-3a16-f34d-9b3a",
             "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Imperium",
@@ -10763,22 +10763,22 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Kill Team",
-            "id": "3cca-b186-5f82-f1c8",
-            "primary": false,
-            "targetId": "81b0-a893-4fb7-c298"
-          },
-          {
             "name": "Phobos",
             "id": "2ef2-c803-e2a3-ac6a",
             "primary": false,
             "targetId": "98fe-db87-aa15-e925"
           },
           {
-            "name": "Smoke",
-            "id": "9750-3a16-f34d-9b3a",
+            "name": "Kill Team",
+            "id": "3cca-b186-5f82-f1c8",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "81b0-a893-4fb7-c298"
+          },
+          {
+            "name": "Explosives",
+            "id": "670b-4c89-b8d9-c391",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Infantry",

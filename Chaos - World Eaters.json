@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 22,
+    "revision": 23,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -691,12 +691,6 @@
         "description": "If this model is equipped with two melee weapons in addition to its close combat weapon, add 2 to the Attacks characteristic of those two weapons."
       },
       {
-        "name": "Direct the Slaughter",
-        "id": "1df3-505b-f46e-131d",
-        "hidden": false,
-        "description": "Once per battle round, one model from your army with this ability can use it when a friendly World Eaters unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that Stratagem by 1CP."
-      },
-      {
         "name": "Fire Riders",
         "id": "1235-026d-bdc2-1ed9",
         "hidden": false,
@@ -758,9 +752,9 @@
       },
       {
         "name": "Meet Any Challenge",
-        "id": "20e6-6d14-cf30-462a",
+        "id": "4700-873f-98b5-3922",
         "hidden": false,
-        "description": "In your opponent's Movement phase, each time an enemy unit is set up or ends a Normal, Advance or Fall Back move within 8\" of this model, any units embarked within it can disembark."
+        "description": "In your opponent's Movement phase, when an enemy unit ends a move within 8\" of this model, units embarked within this model can make a disembark move using the rapid disembark mode."
       },
       {
         "name": "Murderlust",
@@ -853,6 +847,12 @@
         "description": "Each time this unit makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC models) and terrain features. When doing so, it can move within Engagement Range of enemy models, but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed."
       },
       {
+        "name": "Strategic Commander",
+        "id": "500e-6a92-e526-66ce",
+        "hidden": false,
+        "description": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1 CP."
+      },
+      {
         "name": "Super-heavy Walker",
         "id": "7e65-5df3-4cb7-86ff",
         "hidden": false,
@@ -869,6 +869,12 @@
         "id": "992e-7581-aaf9-59a0",
         "hidden": false,
         "description": "Each time this model ends a Normal move, you can select one enemy unit that it moved over during that move and roll six D6: for each 4+, that enemy unit suffers 1 mortal wound."
+      },
+      {
+        "name": "Tactical Leader (Once per battle round, per army)",
+        "id": "e3cf-9b67-2fda-c661",
+        "hidden": false,
+        "description": "When you target this unit with a core stratagem, that use is -1 CP."
       },
       {
         "name": "The Betrayer",
@@ -890,9 +896,9 @@
       },
       {
         "name": "Unleash Wrath",
-        "id": "90e9-7bba-f4ad-ae9a",
+        "id": "cbcc-be69-a4d6-b9ad",
         "hidden": false,
-        "description": "At the end of your opponent's Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model; this model can then either:\n\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge. This unit must end that charge move engaged with the enemy unit you selected (note that even if this charge is successful, this unit does not receive any Charge bonus this turn)."
+        "description": "At the end of your opponent's Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:\n\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge. This unit must end that charge move engaged with the enemy unit you selected."
       },
       {
         "name": "Wrathful Presence",
@@ -1025,42 +1031,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Monster",
-            "id": "8b24-c71c-0c9b-c3d8",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
-            "name": "Character",
-            "id": "e9fc-b808-9744-dd41",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Fly",
-            "id": "91bc-823b-3986-73e4",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Angron",
-            "id": "af79-f5da-13c2-9700",
-            "primary": false,
-            "targetId": "0f47-48a6-b323-65dc"
-          },
-          {
-            "name": "Chaos",
-            "id": "7350-f73e-b79a-2fc7",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Khorne",
-            "id": "fcce-5f40-ad6b-ebd5",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
-          },
-          {
             "name": "Daemon",
             "id": "21e6-07a1-c149-ebdb",
             "primary": false,
@@ -1073,6 +1043,42 @@
             "targetId": "6474-0ce3-6b5a-120c"
           },
           {
+            "name": "Angron",
+            "id": "af79-f5da-13c2-9700",
+            "primary": false,
+            "targetId": "0f47-48a6-b323-65dc"
+          },
+          {
+            "name": "Khorne",
+            "id": "fcce-5f40-ad6b-ebd5",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Chaos",
+            "id": "7350-f73e-b79a-2fc7",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Monster",
+            "id": "8b24-c71c-0c9b-c3d8",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
+            "name": "Fly",
+            "id": "91bc-823b-3986-73e4",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Character",
+            "id": "e9fc-b808-9744-dd41",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Faction: World Eaters",
             "id": "8ecc-ec36-7672-0cf1",
             "primary": false,
@@ -1083,7 +1089,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 330
+            "value": 350
           },
           {
             "name": "Crusade Points",
@@ -1206,7 +1212,7 @@
           },
           {
             "name": "SUPREME COMMANDER",
-            "id": "f4a4-6e5c-0f9e-a9cf",
+            "id": "4c71-18e6-63e7-c460",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -1220,7 +1226,7 @@
           },
           {
             "name": "The Blood God's Favour",
-            "id": "ac0d-d272-9952-b7ed",
+            "id": "166c-bdfe-1807-c7da",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -1234,7 +1240,7 @@
           },
           {
             "name": "Overwhelming Wrath (Aura)",
-            "id": "f79c-7511-2533-559e",
+            "id": "d6d2-daf3-0c1a-567b",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -1248,7 +1254,7 @@
           },
           {
             "name": "Driven by Ultimate Rage (Aura)",
-            "id": "d86d-2a07-ef1a-eee1",
+            "id": "a210-0531-e09a-fc13",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -1372,15 +1378,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "5154-8718-fb67-9a55",
+            "hidden": false,
+            "targetId": "500e-6a92-e526-66ce",
+            "type": "rule"
+          },
+          {
             "name": "Reborn in Blood",
-            "id": "3c5b-fb64-8c65-78b0",
+            "id": "9501-db11-04f0-b31c",
             "hidden": false,
             "targetId": "0d50-cae3-d5b6-a2c3",
             "type": "rule"
           },
           {
             "name": "Wrathful Presence",
-            "id": "ca39-9fb6-5674-2078",
+            "id": "ed40-1a19-1336-1e87",
             "hidden": false,
             "targetId": "395b-abbd-80a6-023f",
             "type": "rule"
@@ -1397,7 +1410,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Angron - EPIC HERO\nLoadout: This model is equipped with: Samni'arius and Spinegrinder.\nCosts: 1 model = 330 pts"
+        "comment": "Composition: 1 Angron - EPIC HERO\nLoadout: This model is equipped with: Samni'arius and Spinegrinder.\nCosts: 1 model = 350 pts"
       },
       {
         "name": "Blood Slaughterer [Legends]",
@@ -3061,7 +3074,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 320
+            "value": 310
           },
           {
             "name": "Crusade Points",
@@ -3629,7 +3642,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Bloodthirster\nLoadout: This model is equipped with: hellfire breath; great axe of Khorne\nCosts: 1 model = 320 pts; 1 model = 335 pts\nELIGIBLE_ENH:7ea1-f5e6-4294-1ba6"
+        "comment": "Composition: 1 Bloodthirster\nLoadout: This model is equipped with: hellfire breath; great axe of Khorne\nCosts: 1 model = 310 pts; 1 model = 325 pts\nELIGIBLE_ENH:7ea1-f5e6-4294-1ba6"
       },
       {
         "name": "Chaos Land Raider",
@@ -3639,28 +3652,22 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "50a2-b588-1cec-2891",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Land Raider",
             "id": "8b06-dfd4-898f-7ac1",
             "primary": false,
             "targetId": "713f-75f7-80ff-1f83"
           },
           {
-            "name": "Chaos",
-            "id": "373a-ba04-367c-ee59",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Khorne",
             "id": "bbed-2370-c823-9917",
             "primary": false,
             "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Chaos",
+            "id": "373a-ba04-367c-ee59",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Smoke",
@@ -3679,6 +3686,12 @@
             "id": "f174-3d12-7dc7-a666",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Vehicle",
+            "id": "50a2-b588-1cec-2891",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Chaos Land Raider",
@@ -4394,10 +4407,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "f09a-e6d0-71f5-4ffb",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Chaos",
+            "id": "173e-8e0b-b2de-dd0b",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Frame",
@@ -4406,16 +4419,16 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Chaos",
-            "id": "173e-8e0b-b2de-dd0b",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "name": "Vehicle",
+            "id": "f09a-e6d0-71f5-4ffb",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Khorne",
-            "id": "10c2-c088-6d1b-a48e",
+            "name": "Smoke",
+            "id": "0f00-acde-900b-37cf",
             "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Predator Annihilator",
@@ -4424,10 +4437,10 @@
             "targetId": "bd3f-667b-9258-1187"
           },
           {
-            "name": "Smoke",
-            "id": "0f00-acde-900b-37cf",
+            "name": "Khorne",
+            "id": "10c2-c088-6d1b-a48e",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
             "name": "Chaos Predator Annihilator",
@@ -5293,28 +5306,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Smoke",
-            "id": "d0ae-a5bb-2544-d372",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Chaos",
-            "id": "c8c1-f223-0b15-453d",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Khorne",
             "id": "b51e-1b19-7fcd-3683",
             "primary": false,
             "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
-            "name": "Predator Destructor",
-            "id": "6755-ded8-a6fe-cb20",
+            "name": "Smoke",
+            "id": "d0ae-a5bb-2544-d372",
             "primary": false,
-            "targetId": "8f9f-dea2-a610-ea09"
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Frame",
@@ -5327,6 +5328,18 @@
             "id": "f27b-8d69-a76a-40b9",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Chaos",
+            "id": "c8c1-f223-0b15-453d",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Predator Destructor",
+            "id": "6755-ded8-a6fe-cb20",
+            "primary": false,
+            "targetId": "8f9f-dea2-a610-ea09"
           },
           {
             "name": "Chaos Predator Destructor",
@@ -6198,6 +6211,30 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
+            "name": "Smoke",
+            "id": "8e75-6f24-f9c4-e7ae",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Rhino",
+            "id": "1195-44bf-7c02-44ea",
+            "primary": false,
+            "targetId": "50a2-5557-84bb-ca4d"
+          },
+          {
+            "name": "Khorne",
+            "id": "f358-afbb-4ca9-69c5",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Chaos",
+            "id": "ad4e-ba6e-4b0a-c237",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
             "name": "Frame",
             "id": "4892-6c28-7775-4a79",
             "primary": false,
@@ -6216,30 +6253,6 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Khorne",
-            "id": "f358-afbb-4ca9-69c5",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
-          },
-          {
-            "name": "Rhino",
-            "id": "1195-44bf-7c02-44ea",
-            "primary": false,
-            "targetId": "50a2-5557-84bb-ca4d"
-          },
-          {
-            "name": "Chaos",
-            "id": "ad4e-ba6e-4b0a-c237",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Smoke",
-            "id": "8e75-6f24-f9c4-e7ae",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
             "name": "Chaos Rhino",
             "id": "7da3-7b1b-f1f4-8b7b",
             "primary": false,
@@ -6256,7 +6269,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -6593,9 +6606,9 @@
           },
           {
             "name": "Meet Any Challenge",
-            "id": "2381-27c9-63c0-cc32",
+            "id": "2736-ed9c-926d-37cd",
             "hidden": false,
-            "targetId": "20e6-6d14-cf30-462a",
+            "targetId": "4700-873f-98b5-3922",
             "type": "rule"
           }
         ],
@@ -6844,7 +6857,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Chaos Rhino\nLoadout: This model is equipped with: 1 combi-bolter; armoured tracks.\nCosts: 1 model = 75 pts; 1 model = 85 pts\nELIGIBLE_ENH:9203-85c3-53db-85d1"
+        "comment": "Composition: 1 Chaos Rhino\nLoadout: This model is equipped with: 1 combi-bolter; armoured tracks.\nCosts: 1 model = 80 pts; 1 model = 90 pts\nELIGIBLE_ENH:9203-85c3-53db-85d1"
       },
       {
         "name": "Chaos Spawn",
@@ -6853,18 +6866,6 @@
         "import": true,
         "type": "unit",
         "categoryLinks": [
-          {
-            "name": "Khorne",
-            "id": "97f7-3168-95ac-08d0",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
-          },
-          {
-            "name": "Spawn",
-            "id": "415f-b069-577f-76a5",
-            "primary": false,
-            "targetId": "97ef-16b9-390e-3dec"
-          },
           {
             "name": "Beast",
             "id": "3474-86a0-1601-ac80",
@@ -6876,6 +6877,18 @@
             "id": "32fe-34f4-9a06-d79c",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Spawn",
+            "id": "415f-b069-577f-76a5",
+            "primary": false,
+            "targetId": "97ef-16b9-390e-3dec"
+          },
+          {
+            "name": "Khorne",
+            "id": "97f7-3168-95ac-08d0",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
             "name": "Chaos Spawn",
@@ -7105,6 +7118,24 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Terminator Squad",
+            "id": "6f0f-a8cc-c0c3-4890",
+            "primary": false,
+            "targetId": "c911-9a19-ac9f-2dbc"
+          },
+          {
+            "name": "Terminator",
+            "id": "e8c1-6a2c-48a5-ec81",
+            "primary": false,
+            "targetId": "740a-892c-8958-defa"
+          },
+          {
+            "name": "Khorne",
+            "id": "4db8-c74b-5c03-e9eb",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
             "name": "Infantry",
             "id": "f9e0-da2d-b9b0-c06a",
             "primary": true,
@@ -7115,24 +7146,6 @@
             "id": "0d0d-5796-6bec-92ed",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Khorne",
-            "id": "4db8-c74b-5c03-e9eb",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
-          },
-          {
-            "name": "Terminator",
-            "id": "e8c1-6a2c-48a5-ec81",
-            "primary": false,
-            "targetId": "740a-892c-8958-defa"
-          },
-          {
-            "name": "Terminator Squad",
-            "id": "6f0f-a8cc-c0c3-4890",
-            "primary": false,
-            "targetId": "c911-9a19-ac9f-2dbc"
           },
           {
             "name": "Chaos Terminators",
@@ -9018,16 +9031,10 @@
             "targetId": "9693-cf84-fe69-37a9"
           },
           {
-            "name": "Chaos",
-            "id": "93ff-9d92-5573-e465",
+            "name": "Daemon Prince",
+            "id": "463c-f3e0-70e9-0277",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Khorne",
-            "id": "429b-0e35-0680-2c15",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
+            "targetId": "4f09-0141-6c70-6c5a"
           },
           {
             "name": "Daemon",
@@ -9036,10 +9043,16 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Daemon Prince",
-            "id": "463c-f3e0-70e9-0277",
+            "name": "Khorne",
+            "id": "429b-0e35-0680-2c15",
             "primary": false,
-            "targetId": "4f09-0141-6c70-6c5a"
+            "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Chaos",
+            "id": "93ff-9d92-5573-e465",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Daemon Prince of Khorne",
@@ -9058,7 +9071,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 200
+            "value": 180
           },
           {
             "name": "Crusade Points",
@@ -9333,24 +9346,31 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "502c-a496-b0a6-ac14",
+            "hidden": false,
+            "targetId": "500e-6a92-e526-66ce",
+            "type": "rule"
+          },
+          {
             "name": "Lord of Murder",
-            "id": "4b24-5e46-a8fa-1205",
+            "id": "c9a2-03ea-1f0a-fd42",
             "hidden": false,
             "targetId": "36af-b75e-eb0e-b744",
             "type": "rule"
           },
           {
             "name": "Devastating Assault",
-            "id": "61e6-a3ce-87a4-92ab",
+            "id": "e5d6-c5d8-25be-6c79",
             "hidden": false,
             "targetId": "28be-5d9b-80aa-13e8",
             "type": "rule"
           },
           {
-            "name": "Direct the Slaughter",
-            "id": "e2c1-6d4f-a47e-71d4",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "d940-3d71-34a5-0134",
             "hidden": false,
-            "targetId": "1df3-505b-f46e-131d",
+            "targetId": "e3cf-9b67-2fda-c661",
             "type": "rule"
           }
         ],
@@ -9374,7 +9394,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Daemon Prince of Khorne\nLoadout: This model is equipped with: infernal cannon; hellforged weapons.\nCosts: 1 model = 200 pts\nELIGIBLE_ENH:1a2b-e5fa-7f96-5b14,a586-d8d7-d03a-9cab,5b35-a446-224a-d336,3240-26b2-e04b-bc48,0282-3089-5efb-7c43,ce86-2a2d-f56f-9168,52a2-a13b-74f2-6e6c,04d5-3479-989b-4edc,e32b-20e0-ef2b-2834,38f1-94ac-eefd-5493,7ea1-f5e6-4294-1ba6,66d2-f73e-1828-ad2c,4222-7fe9-9a08-f9cb,b2cd-4724-acb3-2d59,db45-2157-5b33-c8eb,2373-d123-a386-7a1b,fd84-bbaf-b1ed-d530"
+        "comment": "Composition: 1 Daemon Prince of Khorne\nLoadout: This model is equipped with: infernal cannon; hellforged weapons.\nCosts: 1 model = 180 pts\nELIGIBLE_ENH:1a2b-e5fa-7f96-5b14,a586-d8d7-d03a-9cab,5b35-a446-224a-d336,3240-26b2-e04b-bc48,0282-3089-5efb-7c43,ce86-2a2d-f56f-9168,52a2-a13b-74f2-6e6c,04d5-3479-989b-4edc,e32b-20e0-ef2b-2834,38f1-94ac-eefd-5493,7ea1-f5e6-4294-1ba6,66d2-f73e-1828-ad2c,4222-7fe9-9a08-f9cb,b2cd-4724-acb3-2d59,db45-2157-5b33-c8eb,2373-d123-a386-7a1b,fd84-bbaf-b1ed-d530"
       },
       {
         "name": "Daemon Prince of Khorne with Wings",
@@ -9396,16 +9416,22 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Monster",
-            "id": "2f4a-c350-26cc-a928",
+            "name": "Daemon Prince",
+            "id": "f29a-9d21-60bd-dfb7",
             "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
+            "targetId": "4f09-0141-6c70-6c5a"
           },
           {
             "name": "Khorne",
             "id": "d156-26f2-a3e4-8193",
             "primary": false,
             "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Monster",
+            "id": "2f4a-c350-26cc-a928",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Fly",
@@ -9418,12 +9444,6 @@
             "id": "e4b5-b830-e3a4-fd01",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Daemon Prince",
-            "id": "f29a-9d21-60bd-dfb7",
-            "primary": false,
-            "targetId": "4f09-0141-6c70-6c5a"
           },
           {
             "name": "Daemon Prince of Khorne with Wings",
@@ -9724,15 +9744,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "e5a7-c6d5-0d5e-bc7d",
+            "hidden": false,
+            "targetId": "500e-6a92-e526-66ce",
+            "type": "rule"
+          },
+          {
             "name": "Bloodied Terror",
-            "id": "fa1d-b8f8-eb2c-7ab6",
+            "id": "712a-0c11-c7d8-485e",
             "hidden": false,
             "targetId": "d16d-4672-f923-b7e4",
             "type": "rule"
           },
           {
             "name": "Swooping Predator",
-            "id": "2e39-2586-5945-febe",
+            "id": "2661-b65a-10d4-1ac9",
             "hidden": false,
             "targetId": "992e-7581-aaf9-59a0",
             "type": "rule"
@@ -10107,9 +10134,9 @@
           },
           {
             "name": "Unleash Wrath",
-            "id": "451c-abc4-1ec3-1c6c",
+            "id": "4e5a-a936-19c6-87cb",
             "hidden": false,
-            "targetId": "90e9-7bba-f4ad-ae9a",
+            "targetId": "cbcc-be69-a4d6-b9ad",
             "type": "rule"
           }
         ],
@@ -10695,7 +10722,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       },
                       {
                         "name": "Crusade Points",
@@ -11146,7 +11173,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 15
+                        "value": 10
                       },
                       {
                         "name": "Crusade Points",
@@ -11426,7 +11453,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Defiler\nLoadout: This model is equipped with: 1 Hades battle cannon; 2 excruciator cannons; 1 heavy missile launcher; 1 heavy baleflamer; 1 shearing claws.\nCosts: 1 model = 270 pts; 1 model = 310 pts; per Hades lascannon = 15 pts; per Heavy reaper autocannon = 15 pts\nELIGIBLE_ENH:9203-85c3-53db-85d1"
+        "comment": "Composition: 1 Defiler\nLoadout: This model is equipped with: 1 Hades battle cannon; 2 excruciator cannons; 1 heavy missile launcher; 1 heavy baleflamer; 1 shearing claws.\nCosts: 1 model = 270 pts; 1 model = 310 pts; per Hades lascannon = 10 pts; per Heavy reaper autocannon = 15 pts\nELIGIBLE_ENH:9203-85c3-53db-85d1"
       },
       {
         "name": "Eightbound",
@@ -11435,12 +11462,6 @@
         "import": true,
         "type": "unit",
         "categoryLinks": [
-          {
-            "name": "Eightbound",
-            "id": "122d-efb6-7afa-224e",
-            "primary": false,
-            "targetId": "98b8-b134-afa2-bedb"
-          },
           {
             "name": "Infantry",
             "id": "f2bb-0441-c8e8-e0b8",
@@ -11470,6 +11491,12 @@
             "id": "a8cd-5e31-7ec7-0193",
             "primary": false,
             "targetId": "3d1c-7f16-1489-fac3"
+          },
+          {
+            "name": "Eightbound",
+            "id": "122d-efb6-7afa-224e",
+            "primary": false,
+            "targetId": "98b8-b134-afa2-bedb"
           },
           {
             "name": "Faction: World Eaters",
@@ -11853,6 +11880,18 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Exalted Eightbound",
+            "id": "6452-9f82-37e8-0553",
+            "primary": false,
+            "targetId": "85ee-4fc7-7ccb-b18b"
+          },
+          {
+            "name": "Possessed",
+            "id": "06af-99d9-a76f-815a",
+            "primary": false,
+            "targetId": "3d1c-7f16-1489-fac3"
+          },
+          {
             "name": "Infantry",
             "id": "519d-c530-3a67-a42a",
             "primary": true,
@@ -11871,18 +11910,6 @@
             "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
-            "name": "Exalted Eightbound",
-            "id": "6452-9f82-37e8-0553",
-            "primary": false,
-            "targetId": "85ee-4fc7-7ccb-b18b"
-          },
-          {
-            "name": "Possessed",
-            "id": "06af-99d9-a76f-815a",
-            "primary": false,
-            "targetId": "3d1c-7f16-1489-fac3"
-          },
-          {
             "name": "Daemon",
             "id": "eeb8-9856-4c17-8132",
             "primary": false,
@@ -11899,7 +11926,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 135
           },
           {
             "name": "Crusade Points",
@@ -12218,7 +12245,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 130
+                    "value": 135
                   },
                   {
                     "name": "Crusade Points",
@@ -12260,7 +12287,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Exalted Eightbound Champion; 2-5 Exalted Eightbound\nLoadout: Every model is equipped with: chainblades.\nCosts: 3 models = 130 pts; 6 models = 260 pts; 3 models = 145 pts; 6 models = 275 pts"
+        "comment": "Composition: 1 Exalted Eightbound Champion; 2-5 Exalted Eightbound\nLoadout: Every model is equipped with: chainblades.\nCosts: 3 models = 135 pts; 6 models = 270 pts; 3 models = 150 pts; 6 models = 285 pts"
       },
       {
         "name": "Flesh Hounds",
@@ -12722,6 +12749,30 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Walker",
+            "id": "8d65-0371-3fc2-ad0e",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Chaos",
+            "id": "5904-036f-9f96-2361",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Khorne",
+            "id": "2338-e1b4-4373-1a12",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Vehicle",
+            "id": "82f3-8d1e-f005-16ce",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Daemon",
             "id": "39a6-7e4a-ac52-2dbb",
             "primary": false,
@@ -12734,30 +12785,6 @@
             "targetId": "0830-b621-add3-06f4"
           },
           {
-            "name": "Chaos",
-            "id": "5904-036f-9f96-2361",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Walker",
-            "id": "8d65-0371-3fc2-ad0e",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "82f3-8d1e-f005-16ce",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Khorne",
-            "id": "2338-e1b4-4373-1a12",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
-          },
-          {
             "name": "Faction: World Eaters",
             "id": "9dc7-da6d-e1fc-138e",
             "primary": false,
@@ -12768,7 +12795,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 150
           },
           {
             "name": "Crusade Points",
@@ -13471,7 +13498,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Forgefiend\nLoadout: This model is equipped with: 2 Hades autocannons; 1 Forgefiend jaws.\nCosts: 1 model = 140 pts; 1 model = 155 pts; per Ectoplasma cannon = 5 pts\nELIGIBLE_ENH:9203-85c3-53db-85d1"
+        "comment": "Composition: 1 Forgefiend\nLoadout: This model is equipped with: 2 Hades autocannons; 1 Forgefiend jaws.\nCosts: 1 model = 150 pts; 1 model = 165 pts; per Ectoplasma cannon = 5 pts\nELIGIBLE_ENH:9203-85c3-53db-85d1"
       },
       {
         "name": "Goremongers",
@@ -14495,16 +14522,16 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Khorne",
-            "id": "a28b-5ad9-38c0-3b9e",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
-          },
-          {
             "name": "Helbrute",
             "id": "5fe8-f608-8e90-9705",
             "primary": false,
             "targetId": "735a-5377-6781-4005"
+          },
+          {
+            "name": "Khorne",
+            "id": "a28b-5ad9-38c0-3b9e",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
             "name": "Faction: World Eaters",
@@ -16005,16 +16032,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Daemon",
-            "id": "79b1-a6dd-c298-cce3",
+            "name": "Fly",
+            "id": "096f-d5d0-e753-05d2",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Vehicle",
-            "id": "fc9f-7aee-25b2-ab0d",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Khorne",
@@ -16023,10 +16044,10 @@
             "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
-            "name": "Fly",
-            "id": "096f-d5d0-e753-05d2",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "name": "Vehicle",
+            "id": "fc9f-7aee-25b2-ab0d",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Chaos",
@@ -16041,6 +16062,12 @@
             "targetId": "f344-6797-e7c9-c457"
           },
           {
+            "name": "Daemon",
+            "id": "79b1-a6dd-c298-cce3",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
             "name": "Faction: World Eaters",
             "id": "f2a8-1061-d957-2426",
             "primary": false,
@@ -16051,7 +16078,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 155
           },
           {
             "name": "Crusade Points",
@@ -16504,7 +16531,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Chaos Heldrake\nLoadout: This model is equipped with: Hades autocannon; Heldrake claws.\nCosts: 1 model = 175 pts\nELIGIBLE_ENH:9203-85c3-53db-85d1"
+        "comment": "Composition: 1 Chaos Heldrake\nLoadout: This model is equipped with: Hades autocannon; Heldrake claws.\nCosts: 1 model = 155 pts\nELIGIBLE_ENH:9203-85c3-53db-85d1"
       },
       {
         "name": "Hell Blade [Legends]",
@@ -17568,16 +17595,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "ffae-8d21-804b-254b",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Grenades",
             "id": "8428-bd4c-04b6-6ce6",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Jakhals",
+            "id": "3981-658a-97d1-0768",
+            "primary": false,
+            "targetId": "03ff-872d-a056-ecc6"
           },
           {
             "name": "Khorne",
@@ -17586,10 +17613,10 @@
             "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
-            "name": "Jakhals",
-            "id": "3981-658a-97d1-0768",
-            "primary": false,
-            "targetId": "03ff-872d-a056-ecc6"
+            "name": "Infantry",
+            "id": "ffae-8d21-804b-254b",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Chaos",
@@ -18308,10 +18335,10 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Infantry",
-            "id": "c7a2-7e03-8861-9010",
+            "name": "Chaos",
+            "id": "808b-9e9d-5cc6-7654",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Grenades",
@@ -18320,22 +18347,22 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Chaos",
-            "id": "808b-9e9d-5cc6-7654",
+            "name": "Infantry",
+            "id": "c7a2-7e03-8861-9010",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Khorne",
-            "id": "74e1-2c1f-4cff-1bbd",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Berzerkers",
             "id": "d3c7-486e-017f-4280",
             "primary": false,
             "targetId": "126b-57a1-8062-aa0b"
+          },
+          {
+            "name": "Khorne",
+            "id": "74e1-2c1f-4cff-1bbd",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
             "name": "Khorne Berzerkers",
@@ -18354,7 +18381,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 180
           },
           {
             "name": "Crusade Points",
@@ -19276,7 +19303,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Khorne Berzerker Champion; 9-19 Khorne Berzerkers\nLoadout: Every model is equipped with: bolt pistol; chainblade.\nCosts: 10 models = 170 pts; 20 models = 330 pts"
+        "comment": "Composition: 1 Khorne Berzerker Champion; 9-19 Khorne Berzerkers\nLoadout: Every model is equipped with: bolt pistol; chainblade.\nCosts: 10 models = 180 pts; 20 models = 340 pts"
       },
       {
         "name": "Khorne Lord of Skulls",
@@ -19286,10 +19313,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Titanic",
-            "id": "411b-cbde-0e85-47c2",
+            "name": "Daemon",
+            "id": "aa82-220f-cfe0-9c4f",
             "primary": false,
-            "targetId": "5929-ad51-d006-e008"
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Khorne",
@@ -19298,10 +19325,10 @@
             "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
-            "name": "Frame",
-            "id": "b59f-1136-e351-0b58",
+            "name": "Chaos",
+            "id": "e5b6-2e92-600a-6368",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Towering",
@@ -19310,28 +19337,28 @@
             "targetId": "d666-e2c9-b6cc-5716"
           },
           {
-            "name": "Chaos",
-            "id": "e5b6-2e92-600a-6368",
+            "name": "Titanic",
+            "id": "411b-cbde-0e85-47c2",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "5929-ad51-d006-e008"
           },
           {
-            "name": "Daemon",
-            "id": "aa82-220f-cfe0-9c4f",
+            "name": "Frame",
+            "id": "b59f-1136-e351-0b58",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Lord of Skulls",
-            "id": "1885-bcf4-df55-3749",
-            "primary": false,
-            "targetId": "c00f-f9d3-442f-56d1"
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Vehicle",
             "id": "b93a-414c-8530-4fc3",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Lord of Skulls",
+            "id": "1885-bcf4-df55-3749",
+            "primary": false,
+            "targetId": "c00f-f9d3-442f-56d1"
           },
           {
             "name": "Khorne Lord of Skulls",
@@ -20215,12 +20242,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Khârn the Betrayer",
-            "id": "c1ad-725d-8660-c131",
-            "primary": false,
-            "targetId": "cc80-bc92-6bb7-4a47"
-          },
-          {
             "name": "Infantry",
             "id": "d399-3127-a1c1-fa45",
             "primary": false,
@@ -20233,10 +20254,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Grenades",
-            "id": "5c87-6b8b-c36d-2936",
+            "name": "Khârn the Betrayer",
+            "id": "c1ad-725d-8660-c131",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "cc80-bc92-6bb7-4a47"
+          },
+          {
+            "name": "Khorne",
+            "id": "ab89-c511-fbc9-df29",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
             "name": "Chaos",
@@ -20245,10 +20272,10 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Khorne",
-            "id": "ab89-c511-fbc9-df29",
+            "name": "Grenades",
+            "id": "5c87-6b8b-c36d-2936",
             "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: World Eaters",
@@ -21007,6 +21034,18 @@
             "targetId": "738e-a8a1-7b66-2aca"
           },
           {
+            "name": "Khorne",
+            "id": "3dfe-ed2f-42c5-f954",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Chaos",
+            "id": "b711-7992-550c-2a29",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
             "name": "Mounted",
             "id": "d310-348f-de56-904a",
             "primary": false,
@@ -21017,18 +21056,6 @@
             "id": "7d88-14b6-684c-9136",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Chaos",
-            "id": "b711-7992-550c-2a29",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Khorne",
-            "id": "3dfe-ed2f-42c5-f954",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
             "name": "Faction: World Eaters",
@@ -21373,15 +21400,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "5bb3-1028-3fd7-8cce",
+            "hidden": false,
+            "targetId": "500e-6a92-e526-66ce",
+            "type": "rule"
+          },
+          {
             "name": "Fire Riders",
-            "id": "4859-29c9-3155-3cc4",
+            "id": "5a63-5a6d-aba6-75bb",
             "hidden": false,
             "targetId": "1235-026d-bdc2-1ed9",
             "type": "rule"
           },
           {
             "name": "Bloody Stampede",
-            "id": "2b0e-e92f-a008-b791",
+            "id": "13d5-d736-e222-72c3",
             "hidden": false,
             "targetId": "ad3e-984e-8ade-72d5",
             "type": "rule"
@@ -21414,6 +21448,18 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Lord on Juggernaut",
+            "id": "e18a-b401-fb1f-0ba2",
+            "primary": false,
+            "targetId": "8589-51e7-746d-c10d"
+          },
+          {
+            "name": "Mounted",
+            "id": "6124-a638-118a-e7f6",
+            "primary": false,
+            "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
             "name": "Khorne",
             "id": "d859-ee06-c615-dd65",
             "primary": false,
@@ -21426,18 +21472,6 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Mounted",
-            "id": "6124-a638-118a-e7f6",
-            "primary": false,
-            "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
-            "name": "Lord on Juggernaut",
-            "id": "e18a-b401-fb1f-0ba2",
-            "primary": false,
-            "targetId": "8589-51e7-746d-c10d"
-          },
-          {
             "name": "Faction: World Eaters",
             "id": "0c18-f134-f2d1-273e",
             "primary": false,
@@ -21448,7 +21482,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -21772,8 +21806,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "85ee-4fc7-7ccb-b18b",
-                    "childName": "Exalted Eightbound",
+                    "childId": "98b8-b134-afa2-bedb",
+                    "childName": "Eightbound",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -21781,8 +21815,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "98b8-b134-afa2-bedb",
-                    "childName": "Eightbound",
+                    "childId": "85ee-4fc7-7ccb-b18b",
+                    "childName": "Exalted Eightbound",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -21829,15 +21863,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "d2cf-edd2-6a7d-2b2d",
+            "hidden": false,
+            "targetId": "500e-6a92-e526-66ce",
+            "type": "rule"
+          },
+          {
             "name": "Aggressive Advance",
-            "id": "2a72-d6bc-ab18-68b6",
+            "id": "6c8e-fc89-1e1c-0275",
             "hidden": false,
             "targetId": "de72-afb0-cdf1-18b4",
             "type": "rule"
           },
           {
             "name": "Crush All Who Stand Before Us",
-            "id": "9d69-cee8-ff6b-d8ba",
+            "id": "9343-20b9-c0ee-fcc2",
             "hidden": false,
             "targetId": "1058-97de-842d-c0dd",
             "type": "rule"
@@ -21863,7 +21904,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 World Eaters Lord on Juggernaut\nLoadout: This model is equipped with: plasma pistol; exalted chainblade; bladed horn.\nCosts: 1 model = 95 pts\nELIGIBLE_ENH:1a2b-e5fa-7f96-5b14,a586-d8d7-d03a-9cab,5b35-a446-224a-d336,3240-26b2-e04b-bc48,0282-3089-5efb-7c43,e32b-20e0-ef2b-2834,38f1-94ac-eefd-5493,7ea1-f5e6-4294-1ba6,edb0-83dd-6c64-7387,66d2-f73e-1828-ad2c,2373-d123-a386-7a1b,fd84-bbaf-b1ed-d530"
+        "comment": "Composition: 1 World Eaters Lord on Juggernaut\nLoadout: This model is equipped with: plasma pistol; exalted chainblade; bladed horn.\nCosts: 1 model = 105 pts\nELIGIBLE_ENH:1a2b-e5fa-7f96-5b14,a586-d8d7-d03a-9cab,5b35-a446-224a-d336,3240-26b2-e04b-bc48,0282-3089-5efb-7c43,e32b-20e0-ef2b-2834,38f1-94ac-eefd-5493,7ea1-f5e6-4294-1ba6,edb0-83dd-6c64-7387,66d2-f73e-1828-ad2c,2373-d123-a386-7a1b,fd84-bbaf-b1ed-d530"
       },
       {
         "name": "Master of Executions",
@@ -21879,6 +21920,18 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Khorne",
+            "id": "ad22-d927-158f-4adc",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Chaos",
+            "id": "3fbe-b69a-3033-63ea",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
             "name": "Master of Executions",
             "id": "5f3f-da32-bcd1-957b",
             "primary": false,
@@ -21889,18 +21942,6 @@
             "id": "a640-75ef-b040-fcba",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Chaos",
-            "id": "3fbe-b69a-3033-63ea",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Khorne",
-            "id": "ad22-d927-158f-4adc",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
             "name": "Faction: World Eaters",
@@ -22232,18 +22273,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Maulerfiend",
-            "id": "9572-bf6d-a5b3-7803",
-            "primary": false,
-            "targetId": "650b-9667-caaa-04cd"
-          },
-          {
-            "name": "Daemon",
-            "id": "b4cc-fa0f-0d53-e557",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
             "name": "Khorne",
             "id": "bddd-2c85-5c12-7279",
             "primary": false,
@@ -22254,6 +22283,18 @@
             "id": "3207-8a15-defe-f2ea",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Maulerfiend",
+            "id": "9572-bf6d-a5b3-7803",
+            "primary": false,
+            "targetId": "650b-9667-caaa-04cd"
+          },
+          {
+            "name": "Daemon",
+            "id": "b4cc-fa0f-0d53-e557",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Walker",
@@ -23408,8 +23449,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "98b8-b134-afa2-bedb",
-                    "childName": "Eightbound",
+                    "childId": "85ee-4fc7-7ccb-b18b",
+                    "childName": "Exalted Eightbound",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -23417,8 +23458,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "85ee-4fc7-7ccb-b18b",
-                    "childName": "Exalted Eightbound",
+                    "childId": "98b8-b134-afa2-bedb",
+                    "childName": "Eightbound",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -24118,20 +24159,6 @@
                 ]
               },
               {
-                "name": "Stratagem: DRAWN TO THE SLAUGHTER (2CP)",
-                "id": "7bb5-7732-19c1-3ab9",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Cult of Blood - Strategic Ploy Stratagem | Either player's turn | Any phase]\nWHEN: Any phase.\n\nTARGET: One Jakhals unit from your army that was just destroyed. You can use this Stratagem on that unit even though it was just destroyed.\n\nEFFECT: Add a new unit to your army identical to your destroyed unit, in Strategic Reserves, at its Starting Strength.\n\nRESTRICTIONS: This Stratagem cannot be used to return destroyed Character units to Attached units. You can only use this Stratagem once per battle.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: IN THE SHADOW OF BRASS IDOLS (1CP)",
                 "id": "7dfa-7827-fd51-0432",
                 "hidden": false,
@@ -24141,6 +24168,20 @@
                   {
                     "name": "Description",
                     "$text": "[Cult of Blood - Strategic Ploy Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: Your opponent's Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\nTARGET: One Jakhals or Goremongers unit from your army that was selected as the target as one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, models in your unit have the Feel No Pain 6+ ability. If your unit is within 6\" of one or more friendly World Eaters Monster units, or within 9\" of one or more friendly World Eaters Titanic units, your unit has the Feel No Pain 5+ ability instead.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: DRAWN TO THE SLAUGHTER (2CP)",
+                "id": "7bb5-7732-19c1-3ab9",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Cult of Blood - Strategic Ploy Stratagem | Either player's turn | Any phase]\nWHEN: Any phase.\n\nTARGET: One Jakhals unit from your army that was just destroyed. You can use this Stratagem on that unit even though it was just destroyed.\n\nEFFECT: Add a new unit to your army identical to your destroyed unit, in Strategic Reserves, at its Starting Strength.\n\nRESTRICTIONS: This Stratagem cannot be used to return destroyed Character units to Attached units. You can only use this Stratagem once per battle.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -24245,20 +24286,6 @@
                 ]
               },
               {
-                "name": "Stratagem: SMASH THROUGH (1CP)",
-                "id": "0010-cd08-9f74-5a16",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Goretrack Onslaught - Strategic Ploy Stratagem | Your turn | Movement phase]\nWHEN: Your Movement phase.\n\nTARGET: One World Eaters Vehicle model from your army that has not been selected to move this phase.\n\nEFFECT: Until the end of the phase, each time your unit makes a Normal or Advance move, it can move horizontally through terrain features.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: FULL-THROTTLE ASSAULT (1CP)",
                 "id": "0302-d506-e87b-acec",
                 "hidden": false,
@@ -24282,6 +24309,20 @@
                   {
                     "name": "Description",
                     "$text": "[Goretrack Onslaught - Strategic Ploy Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has shot.\n\nTARGET: One World Eaters Vehicle model from your army that was hit by one or more of the attacking unit's attacks.\n\nEFFECT: Your model can make a Normal move of up to 6\".\n\nRESTRICTIONS: A unit cannot be targeted by this Stratagem and the Fury Unleashed Stratagem in the same phase.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: SMASH THROUGH (1CP)",
+                "id": "0010-cd08-9f74-5a16",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Goretrack Onslaught - Strategic Ploy Stratagem | Your turn | Movement phase]\nWHEN: Your Movement phase.\n\nTARGET: One World Eaters Vehicle model from your army that has not been selected to move this phase.\n\nEFFECT: Until the end of the phase, each time your unit makes a Normal or Advance move, it can move horizontally through terrain features.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -24414,20 +24455,6 @@
                 ]
               },
               {
-                "name": "Stratagem: BLESSING OF BURNING BLOOD (1CP)",
-                "id": "5386-a970-202c-8212",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Khorne Daemonkin - Battle Tactic Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: Your opponent's Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\nTARGET: One Blood Legions unit from your army that is within 6\" of a friendly World Eaters unit that was selected as the target as one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, models in your WORLD EATERS unit have a 5+ invulnerable save. If the Boon of Blood ability is active for your army, then until the end of the phase, models in your WORLD EATERS unit have a 4+ invulnerable save.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: DAEMONIC FURY (1CP)",
                 "id": "07ff-3074-51a3-a439",
                 "hidden": false,
@@ -24437,6 +24464,20 @@
                   {
                     "name": "Description",
                     "$text": "[Khorne Daemonkin - Battle Tactic Stratagem | Either player's turn | Fight phase]\nWHEN: Start of your Fight phase.\n\nTARGET: One Blood Legions unit from your army.\n\nEFFECT: Select one friendly World Eaters unit within 6\" of your unit. Until the end of the turn, melee weapons equipped by models in your WORLD EATERS unit have the [LANCE] ability. If the Daemonic Rage ability is active for your army, then until the end of the phase those melee weapons also have the [TWIN-LINKED] ability.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: BLESSING OF BURNING BLOOD (1CP)",
+                "id": "5386-a970-202c-8212",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Khorne Daemonkin - Battle Tactic Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: Your opponent's Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\nTARGET: One Blood Legions unit from your army that is within 6\" of a friendly World Eaters unit that was selected as the target as one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, models in your WORLD EATERS unit have a 5+ invulnerable save. If the Boon of Blood ability is active for your army, then until the end of the phase, models in your WORLD EATERS unit have a 4+ invulnerable save.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -24456,20 +24497,6 @@
                 ]
               },
               {
-                "name": "Stratagem: MURDER-CALL (1CP)",
-                "id": "71c3-5d95-e2a6-6985",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Khorne Daemonkin - Strategic Ploy Stratagem | Opponent's turn | Fight phase]\nWHEN: End of your opponent's Fight phase.\n\nTARGET: One Blood Legions unit from your army that is on the battlefield and not within Engagement Range of one or more enemy units.\n\nEFFECT: Remove your unit from the battlefield and place it into Strategic Reserves.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: DAEMONTIDE (1CP)",
                 "id": "78db-c04b-2b8d-4506",
                 "hidden": false,
@@ -24478,7 +24505,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Khorne Daemonkin - Strategic Ploy Stratagem | Your turn | Command phase]\nWHEN: Your Command phase.\n\nTARGET: One World Eaters unit from your army.\n\nEFFECT: Select one friendly Blood Legions unit within 6\" of your unit. One destroyed Mounted model, up to D3 destroyed Beast models, or up to D6 destroyed Infantry models are returned to that BLOOD LEGIONS unit with their full wounds remaining.\n\nRESTRICTIONS: This Stratagem cannot be used to return destroyed Character models to Attached units.",
+                    "$text": "[Khorne Daemonkin - Strategic Ploy Stratagem | Your turn | Command phase]\nWHEN: Your Command phase.\n\nTARGET: One World Eaters unit from your army.\n\nEFFECT: Select one friendly BLOOD LEGIONS unit within 6\" of your unit. One destroyed BLOODCRUSHERS model, up to D3 destroyed FLESH HOUNDS models, or up to D6 destroyed BLOODLETTERS models are returned to that BLOOD LEGIONS unit with their full wounds remaining.\n\nRESTRICTIONS: This stratagem cannot be used to return destroyed Character models to Attached units.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -24493,6 +24520,20 @@
                   {
                     "name": "Description",
                     "$text": "[Khorne Daemonkin - Strategic Ploy Stratagem | Either player's turn | Any phase]\nWHEN: Any phase, when the last model in a unit is destroyed, before removing it from play. (If that unit is a Transport, any units embarked within that TRANSPORT model must disembark first.)\n\nTARGET: One Bloodletters unit from your army that is in Reserves.\n\nEFFECT: Set your unit up anywhere on the battlefield wholly within 9\" of that destroyed model and more than 6\" horizontally away from all enemy units, then remove the destroyed model from play.\n\nRESTRICTIONS: You cannot use this Stratagem more than once per battle round.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: MURDER-CALL (1CP)",
+                "id": "71c3-5d95-e2a6-6985",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Khorne Daemonkin - Strategic Ploy Stratagem | Opponent's turn | Fight phase]\nWHEN: End of your opponent's Fight phase.\n\nTARGET: One Blood Legions unit from your army that is on the battlefield and not within Engagement Range of one or more enemy units.\n\nEFFECT: Remove your unit from the battlefield and place it into Strategic Reserves.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -26591,7 +26632,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "LORD ON JUGGERNAUT model only. The bearer has the Deep Strike ability and it has the BLOOD LEGIONS Faction keyword instead of the WORLD EATERS Faction keyword.\n\nLEADER: FLESH HOUNDS, BLOODCRUSHERS",
+                        "$text": "LORD ON JUGGERNAUT model only. The bearer has the Deep Strike ability and it has the BLOOD LEGIONS Faction keyword instead of the WORLD EATERS Faction keyword.\n\nLEADER: BLOODCRUSHERS, FLESH HOUNDS",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]

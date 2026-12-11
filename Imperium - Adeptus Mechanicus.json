@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 25,
+    "revision": 26,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1131,10 +1131,16 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Imperium",
-            "id": "13c8-e8e2-f122-2ba0",
+            "name": "Aircraft",
+            "id": "3a25-df35-270a-e51d",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "63f1-e6e8-f6f6-a4f0"
+          },
+          {
+            "name": "Fly",
+            "id": "6307-7619-a0ea-aa6d",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Skitarii",
@@ -1149,16 +1155,10 @@
             "targetId": "ef9e-e125-75a5-1cfb"
           },
           {
-            "name": "Fly",
-            "id": "6307-7619-a0ea-aa6d",
+            "name": "Imperium",
+            "id": "13c8-e8e2-f122-2ba0",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Aircraft",
-            "id": "3a25-df35-270a-e51d",
-            "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -1582,6 +1582,30 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Fly",
+            "id": "2bf3-2d1d-ca51-e686",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Vehicle",
+            "id": "12ad-5871-2889-5506",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Aircraft",
+            "id": "1ec2-323f-b365-4e0d",
+            "primary": false,
+            "targetId": "63f1-e6e8-f6f6-a4f0"
+          },
+          {
+            "name": "Imperium",
+            "id": "5735-a293-1078-bb42",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Archaeopter Stratoraptor",
             "id": "2801-51db-6fff-4fd9",
             "primary": false,
@@ -1592,30 +1616,6 @@
             "id": "7d2c-2f1f-161c-0bb9",
             "primary": false,
             "targetId": "e751-c870-99e5-ba1f"
-          },
-          {
-            "name": "Imperium",
-            "id": "5735-a293-1078-bb42",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Fly",
-            "id": "2bf3-2d1d-ca51-e686",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Aircraft",
-            "id": "1ec2-323f-b365-4e0d",
-            "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
-          },
-          {
-            "name": "Vehicle",
-            "id": "12ad-5871-2889-5506",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -2127,12 +2127,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "5f42-f608-d028-00f5",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Transport",
             "id": "8df9-8084-a3df-2654",
             "primary": false,
@@ -2161,6 +2155,12 @@
             "id": "7c5b-f666-3c4f-ccef",
             "primary": false,
             "targetId": "3ad9-0aae-b09d-dfc9"
+          },
+          {
+            "name": "Vehicle",
+            "id": "5f42-f608-d028-00f5",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -2618,10 +2618,28 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Mobile",
+            "id": "8fd5-7d22-13fa-90a1",
+            "primary": false,
+            "targetId": "355c-0ee6-3cde-6c71"
+          },
+          {
+            "name": "Monster",
+            "id": "4cba-14be-d87d-b1c7",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
             "name": "Belisarius Cawl",
             "id": "02e8-5ca4-2e9f-076b",
             "primary": false,
             "targetId": "c549-beb3-adbe-49c7"
+          },
+          {
+            "name": "Character",
+            "id": "9123-a9eb-4a26-4ff1",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Cult Mechanicus",
@@ -2640,24 +2658,6 @@
             "id": "3687-fd44-96fd-a296",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Mobile",
-            "id": "8fd5-7d22-13fa-90a1",
-            "primary": false,
-            "targetId": "355c-0ee6-3cde-6c71"
-          },
-          {
-            "name": "Character",
-            "id": "9123-a9eb-4a26-4ff1",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Monster",
-            "id": "4cba-14be-d87d-b1c7",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -3068,22 +3068,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "eb2f-ad4f-9fad-d1db",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Imperium",
-            "id": "b134-f480-6c66-6ff4",
+            "name": "Electro-Priests",
+            "id": "b278-85f3-0e06-4089",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Cult Mechanicus",
-            "id": "0573-5178-a645-f5ad",
-            "primary": false,
-            "targetId": "d8eb-6600-c72c-9c45"
+            "targetId": "b335-7ccd-8fd5-1e82"
           },
           {
             "name": "Corpuscarii",
@@ -3092,10 +3080,22 @@
             "targetId": "199c-c327-9ca9-8882"
           },
           {
-            "name": "Electro-Priests",
-            "id": "b278-85f3-0e06-4089",
+            "name": "Cult Mechanicus",
+            "id": "0573-5178-a645-f5ad",
             "primary": false,
-            "targetId": "b335-7ccd-8fd5-1e82"
+            "targetId": "d8eb-6600-c72c-9c45"
+          },
+          {
+            "name": "Imperium",
+            "id": "b134-f480-6c66-6ff4",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Infantry",
+            "id": "eb2f-ad4f-9fad-d1db",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Corpuscarii Electro-priests",
@@ -3495,10 +3495,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Legio Cybernetica",
-            "id": "e1e8-0c68-a13f-727e",
+            "name": "Vehicle",
+            "id": "5325-ea1c-fb94-e0b7",
             "primary": false,
-            "targetId": "5818-5900-f411-c9c0"
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Imperium",
@@ -3507,10 +3507,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Cybernetica Datasmith",
-            "id": "9a3b-da27-42ae-127e",
+            "name": "Legio Cybernetica",
+            "id": "e1e8-0c68-a13f-727e",
             "primary": false,
-            "targetId": "d0d8-4a56-2897-37e1"
+            "targetId": "5818-5900-f411-c9c0"
           },
           {
             "name": "Tech-Priest",
@@ -3519,10 +3519,10 @@
             "targetId": "59a9-b5cc-7c11-aaad"
           },
           {
-            "name": "Vehicle",
-            "id": "5325-ea1c-fb94-e0b7",
+            "name": "Cybernetica Datasmith",
+            "id": "9a3b-da27-42ae-127e",
             "primary": false,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "d0d8-4a56-2897-37e1"
           },
           {
             "name": "Support",
@@ -3860,22 +3860,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "5fa5-e325-83ce-5b39",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Imperium",
-            "id": "df8e-88e2-c003-4048",
+            "name": "Fulgurite",
+            "id": "52f4-1af3-6edf-a31b",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Cult Mechanicus",
-            "id": "5ae1-d9fa-0775-de54",
-            "primary": false,
-            "targetId": "d8eb-6600-c72c-9c45"
+            "targetId": "6b69-c037-e59c-2eea"
           },
           {
             "name": "Electro-Priests",
@@ -3884,10 +3872,22 @@
             "targetId": "b335-7ccd-8fd5-1e82"
           },
           {
-            "name": "Fulgurite",
-            "id": "52f4-1af3-6edf-a31b",
+            "name": "Imperium",
+            "id": "df8e-88e2-c003-4048",
             "primary": false,
-            "targetId": "6b69-c037-e59c-2eea"
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Infantry",
+            "id": "5fa5-e325-83ce-5b39",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Cult Mechanicus",
+            "id": "5ae1-d9fa-0775-de54",
+            "primary": false,
+            "targetId": "d8eb-6600-c72c-9c45"
           },
           {
             "name": "Fulgurite Electro-priests",
@@ -5139,6 +5139,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Ironstrider Ballistarii",
+            "id": "11dd-8c41-b7e0-1c77",
+            "primary": false,
+            "targetId": "f51c-7689-8ecb-dee1"
+          },
+          {
             "name": "Skitarii",
             "id": "cfd7-e30d-10e1-f7a3",
             "primary": false,
@@ -5167,12 +5173,6 @@
             "id": "915c-bbb1-a329-7661",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Ironstrider Ballistarii",
-            "id": "11dd-8c41-b7e0-1c77",
-            "primary": false,
-            "targetId": "f51c-7689-8ecb-dee1"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -5760,22 +5760,22 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "493d-ff34-fa9f-76c2",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Walker",
-            "id": "cd41-555d-6804-7224",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
             "name": "Imperium",
             "id": "e162-0e32-1ae8-7b40",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Kastelan Robots",
+            "id": "b7ac-f7fa-2846-10d2",
+            "primary": false,
+            "targetId": "5c1c-b5ec-dc7a-3afa"
+          },
+          {
+            "name": "Vehicle",
+            "id": "493d-ff34-fa9f-76c2",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Legio Cybernetica",
@@ -5784,10 +5784,10 @@
             "targetId": "5818-5900-f411-c9c0"
           },
           {
-            "name": "Kastelan Robots",
-            "id": "b7ac-f7fa-2846-10d2",
+            "name": "Walker",
+            "id": "cd41-555d-6804-7224",
             "primary": false,
-            "targetId": "5c1c-b5ec-dc7a-3afa"
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -6614,10 +6614,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Breachers",
-            "id": "e40b-3c53-fcb8-99cc",
+            "name": "Infantry",
+            "id": "b177-36b1-6944-d27c",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Kataphron",
+            "id": "1046-5a8a-47d6-52e7",
             "primary": false,
-            "targetId": "8d45-5af9-30e1-9115"
+            "targetId": "299e-7eb5-e4f8-c2da"
           },
           {
             "name": "Cult Mechanicus",
@@ -6632,16 +6638,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Kataphron",
-            "id": "1046-5a8a-47d6-52e7",
+            "name": "Breachers",
+            "id": "e40b-3c53-fcb8-99cc",
             "primary": false,
-            "targetId": "299e-7eb5-e4f8-c2da"
-          },
-          {
-            "name": "Infantry",
-            "id": "b177-36b1-6944-d27c",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "8d45-5af9-30e1-9115"
           },
           {
             "name": "Kataphron Breachers",
@@ -7228,12 +7228,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Destroyers",
-            "id": "9ca4-99ef-ce9b-7676",
-            "primary": false,
-            "targetId": "dfc9-b40e-030b-f8fc"
-          },
-          {
             "name": "Infantry",
             "id": "abe4-c038-dca3-5bfa",
             "primary": true,
@@ -7256,6 +7250,12 @@
             "id": "7613-c2ed-bee7-5747",
             "primary": false,
             "targetId": "299e-7eb5-e4f8-c2da"
+          },
+          {
+            "name": "Destroyers",
+            "id": "9ca4-99ef-ce9b-7676",
+            "primary": false,
+            "targetId": "dfc9-b40e-030b-f8fc"
           },
           {
             "name": "Kataphron Destroyers",
@@ -7936,6 +7936,12 @@
             "targetId": "a859-7296-241a-728c"
           },
           {
+            "name": "Vehicle",
+            "id": "7399-cf22-f03b-6b0b",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Smoke",
             "id": "2b52-336b-5bd5-dc2c",
             "primary": false,
@@ -7958,12 +7964,6 @@
             "id": "85b4-5acd-37e8-3b28",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "7399-cf22-f03b-6b0b",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -8886,10 +8886,28 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Skystalkers",
+            "id": "f2a9-ca38-1991-0e65",
+            "primary": false,
+            "targetId": "b8cc-14ec-d445-0dc8"
+          },
+          {
+            "name": "Imperium",
+            "id": "af07-41a1-b36f-88e1",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Infantry",
             "id": "7459-005a-0f41-ab43",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Fly",
+            "id": "1667-40e6-314d-1538",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Jump Pack",
@@ -8904,18 +8922,6 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Imperium",
-            "id": "af07-41a1-b36f-88e1",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Fly",
-            "id": "1667-40e6-314d-1538",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
             "name": "Skitarii",
             "id": "f46c-2156-8871-5a65",
             "primary": false,
@@ -8926,12 +8932,6 @@
             "id": "d8d1-ceca-bbd9-31fb",
             "primary": false,
             "targetId": "38b4-4aa3-43cf-efa0"
-          },
-          {
-            "name": "Skystalkers",
-            "id": "f2a9-ca38-1991-0e65",
-            "primary": false,
-            "targetId": "b8cc-14ec-d445-0dc8"
           },
           {
             "name": "Pteraxii Skystalkers",
@@ -9453,6 +9453,18 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Pteraxii",
+            "id": "8a33-ff60-0f09-64db",
+            "primary": false,
+            "targetId": "38b4-4aa3-43cf-efa0"
+          },
+          {
+            "name": "Jump Pack",
+            "id": "d3d3-a531-3568-e688",
+            "primary": false,
+            "targetId": "dda2-bb0a-215e-ad9c"
+          },
+          {
             "name": "Infantry",
             "id": "9ac3-36c4-d454-af72",
             "primary": true,
@@ -9465,10 +9477,10 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Jump Pack",
-            "id": "d3d3-a531-3568-e688",
+            "name": "Sterylizors",
+            "id": "4677-f75a-5d57-1ce2",
             "primary": false,
-            "targetId": "dda2-bb0a-215e-ad9c"
+            "targetId": "e226-a309-9a67-094e"
           },
           {
             "name": "Imperium",
@@ -9481,18 +9493,6 @@
             "id": "7bd4-b993-f765-ba36",
             "primary": false,
             "targetId": "e751-c870-99e5-ba1f"
-          },
-          {
-            "name": "Pteraxii",
-            "id": "8a33-ff60-0f09-64db",
-            "primary": false,
-            "targetId": "38b4-4aa3-43cf-efa0"
-          },
-          {
-            "name": "Sterylizors",
-            "id": "4677-f75a-5d57-1ce2",
-            "primary": false,
-            "targetId": "e226-a309-9a67-094e"
           },
           {
             "name": "Pteraxii Sterylizors",
@@ -10014,16 +10014,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "e04c-5d11-3045-e710",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Imperium",
-            "id": "61cf-79d5-7a23-b51f",
+            "name": "Secutarii Hoplites",
+            "id": "5063-2d7c-d86d-2b39",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "0084-5efb-7a2d-9924"
           },
           {
             "name": "Skitarii",
@@ -10032,10 +10026,16 @@
             "targetId": "e751-c870-99e5-ba1f"
           },
           {
-            "name": "Secutarii Hoplites",
-            "id": "5063-2d7c-d86d-2b39",
+            "name": "Imperium",
+            "id": "61cf-79d5-7a23-b51f",
             "primary": false,
-            "targetId": "0084-5efb-7a2d-9924"
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Infantry",
+            "id": "e04c-5d11-3045-e710",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -10880,28 +10880,28 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "f7d0-f4a9-1fe4-6c1a",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Skitarii",
             "id": "bfa5-ed9c-5510-f451",
             "primary": false,
             "targetId": "e751-c870-99e5-ba1f"
           },
           {
-            "name": "Secutarii Peltasts",
-            "id": "8d8d-90ac-7fd7-83b1",
-            "primary": false,
-            "targetId": "47e0-c295-0d75-f947"
-          },
-          {
             "name": "Imperium",
             "id": "a31f-93d8-16fb-fedb",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Infantry",
+            "id": "f7d0-f4a9-1fe4-6c1a",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Secutarii Peltasts",
+            "id": "8d8d-90ac-7fd7-83b1",
+            "primary": false,
+            "targetId": "47e0-c295-0d75-f947"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -11788,28 +11788,28 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Mounted",
-            "id": "1824-20b7-2e0f-dbb9",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
             "name": "Imperium",
             "id": "e225-85eb-ed7b-fc04",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Serberys Raiders",
-            "id": "4590-049f-eb46-29b0",
-            "primary": false,
-            "targetId": "d5f8-fe0a-ac7e-f504"
+            "name": "Mounted",
+            "id": "1824-20b7-2e0f-dbb9",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Skitarii",
             "id": "a47a-6bdf-1424-94a6",
             "primary": false,
             "targetId": "e751-c870-99e5-ba1f"
+          },
+          {
+            "name": "Serberys Raiders",
+            "id": "4590-049f-eb46-29b0",
+            "primary": false,
+            "targetId": "d5f8-fe0a-ac7e-f504"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -12334,10 +12334,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Skitarii",
-            "id": "e132-a677-8772-72c1",
-            "primary": false,
-            "targetId": "e751-c870-99e5-ba1f"
+            "name": "Mounted",
+            "id": "5400-1c23-172e-fab1",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Imperium",
@@ -12346,10 +12346,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Mounted",
-            "id": "5400-1c23-172e-fab1",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
+            "name": "Skitarii",
+            "id": "e132-a677-8772-72c1",
+            "primary": false,
+            "targetId": "e751-c870-99e5-ba1f"
           },
           {
             "name": "Serberys Sulphurhounds",
@@ -13759,22 +13759,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Skitarii",
-            "id": "9c6a-b574-92ab-f69c",
-            "primary": false,
-            "targetId": "e751-c870-99e5-ba1f"
-          },
-          {
-            "name": "Infantry",
-            "id": "f91d-1a8b-a08c-93e1",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Imperium",
             "id": "0725-1728-aa1d-dc41",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Skitarii",
+            "id": "9c6a-b574-92ab-f69c",
+            "primary": false,
+            "targetId": "e751-c870-99e5-ba1f"
           },
           {
             "name": "Sicarian",
@@ -13787,6 +13781,12 @@
             "id": "44b0-c0c4-9dfb-d618",
             "primary": false,
             "targetId": "b9b1-18c6-37cf-04da"
+          },
+          {
+            "name": "Infantry",
+            "id": "f91d-1a8b-a08c-93e1",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Sicarian Infiltrators",
@@ -14388,16 +14388,10 @@
             "targetId": "e7c2-32b2-983d-ad33"
           },
           {
-            "name": "Sicarian",
-            "id": "dc11-b10a-f7d8-8332",
-            "primary": false,
-            "targetId": "6185-9895-1ced-67b7"
-          },
-          {
-            "name": "Skitarii",
-            "id": "5728-ff35-bc87-698e",
-            "primary": false,
-            "targetId": "e751-c870-99e5-ba1f"
+            "name": "Infantry",
+            "id": "445b-f872-0d38-ec03",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Imperium",
@@ -14406,10 +14400,16 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Infantry",
-            "id": "445b-f872-0d38-ec03",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Skitarii",
+            "id": "5728-ff35-bc87-698e",
+            "primary": false,
+            "targetId": "e751-c870-99e5-ba1f"
+          },
+          {
+            "name": "Sicarian",
+            "id": "dc11-b10a-f7d8-8332",
+            "primary": false,
+            "targetId": "6185-9895-1ced-67b7"
           },
           {
             "name": "Sicarian Ruststalkers",
@@ -15059,16 +15059,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Skitarii",
-            "id": "1ea1-d965-9fa0-abab",
+            "name": "Marshal",
+            "id": "7213-029f-90d8-c60f",
             "primary": false,
-            "targetId": "e751-c870-99e5-ba1f"
-          },
-          {
-            "name": "Imperium",
-            "id": "a36c-d228-4d39-e058",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "a811-1de6-c36e-dd57"
           },
           {
             "name": "Infantry",
@@ -15077,10 +15071,16 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Marshal",
-            "id": "7213-029f-90d8-c60f",
+            "name": "Imperium",
+            "id": "a36c-d228-4d39-e058",
             "primary": false,
-            "targetId": "a811-1de6-c36e-dd57"
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Skitarii",
+            "id": "1ea1-d965-9fa0-abab",
+            "primary": false,
+            "targetId": "e751-c870-99e5-ba1f"
           },
           {
             "name": "Support",
@@ -15475,28 +15475,28 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Infantry",
-            "id": "a1fe-3aaf-4e48-a1a7",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Imperium",
             "id": "19da-97aa-7d93-2e13",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Skitarii",
-            "id": "851b-7725-46e5-47d6",
+            "name": "Infantry",
+            "id": "a1fe-3aaf-4e48-a1a7",
             "primary": false,
-            "targetId": "e751-c870-99e5-ba1f"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Rangers",
             "id": "a57a-e60d-60ac-3d9c",
             "primary": false,
             "targetId": "fffa-9163-e683-c2b0"
+          },
+          {
+            "name": "Skitarii",
+            "id": "851b-7725-46e5-47d6",
+            "primary": false,
+            "targetId": "e751-c870-99e5-ba1f"
           },
           {
             "name": "Skitarii Rangers",
@@ -16586,10 +16586,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Imperium",
-            "id": "eb8b-a73b-91c5-3b15",
+            "name": "Vanguard",
+            "id": "e797-0a31-fb79-6f1e",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "bf1c-8e61-6660-3572"
           },
           {
             "name": "Skitarii",
@@ -16598,10 +16598,10 @@
             "targetId": "e751-c870-99e5-ba1f"
           },
           {
-            "name": "Vanguard",
-            "id": "e797-0a31-fb79-6f1e",
+            "name": "Imperium",
+            "id": "eb8b-a73b-91c5-3b15",
             "primary": false,
-            "targetId": "bf1c-8e61-6660-3572"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Skitarii Vanguard",
@@ -17678,22 +17678,10 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Skorpius Disintegrator",
-            "id": "d05e-daf3-9aea-a347",
+            "name": "Skitarii",
+            "id": "397a-8edd-cbdb-b57b",
             "primary": false,
-            "targetId": "0047-1c60-454e-c5b2"
-          },
-          {
-            "name": "Vehicle",
-            "id": "de03-a856-9378-a348",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Imperium",
-            "id": "dee0-e911-6c67-70ed",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "e751-c870-99e5-ba1f"
           },
           {
             "name": "Frame",
@@ -17702,10 +17690,22 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Skitarii",
-            "id": "397a-8edd-cbdb-b57b",
+            "name": "Imperium",
+            "id": "dee0-e911-6c67-70ed",
             "primary": false,
-            "targetId": "e751-c870-99e5-ba1f"
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Vehicle",
+            "id": "de03-a856-9378-a348",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Skorpius Disintegrator",
+            "id": "d05e-daf3-9aea-a347",
+            "primary": false,
+            "targetId": "0047-1c60-454e-c5b2"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -18264,22 +18264,16 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Smoke",
-            "id": "4539-305a-df0d-5962",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
             "name": "Skorpius Dunerider",
             "id": "0df2-ec10-c807-e9e5",
             "primary": false,
             "targetId": "bcb7-b605-745d-c2fb"
           },
           {
-            "name": "Transport",
-            "id": "cbdb-df8c-fb6d-b991",
+            "name": "Smoke",
+            "id": "4539-305a-df0d-5962",
             "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Skitarii",
@@ -18288,22 +18282,28 @@
             "targetId": "e751-c870-99e5-ba1f"
           },
           {
-            "name": "Imperium",
-            "id": "3ec0-3675-cfb5-1e9e",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Frame",
             "id": "1fc7-4012-b6d5-d764",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
+            "name": "Imperium",
+            "id": "3ec0-3675-cfb5-1e9e",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Vehicle",
             "id": "e516-f82d-7e9b-19a9",
             "primary": false,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Transport",
+            "id": "cbdb-df8c-fb6d-b991",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -19172,22 +19172,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Dragoons With Taser Lances",
-            "id": "d248-b799-4d76-9c0a",
+            "name": "Sydonian",
+            "id": "1c7f-fdc6-8b8a-e5aa",
             "primary": false,
-            "targetId": "61ca-ee4d-748b-f3d8"
-          },
-          {
-            "name": "Vehicle",
-            "id": "a0de-340a-acb9-acee",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Imperium",
-            "id": "fde4-1eb9-3f73-4e66",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "be1e-d9de-f5d7-35a2"
           },
           {
             "name": "Skitarii",
@@ -19196,10 +19184,16 @@
             "targetId": "e751-c870-99e5-ba1f"
           },
           {
-            "name": "Sydonian",
-            "id": "1c7f-fdc6-8b8a-e5aa",
+            "name": "Imperium",
+            "id": "fde4-1eb9-3f73-4e66",
             "primary": false,
-            "targetId": "be1e-d9de-f5d7-35a2"
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Smoke",
+            "id": "76c3-1f0a-209c-cee5",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Walker",
@@ -19208,10 +19202,16 @@
             "targetId": "6dda-e157-334d-e93a"
           },
           {
-            "name": "Smoke",
-            "id": "76c3-1f0a-209c-cee5",
+            "name": "Vehicle",
+            "id": "a0de-340a-acb9-acee",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Dragoons With Taser Lances",
+            "id": "d248-b799-4d76-9c0a",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "61ca-ee4d-748b-f3d8"
           },
           {
             "name": "Sydonian Dragoons With Taser Lances",
@@ -20240,16 +20240,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Dominus",
-            "id": "dd54-77cb-72b7-afea",
-            "primary": false,
-            "targetId": "af4c-b971-a31c-669c"
-          },
-          {
             "name": "Tech-Priest",
             "id": "b877-203a-59de-0441",
             "primary": false,
             "targetId": "59a9-b5cc-7c11-aaad"
+          },
+          {
+            "name": "Dominus",
+            "id": "dd54-77cb-72b7-afea",
+            "primary": false,
+            "targetId": "af4c-b971-a31c-669c"
           },
           {
             "name": "Cult Mechanicus",
@@ -21152,10 +21152,22 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Cult Mechanicus",
+            "id": "d385-f6dd-6a72-751e",
+            "primary": false,
+            "targetId": "d8eb-6600-c72c-9c45"
+          },
+          {
             "name": "Enginseer",
             "id": "6332-d1ff-7875-5b20",
             "primary": false,
             "targetId": "b542-9df6-771e-b8ff"
+          },
+          {
+            "name": "Tech-Priest",
+            "id": "2aaa-fba1-7ab0-05bd",
+            "primary": false,
+            "targetId": "59a9-b5cc-7c11-aaad"
           },
           {
             "name": "Infantry",
@@ -21168,18 +21180,6 @@
             "id": "9016-48e8-5704-366f",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Cult Mechanicus",
-            "id": "d385-f6dd-6a72-751e",
-            "primary": false,
-            "targetId": "d8eb-6600-c72c-9c45"
-          },
-          {
-            "name": "Tech-Priest",
-            "id": "2aaa-fba1-7ab0-05bd",
-            "primary": false,
-            "targetId": "59a9-b5cc-7c11-aaad"
           },
           {
             "name": "Tech-priest Enginseer",
@@ -21670,6 +21670,12 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
+            "name": "Cult Mechanicus",
+            "id": "72a3-dd02-33a5-97dd",
+            "primary": false,
+            "targetId": "d8eb-6600-c72c-9c45"
+          },
+          {
             "name": "Imperium",
             "id": "f5f2-f158-bb45-4845",
             "primary": false,
@@ -21686,12 +21692,6 @@
             "id": "4275-a9df-e7e7-2fb7",
             "primary": false,
             "targetId": "59a9-b5cc-7c11-aaad"
-          },
-          {
-            "name": "Cult Mechanicus",
-            "id": "72a3-dd02-33a5-97dd",
-            "primary": false,
-            "targetId": "d8eb-6600-c72c-9c45"
           },
           {
             "name": "Tech-priest Manipulus",
@@ -22315,10 +22315,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Imperium",
-            "id": "f470-b2a4-d787-1519",
+            "name": "Infantry",
+            "id": "4e80-e914-ae19-ab88",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Tech-Priest",
@@ -22327,16 +22327,16 @@
             "targetId": "59a9-b5cc-7c11-aaad"
           },
           {
-            "name": "Infantry",
-            "id": "4e80-e914-ae19-ab88",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Cult Mechanicus",
             "id": "8447-c56b-6e31-cb8b",
             "primary": false,
             "targetId": "d8eb-6600-c72c-9c45"
+          },
+          {
+            "name": "Imperium",
+            "id": "f470-b2a4-d787-1519",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Technoarcheologist",
@@ -22776,10 +22776,16 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Transport",
-            "id": "a8a5-5f63-16da-aab6",
+            "name": "Terrax-pattern Termite",
+            "id": "aef0-9c0b-35bc-3733",
             "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
+            "targetId": "7248-941b-b903-35e2"
+          },
+          {
+            "name": "Vehicle",
+            "id": "fa3a-18c3-b469-e706",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Frame",
@@ -22794,16 +22800,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Vehicle",
-            "id": "fa3a-18c3-b469-e706",
+            "name": "Transport",
+            "id": "a8a5-5f63-16da-aab6",
             "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Terrax-pattern Termite",
-            "id": "aef0-9c0b-35bc-3733",
-            "primary": false,
-            "targetId": "7248-941b-b903-35e2"
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Faction: Adeptus Mechanicus",

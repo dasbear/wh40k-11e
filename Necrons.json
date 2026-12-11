@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 32,
+    "revision": 33,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -815,7 +815,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Overlord with translocation shroud",
+        "name": "Overlord with Translocation Shroud",
         "id": "a402-3b08-b893-ac2d",
         "hidden": false,
         "import": true,
@@ -1137,12 +1137,6 @@
         "description": "If your army includes this model, after both players have deployed their armies, select up to three NECRONS units from your army and redeploy them. When doing so, any of those units can be placed into Strategic Reserves, regardless of how many units are already in Strategic Reserves."
       },
       {
-        "name": "Grand Strategist",
-        "id": "9919-ba49-1923-44d8",
-        "hidden": false,
-        "description": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP."
-      },
-      {
         "name": "Gravitational Field",
         "id": "566d-764e-81da-0d36",
         "hidden": false,
@@ -1246,9 +1240,9 @@
       },
       {
         "name": "Malevolent Arcing",
-        "id": "d50d-d9d2-211d-a0d7",
+        "id": "2c19-01e4-9668-7e4e",
         "hidden": false,
-        "description": "In your Shooting phase, each time you select a target for this model's twin tesla destructor, roll one D6 for the target unit and one D6 for every other enemy unit within 3\" of the target unit. On a 5+, the unit being rolled for is struck by arcing energies; after resolving all of this model's attacks against the target unit, each unit struck by arcing energies suffers D3 mortal wounds."
+        "description": "In your Shooting phase, after this model has shot, select up to one enemy unit hit by an attack made by this model's Twin Tesla Destructor this phase. Roll one D6 for that enemy unit and one D6 for every other enemy unit within 3\" of the target unit. On a 5+, the unit being rolled for is struck by arcing energies; after resolving all of this model's attacks against the target unit, each unit struck by arcing energies suffers D3 mortal wounds."
       },
       {
         "name": "Master Chronomancer",
@@ -1279,12 +1273,6 @@
         "id": "06f0-bf3e-13cc-102a",
         "hidden": false,
         "description": "Once per turn, in your opponent's Shooting phase, when an enemy unit makes a ranged attack that targets a friendly NECRONS unit within 3\" of a model with this ability, after that enemy unit has shot, one model with this ability that is within 3\" of that target can shoot as if it were your Shooting phase, but it must target only that enemy unit when doing so, and can only do so if that enemy unit is an eligible target."
-      },
-      {
-        "name": "My Will Be Done",
-        "id": "90e7-64f0-7a69-25db",
-        "hidden": false,
-        "description": "Once per battle round, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP."
       },
       {
         "name": "Nanoscarab Reanimation Beam (Aura)",
@@ -1372,9 +1360,9 @@
       },
       {
         "name": "Reanimation Protocols",
-        "id": "a7dd-217c-5b54-02db",
+        "id": "3d9a-eef3-b866-c747",
         "hidden": false,
-        "description": "If your Army Faction is NECRONS, at the end of your Command phase, each friendly unit with this ability that is on the battlefield activates its Reanimation Protocols:\n\n- When a unit's Reanimation Protocols activate, that unit heals D3 wounds.\n\nExample: A unit of Lokhust Destroyers (which have a Wounds characteristic of 3) activates its Reanimation Protocols. The unit had a Starting Strength of 3, but currently contains 2 models, and one of those models has lost 1 wound. A 3 is rolled to see how many wounds are reanimated. The first of these reanimated wounds restores the wounded Lokhust Destroyer back to 3 wounds. The second of these reanimated wounds returns the destroyed Lokhust Destroyer to the battlefield with 1 wound remaining. The third of these reanimated wounds restores one of the remaining lost wounds to the same Lokhust Destroyer that was just returned. The unit now contains 3 models, two of which have 3 wounds remaining and one of which has 2 wounds remaining."
+        "description": "If your Army Faction is NECRONS, in your Command phase, each friendly unit with this ability that is on the battlefield activates its Reanimation Protocols:\n\n- When a unit's Reanimation Protocols activate, that unit heals D3 wounds.\n\nExample: A unit of Lokhust Destroyers (which have a Wounds characteristic of 3) activates its Reanimation Protocols. The unit had a Starting Strength of 3, but currently contains 2 models, and one of those models has lost 1 wound. A 3 is rolled to see how many wounds are reanimated. The first of these reanimated wounds restores the wounded Lokhust Destroyer back to 3 wounds. The second of these reanimated wounds returns the destroyed Lokhust Destroyer to the battlefield with 1 wound remaining. The third of these reanimated wounds restores one of the remaining lost wounds to the same Lokhust Destroyer that was just returned. The unit now contains 3 models, two of which have 3 wounds remaining and one of which has 2 wounds remaining."
       },
       {
         "name": "Relentless Combatants",
@@ -1419,6 +1407,12 @@
         "description": "You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that stratagem this phase. If you do:\n\n- That use is -1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase."
       },
       {
+        "name": "Strategic Commander",
+        "id": "603c-dbf2-8f49-523e",
+        "hidden": false,
+        "description": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1 CP."
+      },
+      {
         "name": "Surrogate Hosts",
         "id": "a4bd-3787-a393-205d",
         "hidden": false,
@@ -1429,6 +1423,12 @@
         "id": "8e23-77cc-c5b7-5d6f",
         "hidden": false,
         "description": "Each time a CRYPTOTHRALL model in this unit is destroyed by a melee attack, if that model has not fought this phase, roll one D6: on a 2+, do not remove it from play. The destroyed model can fight after the attacking model's unit has finished making its attacks, and it is then removed from play."
+      },
+      {
+        "name": "Tactical Leader (Once per battle round, per army)",
+        "id": "24f3-2da7-4a5a-72b8",
+        "hidden": false,
+        "description": "When you target this unit with a core stratagem, that use is -1 CP."
       },
       {
         "name": "Targeting Relay",
@@ -1675,6 +1675,12 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Annihilation Barge",
+            "id": "d34e-fa4b-8c09-0f8a",
+            "primary": false,
+            "targetId": "1ea0-d846-f1fa-db69"
+          },
+          {
             "name": "Fly",
             "id": "3f26-0ba5-672a-0f3a",
             "primary": false,
@@ -1685,12 +1691,6 @@
             "id": "bef4-3e68-15b8-2aa8",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Annihilation Barge",
-            "id": "d34e-fa4b-8c09-0f8a",
-            "primary": false,
-            "targetId": "1ea0-d846-f1fa-db69"
           },
           {
             "name": "Vehicle",
@@ -1934,16 +1934,16 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "0315-87d4-450d-07f3",
+            "id": "0543-3f9b-44bf-2a58",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
             "name": "Malevolent Arcing",
-            "id": "7814-93e5-3d46-b22f",
+            "id": "1d8d-a4e7-5723-132a",
             "hidden": false,
-            "targetId": "d50d-d9d2-211d-a0d7",
+            "targetId": "2c19-01e4-9668-7e4e",
             "type": "rule"
           }
         ],
@@ -2190,12 +2190,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Infantry",
-            "id": "6d40-bb1d-4458-82ab",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Character",
             "id": "defa-f482-4b27-0150",
             "primary": false,
@@ -2212,6 +2206,12 @@
             "id": "82d3-66c7-e996-9491",
             "primary": false,
             "targetId": "abfd-29fe-40ba-d38c"
+          },
+          {
+            "name": "Infantry",
+            "id": "6d40-bb1d-4458-82ab",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Necrons",
@@ -2507,9 +2507,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "f940-ebb2-e6d0-64ea",
+            "id": "a5da-13ad-717e-9629",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -2554,16 +2554,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Monster",
+            "id": "c8d6-653c-f5d6-9ab4",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
             "name": "Character",
             "id": "06d2-dc7f-7f20-9294",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Fly",
-            "id": "ab32-39c5-0fd4-cb14",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "C'tan Shard of the Deceiver",
@@ -2572,10 +2572,10 @@
             "targetId": "7b8f-bc04-c477-9993"
           },
           {
-            "name": "Monster",
-            "id": "c8d6-653c-f5d6-9ab4",
+            "name": "Fly",
+            "id": "ab32-39c5-0fd4-cb14",
             "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Faction: Necrons",
@@ -2829,9 +2829,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "3ca8-0194-279c-d7d1",
+            "id": "5418-37c6-af81-33cf",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -2865,6 +2865,12 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Fly",
+            "id": "5be8-ce4d-da61-1987",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
             "name": "C'tan Shard of the Nightbringer",
             "id": "9f82-7065-ece2-a1fe",
             "primary": false,
@@ -2881,12 +2887,6 @@
             "id": "dcfa-ddda-981f-fbd0",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Fly",
-            "id": "5be8-ce4d-da61-1987",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Faction: Necrons",
@@ -3177,9 +3177,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "cb9e-f63e-54d0-75ea",
+            "id": "05b0-424a-4fa5-e28e",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -3219,12 +3219,6 @@
             "targetId": "07a1-b1d4-b277-e207"
           },
           {
-            "name": "Monster",
-            "id": "bdc2-cef9-99ae-f686",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
             "name": "Character",
             "id": "302a-3a91-4172-9317",
             "primary": false,
@@ -3235,6 +3229,12 @@
             "id": "5654-ba07-bf59-d2a6",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Monster",
+            "id": "bdc2-cef9-99ae-f686",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Faction: Necrons",
@@ -3613,9 +3613,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "6104-5b6f-425b-9d87",
+            "id": "393c-f79f-9b23-e527",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -3649,10 +3649,10 @@
             "targetId": "1e58-13b2-cddf-5d17"
           },
           {
-            "name": "Acanthrites",
-            "id": "4340-b37d-d09c-a24d",
+            "name": "Fly",
+            "id": "332b-bb82-9d4a-73f6",
             "primary": false,
-            "targetId": "9006-3c77-1003-2b4d"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Canoptek",
@@ -3661,10 +3661,10 @@
             "targetId": "24c5-02ec-16c9-be72"
           },
           {
-            "name": "Fly",
-            "id": "332b-bb82-9d4a-73f6",
+            "name": "Acanthrites",
+            "id": "4340-b37d-d09c-a24d",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "9006-3c77-1003-2b4d"
           },
           {
             "name": "Canoptek Acanthrites",
@@ -3931,9 +3931,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "d5bc-d5ad-e6f6-fdfb",
+            "id": "d7d8-4602-398f-b379",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -4081,28 +4081,28 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "a311-879f-58d9-f674",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Walker",
             "id": "4944-2d50-12fc-b4d2",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
           },
           {
-            "name": "Doomstalker",
-            "id": "e073-59e1-0324-a2e4",
-            "primary": false,
-            "targetId": "433a-95ba-677f-18c7"
+            "name": "Vehicle",
+            "id": "a311-879f-58d9-f674",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Canoptek",
             "id": "26f2-dfcc-6ee6-112d",
             "primary": false,
             "targetId": "24c5-02ec-16c9-be72"
+          },
+          {
+            "name": "Doomstalker",
+            "id": "e073-59e1-0324-a2e4",
+            "primary": false,
+            "targetId": "433a-95ba-677f-18c7"
           },
           {
             "name": "Canoptek Doomstalker",
@@ -4121,7 +4121,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 125
           },
           {
             "name": "Crusade Points",
@@ -4404,9 +4404,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "7fcc-020f-b66b-280b",
+            "id": "b71a-247f-345b-0b31",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -4417,7 +4417,7 @@
             "type": "rule"
           }
         ],
-        "comment": "Composition: 1 Canoptek Doomstalker\nLoadout: This model is equipped with: doomsday blaster; twin gauss flayer; Doomstalker limbs.\nCosts: 1 model = 130 pts"
+        "comment": "Composition: 1 Canoptek Doomstalker\nLoadout: This model is equipped with: doomsday blaster; twin gauss flayer; Doomstalker limbs.\nCosts: 1 model = 125 pts"
       },
       {
         "name": "Canoptek Macrocytes",
@@ -4726,9 +4726,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "5612-27c5-e791-9f9d",
+            "id": "cbab-f9bb-646a-318e",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -5027,6 +5027,12 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
+            "name": "Reanimator",
+            "id": "61e2-fd68-d31f-d715",
+            "primary": false,
+            "targetId": "916d-1454-6a44-0186"
+          },
+          {
             "name": "Walker",
             "id": "c19c-5493-934b-d09c",
             "primary": false,
@@ -5037,12 +5043,6 @@
             "id": "f42b-7b70-e5d2-4c25",
             "primary": false,
             "targetId": "24c5-02ec-16c9-be72"
-          },
-          {
-            "name": "Reanimator",
-            "id": "61e2-fd68-d31f-d715",
-            "primary": false,
-            "targetId": "916d-1454-6a44-0186"
           },
           {
             "name": "Canoptek Reanimator",
@@ -5286,9 +5286,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "e96b-d17d-41c9-6653",
+            "id": "500e-8e1b-98df-f36b",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -5309,16 +5309,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Swarm",
-            "id": "f2a2-a6b2-35f5-a11f",
-            "primary": true,
-            "targetId": "b00b-5bae-444f-964e"
-          },
-          {
-            "name": "Fly",
-            "id": "7a30-b6fb-da45-f856",
+            "name": "Scarab Swarms",
+            "id": "18eb-4bc4-f6f3-9be5",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "0768-0873-3494-fc5f"
           },
           {
             "name": "Canoptek",
@@ -5327,10 +5321,16 @@
             "targetId": "24c5-02ec-16c9-be72"
           },
           {
-            "name": "Scarab Swarms",
-            "id": "18eb-4bc4-f6f3-9be5",
+            "name": "Fly",
+            "id": "7a30-b6fb-da45-f856",
             "primary": false,
-            "targetId": "0768-0873-3494-fc5f"
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Swarm",
+            "id": "f2a2-a6b2-35f5-a11f",
+            "primary": true,
+            "targetId": "b00b-5bae-444f-964e"
           },
           {
             "name": "Canoptek Scarab Swarms",
@@ -5523,9 +5523,9 @@
         "infoLinks": [
           {
             "name": "Reanimation Protocols",
-            "id": "b344-a092-143b-b3df",
+            "id": "8f55-8f42-ca93-91bf",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -5680,6 +5680,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Spyders",
+            "id": "daa0-0153-90cf-9337",
+            "primary": false,
+            "targetId": "1980-48ed-4f5b-6788"
+          },
+          {
             "name": "Canoptek",
             "id": "5e4b-40ec-742f-ead7",
             "primary": false,
@@ -5698,12 +5704,6 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Spyders",
-            "id": "daa0-0153-90cf-9337",
-            "primary": false,
-            "targetId": "1980-48ed-4f5b-6788"
-          },
-          {
             "name": "Canoptek Spyders",
             "id": "a554-1601-60cd-ccfa",
             "primary": false,
@@ -5720,7 +5720,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -5929,9 +5929,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "8558-a149-529e-b663",
+            "id": "1d0f-86e2-474e-2197",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -6027,7 +6027,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 45
+                    "value": 40
                   },
                   {
                     "name": "Crusade Points",
@@ -6273,7 +6273,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1-2 Canoptek Spyders\nLoadout: Every model is equipped with: automaton claws.\nCosts: 1 model = 65 pts; 2 models = 110 pts"
+        "comment": "Composition: 1-2 Canoptek Spyders\nLoadout: Every model is equipped with: automaton claws.\nCosts: 1 model = 60 pts; 2 models = 100 pts"
       },
       {
         "name": "Canoptek Tomb Crawlers",
@@ -6555,9 +6555,9 @@
         "infoLinks": [
           {
             "name": "Reanimation Protocols",
-            "id": "af4e-ee6b-2e0a-fa46",
+            "id": "4d86-e60d-a380-2841",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -6984,9 +6984,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "3c98-36ce-502b-92f5",
+            "id": "48ae-6f42-2ec9-c9ba",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -7013,16 +7013,16 @@
             "targetId": "81c6-330b-9eac-2074"
           },
           {
-            "name": "Canoptek",
-            "id": "02c4-a3fb-4022-8d16",
-            "primary": false,
-            "targetId": "24c5-02ec-16c9-be72"
-          },
-          {
             "name": "Monster",
             "id": "5666-e7cb-6b17-9532",
             "primary": true,
             "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
+            "name": "Canoptek",
+            "id": "02c4-a3fb-4022-8d16",
+            "primary": false,
+            "targetId": "24c5-02ec-16c9-be72"
           },
           {
             "name": "Canoptek Tomb Stalker",
@@ -7297,9 +7297,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "bdb6-71af-ea8c-aefb",
+            "id": "77a7-4a92-1607-37fa",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -7326,16 +7326,16 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Wraiths",
-            "id": "28dc-26bd-9e46-3119",
-            "primary": false,
-            "targetId": "813b-44fa-a6bc-43ab"
-          },
-          {
             "name": "Canoptek",
             "id": "b0e4-e446-6da0-9216",
             "primary": false,
             "targetId": "24c5-02ec-16c9-be72"
+          },
+          {
+            "name": "Wraiths",
+            "id": "28dc-26bd-9e46-3119",
+            "primary": false,
+            "targetId": "813b-44fa-a6bc-43ab"
           },
           {
             "name": "Beasts",
@@ -7580,9 +7580,9 @@
         "infoLinks": [
           {
             "name": "Reanimation Protocols",
-            "id": "dc4a-0682-d13b-a22c",
+            "id": "4527-42b3-188b-e262",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -8040,10 +8040,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Noble",
-            "id": "dfd1-63b2-fffc-a86d",
+            "name": "Catacomb Command Barge",
+            "id": "2593-3450-c847-c120",
             "primary": false,
-            "targetId": "abfd-29fe-40ba-d38c"
+            "targetId": "4ac8-1bfe-02b0-91f2"
           },
           {
             "name": "Fly",
@@ -8052,10 +8052,10 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Frame",
-            "id": "013c-87a8-04f9-3ca8",
+            "name": "Noble",
+            "id": "dfd1-63b2-fffc-a86d",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "abfd-29fe-40ba-d38c"
           },
           {
             "name": "Vehicle",
@@ -8064,10 +8064,10 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Catacomb Command Barge",
-            "id": "2593-3450-c847-c120",
+            "name": "Frame",
+            "id": "013c-87a8-04f9-3ca8",
             "primary": false,
-            "targetId": "4ac8-1bfe-02b0-91f2"
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Faction: Necrons",
@@ -8189,7 +8189,7 @@
           },
           {
             "name": "Resurrection Orb (Once per battle, per unit)",
-            "id": "6849-9db8-7f80-6dae",
+            "id": "ed70-56b6-611d-6624",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -8231,21 +8231,28 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "d24b-cfc2-c580-c58c",
+            "id": "226d-acf7-6b70-2c75",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "e8e4-1c89-c703-5fb1",
+            "hidden": false,
+            "targetId": "603c-dbf2-8f49-523e",
             "type": "rule"
           },
           {
             "name": "Carrier Wave (Aura)",
-            "id": "6aaa-da05-dc9f-53b9",
+            "id": "2a91-9541-1eba-4f81",
             "hidden": false,
             "targetId": "80a4-147b-9b1e-762e",
             "type": "rule"
           },
           {
             "name": "Advanced Quantum Shielding",
-            "id": "cc5b-9431-7c54-422d",
+            "id": "9352-aa3b-e29e-1fa3",
             "hidden": false,
             "targetId": "baa6-7c8a-95ac-a17b",
             "type": "rule"
@@ -8837,10 +8844,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "f5c9-5c91-599d-1408",
+            "name": "Cryptek",
+            "id": "6383-cc5a-5017-494f",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "eced-7cf4-6583-19f8"
           },
           {
             "name": "Chronomancer",
@@ -8849,10 +8856,10 @@
             "targetId": "06e0-f590-39bb-6122"
           },
           {
-            "name": "Cryptek",
-            "id": "6383-cc5a-5017-494f",
+            "name": "Infantry",
+            "id": "f5c9-5c91-599d-1408",
             "primary": false,
-            "targetId": "eced-7cf4-6583-19f8"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Support",
@@ -8871,7 +8878,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -9189,9 +9196,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "527c-14ab-74bc-a0ee",
+            "id": "de72-b4ce-f4bb-8271",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -9229,7 +9236,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Chronomancer\nLoadout: This model is equipped with: Chronomancer's stave.\nCosts: 1 model = 70 pts; 1 model = 80 pts\nELIGIBLE_ENH:8fe7-c374-7b30-2465,6f23-cd11-2205-3b1b,edaf-f116-1c39-da97,2943-d23a-9ba3-0d22,34e3-5e62-3ab4-ade9,725b-43fb-d605-cc76,c1d6-83ae-2fca-72a2,11ac-b1e0-b807-117f,dc85-3dd4-8eee-a33b,4d69-a786-5c5b-c30e,1e37-6236-b49a-e9d8,6c09-ceb9-0997-9e27,f950-3c41-21cc-55df,bab6-6f46-4f55-e88b,7df5-7f02-710e-aece,efba-89d4-9317-f444,9780-3453-a3c2-490a,69dc-a3ed-ef56-a5ff,0c11-e472-3582-0ab9,430f-47dc-c062-1fe8,7cd2-24cd-4dca-5897,360e-980e-a852-4ace,dbb8-cca4-9b5e-9766,b58e-7519-6096-c7e1,44b5-1fe1-baf8-c0ee,b3cc-0535-03b5-9edd,f365-1d69-399b-37a8,c0ac-1981-40dd-198b,cc9f-af2d-612b-6f8e"
+        "comment": "Composition: 1 Chronomancer\nLoadout: This model is equipped with: Chronomancer's stave.\nCosts: 1 model = 60 pts; 1 model = 70 pts\nELIGIBLE_ENH:8fe7-c374-7b30-2465,6f23-cd11-2205-3b1b,edaf-f116-1c39-da97,2943-d23a-9ba3-0d22,34e3-5e62-3ab4-ade9,725b-43fb-d605-cc76,c1d6-83ae-2fca-72a2,11ac-b1e0-b807-117f,dc85-3dd4-8eee-a33b,4d69-a786-5c5b-c30e,1e37-6236-b49a-e9d8,6c09-ceb9-0997-9e27,f950-3c41-21cc-55df,bab6-6f46-4f55-e88b,7df5-7f02-710e-aece,efba-89d4-9317-f444,9780-3453-a3c2-490a,69dc-a3ed-ef56-a5ff,0c11-e472-3582-0ab9,430f-47dc-c062-1fe8,7cd2-24cd-4dca-5897,360e-980e-a852-4ace,dbb8-cca4-9b5e-9766,b58e-7519-6096-c7e1,44b5-1fe1-baf8-c0ee,b3cc-0535-03b5-9edd,f365-1d69-399b-37a8,c0ac-1981-40dd-198b,cc9f-af2d-612b-6f8e"
       },
       {
         "name": "Convergence Of Dominion",
@@ -9245,10 +9252,10 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
-            "name": "Vehicle",
-            "id": "8d0e-3662-4435-7311",
+            "name": "Frame",
+            "id": "008f-b117-368c-b763",
             "primary": false,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Convergence of Dominion",
@@ -9257,10 +9264,10 @@
             "targetId": "0642-377b-872b-a675"
           },
           {
-            "name": "Frame",
-            "id": "008f-b117-368c-b763",
+            "name": "Vehicle",
+            "id": "8d0e-3662-4435-7311",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Necrons",
@@ -9461,9 +9468,9 @@
         "infoLinks": [
           {
             "name": "Reanimation Protocols",
-            "id": "8234-6160-dedd-d653",
+            "id": "c2f1-b28d-dfad-2f0f",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -9674,16 +9681,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Cryptothralls",
-            "id": "41ca-314b-91cb-9373",
-            "primary": false,
-            "targetId": "47b1-4121-3f06-b7c9"
-          },
-          {
             "name": "Infantry",
             "id": "c098-7105-9236-dd65",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Cryptothralls",
+            "id": "41ca-314b-91cb-9373",
+            "primary": false,
+            "targetId": "47b1-4121-3f06-b7c9"
           },
           {
             "name": "Faction: Necrons",
@@ -9928,9 +9935,9 @@
         "infoLinks": [
           {
             "name": "Reanimation Protocols",
-            "id": "3064-59eb-6f50-2e37",
+            "id": "b0e9-5474-1c1b-e847",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -10245,9 +10252,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "3b3d-10b3-06f7-6c41",
+            "id": "aa36-408e-ac2e-c300",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -10395,28 +10402,28 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Doom Scythe",
-            "id": "710c-2aa3-e31c-6407",
-            "primary": false,
-            "targetId": "5306-9bdf-b68d-42e7"
-          },
-          {
             "name": "Fly",
             "id": "e864-eff6-28ff-301f",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Aircraft",
-            "id": "ebc5-af1f-870d-01e7",
+            "name": "Doom Scythe",
+            "id": "710c-2aa3-e31c-6407",
             "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
+            "targetId": "5306-9bdf-b68d-42e7"
           },
           {
             "name": "Vehicle",
             "id": "e3f3-24e7-bf15-58fe",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Aircraft",
+            "id": "ebc5-af1f-870d-01e7",
+            "primary": false,
+            "targetId": "63f1-e6e8-f6f6-a4f0"
           },
           {
             "name": "Faction: Necrons",
@@ -10712,9 +10719,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "5c01-8d71-a0b2-4eb2",
+            "id": "69e7-0356-09da-2da8",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -10735,6 +10742,12 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Vehicle",
+            "id": "06a9-0154-1f0e-c3c1",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Doomsday Ark",
             "id": "72ad-db19-3ff3-e494",
             "primary": false,
@@ -10751,12 +10764,6 @@
             "id": "1a99-ccdb-d843-0852",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Vehicle",
-            "id": "06a9-0154-1f0e-c3c1",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Necrons",
@@ -11092,9 +11099,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "2f24-cabe-86e5-e645",
+            "id": "ae13-e30b-f671-63ab",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -11115,16 +11122,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Flayed Ones",
-            "id": "0a66-81ea-a86c-745b",
-            "primary": false,
-            "targetId": "b5b9-9585-0f6c-8978"
-          },
-          {
             "name": "Infantry",
             "id": "64a3-858f-21de-dded",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Flayed Ones",
+            "id": "0a66-81ea-a86c-745b",
+            "primary": false,
+            "targetId": "b5b9-9585-0f6c-8978"
           },
           {
             "name": "Faction: Necrons",
@@ -11325,9 +11332,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "d8c7-efdd-c603-784f",
+            "id": "d2f3-4414-9fe5-be33",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -11481,18 +11488,6 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
-            "name": "Vehicle",
-            "id": "92e8-6ca8-93e1-ed97",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Towering",
-            "id": "84af-2de0-9ba2-00de",
-            "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
-          },
-          {
             "name": "Gauss Pylon",
             "id": "b5ba-845b-d7c1-41f4",
             "primary": false,
@@ -11503,6 +11498,24 @@
             "id": "fc09-74c5-4f5b-b9f5",
             "primary": false,
             "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Vehicle",
+            "id": "92e8-6ca8-93e1-ed97",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Frame",
+            "id": "ff7f-b9fb-0516-d5c6",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Towering",
+            "id": "84af-2de0-9ba2-00de",
+            "primary": false,
+            "targetId": "d666-e2c9-b6cc-5716"
           },
           {
             "name": "Faction: Necrons",
@@ -11785,9 +11798,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "6af2-686b-dd64-8884",
+            "id": "1656-b8d9-70c6-2e28",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -11855,7 +11868,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -12140,6 +12153,15 @@
                 "type": "or",
                 "conditions": [
                   {
+                    "childId": "e4b5-f63c-dd69-e739",
+                    "childName": "Immortals",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "bc4b-b834-994e-c269",
                     "childName": "Necron Warriors",
                     "field": "selections",
@@ -12151,15 +12173,6 @@
                   {
                     "childId": "3f99-c447-ec6b-78bf",
                     "childName": "Canoptek Macrocytes",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "e4b5-f63c-dd69-e739",
-                    "childName": "Immortals",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -12200,9 +12213,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "55e0-2287-3c4f-aaf5",
+            "id": "517c-af0d-2923-2426",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -12240,7 +12253,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Geomancer\nLoadout: This model is equipped with: tremorglaive.\nCosts: 1 model = 75 pts\nELIGIBLE_ENH:8fe7-c374-7b30-2465,6f23-cd11-2205-3b1b,edaf-f116-1c39-da97,2943-d23a-9ba3-0d22,34e3-5e62-3ab4-ade9,725b-43fb-d605-cc76,c1d6-83ae-2fca-72a2,11ac-b1e0-b807-117f,dc85-3dd4-8eee-a33b,4d69-a786-5c5b-c30e,1e37-6236-b49a-e9d8,6c09-ceb9-0997-9e27,f950-3c41-21cc-55df,bab6-6f46-4f55-e88b,0c11-e472-3582-0ab9,430f-47dc-c062-1fe8,7cd2-24cd-4dca-5897,360e-980e-a852-4ace,dbb8-cca4-9b5e-9766,b58e-7519-6096-c7e1,44b5-1fe1-baf8-c0ee,b3cc-0535-03b5-9edd,f365-1d69-399b-37a8,c0ac-1981-40dd-198b,cc9f-af2d-612b-6f8e"
+        "comment": "Composition: 1 Geomancer\nLoadout: This model is equipped with: tremorglaive.\nCosts: 1 model = 65 pts\nELIGIBLE_ENH:8fe7-c374-7b30-2465,6f23-cd11-2205-3b1b,edaf-f116-1c39-da97,2943-d23a-9ba3-0d22,34e3-5e62-3ab4-ade9,725b-43fb-d605-cc76,c1d6-83ae-2fca-72a2,11ac-b1e0-b807-117f,dc85-3dd4-8eee-a33b,4d69-a786-5c5b-c30e,1e37-6236-b49a-e9d8,6c09-ceb9-0997-9e27,f950-3c41-21cc-55df,bab6-6f46-4f55-e88b,0c11-e472-3582-0ab9,430f-47dc-c062-1fe8,7cd2-24cd-4dca-5897,360e-980e-a852-4ace,dbb8-cca4-9b5e-9766,b58e-7519-6096-c7e1,44b5-1fe1-baf8-c0ee,b3cc-0535-03b5-9edd,f365-1d69-399b-37a8,c0ac-1981-40dd-198b,cc9f-af2d-612b-6f8e"
       },
       {
         "name": "Ghost Ark",
@@ -12256,18 +12269,6 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Ghost Ark",
-            "id": "e3f9-71cf-08ce-479e",
-            "primary": false,
-            "targetId": "5f07-b78d-7722-b4b4"
-          },
-          {
-            "name": "Vehicle",
-            "id": "4515-576f-df98-ed7f",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Fly",
             "id": "eeb6-4c50-676b-6ba7",
             "primary": false,
@@ -12278,6 +12279,18 @@
             "id": "07c7-0599-765d-92a1",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Ghost Ark",
+            "id": "e3f9-71cf-08ce-479e",
+            "primary": false,
+            "targetId": "5f07-b78d-7722-b4b4"
+          },
+          {
+            "name": "Vehicle",
+            "id": "4515-576f-df98-ed7f",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Transport",
@@ -12535,9 +12548,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "4f47-e191-922c-3f4c",
+            "id": "02bc-bf5b-6af1-6442",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -12592,7 +12605,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -12824,9 +12837,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "a050-5d19-fb3c-9500",
+            "id": "3aff-7d54-e2ce-5f9f",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -12864,7 +12877,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Hexmark Destroyer\nLoadout: Every model is equipped with: enmitic disintegrator pistols; close combat weapon.\nCosts: 1 model = 75 pts\nELIGIBLE_ENH:8fe7-c374-7b30-2465,6f23-cd11-2205-3b1b,edaf-f116-1c39-da97,2943-d23a-9ba3-0d22,34e3-5e62-3ab4-ade9,725b-43fb-d605-cc76,7110-8bfd-a13c-faa1,eb71-414b-cff8-a0b8,1e37-6236-b49a-e9d8,6c09-ceb9-0997-9e27,f950-3c41-21cc-55df,bab6-6f46-4f55-e88b,7df5-7f02-710e-aece,e32f-3fc3-dd56-3a4e,0b4d-01e1-656a-5b36,0c11-e472-3582-0ab9,430f-47dc-c062-1fe8,7cd2-24cd-4dca-5897,360e-980e-a852-4ace,b58e-7519-6096-c7e1,73be-e781-0c43-6fc4,dd2f-9c8e-1c41-16d7,cc9f-af2d-612b-6f8e"
+        "comment": "Composition: 1 Hexmark Destroyer\nLoadout: Every model is equipped with: enmitic disintegrator pistols; close combat weapon.\nCosts: 1 model = 65 pts\nELIGIBLE_ENH:8fe7-c374-7b30-2465,6f23-cd11-2205-3b1b,edaf-f116-1c39-da97,2943-d23a-9ba3-0d22,34e3-5e62-3ab4-ade9,725b-43fb-d605-cc76,7110-8bfd-a13c-faa1,eb71-414b-cff8-a0b8,1e37-6236-b49a-e9d8,6c09-ceb9-0997-9e27,f950-3c41-21cc-55df,bab6-6f46-4f55-e88b,7df5-7f02-710e-aece,e32f-3fc3-dd56-3a4e,0b4d-01e1-656a-5b36,0c11-e472-3582-0ab9,430f-47dc-c062-1fe8,7cd2-24cd-4dca-5897,360e-980e-a852-4ace,b58e-7519-6096-c7e1,73be-e781-0c43-6fc4,dd2f-9c8e-1c41-16d7,cc9f-af2d-612b-6f8e"
       },
       {
         "name": "Illuminor Szeras",
@@ -12880,16 +12893,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Infantry",
-            "id": "facd-9e83-63b6-90f8",
+            "name": "Illuminor Szeras",
+            "id": "0c65-fea6-dd0c-12cc",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Character",
-            "id": "2ba7-7376-e39e-37ad",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "1707-8cb4-2600-aed7"
           },
           {
             "name": "Cryptek",
@@ -12898,10 +12905,16 @@
             "targetId": "eced-7cf4-6583-19f8"
           },
           {
-            "name": "Illuminor Szeras",
-            "id": "0c65-fea6-dd0c-12cc",
+            "name": "Character",
+            "id": "2ba7-7376-e39e-37ad",
             "primary": false,
-            "targetId": "1707-8cb4-2600-aed7"
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Infantry",
+            "id": "facd-9e83-63b6-90f8",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Necrons",
@@ -13164,9 +13177,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "e288-ab36-0486-4c9c",
+            "id": "f78e-d9dd-8adb-a2c8",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -13458,9 +13471,9 @@
         "infoLinks": [
           {
             "name": "Reanimation Protocols",
-            "id": "2c54-eb5d-8e88-895e",
+            "id": "f8a2-03e2-f75f-7ea8",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -13567,7 +13580,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 65
+                    "value": 55
                   },
                   {
                     "name": "Crusade Points",
@@ -13713,7 +13726,7 @@
             ]
           }
         ],
-        "comment": "Composition: 5-10 Immortals\nLoadout: Every model is equipped with: gauss blaster; close combat weapon.\nCosts: 5 models = 65 pts; 10 models = 130 pts\nELIGIBLE_ENH:80b4-ba56-fd7f-e523"
+        "comment": "Composition: 5-10 Immortals\nLoadout: Every model is equipped with: gauss blaster; close combat weapon.\nCosts: 5 models = 65 pts; 10 models = 120 pts\nELIGIBLE_ENH:80b4-ba56-fd7f-e523"
       },
       {
         "name": "Imotekh The Stormlord",
@@ -13729,18 +13742,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Infantry",
-            "id": "f307-f0ff-05c7-1c85",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Character",
-            "id": "d72a-22d1-27a7-cd58",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
             "name": "Imotekh the Stormlord",
             "id": "6c83-938f-0a56-7bcd",
             "primary": false,
@@ -13751,6 +13752,18 @@
             "id": "2ff2-e371-5de2-4aea",
             "primary": false,
             "targetId": "abfd-29fe-40ba-d38c"
+          },
+          {
+            "name": "Character",
+            "id": "d72a-22d1-27a7-cd58",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Infantry",
+            "id": "f307-f0ff-05c7-1c85",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Necrons",
@@ -14043,8 +14056,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "e4b5-f63c-dd69-e739",
-                    "childName": "Immortals",
+                    "childId": "444c-ca4d-01c8-75e0",
+                    "childName": "Lychguard",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -14052,8 +14065,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "444c-ca4d-01c8-75e0",
-                    "childName": "Lychguard",
+                    "childId": "e4b5-f63c-dd69-e739",
+                    "childName": "Immortals",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -14075,21 +14088,28 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "7d29-d26f-34fc-28d0",
+            "id": "5bb0-c728-270f-21bf",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
-            "name": "Grand Strategist",
-            "id": "cad7-7df8-1c01-5049",
+            "name": "Strategic Commander",
+            "id": "e713-9697-0369-601a",
             "hidden": false,
-            "targetId": "9919-ba49-1923-44d8",
+            "targetId": "603c-dbf2-8f49-523e",
+            "type": "rule"
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "b708-f423-2356-8d5a",
+            "hidden": false,
+            "targetId": "24f3-2da7-4a5a-72b8",
             "type": "rule"
           },
           {
             "name": "Lord of the Storm",
-            "id": "3672-0290-92a3-500d",
+            "id": "8fdd-0c5d-bf9c-a919",
             "hidden": false,
             "targetId": "513c-32a2-a5a8-bf3c",
             "type": "rule"
@@ -14116,28 +14136,28 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Lokhust Destroyers",
-            "id": "fcc0-831f-d52b-29c4",
-            "primary": false,
-            "targetId": "a3d2-e807-6f71-b6a0"
-          },
-          {
-            "name": "Fly",
-            "id": "a7a3-7579-9e7a-ca03",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
             "name": "Destroyer Cult",
             "id": "d34f-be2a-2c64-41a6",
             "primary": false,
             "targetId": "e119-5a8a-91fa-da4d"
           },
           {
+            "name": "Lokhust Destroyers",
+            "id": "fcc0-831f-d52b-29c4",
+            "primary": false,
+            "targetId": "a3d2-e807-6f71-b6a0"
+          },
+          {
             "name": "Mounted",
             "id": "833e-1e98-ab34-523c",
             "primary": true,
             "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
+            "name": "Fly",
+            "id": "a7a3-7579-9e7a-ca03",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Faction: Necrons",
@@ -14408,9 +14428,9 @@
         "infoLinks": [
           {
             "name": "Reanimation Protocols",
-            "id": "d4e5-e7ab-1c6c-dfa9",
+            "id": "f336-2a50-f009-7949",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -14667,28 +14687,28 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Fly",
-            "id": "ed99-a8f5-9e01-2827",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
             "name": "Mounted",
             "id": "cec9-5384-64b6-f736",
             "primary": true,
             "targetId": "14a0-40c9-2748-ae6e"
           },
           {
-            "name": "Destroyer Cult",
-            "id": "92de-994b-c407-2956",
+            "name": "Fly",
+            "id": "ed99-a8f5-9e01-2827",
             "primary": false,
-            "targetId": "e119-5a8a-91fa-da4d"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Lokhust Heavy Destroyers",
             "id": "abcb-1240-8bee-c41f",
             "primary": false,
             "targetId": "4ffd-7db2-0413-3df3"
+          },
+          {
+            "name": "Destroyer Cult",
+            "id": "92de-994b-c407-2956",
+            "primary": false,
+            "targetId": "e119-5a8a-91fa-da4d"
           },
           {
             "name": "Faction: Necrons",
@@ -14959,9 +14979,9 @@
         "infoLinks": [
           {
             "name": "Reanimation Protocols",
-            "id": "f8cf-c34a-a43d-e923",
+            "id": "a127-23dd-6b8d-65fe",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -15480,8 +15500,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "4ffd-7db2-0413-3df3",
-                    "childName": "Lokhust Heavy Destroyers",
+                    "childId": "a3d2-e807-6f71-b6a0",
+                    "childName": "Lokhust Destroyers",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -15489,8 +15509,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "a3d2-e807-6f71-b6a0",
-                    "childName": "Lokhust Destroyers",
+                    "childId": "4ffd-7db2-0413-3df3",
+                    "childName": "Lokhust Heavy Destroyers",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -15531,9 +15551,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "e12c-ea70-b9a8-d61d",
+            "id": "2cf3-b240-3f9e-2cc3",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -15974,6 +15994,12 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Lord",
+            "id": "6cec-7cc0-1ce9-dbcc",
+            "primary": false,
+            "targetId": "a9f8-8ee9-7d13-a003"
+          },
+          {
             "name": "Infantry",
             "id": "19e0-4283-dc06-72fb",
             "primary": false,
@@ -15984,12 +16010,6 @@
             "id": "7912-db2a-2813-e68d",
             "primary": false,
             "targetId": "abfd-29fe-40ba-d38c"
-          },
-          {
-            "name": "Lord",
-            "id": "6cec-7cc0-1ce9-dbcc",
-            "primary": false,
-            "targetId": "a9f8-8ee9-7d13-a003"
           },
           {
             "name": "Faction: Necrons",
@@ -16164,8 +16184,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "e4b5-f63c-dd69-e739",
-                    "childName": "Immortals",
+                    "childId": "444c-ca4d-01c8-75e0",
+                    "childName": "Lychguard",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -16173,8 +16193,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "444c-ca4d-01c8-75e0",
-                    "childName": "Lychguard",
+                    "childId": "e4b5-f63c-dd69-e739",
+                    "childName": "Immortals",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -16232,9 +16252,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "17c8-46b5-1063-ea9d",
+            "id": "a99a-1710-8324-3bdf",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -16825,9 +16845,9 @@
         "infoLinks": [
           {
             "name": "Reanimation Protocols",
-            "id": "2e8c-4f0a-d5e6-39c6",
+            "id": "e959-7d3d-9c3d-2d9f",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -17079,22 +17099,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "ff4b-dad0-4771-fe28",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Frame",
-            "id": "a431-7d52-8a59-e9e2",
+            "name": "Monolith",
+            "id": "ee7a-e855-5ef9-5c56",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Fly",
-            "id": "baff-1497-5720-e8b8",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "9951-adbf-42ae-e86e"
           },
           {
             "name": "Towering",
@@ -17103,16 +17111,28 @@
             "targetId": "d666-e2c9-b6cc-5716"
           },
           {
+            "name": "Frame",
+            "id": "a431-7d52-8a59-e9e2",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
             "name": "Titanic",
             "id": "799c-4f02-9108-44b1",
             "primary": false,
             "targetId": "5929-ad51-d006-e008"
           },
           {
-            "name": "Monolith",
-            "id": "ee7a-e855-5ef9-5c56",
+            "name": "Vehicle",
+            "id": "ff4b-dad0-4771-fe28",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Fly",
+            "id": "baff-1497-5720-e8b8",
             "primary": false,
-            "targetId": "9951-adbf-42ae-e86e"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Faction: Necrons",
@@ -17411,9 +17431,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "ddcf-11e4-52e2-e25a",
+            "id": "7bdd-caad-2d94-6c39",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -17667,16 +17687,16 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Necron Warriors",
-            "id": "fccc-e43c-bf78-2f79",
-            "primary": false,
-            "targetId": "bc4b-b834-994e-c269"
-          },
-          {
             "name": "Infantry",
             "id": "b653-3aa0-837e-9851",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Necron Warriors",
+            "id": "fccc-e43c-bf78-2f79",
+            "primary": false,
+            "targetId": "bc4b-b834-994e-c269"
           },
           {
             "name": "Faction: Necrons",
@@ -17689,7 +17709,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -17907,9 +17927,9 @@
         "infoLinks": [
           {
             "name": "Reanimation Protocols",
-            "id": "437e-8b27-7f69-15d2",
+            "id": "fc57-7e91-c7f3-257b",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -18016,7 +18036,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 105
+                    "value": 100
                   },
                   {
                     "name": "Crusade Points",
@@ -18162,7 +18182,7 @@
             ]
           }
         ],
-        "comment": "Composition: 10-20 Necron Warriors\nLoadout: Every model is equipped with: gauss flayer; close combat weapon.\nCosts: 10 models = 85 pts; 20 models = 190 pts\nELIGIBLE_ENH:3a2f-3617-9309-39d1"
+        "comment": "Composition: 10-20 Necron Warriors\nLoadout: Every model is equipped with: gauss flayer; close combat weapon.\nCosts: 10 models = 80 pts; 20 models = 180 pts\nELIGIBLE_ENH:3a2f-3617-9309-39d1"
       },
       {
         "name": "Nekrosor Ammentar",
@@ -18483,9 +18503,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "8d4f-c5c4-a670-c5de",
+            "id": "418e-ade3-2a73-2639",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -18537,6 +18557,12 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Infantry",
+            "id": "1ad6-6612-7e9c-214d",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Character",
             "id": "de01-b723-09ce-64d3",
             "primary": false,
@@ -18553,12 +18579,6 @@
             "id": "cc16-71cd-5050-ccc0",
             "primary": false,
             "targetId": "1985-746f-d263-fc31"
-          },
-          {
-            "name": "Infantry",
-            "id": "1ad6-6612-7e9c-214d",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Necrons",
@@ -18807,8 +18827,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "444c-ca4d-01c8-75e0",
-                    "childName": "Lychguard",
+                    "childId": "e4b5-f63c-dd69-e739",
+                    "childName": "Immortals",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -18816,8 +18836,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "e4b5-f63c-dd69-e739",
-                    "childName": "Immortals",
+                    "childId": "444c-ca4d-01c8-75e0",
+                    "childName": "Lychguard",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -18858,9 +18878,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "ad80-34d4-a5e1-3239",
+            "id": "db54-88e5-93e3-3857",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -18899,10 +18919,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "6667-0dcc-7e28-1005",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Night Scythe",
+            "id": "0002-fad5-87f8-282a",
+            "primary": false,
+            "targetId": "af11-2cca-a16d-70b9"
           },
           {
             "name": "Transport",
@@ -18911,16 +18931,16 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
+            "name": "Vehicle",
+            "id": "6667-0dcc-7e28-1005",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Fly",
             "id": "b9c2-acea-1915-9315",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Night Scythe",
-            "id": "0002-fad5-87f8-282a",
-            "primary": false,
-            "targetId": "af11-2cca-a16d-70b9"
           },
           {
             "name": "Faction: Necrons",
@@ -19193,9 +19213,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "81fe-dbc4-8a58-548c",
+            "id": "664e-769c-0416-b259",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -19230,16 +19250,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "502b-fbae-6155-b6e0",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Aircraft",
-            "id": "fb8b-60ca-e66b-08d2",
+            "name": "Fly",
+            "id": "f4db-cbf8-9206-c645",
             "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Night Shroud",
@@ -19248,10 +19262,16 @@
             "targetId": "14ed-ac67-fb92-7e6b"
           },
           {
-            "name": "Fly",
-            "id": "f4db-cbf8-9206-c645",
+            "name": "Aircraft",
+            "id": "fb8b-60ca-e66b-08d2",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "63f1-e6e8-f6f6-a4f0"
+          },
+          {
+            "name": "Vehicle",
+            "id": "502b-fbae-6155-b6e0",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Necrons",
@@ -19520,9 +19540,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "2473-d27a-50e4-950d",
+            "id": "38c1-3b8b-8a16-4181",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -19543,22 +19563,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Obelisk",
-            "id": "95c9-5273-6e2a-5ca2",
+            "name": "Fly",
+            "id": "ace2-dd43-adb2-e5b7",
             "primary": false,
-            "targetId": "9d01-4d23-6ce9-d2fb"
-          },
-          {
-            "name": "Vehicle",
-            "id": "74f8-f6cd-3658-e6f9",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Towering",
-            "id": "8b88-2f0b-8eb1-f80c",
-            "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Titanic",
@@ -19567,10 +19575,22 @@
             "targetId": "5929-ad51-d006-e008"
           },
           {
-            "name": "Fly",
-            "id": "ace2-dd43-adb2-e5b7",
+            "name": "Vehicle",
+            "id": "74f8-f6cd-3658-e6f9",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Obelisk",
+            "id": "95c9-5273-6e2a-5ca2",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "9d01-4d23-6ce9-d2fb"
+          },
+          {
+            "name": "Towering",
+            "id": "8b88-2f0b-8eb1-f80c",
+            "primary": false,
+            "targetId": "d666-e2c9-b6cc-5716"
           },
           {
             "name": "Frame",
@@ -19875,9 +19895,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "53d5-33f4-2c8e-404f",
+            "id": "d5c6-2e6c-2aae-e733",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -19909,6 +19929,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Ophydian Destroyers",
+            "id": "ce50-02da-3394-a2d6",
+            "primary": false,
+            "targetId": "db12-bd1d-b034-a572"
+          },
+          {
             "name": "Destroyer Cult",
             "id": "9fc4-3805-bb29-21e6",
             "primary": false,
@@ -19919,12 +19945,6 @@
             "id": "3eae-9093-c407-c92a",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Ophydian Destroyers",
-            "id": "ce50-02da-3394-a2d6",
-            "primary": false,
-            "targetId": "db12-bd1d-b034-a572"
           },
           {
             "name": "Faction: Necrons",
@@ -20186,9 +20206,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "db27-7755-1af2-2951",
+            "id": "ec1d-ae1c-e41a-6822",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -20348,18 +20368,6 @@
             "targetId": "eced-7cf4-6583-19f8"
           },
           {
-            "name": "Chronomancer",
-            "id": "6a41-8d27-ca6d-7b2c",
-            "primary": false,
-            "targetId": "06e0-f590-39bb-6122"
-          },
-          {
-            "name": "Orikan the Diviner",
-            "id": "6b5c-4ab9-d6e5-57db",
-            "primary": false,
-            "targetId": "3e96-441a-28eb-d0d0"
-          },
-          {
             "name": "Infantry",
             "id": "8e7d-c8da-e963-7929",
             "primary": false,
@@ -20370,6 +20378,18 @@
             "id": "284b-e4ba-d1b5-e2ba",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Orikan the Diviner",
+            "id": "6b5c-4ab9-d6e5-57db",
+            "primary": false,
+            "targetId": "3e96-441a-28eb-d0d0"
+          },
+          {
+            "name": "Chronomancer",
+            "id": "6a41-8d27-ca6d-7b2c",
+            "primary": false,
+            "targetId": "06e0-f590-39bb-6122"
           },
           {
             "name": "Support",
@@ -20603,9 +20623,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "c256-81c2-30f7-9f86",
+            "id": "a2f6-f7c3-89ee-0df4",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -20650,10 +20670,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Noble",
-            "id": "6c2a-550f-ad48-5549",
+            "name": "Overlord",
+            "id": "d96a-e44a-39b7-f122",
             "primary": false,
-            "targetId": "abfd-29fe-40ba-d38c"
+            "targetId": "c379-45e4-256b-56a3"
           },
           {
             "name": "Infantry",
@@ -20662,10 +20682,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Overlord",
-            "id": "d96a-e44a-39b7-f122",
+            "name": "Noble",
+            "id": "6c2a-550f-ad48-5549",
             "primary": false,
-            "targetId": "c379-45e4-256b-56a3"
+            "targetId": "abfd-29fe-40ba-d38c"
           },
           {
             "name": "Faction: Necrons",
@@ -20787,7 +20807,7 @@
           },
           {
             "name": "Resurrection Orb (Once per battle, per unit)",
-            "id": "e97f-bbfe-0f0e-163f",
+            "id": "fed2-80d1-4d15-a5e7",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -20801,7 +20821,7 @@
           },
           {
             "name": "One Shot",
-            "id": "63ce-a9c8-4cd8-aadb",
+            "id": "d35d-43b1-b27a-3073",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -20854,8 +20874,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "444c-ca4d-01c8-75e0",
-                    "childName": "Lychguard",
+                    "childId": "e4b5-f63c-dd69-e739",
+                    "childName": "Immortals",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -20863,8 +20883,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "e4b5-f63c-dd69-e739",
-                    "childName": "Immortals",
+                    "childId": "444c-ca4d-01c8-75e0",
+                    "childName": "Lychguard",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -20905,21 +20925,28 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "d126-b2c1-b516-b63c",
+            "id": "066c-9bf8-6c21-047d",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
-            "name": "My Will Be Done",
-            "id": "5e3d-eaa5-0fb2-65e2",
+            "name": "Strategic Commander",
+            "id": "bc89-bb26-ac1c-d343",
             "hidden": false,
-            "targetId": "90e7-64f0-7a69-25db",
+            "targetId": "603c-dbf2-8f49-523e",
+            "type": "rule"
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "04a2-2903-593d-be58",
+            "hidden": false,
+            "targetId": "24f3-2da7-4a5a-72b8",
             "type": "rule"
           },
           {
             "name": "Implacable Resilience",
-            "id": "973d-ed4a-50f1-8194",
+            "id": "10e4-8919-08c2-3809",
             "hidden": false,
             "targetId": "ef9b-450f-5929-44c4",
             "type": "rule"
@@ -21420,7 +21447,7 @@
         "comment": "Composition: 1 Overlord\nLoadout: This model is equipped with: tachyon arrow; Overlord's blade.\nCosts: 1 model = 90 pts\nELIGIBLE_ENH:8fe7-c374-7b30-2465,6f23-cd11-2205-3b1b,edaf-f116-1c39-da97,2943-d23a-9ba3-0d22,34e3-5e62-3ab4-ade9,725b-43fb-d605-cc76,17c1-a9ad-0cea-0bb7,6f7b-a2fa-26e2-04cb,6b91-b142-7674-d405,7993-b564-6542-e40a,1e37-6236-b49a-e9d8,6c09-ceb9-0997-9e27,f950-3c41-21cc-55df,bab6-6f46-4f55-e88b,7df5-7f02-710e-aece,9a26-2b78-4509-8172,0c11-e472-3582-0ab9,430f-47dc-c062-1fe8,7cd2-24cd-4dca-5897,360e-980e-a852-4ace,b58e-7519-6096-c7e1,5065-7b0b-6526-1ca3,cc9f-af2d-612b-6f8e"
       },
       {
-        "name": "Overlord with translocation shroud",
+        "name": "Overlord with Translocation Shroud",
         "id": "4570-0547-550d-b801",
         "hidden": false,
         "import": true,
@@ -21531,8 +21558,8 @@
         ],
         "profiles": [
           {
-            "name": "Overlord with translocation shroud",
-            "id": "68fc-4d60-0b2f-9c29",
+            "name": "Overlord with Translocation Shroud",
+            "id": "a597-3a7c-99c4-c67a",
             "hidden": false,
             "typeId": "c547-1836-d8a-ff4f",
             "typeName": "Unit",
@@ -21576,7 +21603,7 @@
           },
           {
             "name": "Resurrection Orb (Once per battle, per unit)",
-            "id": "6ac4-bb4d-10ff-8ea5",
+            "id": "df4d-c0bc-fd8a-d4db",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -21724,21 +21751,28 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "3d0b-ef9b-fe2b-0f20",
+            "id": "cfae-af99-670e-cbe6",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
-            "name": "My Will Be Done",
-            "id": "25aa-e4d6-c62e-cecf",
+            "name": "Strategic Commander",
+            "id": "8d0a-d24b-4de4-bb06",
             "hidden": false,
-            "targetId": "90e7-64f0-7a69-25db",
+            "targetId": "603c-dbf2-8f49-523e",
+            "type": "rule"
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "fe5f-86c2-74d8-d7b0",
+            "hidden": false,
+            "targetId": "24f3-2da7-4a5a-72b8",
             "type": "rule"
           },
           {
             "name": "Translocation Shroud",
-            "id": "7765-9a4e-c05a-2d37",
+            "id": "e09c-1287-3959-d2f6",
             "hidden": false,
             "targetId": "e36c-5b39-b6b1-14d7",
             "type": "rule"
@@ -21780,16 +21814,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Cryptek",
-            "id": "4a52-c266-72aa-f0bc",
-            "primary": false,
-            "targetId": "eced-7cf4-6583-19f8"
-          },
-          {
             "name": "Plasmancer",
             "id": "a9e5-2f5e-0e72-cea1",
             "primary": false,
             "targetId": "060a-91fa-fbeb-fbee"
+          },
+          {
+            "name": "Cryptek",
+            "id": "4a52-c266-72aa-f0bc",
+            "primary": false,
+            "targetId": "eced-7cf4-6583-19f8"
           },
           {
             "name": "Infantry",
@@ -22092,9 +22126,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "b7cf-7976-f555-204b",
+            "id": "32bb-31ef-54cb-6edf",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -22148,16 +22182,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "0863-192e-2361-2798",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Psychomancer",
             "id": "f836-3973-daae-c02d",
             "primary": false,
             "targetId": "5217-22a4-68f9-b8ca"
+          },
+          {
+            "name": "Infantry",
+            "id": "0863-192e-2361-2798",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Cryptek",
@@ -22460,9 +22494,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "077d-3b4d-9018-c877",
+            "id": "af23-c4fa-0a60-f7dd",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -22516,16 +22550,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Royal Warden",
-            "id": "1134-6cca-7ecb-060d",
-            "primary": false,
-            "targetId": "a0a7-636a-07ce-728a"
-          },
-          {
             "name": "Infantry",
             "id": "ac3f-8737-ec1c-df94",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Royal Warden",
+            "id": "1134-6cca-7ecb-060d",
+            "primary": false,
+            "targetId": "a0a7-636a-07ce-728a"
           },
           {
             "name": "Faction: Necrons",
@@ -22816,9 +22850,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "b539-90b5-5b38-19d8",
+            "id": "dfcb-8a9a-25a4-1a04",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -22872,16 +22906,16 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
-            "name": "Frame",
-            "id": "aabe-1455-adef-b1c1",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Sentry Pylon",
             "id": "9576-1c11-574c-a2e6",
             "primary": false,
             "targetId": "b8f3-3ea0-fdcf-0933"
+          },
+          {
+            "name": "Frame",
+            "id": "aabe-1455-adef-b1c1",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Vehicle",
@@ -23068,9 +23102,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "ee57-8457-5566-e3a8",
+            "id": "1d74-18d9-cfc9-dc42",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -23420,22 +23454,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Frame",
-            "id": "78d9-d921-019f-e250",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Vehicle",
             "id": "f622-16f5-0f01-3ca4",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Walker",
-            "id": "c4dc-4961-5e9d-4d99",
+            "name": "Frame",
+            "id": "78d9-d921-019f-e250",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Titanic",
@@ -23454,6 +23482,12 @@
             "id": "c323-cd6b-30af-94db",
             "primary": false,
             "targetId": "3d9e-526e-3479-f424"
+          },
+          {
+            "name": "Walker",
+            "id": "c4dc-4961-5e9d-4d99",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Faction: Necrons",
@@ -23752,9 +23786,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "59a7-f5c1-95fa-ddad",
+            "id": "a5b4-470e-5f75-5e42",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -24052,16 +24086,16 @@
             "targetId": "e119-5a8a-91fa-da4d"
           },
           {
-            "name": "Infantry",
-            "id": "17ac-79f9-9b57-6064",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Skorpekh Destroyers",
             "id": "28cf-6e57-da77-fad2",
             "primary": false,
             "targetId": "c821-be78-7475-3efa"
+          },
+          {
+            "name": "Infantry",
+            "id": "17ac-79f9-9b57-6064",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Necrons",
@@ -24316,9 +24350,9 @@
         "infoLinks": [
           {
             "name": "Reanimation Protocols",
-            "id": "4793-f3f4-62b2-872a",
+            "id": "8852-1d1c-9cef-9315",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -24472,12 +24506,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Skorpekh Lord",
-            "id": "9c4d-f787-a1ae-5e97",
-            "primary": false,
-            "targetId": "0387-9b2b-1bbe-0574"
-          },
-          {
             "name": "Infantry",
             "id": "99d9-0da6-7c80-b485",
             "primary": false,
@@ -24488,6 +24516,12 @@
             "id": "443c-8f8c-e3d3-172c",
             "primary": false,
             "targetId": "e119-5a8a-91fa-da4d"
+          },
+          {
+            "name": "Skorpekh Lord",
+            "id": "9c4d-f787-a1ae-5e97",
+            "primary": false,
+            "targetId": "0387-9b2b-1bbe-0574"
           },
           {
             "name": "Faction: Necrons",
@@ -24853,9 +24887,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "8ecd-4479-0190-a329",
+            "id": "1e26-659f-d649-1431",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -25176,6 +25210,15 @@
                 "type": "or",
                 "conditions": [
                   {
+                    "childId": "e4b5-f63c-dd69-e739",
+                    "childName": "Immortals",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "f9ab-c78e-2062-a9cf",
                     "childName": "Canoptek Wraiths",
                     "field": "selections",
@@ -25187,15 +25230,6 @@
                   {
                     "childId": "bc4b-b834-994e-c269",
                     "childName": "Necron Warriors",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "e4b5-f63c-dd69-e739",
-                    "childName": "Immortals",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -25276,9 +25310,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "9cb9-bbae-c10a-91b3",
+            "id": "68a3-69fc-4499-5fed",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -25326,6 +25360,12 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Vehicle",
+            "id": "57c2-a958-828f-161b",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Tesseract Ark",
             "id": "60e9-0621-045a-d330",
             "primary": false,
@@ -25336,12 +25376,6 @@
             "id": "7b63-79b1-beaa-517c",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Vehicle",
-            "id": "57c2-a958-828f-161b",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Necrons",
@@ -25640,9 +25674,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "c3de-a44f-eeb7-2d48",
+            "id": "36b6-4b6b-6115-dbee",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -25985,22 +26019,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Titanic",
-            "id": "86bc-ef57-30d2-a8a3",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
             "name": "Fly",
             "id": "a776-44ce-7f47-4f42",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Vehicle",
-            "id": "e19c-7fd7-9f76-0341",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Titanic",
+            "id": "86bc-ef57-30d2-a8a3",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Frame",
@@ -26009,16 +26037,22 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Towering",
-            "id": "57d6-a331-3ec4-c618",
-            "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
+            "name": "Vehicle",
+            "id": "e19c-7fd7-9f76-0341",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Tesseract Vault",
             "id": "1cfb-75e6-f4fc-c3aa",
             "primary": false,
             "targetId": "8a92-c6ee-5de4-cad1"
+          },
+          {
+            "name": "Towering",
+            "id": "57d6-a331-3ec4-c618",
+            "primary": false,
+            "targetId": "d666-e2c9-b6cc-5716"
           },
           {
             "name": "Faction: Necrons",
@@ -26442,9 +26476,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "c55e-b50b-ca9f-c4aa",
+            "id": "7374-40f6-060f-29f8",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -26477,6 +26511,12 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
+            "name": "Triarch",
+            "id": "f83f-b663-6581-af1b",
+            "primary": false,
+            "targetId": "780e-0f1c-0d65-a90c"
+          },
+          {
             "name": "Character",
             "id": "a258-7bd7-a83f-103d",
             "primary": false,
@@ -26487,12 +26527,6 @@
             "id": "0061-6522-a80d-d0cb",
             "primary": false,
             "targetId": "b5ea-d14c-3549-2000"
-          },
-          {
-            "name": "Triarch",
-            "id": "f83f-b663-6581-af1b",
-            "primary": false,
-            "targetId": "780e-0f1c-0d65-a90c"
           },
           {
             "name": "Faction: Necrons",
@@ -26672,7 +26706,7 @@
           },
           {
             "name": "SUPREME COMMANDER",
-            "id": "e33c-333f-e9b5-0f7d",
+            "id": "9f18-529d-6fc0-d82a",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -26686,7 +26720,7 @@
           },
           {
             "name": "TRIARCHAL MENHIRS",
-            "id": "50b3-3ae7-6855-a774",
+            "id": "53e7-cadf-118b-24d8",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -26700,7 +26734,7 @@
           },
           {
             "name": "Phaeron of the Stars (Aura)",
-            "id": "88e1-d139-2255-4ca1",
+            "id": "04b8-33f2-e79a-d3ca",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -26714,7 +26748,7 @@
           },
           {
             "name": "Phaeron of the Blades (Aura)",
-            "id": "15cd-39e1-3e80-bbde",
+            "id": "56c2-732a-7d17-625b",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -26728,7 +26762,7 @@
           },
           {
             "name": "Relentless March (Aura)",
-            "id": "9d02-d714-8940-099d",
+            "id": "4f78-d764-a500-3ec9",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -26971,21 +27005,28 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "b6db-6aa2-b9c3-0614",
+            "id": "03b4-52bf-6680-f491",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "e548-4e1a-30c2-bdcf",
+            "hidden": false,
+            "targetId": "603c-dbf2-8f49-523e",
             "type": "rule"
           },
           {
             "name": "Triarch Abilities",
-            "id": "d674-b776-657e-b359",
+            "id": "a39e-4530-f572-bf64",
             "hidden": false,
             "targetId": "e884-a8e3-e6fb-9e48",
             "type": "rule"
           },
           {
             "name": "The Silent King",
-            "id": "4b0c-5f25-3cde-7de3",
+            "id": "ac25-08f9-2676-3a00",
             "hidden": false,
             "targetId": "a2fb-9c13-a626-a21e",
             "type": "rule"
@@ -27012,6 +27053,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Mounted",
+            "id": "d9a8-afd7-4947-c46e",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
             "name": "Tomb Blades",
             "id": "0269-9fcb-21d6-be78",
             "primary": false,
@@ -27022,12 +27069,6 @@
             "id": "b567-ce22-bda7-9ffc",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Mounted",
-            "id": "d9a8-afd7-4947-c46e",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Faction: Necrons",
@@ -27347,9 +27388,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "ad66-cdbc-6b5c-f029",
+            "id": "d6f9-a240-fcac-ddab",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -27884,16 +27925,16 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Tomb Citadel",
-            "id": "b2ef-3da7-b7f6-1c6f",
-            "primary": false,
-            "targetId": "2cea-767f-3467-a9e0"
-          },
-          {
             "name": "Frame",
             "id": "067b-3d2d-1938-b96d",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Tomb Citadel",
+            "id": "b2ef-3da7-b7f6-1c6f",
+            "primary": false,
+            "targetId": "2cea-767f-3467-a9e0"
           },
           {
             "name": "Titanic",
@@ -28100,9 +28141,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "6b2d-4f58-153b-92c3",
+            "id": "76d1-9f35-9718-c5b1",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -28828,9 +28869,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "3616-7998-7e58-ef24",
+            "id": "1299-9c32-bcd4-693b",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -28864,18 +28905,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Noble",
-            "id": "2746-dd03-54f0-6924",
-            "primary": false,
-            "targetId": "abfd-29fe-40ba-d38c"
-          },
-          {
-            "name": "Trazyn the Infinite",
-            "id": "f9d2-218f-0b48-f0bd",
-            "primary": false,
-            "targetId": "37a3-7414-458e-3692"
-          },
-          {
             "name": "Character",
             "id": "f45a-59f0-9419-8645",
             "primary": false,
@@ -28886,6 +28915,18 @@
             "id": "11b9-8aa0-9204-dabb",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Noble",
+            "id": "2746-dd03-54f0-6924",
+            "primary": false,
+            "targetId": "abfd-29fe-40ba-d38c"
+          },
+          {
+            "name": "Trazyn the Infinite",
+            "id": "f9d2-218f-0b48-f0bd",
+            "primary": false,
+            "targetId": "37a3-7414-458e-3692"
           },
           {
             "name": "Faction: Necrons",
@@ -29122,21 +29163,28 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "2e83-a1fe-b101-86a4",
+            "id": "924f-6522-14ca-056f",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "f28a-71e2-16f6-66b1",
+            "hidden": false,
+            "targetId": "603c-dbf2-8f49-523e",
             "type": "rule"
           },
           {
             "name": "Ancient Collector",
-            "id": "fbe0-178d-5f16-74e1",
+            "id": "ea3a-7e04-659b-f467",
             "hidden": false,
             "targetId": "03f7-aab7-edab-1973",
             "type": "rule"
           },
           {
             "name": "Surrogate Hosts",
-            "id": "f4c4-7425-a7fa-24e0",
+            "id": "36cd-0e7a-41a4-34df",
             "hidden": false,
             "targetId": "a4bd-3787-a393-205d",
             "type": "rule"
@@ -29163,16 +29211,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Triarch",
-            "id": "310f-ff2a-9d72-a49a",
-            "primary": false,
-            "targetId": "780e-0f1c-0d65-a90c"
-          },
-          {
-            "name": "Praetorians",
-            "id": "cfcd-718b-0624-b360",
-            "primary": false,
-            "targetId": "76ef-9e16-eac5-0c48"
+            "name": "Infantry",
+            "id": "1ba0-a3f2-fc5f-87ae",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Fly",
@@ -29181,10 +29223,16 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Infantry",
-            "id": "1ba0-a3f2-fc5f-87ae",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Praetorians",
+            "id": "cfcd-718b-0624-b360",
+            "primary": false,
+            "targetId": "76ef-9e16-eac5-0c48"
+          },
+          {
+            "name": "Triarch",
+            "id": "310f-ff2a-9d72-a49a",
+            "primary": false,
+            "targetId": "780e-0f1c-0d65-a90c"
           },
           {
             "name": "Triarch Praetorians",
@@ -29428,9 +29476,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "2fb4-e36b-1c04-f82a",
+            "id": "f16a-3b14-88fc-d310",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -29732,10 +29780,10 @@
             "targetId": "0b02-8b67-beb8-4a1b"
           },
           {
-            "name": "Walker",
-            "id": "a08a-07e0-b7cd-a3dd",
+            "name": "Frame",
+            "id": "3e65-a2d2-2127-a64e",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Triarch",
@@ -29744,10 +29792,10 @@
             "targetId": "780e-0f1c-0d65-a90c"
           },
           {
-            "name": "Frame",
-            "id": "3e65-a2d2-2127-a64e",
+            "name": "Walker",
+            "id": "a08a-07e0-b7cd-a3dd",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Vehicle",
@@ -30000,9 +30048,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "8b55-7196-1f5d-6a88",
+            "id": "5192-fe04-0510-ef2c",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -30395,10 +30443,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Infantry",
-            "id": "0987-1b2c-bb89-e3de",
+            "name": "Vargard Obyron",
+            "id": "012c-1bde-8892-5cc6",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "fde5-d9bf-940b-da27"
           },
           {
             "name": "Character",
@@ -30407,10 +30455,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Vargard Obyron",
-            "id": "012c-1bde-8892-5cc6",
+            "name": "Infantry",
+            "id": "0987-1b2c-bb89-e3de",
             "primary": false,
-            "targetId": "fde5-d9bf-940b-da27"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Necrons",
@@ -30615,8 +30663,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "e4b5-f63c-dd69-e739",
-                    "childName": "Immortals",
+                    "childId": "444c-ca4d-01c8-75e0",
+                    "childName": "Lychguard",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -30624,8 +30672,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "444c-ca4d-01c8-75e0",
-                    "childName": "Lychguard",
+                    "childId": "e4b5-f63c-dd69-e739",
+                    "childName": "Immortals",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -30666,9 +30714,9 @@
           },
           {
             "name": "Reanimation Protocols",
-            "id": "92b2-4228-8fa6-855d",
+            "id": "8f9c-f82c-447b-8bcf",
             "hidden": false,
-            "targetId": "a7dd-217c-5b54-02db",
+            "targetId": "3d9a-eef3-b866-c747",
             "type": "rule"
           },
           {
@@ -30838,7 +30886,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time a DESTROYER CULT or FLAYED ONES unit from your army declares a charge, you can re-roll the Charge roll. If one or more targets of that charge are Below Half-strength, add 1 to the Charge roll as well.\n\nEach time a DESTROYER CULT unit from your army makes a ranged attack that targets the closest eligible target, add 1 to the Armour Penetration characteristic of that attack.",
+                    "$text": "- Each time a DESTROYER CULT or FLAYED ONES unit from your army declares a charge, you can re-roll the Charge roll. If one or more targets of that charge are Below Half-strength, add 1 to the Charge roll as well.\n- Friendly NEKROSOR AMMENTAR models have Strategic Commander.\n- Each time a DESTROYER CULT unit from your army makes a ranged attack that targets the closest eligible target, add 1 to the Armour Penetration characteristic of that attack.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -31528,7 +31576,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "- Add 2 to the Strength characteristic of weapons equipped by Destroyer Cult models from your army.\n- The first time each turn that a DESTROYER CULT unit from your army makes attacks that destroy a unit or cause it to become Below Half-strength, after that unit has finished resolving its attacks, until the end of the turn, add 2 to the Strength characteristic of weapons equipped by friendly NECRONS models (excluding DESTROYER CULT, Monster and Titanic models).",
+                    "$text": "- Add 2 to the Strength characteristic of weapons equipped by Destroyer Cult models from your army.\n- The first time each turn that a DESTROYER CULT unit from your army makes attacks that destroy a unit or cause it to become Below Half-strength, after that unit has finished resolving its attacks, until the end of the turn, add 2 to the Strength characteristic of weapons equipped by friendly NECRONS models (excluding DESTROYER CULT, Monster and Titanic models).\n- Friendly NEKROSOR AMMENTAR models have Strategic Commander.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -34505,7 +34553,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "CRYPTEK model only. The bearer has the DESTROYER CULT keyword. Add 3\" to the Move characteristic of the bearer.\n\nSUPPORT: OPHYDIAN DESTROYERS, SKORPEKH DESTROYERS, LOKHUST DESTROYERS, LOKHUST HEAVY DESTROYERS",
+                        "$text": "CRYPTEK model only. The bearer has the DESTROYER CULT keyword. Add 3\" to the Move characteristic of the bearer.\n\nSUPPORT: LOKHUST DESTROYERS, LOKHUST HEAVY DESTROYERS, OPHYDIAN DESTROYERS, SKORPEKH DESTROYERS",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]

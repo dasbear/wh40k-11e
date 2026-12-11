@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 11,
+    "revision": 12,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1668,16 +1668,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Infantry",
-            "id": "b832-7cf6-38bc-7f2b",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Character",
             "id": "6526-ca39-c560-fb57",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Ethereal",
+            "id": "dbd2-a362-836c-9518",
+            "primary": false,
+            "targetId": "307f-242b-7600-f18d"
           },
           {
             "name": "Aun'Shi",
@@ -1686,10 +1686,10 @@
             "targetId": "3dd5-cea6-13e0-8dbc"
           },
           {
-            "name": "Ethereal",
-            "id": "dbd2-a362-836c-9518",
+            "name": "Infantry",
+            "id": "b832-7cf6-38bc-7f2b",
             "primary": false,
-            "targetId": "307f-242b-7600-f18d"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: T'au Empire",
@@ -1994,10 +1994,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Ethereal",
-            "id": "9709-df7d-d772-7e3d",
+            "name": "Infantry",
+            "id": "4c54-17e5-c20d-e262",
             "primary": false,
-            "targetId": "307f-242b-7600-f18d"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Aun'Va",
@@ -2006,10 +2006,10 @@
             "targetId": "1066-0669-5fd1-57d7"
           },
           {
-            "name": "Infantry",
-            "id": "4c54-17e5-c20d-e262",
+            "name": "Ethereal",
+            "id": "9709-df7d-d772-7e3d",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "307f-242b-7600-f18d"
           },
           {
             "name": "Character",
@@ -2338,18 +2338,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Fly",
-            "id": "2656-699a-55bf-baa9",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Aircraft",
-            "id": "2afa-2b78-45e1-a27b",
-            "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
-          },
-          {
             "name": "AX-1-0 Tiger Shark",
             "id": "1b77-7c4f-aafa-6e00",
             "primary": false,
@@ -2360,6 +2348,18 @@
             "id": "675a-880e-c6de-f129",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Aircraft",
+            "id": "2afa-2b78-45e1-a27b",
+            "primary": false,
+            "targetId": "63f1-e6e8-f6f6-a4f0"
+          },
+          {
+            "name": "Fly",
+            "id": "2656-699a-55bf-baa9",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Faction: T'au Empire",
@@ -3109,10 +3109,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Fly",
-            "id": "b169-d465-9acb-1871",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "name": "Vehicle",
+            "id": "ef36-65ec-7033-7c0b",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Aircraft",
@@ -3121,10 +3121,10 @@
             "targetId": "63f1-e6e8-f6f6-a4f0"
           },
           {
-            "name": "Vehicle",
-            "id": "ef36-65ec-7033-7c0b",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Fly",
+            "id": "b169-d465-9acb-1871",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Barracuda",
@@ -4175,22 +4175,16 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Grenades",
-            "id": "998f-b8e6-6775-d609",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Markerlight",
-            "id": "835d-47f1-2b10-dbc6",
-            "primary": false,
-            "targetId": "f451-e0c9-8ceb-61da"
-          },
-          {
             "name": "Infantry",
             "id": "adde-a4b8-2635-b2e6",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Fire Warrior",
+            "id": "a9ff-ec63-820b-46dd",
+            "primary": false,
+            "targetId": "a5a5-d916-a872-f8d4"
           },
           {
             "name": "Breacher Team",
@@ -4199,10 +4193,16 @@
             "targetId": "8be3-00b5-3ef1-e2f1"
           },
           {
-            "name": "Fire Warrior",
-            "id": "a9ff-ec63-820b-46dd",
+            "name": "Markerlight",
+            "id": "835d-47f1-2b10-dbc6",
             "primary": false,
-            "targetId": "a5a5-d916-a872-f8d4"
+            "targetId": "f451-e0c9-8ceb-61da"
+          },
+          {
+            "name": "Grenades",
+            "id": "998f-b8e6-6775-d609",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: T'au Empire",
@@ -4565,10 +4565,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Broadside",
-            "id": "53c0-19ba-21ff-323e",
+            "name": "Walker",
+            "id": "a2b4-776f-4460-9946",
             "primary": false,
-            "targetId": "6fd5-5eed-d76c-316b"
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Battlesuit",
@@ -4577,10 +4577,10 @@
             "targetId": "5e26-e316-7795-004b"
           },
           {
-            "name": "Walker",
-            "id": "a2b4-776f-4460-9946",
+            "name": "Broadside",
+            "id": "53c0-19ba-21ff-323e",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "targetId": "6fd5-5eed-d76c-316b"
           },
           {
             "name": "Vehicle",
@@ -5782,22 +5782,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Fly",
-            "id": "876f-5b79-bbf9-8c89",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
             "name": "Vehicle",
             "id": "9442-e559-1492-da0d",
             "primary": false,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Character",
-            "id": "38ea-6277-535e-0ccb",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Walker",
@@ -5806,16 +5794,28 @@
             "targetId": "6dda-e157-334d-e93a"
           },
           {
-            "name": "Battlesuit",
-            "id": "d9b4-0cc4-8585-b123",
+            "name": "Fly",
+            "id": "876f-5b79-bbf9-8c89",
             "primary": false,
-            "targetId": "5e26-e316-7795-004b"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Commander Farsight",
             "id": "3ad9-bc58-9f99-5050",
             "primary": false,
             "targetId": "91e5-51bf-2a53-9580"
+          },
+          {
+            "name": "Character",
+            "id": "38ea-6277-535e-0ccb",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Battlesuit",
+            "id": "d9b4-0cc4-8585-b123",
+            "primary": false,
+            "targetId": "5e26-e316-7795-004b"
           },
           {
             "name": "Faction: T'au Empire",
@@ -6208,16 +6208,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Fly",
-            "id": "a8d8-8aee-3095-f614",
+            "name": "Vehicle",
+            "id": "c805-2a7a-54a8-ed1f",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Battlesuit",
-            "id": "7001-ceaf-89bc-6577",
-            "primary": false,
-            "targetId": "5e26-e316-7795-004b"
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Commander in Coldstar Battlesuit",
@@ -6226,10 +6220,16 @@
             "targetId": "92a9-a566-d44b-8373"
           },
           {
-            "name": "Vehicle",
-            "id": "c805-2a7a-54a8-ed1f",
+            "name": "Battlesuit",
+            "id": "7001-ceaf-89bc-6577",
             "primary": false,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "5e26-e316-7795-004b"
+          },
+          {
+            "name": "Fly",
+            "id": "a8d8-8aee-3095-f614",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Walker",
@@ -10199,28 +10199,28 @@
             "targetId": "6a99-e01c-c453-c58b"
           },
           {
-            "name": "Infantry",
-            "id": "7a07-d46e-9f4e-fb49",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Fly",
             "id": "cbf6-1a04-6ad2-d91f",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Character",
-            "id": "1a92-b20d-6e7d-cc56",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
             "name": "Battlesuit",
             "id": "cc34-830a-f99d-c9ce",
             "primary": false,
             "targetId": "5e26-e316-7795-004b"
+          },
+          {
+            "name": "Infantry",
+            "id": "7a07-d46e-9f4e-fb49",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Character",
+            "id": "1a92-b20d-6e7d-cc56",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Faction: T'au Empire",
@@ -10668,6 +10668,18 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Battlesuit",
+            "id": "2970-15b3-5bfc-be34",
+            "primary": false,
+            "targetId": "5e26-e316-7795-004b"
+          },
+          {
+            "name": "Crisis",
+            "id": "5113-0f24-948d-8180",
+            "primary": false,
+            "targetId": "1101-8cd7-cc49-62c2"
+          },
+          {
             "name": "Vehicle",
             "id": "22ad-4645-04a4-3e87",
             "primary": true,
@@ -10684,18 +10696,6 @@
             "id": "5d5d-04b3-a83a-f464",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Battlesuit",
-            "id": "2970-15b3-5bfc-be34",
-            "primary": false,
-            "targetId": "5e26-e316-7795-004b"
-          },
-          {
-            "name": "Crisis",
-            "id": "5113-0f24-948d-8180",
-            "primary": false,
-            "targetId": "1101-8cd7-cc49-62c2"
           },
           {
             "name": "Crisis Battlesuits",
@@ -13337,28 +13337,28 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Infantry",
-            "id": "80c0-7ac7-5c1e-5f3c",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Darkstrider",
-            "id": "94a8-a3f4-0a92-ac70",
-            "primary": false,
-            "targetId": "46ce-2189-2046-2036"
-          },
-          {
             "name": "Character",
             "id": "853b-5215-851a-5f11",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Infantry",
+            "id": "80c0-7ac7-5c1e-5f3c",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Markerlight",
             "id": "fcd3-f797-96fc-0316",
             "primary": false,
             "targetId": "f451-e0c9-8ceb-61da"
+          },
+          {
+            "name": "Darkstrider",
+            "id": "94a8-a3f4-0a92-ac70",
+            "primary": false,
+            "targetId": "46ce-2189-2046-2036"
           },
           {
             "name": "Faction: T'au Empire",
@@ -13682,6 +13682,12 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
+            "name": "Fly",
+            "id": "1250-882e-a920-9b38",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
             "name": "Frame",
             "id": "987c-2f86-c1f5-cb82",
             "primary": false,
@@ -13692,12 +13698,6 @@
             "id": "b1e0-0f2a-840a-f868",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
-            "name": "Fly",
-            "id": "1250-882e-a920-9b38",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Devilfish",
@@ -14377,16 +14377,16 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
-            "name": "Frame",
-            "id": "572b-4ec0-3e22-74e7",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Drone Sentry Turret",
             "id": "a861-cb53-1cb3-ead2",
             "primary": false,
             "targetId": "59e7-038e-cd6e-6428"
+          },
+          {
+            "name": "Frame",
+            "id": "572b-4ec0-3e22-74e7",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Vehicle",
@@ -15005,16 +15005,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Ethereal",
-            "id": "8ba9-730b-78fb-6700",
-            "primary": false,
-            "targetId": "307f-242b-7600-f18d"
-          },
-          {
             "name": "Infantry",
             "id": "3d09-1b41-1fa7-1a4a",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Ethereal",
+            "id": "8ba9-730b-78fb-6700",
+            "primary": false,
+            "targetId": "307f-242b-7600-f18d"
           },
           {
             "name": "Faction: T'au Empire",
@@ -15769,16 +15769,22 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Smoke",
+            "id": "823c-0371-6487-9a77",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Battlesuit",
+            "id": "86f1-8364-2ffd-b35d",
+            "primary": false,
+            "targetId": "5e26-e316-7795-004b"
+          },
+          {
             "name": "Ghostkeel",
             "id": "2d79-57ab-7774-1cd1",
             "primary": false,
             "targetId": "226c-13c6-5ccd-6c1f"
-          },
-          {
-            "name": "Vehicle",
-            "id": "6b82-29cc-c74d-f38d",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Walker",
@@ -15793,16 +15799,10 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Smoke",
-            "id": "823c-0371-6487-9a77",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Battlesuit",
-            "id": "86f1-8364-2ffd-b35d",
-            "primary": false,
-            "targetId": "5e26-e316-7795-004b"
+            "name": "Vehicle",
+            "id": "6b82-29cc-c74d-f38d",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Ghostkeel Battlesuit",
@@ -16770,6 +16770,12 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Great Knarloc",
+            "id": "cb55-b03d-29e7-b984",
+            "primary": false,
+            "targetId": "af58-bdba-ee92-0e83"
+          },
+          {
             "name": "Frame",
             "id": "9e8d-0176-af24-b4ee",
             "primary": false,
@@ -16786,12 +16792,6 @@
             "id": "468a-ab2d-70b1-ec8b",
             "primary": false,
             "targetId": "4dc1-0018-a7e3-bffb"
-          },
-          {
-            "name": "Great Knarloc",
-            "id": "cb55-b03d-29e7-b984",
-            "primary": false,
-            "targetId": "af58-bdba-ee92-0e83"
           },
           {
             "name": "Faction: T'au Empire",
@@ -17407,6 +17407,12 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
+            "name": "Fly",
+            "id": "fc06-4b6e-ec4f-b16e",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
             "name": "Hammerhead Gunship",
             "id": "09d1-90e3-031f-44ae",
             "primary": false,
@@ -17417,12 +17423,6 @@
             "id": "1dd2-e6de-7467-b377",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Fly",
-            "id": "fc06-4b6e-ec4f-b16e",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Faction: T'au Empire",
@@ -18802,10 +18802,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Mounted",
-            "id": "ec0b-f9ba-d409-0c86",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
+            "name": "Knarloc Riders",
+            "id": "7b66-19c0-282f-c7f9",
+            "primary": false,
+            "targetId": "2f30-e890-84a2-aa47"
           },
           {
             "name": "Kroot",
@@ -18814,10 +18814,10 @@
             "targetId": "4dc1-0018-a7e3-bffb"
           },
           {
-            "name": "Knarloc Riders",
-            "id": "7b66-19c0-282f-c7f9",
-            "primary": false,
-            "targetId": "2f30-e890-84a2-aa47"
+            "name": "Mounted",
+            "id": "ec0b-f9ba-d409-0c86",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Faction: T'au Empire",
@@ -20010,16 +20010,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "9615-047f-b283-16f5",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Kroot",
-            "id": "04f8-d3a4-6a1c-b87c",
+            "name": "Farstalkers",
+            "id": "fe3e-bcf7-1a77-2202",
             "primary": false,
-            "targetId": "4dc1-0018-a7e3-bffb"
+            "targetId": "e1ac-afc1-71c3-c8a6"
           },
           {
             "name": "Grenades",
@@ -20028,10 +20022,16 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Farstalkers",
-            "id": "fe3e-bcf7-1a77-2202",
+            "name": "Kroot",
+            "id": "04f8-d3a4-6a1c-b87c",
             "primary": false,
-            "targetId": "e1ac-afc1-71c3-c8a6"
+            "targetId": "4dc1-0018-a7e3-bffb"
+          },
+          {
+            "name": "Infantry",
+            "id": "9615-047f-b283-16f5",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Kroot Farstalkers",
@@ -23815,16 +23815,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Krootox Riders",
-            "id": "da91-1b5d-9b44-46af",
-            "primary": false,
-            "targetId": "47c0-382f-2ef9-129d"
-          },
-          {
-            "name": "Kroot",
-            "id": "fa37-5c83-7671-fd50",
-            "primary": false,
-            "targetId": "4dc1-0018-a7e3-bffb"
+            "name": "Mounted",
+            "id": "3dd0-344c-0456-d463",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Grenades",
@@ -23833,10 +23827,16 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Mounted",
-            "id": "3dd0-344c-0456-d463",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
+            "name": "Kroot",
+            "id": "fa37-5c83-7671-fd50",
+            "primary": false,
+            "targetId": "4dc1-0018-a7e3-bffb"
+          },
+          {
+            "name": "Krootox Riders",
+            "id": "da91-1b5d-9b44-46af",
+            "primary": false,
+            "targetId": "47c0-382f-2ef9-129d"
           },
           {
             "name": "Faction: T'au Empire",
@@ -24420,12 +24420,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Longstrike",
-            "id": "32fb-374c-1d39-e8df",
-            "primary": false,
-            "targetId": "f94f-dfc2-21bc-daae"
-          },
-          {
             "name": "Vehicle",
             "id": "e956-7a1f-fba9-0e12",
             "primary": false,
@@ -24442,6 +24436,12 @@
             "id": "8dae-4d4f-55f9-bf26",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Longstrike",
+            "id": "32fb-374c-1d39-e8df",
+            "primary": false,
+            "targetId": "f94f-dfc2-21bc-daae"
           },
           {
             "name": "Faction: T'au Empire",
@@ -25400,22 +25400,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Markerlight",
-            "id": "90c5-b31b-33a8-3f93",
-            "primary": false,
-            "targetId": "f451-e0c9-8ceb-61da"
-          },
-          {
             "name": "Manta",
             "id": "b96c-4798-fdee-068f",
             "primary": false,
             "targetId": "5f42-b423-81d9-2a5a"
           },
           {
-            "name": "Transport",
-            "id": "76ca-9c5b-f9d1-2592",
+            "name": "Markerlight",
+            "id": "90c5-b31b-33a8-3f93",
             "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
+            "targetId": "f451-e0c9-8ceb-61da"
           },
           {
             "name": "Vehicle",
@@ -25446,6 +25440,12 @@
             "id": "d382-86a0-fa14-5886",
             "primary": false,
             "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Transport",
+            "id": "76ca-9c5b-f9d1-2592",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Faction: T'au Empire",
@@ -25982,28 +25982,22 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Transport",
-            "id": "c261-dfec-5ef4-dc36",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
             "name": "Orca Dropship",
             "id": "fa37-f199-9373-6b87",
             "primary": false,
             "targetId": "8012-a437-1785-ef40"
           },
           {
-            "name": "Aircraft",
-            "id": "312d-555a-0ec0-c132",
-            "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
-          },
-          {
             "name": "Vehicle",
             "id": "7e79-2ac6-0e39-c652",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Aircraft",
+            "id": "312d-555a-0ec0-c132",
+            "primary": false,
+            "targetId": "63f1-e6e8-f6f6-a4f0"
           },
           {
             "name": "Fly",
@@ -26016,6 +26010,12 @@
             "id": "0101-9dca-bceb-72d5",
             "primary": false,
             "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Transport",
+            "id": "c261-dfec-5ef4-dc36",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Faction: T'au Empire",
@@ -26372,28 +26372,28 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Grenades",
-            "id": "58fe-6c83-e09f-cb33",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Pathfinder Team",
-            "id": "0722-c572-beb2-0393",
-            "primary": false,
-            "targetId": "555e-9c0e-9e46-10d0"
-          },
-          {
             "name": "Infantry",
             "id": "d861-1e8c-e123-816a",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
+            "name": "Grenades",
+            "id": "58fe-6c83-e09f-cb33",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
             "name": "Markerlight",
             "id": "8cc6-2334-bf25-8285",
             "primary": false,
             "targetId": "f451-e0c9-8ceb-61da"
+          },
+          {
+            "name": "Pathfinder Team",
+            "id": "0722-c572-beb2-0393",
+            "primary": false,
+            "targetId": "555e-9c0e-9e46-10d0"
           },
           {
             "name": "Faction: T'au Empire",
@@ -28189,6 +28189,12 @@
             "targetId": "5e26-e316-7795-004b"
           },
           {
+            "name": "Fly",
+            "id": "dfd9-569c-0d9c-b13b",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
             "name": "Walker",
             "id": "58a7-b3f6-a686-3146",
             "primary": false,
@@ -28199,12 +28205,6 @@
             "id": "a94b-af4b-5693-c10e",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Fly",
-            "id": "dfd9-569c-0d9c-b13b",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "R'varna Battlesuit",
@@ -29217,6 +29217,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Markerlight",
+            "id": "a414-4e13-0a36-edb2",
+            "primary": false,
+            "targetId": "f451-e0c9-8ceb-61da"
+          },
+          {
             "name": "Vehicle",
             "id": "d203-99d6-9649-f42b",
             "primary": true,
@@ -29227,12 +29233,6 @@
             "id": "f0e0-d041-8b0b-281c",
             "primary": false,
             "targetId": "5220-01c5-8ea9-0e05"
-          },
-          {
-            "name": "Markerlight",
-            "id": "a414-4e13-0a36-edb2",
-            "primary": false,
-            "targetId": "f451-e0c9-8ceb-61da"
           },
           {
             "name": "Fly",
@@ -29587,16 +29587,16 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
-            "name": "Remote sensor tower",
-            "id": "0e2d-0bf7-0f50-05b1",
-            "primary": false,
-            "targetId": "be2f-b665-29e8-6013"
-          },
-          {
             "name": "Frame",
             "id": "6f34-e9d0-86ee-c9cc",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Remote sensor tower",
+            "id": "0e2d-0bf7-0f50-05b1",
+            "primary": false,
+            "targetId": "be2f-b665-29e8-6013"
           },
           {
             "name": "Faction: T'au Empire",
@@ -29842,10 +29842,10 @@
             "targetId": "6dda-e157-334d-e93a"
           },
           {
-            "name": "Riptide",
-            "id": "fe69-a247-556a-9c58",
+            "name": "Fly",
+            "id": "e1dd-559d-dd70-7f74",
             "primary": false,
-            "targetId": "3b47-e735-5e39-52dc"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Battlesuit",
@@ -29854,10 +29854,10 @@
             "targetId": "5e26-e316-7795-004b"
           },
           {
-            "name": "Fly",
-            "id": "e1dd-559d-dd70-7f74",
+            "name": "Riptide",
+            "id": "fe69-a247-556a-9c58",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "3b47-e735-5e39-52dc"
           },
           {
             "name": "Riptide Battlesuit",
@@ -30799,34 +30799,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Markerlight",
-            "id": "b5c1-b71a-8479-a0b4",
-            "primary": false,
-            "targetId": "f451-e0c9-8ceb-61da"
-          },
-          {
-            "name": "Character",
-            "id": "1047-ebd7-f013-8b46",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
             "name": "Fly",
             "id": "a062-1def-c2f0-8413",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Walker",
-            "id": "19db-8c23-3c22-2104",
+            "name": "Battlesuit",
+            "id": "615b-dd27-e90f-fa00",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "f711-32e0-06c0-79e3",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "5e26-e316-7795-004b"
           },
           {
             "name": "Shas'o R'alai",
@@ -30835,10 +30817,28 @@
             "targetId": "89dd-e77a-7b3e-a593"
           },
           {
-            "name": "Battlesuit",
-            "id": "615b-dd27-e90f-fa00",
+            "name": "Vehicle",
+            "id": "f711-32e0-06c0-79e3",
             "primary": false,
-            "targetId": "5e26-e316-7795-004b"
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Walker",
+            "id": "19db-8c23-3c22-2104",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Character",
+            "id": "1047-ebd7-f013-8b46",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Markerlight",
+            "id": "b5c1-b71a-8479-a0b4",
+            "primary": false,
+            "targetId": "f451-e0c9-8ceb-61da"
           },
           {
             "name": "Faction: T'au Empire",
@@ -31226,6 +31226,12 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Vehicle",
+            "id": "a3ee-c0aa-399a-4b4b",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Fly",
             "id": "88ce-08ff-895b-8611",
             "primary": false,
@@ -31248,12 +31254,6 @@
             "id": "9ae6-b53a-c3f3-fc02",
             "primary": false,
             "targetId": "f4fb-4090-68fe-a39b"
-          },
-          {
-            "name": "Vehicle",
-            "id": "a3ee-c0aa-399a-4b4b",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: T'au Empire",
@@ -32631,10 +32631,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "c5fc-c6aa-f136-d010",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Towering",
+            "id": "4369-c90c-f3ea-e08f",
+            "primary": false,
+            "targetId": "d666-e2c9-b6cc-5716"
           },
           {
             "name": "Walker",
@@ -32643,16 +32643,16 @@
             "targetId": "6dda-e157-334d-e93a"
           },
           {
+            "name": "Vehicle",
+            "id": "c5fc-c6aa-f136-d010",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Titanic",
             "id": "c956-7dfb-6d02-81c2",
             "primary": false,
             "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Towering",
-            "id": "4369-c90c-f3ea-e08f",
-            "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
           },
           {
             "name": "Stormsurge",
@@ -33664,10 +33664,10 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Fire Warrior",
-            "id": "f5de-0203-0ecc-ea5d",
+            "name": "Strike Team",
+            "id": "4de2-3522-d9bb-e53b",
             "primary": false,
-            "targetId": "a5a5-d916-a872-f8d4"
+            "targetId": "9cfc-bec5-828c-4ce7"
           },
           {
             "name": "Markerlight",
@@ -33688,10 +33688,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Strike Team",
-            "id": "4de2-3522-d9bb-e53b",
+            "name": "Fire Warrior",
+            "id": "f5de-0203-0ecc-ea5d",
             "primary": false,
-            "targetId": "9cfc-bec5-828c-4ce7"
+            "targetId": "a5a5-d916-a872-f8d4"
           },
           {
             "name": "Faction: T'au Empire",
@@ -34160,12 +34160,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "2b21-68d9-df95-c81b",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Aircraft",
             "id": "17fc-9ee8-466d-72f8",
             "primary": false,
@@ -34188,6 +34182,12 @@
             "id": "c348-af66-82de-8dca",
             "primary": false,
             "targetId": "0f9e-e084-b5f4-04ad"
+          },
+          {
+            "name": "Vehicle",
+            "id": "2b21-68d9-df95-c81b",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: T'au Empire",
@@ -34791,16 +34791,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Towering",
-            "id": "746c-059b-bd27-7530",
-            "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
-          },
-          {
             "name": "Titanic",
             "id": "72bf-32ac-622c-4cae",
             "primary": false,
             "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Ta'unar Supremacy Armour",
+            "id": "42e3-67c7-dfdb-0f34",
+            "primary": false,
+            "targetId": "3428-f7a3-e870-8b29"
           },
           {
             "name": "Walker",
@@ -34815,16 +34815,16 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Ta'unar Supremacy Armour",
-            "id": "42e3-67c7-dfdb-0f34",
-            "primary": false,
-            "targetId": "3428-f7a3-e870-8b29"
-          },
-          {
             "name": "Frame",
             "id": "2d71-f738-caba-8dd5",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Towering",
+            "id": "746c-059b-bd27-7530",
+            "primary": false,
+            "targetId": "d666-e2c9-b6cc-5716"
           },
           {
             "name": "Faction: T'au Empire",
@@ -36078,10 +36078,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Markerlight",
-            "id": "8e64-2deb-27b2-f79b",
-            "primary": false,
-            "targetId": "f451-e0c9-8ceb-61da"
+            "name": "Vehicle",
+            "id": "e38f-ca40-7036-9fb9",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Fly",
@@ -36090,10 +36090,10 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Vehicle",
-            "id": "e38f-ca40-7036-9fb9",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Markerlight",
+            "id": "8e64-2deb-27b2-f79b",
+            "primary": false,
+            "targetId": "f451-e0c9-8ceb-61da"
           },
           {
             "name": "Tetras",
@@ -37166,6 +37166,12 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
+            "name": "Frame",
+            "id": "d514-ef86-d281-c829",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
             "name": "Transport",
             "id": "5705-de09-dbd6-021d",
             "primary": false,
@@ -37182,12 +37188,6 @@
             "id": "2a3d-2267-1ed7-d0de",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Frame",
-            "id": "d514-ef86-d281-c829",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Tidewall Droneport",
@@ -37456,10 +37456,10 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Tidewall Gunrig",
-            "id": "65a7-8a19-c63f-9414",
+            "name": "Fly",
+            "id": "32be-de1e-28bf-8680",
             "primary": false,
-            "targetId": "13ab-11c8-fecb-ae1d"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Frame",
@@ -37468,10 +37468,10 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Fly",
-            "id": "32be-de1e-28bf-8680",
+            "name": "Tidewall Gunrig",
+            "id": "65a7-8a19-c63f-9414",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "13ab-11c8-fecb-ae1d"
           },
           {
             "name": "Faction: T'au Empire",
@@ -37715,22 +37715,16 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
-            "name": "Tidewall Shieldline",
-            "id": "15b5-4ae2-8c61-ff34",
-            "primary": false,
-            "targetId": "1e41-3e7f-dd93-384d"
-          },
-          {
             "name": "Fly",
             "id": "592a-ee7b-f87e-4482",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Frame",
-            "id": "d786-be7c-2a63-9718",
+            "name": "Vehicle",
+            "id": "a84f-0bda-0e04-1e0d",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Transport",
@@ -37739,10 +37733,16 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Vehicle",
-            "id": "a84f-0bda-0e04-1e0d",
+            "name": "Tidewall Shieldline",
+            "id": "15b5-4ae2-8c61-ff34",
             "primary": false,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "1e41-3e7f-dd93-384d"
+          },
+          {
+            "name": "Frame",
+            "id": "d786-be7c-2a63-9718",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Faction: T'au Empire",
@@ -38182,10 +38182,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Fly",
-            "id": "3a49-d71e-4303-fdf8",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "name": "Vehicle",
+            "id": "9a72-243f-7230-24b9",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Aircraft",
@@ -38194,10 +38194,10 @@
             "targetId": "63f1-e6e8-f6f6-a4f0"
           },
           {
-            "name": "Vehicle",
-            "id": "9a72-243f-7230-24b9",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Fly",
+            "id": "3a49-d71e-4303-fdf8",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Tiger Shark",
@@ -39450,12 +39450,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "TX42 Piranha",
-            "id": "7d9e-2d6c-d878-464f",
-            "primary": false,
-            "targetId": "b093-d4d2-420c-234d"
-          },
-          {
             "name": "Vehicle",
             "id": "518c-6a6b-5e85-71c3",
             "primary": true,
@@ -39466,6 +39460,12 @@
             "id": "4a83-0b4c-e5b4-bccf",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "TX42 Piranha",
+            "id": "7d9e-2d6c-d878-464f",
+            "primary": false,
+            "targetId": "b093-d4d2-420c-234d"
           },
           {
             "name": "Faction: T'au Empire",
@@ -40123,6 +40123,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Infantry",
+            "id": "d43a-2e3f-d8f5-43c7",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Fly",
             "id": "e81e-3b2f-9e78-5ea8",
             "primary": false,
@@ -40133,12 +40139,6 @@
             "id": "4e12-5a93-2dae-7227",
             "primary": false,
             "targetId": "7a67-426e-d690-1a16"
-          },
-          {
-            "name": "Infantry",
-            "id": "d43a-2e3f-d8f5-43c7",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: T'au Empire",
@@ -41694,16 +41694,10 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Y'vahra",
-            "id": "b1a3-5e7a-0bbd-5573",
+            "name": "Walker",
+            "id": "a828-92e9-e14b-20c1",
             "primary": false,
-            "targetId": "6b99-3fc4-17f1-8659"
-          },
-          {
-            "name": "Battlesuit",
-            "id": "3d9f-341a-adff-d9ff",
-            "primary": false,
-            "targetId": "5e26-e316-7795-004b"
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Fly",
@@ -41712,10 +41706,16 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Walker",
-            "id": "a828-92e9-e14b-20c1",
+            "name": "Battlesuit",
+            "id": "3d9f-341a-adff-d9ff",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "targetId": "5e26-e316-7795-004b"
+          },
+          {
+            "name": "Y'vahra",
+            "id": "b1a3-5e7a-0bbd-5573",
+            "primary": false,
+            "targetId": "6b99-3fc4-17f1-8659"
           },
           {
             "name": "Y'vahra Battlesuit",

@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 8,
+    "revision": 9,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -2989,12 +2989,6 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Character",
-            "id": "757b-d3d6-d276-a1dd",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
             "name": "Infantry",
             "id": "9ca8-12b1-4820-1054",
             "primary": false,
@@ -3005,6 +2999,12 @@
             "id": "b154-daca-1a66-88a8",
             "primary": false,
             "targetId": "090b-1975-85a7-6acc"
+          },
+          {
+            "name": "Character",
+            "id": "757b-d3d6-d276-a1dd",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Officer",
@@ -3454,16 +3454,16 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
-            "name": "Frame",
-            "id": "317f-c600-c14a-52d6",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Aegis Defence Line",
             "id": "ca08-5a9a-ea59-f66e",
             "primary": false,
             "targetId": "721a-7e92-caa1-db7c"
+          },
+          {
+            "name": "Frame",
+            "id": "317f-c600-c14a-52d6",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Imperium",
@@ -3707,22 +3707,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Fly",
-            "id": "59b1-8b61-df35-06ec",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
             "name": "Vehicle",
             "id": "4d6c-8b2e-529b-3a3a",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Imperium",
-            "id": "0af9-0ca0-c75a-b043",
+            "name": "Aquila Lander",
+            "id": "e423-effb-35f6-d549",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "aaed-1e9b-3498-f3f1"
           },
           {
             "name": "Transport",
@@ -3731,10 +3725,16 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Aquila Lander",
-            "id": "e423-effb-35f6-d549",
+            "name": "Imperium",
+            "id": "0af9-0ca0-c75a-b043",
             "primary": false,
-            "targetId": "aaed-1e9b-3498-f3f1"
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Fly",
+            "id": "59b1-8b61-df35-06ec",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -4318,10 +4318,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Smoke",
-            "id": "9617-f88d-899f-b8e8",
+            "name": "Arkurian Stormhammer",
+            "id": "207d-13f2-57e9-c4d8",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "3996-080f-153b-bb8e"
           },
           {
             "name": "Vehicle",
@@ -4330,16 +4330,10 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Imperium",
-            "id": "53e0-5087-00a1-a928",
+            "name": "Titanic",
+            "id": "fcf8-f474-12ea-bae8",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Arkurian Stormhammer",
-            "id": "207d-13f2-57e9-c4d8",
-            "primary": false,
-            "targetId": "3996-080f-153b-bb8e"
+            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Frame",
@@ -4348,10 +4342,16 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Titanic",
-            "id": "fcf8-f474-12ea-bae8",
+            "name": "Imperium",
+            "id": "53e0-5087-00a1-a928",
             "primary": false,
-            "targetId": "5929-ad51-d006-e008"
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Smoke",
+            "id": "9617-f88d-899f-b8e8",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -5444,28 +5444,10 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Imperium",
-            "id": "70c2-8a59-df69-7462",
+            "name": "Artillery",
+            "id": "f69c-80c6-0291-6b7e",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Squadron",
-            "id": "94ec-98bc-319a-f894",
-            "primary": false,
-            "targetId": "9748-7a2a-5c82-d85a"
-          },
-          {
-            "name": "Smoke",
-            "id": "4b52-8880-8853-d807",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Armageddon-pattern Medusa",
-            "id": "4c3e-3234-1529-949c",
-            "primary": false,
-            "targetId": "b261-44b9-4e56-66d7"
+            "targetId": "8cab-448d-37b7-32bc"
           },
           {
             "name": "Vehicle",
@@ -5474,10 +5456,28 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Artillery",
-            "id": "f69c-80c6-0291-6b7e",
+            "name": "Armageddon-pattern Medusa",
+            "id": "4c3e-3234-1529-949c",
             "primary": false,
-            "targetId": "8cab-448d-37b7-32bc"
+            "targetId": "b261-44b9-4e56-66d7"
+          },
+          {
+            "name": "Smoke",
+            "id": "4b52-8880-8853-d807",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Squadron",
+            "id": "94ec-98bc-319a-f894",
+            "primary": false,
+            "targetId": "9748-7a2a-5c82-d85a"
+          },
+          {
+            "name": "Imperium",
+            "id": "70c2-8a59-df69-7462",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -6319,6 +6319,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Squadron",
+            "id": "7652-d1fa-3672-f62c",
+            "primary": false,
+            "targetId": "9748-7a2a-5c82-d85a"
+          },
+          {
             "name": "Vehicle",
             "id": "451d-79fb-3440-e1af",
             "primary": true,
@@ -6347,12 +6353,6 @@
             "id": "72f9-21f5-da5b-70bc",
             "primary": false,
             "targetId": "c1e5-bc35-92d5-36a9"
-          },
-          {
-            "name": "Squadron",
-            "id": "7652-d1fa-3672-f62c",
-            "primary": false,
-            "targetId": "9748-7a2a-5c82-d85a"
           },
           {
             "name": "Armoured Sentinels",
@@ -8223,22 +8223,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "5fca-f74f-2eaa-4519",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Fly",
-            "id": "02bf-f144-0357-55a8",
+            "name": "Arvus Lighter",
+            "id": "868a-8c00-ec25-a63a",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Imperium",
-            "id": "cb54-212d-fe74-82de",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "e7ae-dbf9-d57d-880c"
           },
           {
             "name": "Transport",
@@ -8247,10 +8235,22 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Arvus Lighter",
-            "id": "868a-8c00-ec25-a63a",
+            "name": "Imperium",
+            "id": "cb54-212d-fe74-82de",
             "primary": false,
-            "targetId": "e7ae-dbf9-d57d-880c"
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Fly",
+            "id": "02bf-f144-0357-55a8",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Vehicle",
+            "id": "5fca-f74f-2eaa-4519",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -8498,22 +8498,22 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Atlas Recovery Vehicle",
-            "id": "6885-9380-4bd2-2905",
-            "primary": false,
-            "targetId": "ef4b-c898-ee3b-2c7d"
-          },
-          {
             "name": "Frame",
             "id": "a40c-9df1-93d5-0c3d",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Smoke",
-            "id": "71df-35ea-2b07-cee7",
+            "name": "Vehicle",
+            "id": "2165-43a8-043e-8a30",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Atlas Recovery Vehicle",
+            "id": "6885-9380-4bd2-2905",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "ef4b-c898-ee3b-2c7d"
           },
           {
             "name": "Squadron",
@@ -8522,16 +8522,16 @@
             "targetId": "9748-7a2a-5c82-d85a"
           },
           {
+            "name": "Smoke",
+            "id": "71df-35ea-2b07-cee7",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
             "name": "Imperium",
             "id": "4eef-4c77-03e9-37ba",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Vehicle",
-            "id": "2165-43a8-043e-8a30",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -9142,6 +9142,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Imperium",
+            "id": "b75b-ec16-42d2-e50e",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Mounted",
             "id": "d46f-5611-85a3-6415",
             "primary": true,
@@ -9152,12 +9158,6 @@
             "id": "3400-2236-7820-9c88",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Imperium",
-            "id": "b75b-ec16-42d2-e50e",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Attilan Rough Riders",
@@ -9935,22 +9935,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Avenger Strike Fighter",
-            "id": "7238-eb7f-3372-9af3",
-            "primary": false,
-            "targetId": "e769-a535-5764-5882"
-          },
-          {
-            "name": "Imperium",
-            "id": "7441-1c4f-bc4d-a89c",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Aircraft",
-            "id": "b6d3-2a95-9117-9a45",
-            "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
+            "name": "Vehicle",
+            "id": "eff6-ce1c-b9ca-bfba",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Fly",
@@ -9959,10 +9947,22 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Vehicle",
-            "id": "eff6-ce1c-b9ca-bfba",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Aircraft",
+            "id": "b6d3-2a95-9117-9a45",
+            "primary": false,
+            "targetId": "63f1-e6e8-f6f6-a4f0"
+          },
+          {
+            "name": "Imperium",
+            "id": "7441-1c4f-bc4d-a89c",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Avenger Strike Fighter",
+            "id": "7238-eb7f-3372-9af3",
+            "primary": false,
+            "targetId": "e769-a535-5764-5882"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -10318,6 +10318,12 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Titanic",
+            "id": "c1a2-6272-5de8-1829",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
             "name": "Frame",
             "id": "f5e3-af5e-5819-7535",
             "primary": false,
@@ -10328,12 +10334,6 @@
             "id": "7dbb-1a44-3dfb-fc1d",
             "primary": false,
             "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Titanic",
-            "id": "c1a2-6272-5de8-1829",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Vehicle",
@@ -11325,28 +11325,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Banehammer",
-            "id": "8478-91be-5891-1166",
+            "name": "Smoke",
+            "id": "e308-f457-5009-98c8",
             "primary": false,
-            "targetId": "1e5f-2a6a-6d31-766b"
-          },
-          {
-            "name": "Transport",
-            "id": "f439-b111-8421-434a",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Imperium",
             "id": "4fbd-8bc5-9a9c-bdcf",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Smoke",
-            "id": "e308-f457-5009-98c8",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Vehicle",
@@ -11365,6 +11353,18 @@
             "id": "fd43-9feb-bc99-1c34",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Banehammer",
+            "id": "8478-91be-5891-1166",
+            "primary": false,
+            "targetId": "1e5f-2a6a-6d31-766b"
+          },
+          {
+            "name": "Transport",
+            "id": "f439-b111-8421-434a",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -12227,6 +12227,24 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Frame",
+            "id": "87d1-b49c-1b26-0a2b",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Vehicle",
+            "id": "393c-7d2d-cda6-0123",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Titanic",
+            "id": "7912-4cf8-d98e-678a",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
             "name": "Smoke",
             "id": "40c1-5df7-55dc-20b0",
             "primary": false,
@@ -12243,24 +12261,6 @@
             "id": "6239-82b1-fa4c-3bc9",
             "primary": false,
             "targetId": "ad47-9d1e-0d03-03c8"
-          },
-          {
-            "name": "Frame",
-            "id": "87d1-b49c-1b26-0a2b",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Titanic",
-            "id": "7912-4cf8-d98e-678a",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Vehicle",
-            "id": "393c-7d2d-cda6-0123",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -13108,10 +13108,10 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Basilisk",
-            "id": "be9b-07b8-b969-7633",
+            "name": "Squadron",
+            "id": "d6aa-a519-d608-06fc",
             "primary": false,
-            "targetId": "9aa2-8577-dce4-f7c0"
+            "targetId": "9748-7a2a-5c82-d85a"
           },
           {
             "name": "Imperium",
@@ -13138,10 +13138,10 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Squadron",
-            "id": "d6aa-a519-d608-06fc",
+            "name": "Basilisk",
+            "id": "be9b-07b8-b969-7633",
             "primary": false,
-            "targetId": "9748-7a2a-5c82-d85a"
+            "targetId": "9aa2-8577-dce4-f7c0"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -13798,12 +13798,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Imperium",
-            "id": "c8f0-c3d1-9fda-70b9",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Ogryn",
             "id": "5e95-2eb6-2325-caff",
             "primary": false,
@@ -13816,16 +13810,22 @@
             "targetId": "48b7-518e-8ce8-1b53"
           },
           {
-            "name": "Grenades",
-            "id": "2e34-c88f-5de0-be15",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Infantry",
             "id": "4667-1bd1-2030-c81c",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Imperium",
+            "id": "c8f0-c3d1-9fda-70b9",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Grenades",
+            "id": "2e34-c88f-5de0-be15",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -14434,6 +14434,12 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Infantry",
+            "id": "db70-5008-9b41-9642",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Cadian Castellan",
             "id": "d63b-f17f-d611-cb58",
             "primary": false,
@@ -14446,22 +14452,16 @@
             "targetId": "eea4-0684-d8de-db11"
           },
           {
-            "name": "Grenades",
-            "id": "93de-8e14-855a-cf12",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Infantry",
-            "id": "db70-5008-9b41-9642",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Imperium",
             "id": "d7f3-59d4-20e9-3b5d",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Grenades",
+            "id": "93de-8e14-855a-cf12",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -15558,28 +15558,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "6de4-189d-fbd0-7b82",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Grenades",
-            "id": "69b1-425a-ae0f-1242",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Imperium",
             "id": "7b59-00ea-0d8b-d312",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Cadian",
-            "id": "9996-42f5-f942-0b06",
+            "name": "Platoon",
+            "id": "383b-f0a0-c677-55f0",
             "primary": false,
-            "targetId": "b753-efbb-6ab6-6b77"
+            "targetId": "e00e-f474-7d13-2669"
           },
           {
             "name": "Command Squad",
@@ -15594,10 +15582,22 @@
             "targetId": "eea4-0684-d8de-db11"
           },
           {
-            "name": "Platoon",
-            "id": "383b-f0a0-c677-55f0",
+            "name": "Cadian",
+            "id": "9996-42f5-f942-0b06",
             "primary": false,
-            "targetId": "e00e-f474-7d13-2669"
+            "targetId": "b753-efbb-6ab6-6b77"
+          },
+          {
+            "name": "Grenades",
+            "id": "69b1-425a-ae0f-1242",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Infantry",
+            "id": "6de4-189d-fbd0-7b82",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Cadian Command Squad",
@@ -18222,12 +18222,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Grenades",
-            "id": "d38a-5954-81ab-fb88",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Regiment",
             "id": "c876-a713-22b1-d46f",
             "primary": false,
@@ -18240,16 +18234,22 @@
             "targetId": "6012-268b-98ac-0b4e"
           },
           {
-            "name": "Imperium",
-            "id": "5a0b-0883-5fc6-5449",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Infantry",
             "id": "e55a-7825-bffa-b4ce",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Grenades",
+            "id": "d38a-5954-81ab-fb88",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Imperium",
+            "id": "5a0b-0883-5fc6-5449",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -19760,28 +19760,22 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Infantry",
-            "id": "a395-9883-e4ab-8f5b",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Cadian Shock Troops",
             "id": "396e-2e50-b183-f060",
             "primary": false,
             "targetId": "f9a2-9de5-ddbb-ae83"
           },
           {
-            "name": "Regiment",
-            "id": "2efa-e9fd-1960-94b2",
-            "primary": false,
-            "targetId": "c1e5-bc35-92d5-36a9"
-          },
-          {
             "name": "Platoon",
             "id": "2191-34f6-ef8f-b5a9",
             "primary": false,
             "targetId": "e00e-f474-7d13-2669"
+          },
+          {
+            "name": "Regiment",
+            "id": "2efa-e9fd-1960-94b2",
+            "primary": false,
+            "targetId": "c1e5-bc35-92d5-36a9"
           },
           {
             "name": "Grenades",
@@ -19794,6 +19788,12 @@
             "id": "10fd-06f7-c175-e135",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Infantry",
+            "id": "a395-9883-e4ab-8f5b",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -21032,6 +21032,12 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Smoke",
+            "id": "3570-f0b2-6000-92ef",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
             "name": "Squadron",
             "id": "08ff-8734-5fd9-d447",
             "primary": false,
@@ -21060,12 +21066,6 @@
             "id": "a2ca-ce15-3353-c7bb",
             "primary": false,
             "targetId": "f508-16f7-5204-0a27"
-          },
-          {
-            "name": "Smoke",
-            "id": "3570-f0b2-6000-92ef",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -25278,22 +25278,10 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Regiment",
-            "id": "e553-c9df-e782-50ea",
+            "name": "Infantry",
+            "id": "f8ff-8608-0471-ef28",
             "primary": false,
-            "targetId": "c1e5-bc35-92d5-36a9"
-          },
-          {
-            "name": "Grenades",
-            "id": "a14d-511f-5206-3219",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Imperium",
-            "id": "5999-3ae4-2693-6395",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Platoon",
@@ -25302,10 +25290,22 @@
             "targetId": "e00e-f474-7d13-2669"
           },
           {
-            "name": "Infantry",
-            "id": "f8ff-8608-0471-ef28",
+            "name": "Grenades",
+            "id": "a14d-511f-5206-3219",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Regiment",
+            "id": "e553-c9df-e782-50ea",
+            "primary": false,
+            "targetId": "c1e5-bc35-92d5-36a9"
+          },
+          {
+            "name": "Imperium",
+            "id": "5999-3ae4-2693-6395",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Catachan Jungle Fighters",
@@ -25935,10 +25935,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "c6ea-e2fa-f9f4-f765",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Squadron",
+            "id": "49d3-a030-e77c-f147",
+            "primary": false,
+            "targetId": "9748-7a2a-5c82-d85a"
           },
           {
             "name": "Transport",
@@ -25947,34 +25947,34 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Centaur Light Carrier",
-            "id": "b7a5-dd4f-1f2c-75dc",
-            "primary": false,
-            "targetId": "9a85-ecc1-eb54-c158"
-          },
-          {
             "name": "Smoke",
             "id": "8273-8adc-b357-dd24",
             "primary": false,
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Squadron",
-            "id": "49d3-a030-e77c-f147",
+            "name": "Centaur Light Carrier",
+            "id": "b7a5-dd4f-1f2c-75dc",
             "primary": false,
-            "targetId": "9748-7a2a-5c82-d85a"
+            "targetId": "9a85-ecc1-eb54-c158"
           },
           {
-            "name": "Imperium",
-            "id": "e94a-6ba1-98b2-7297",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "name": "Vehicle",
+            "id": "c6ea-e2fa-f9f4-f765",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Frame",
             "id": "2e60-98d5-db55-1570",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Imperium",
+            "id": "e94a-6ba1-98b2-7297",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -26769,12 +26769,6 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Transport",
-            "id": "157e-8961-0e59-b6df",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
             "name": "Vehicle",
             "id": "491f-bea1-97b8-4d6c",
             "primary": false,
@@ -26787,18 +26781,6 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Frame",
-            "id": "f92e-96bd-dcbd-d6fa",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Chimera",
-            "id": "0b09-5e75-8032-6950",
-            "primary": false,
-            "targetId": "9d00-6534-dbc2-2f76"
-          },
-          {
             "name": "Imperium",
             "id": "be11-1e7a-7f17-804c",
             "primary": false,
@@ -26809,6 +26791,24 @@
             "id": "a196-f09d-44d0-87d2",
             "primary": false,
             "targetId": "9748-7a2a-5c82-d85a"
+          },
+          {
+            "name": "Transport",
+            "id": "157e-8961-0e59-b6df",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Chimera",
+            "id": "0b09-5e75-8032-6950",
+            "primary": false,
+            "targetId": "9d00-6534-dbc2-2f76"
+          },
+          {
+            "name": "Frame",
+            "id": "f92e-96bd-dcbd-d6fa",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -28497,28 +28497,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Imperium",
-            "id": "ee4d-881f-81c6-bdaa",
+            "name": "Squadron",
+            "id": "cabd-7ab6-d875-8ac3",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Colossus",
-            "id": "9881-c190-376a-6ca6",
-            "primary": false,
-            "targetId": "9b00-dfd0-9480-bdb1"
-          },
-          {
-            "name": "Vehicle",
-            "id": "92f2-4451-4e10-02c8",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Frame",
-            "id": "5d59-8b97-9d9e-8e88",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "9748-7a2a-5c82-d85a"
           },
           {
             "name": "Smoke",
@@ -28527,10 +28509,28 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Squadron",
-            "id": "cabd-7ab6-d875-8ac3",
+            "name": "Colossus",
+            "id": "9881-c190-376a-6ca6",
             "primary": false,
-            "targetId": "9748-7a2a-5c82-d85a"
+            "targetId": "9b00-dfd0-9480-bdb1"
+          },
+          {
+            "name": "Imperium",
+            "id": "ee4d-881f-81c6-bdaa",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Frame",
+            "id": "5d59-8b97-9d9e-8e88",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Vehicle",
+            "id": "92f2-4451-4e10-02c8",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -29161,12 +29161,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "c0db-a123-085c-23a1",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Commissar",
             "id": "d929-540f-9962-dd38",
             "primary": false,
@@ -29183,6 +29177,12 @@
             "id": "f21d-b624-b9b1-8175",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Infantry",
+            "id": "c0db-a123-085c-23a1",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -31491,16 +31491,22 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Crassus",
+            "id": "e81f-24ea-ac1b-b0d0",
+            "primary": false,
+            "targetId": "ab00-e3ec-e903-18b8"
+          },
+          {
+            "name": "Smoke",
+            "id": "7fcb-afbc-fabd-0964",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
             "name": "Frame",
             "id": "0e27-4ce9-e471-cdea",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Imperium",
-            "id": "c328-bc01-c177-c451",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Squadron",
@@ -31515,22 +31521,16 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
+            "name": "Imperium",
+            "id": "c328-bc01-c177-c451",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Vehicle",
             "id": "de0c-6013-3f17-6ef8",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Crassus",
-            "id": "e81f-24ea-ac1b-b0d0",
-            "primary": false,
-            "targetId": "ab00-e3ec-e903-18b8"
-          },
-          {
-            "name": "Smoke",
-            "id": "7fcb-afbc-fabd-0964",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -32047,16 +32047,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "0188-d077-b8a7-012c",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Imperium",
             "id": "1cd7-7a6b-91d2-19ea",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Vehicle",
+            "id": "0188-d077-b8a7-012c",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Cyclops Demolition Vehicle",
@@ -32339,10 +32339,22 @@
             "targetId": "4f11-965a-c7d8-7fa6"
           },
           {
-            "name": "Krieg",
-            "id": "079f-ac06-3ac5-59d7",
+            "name": "Grenades",
+            "id": "5bc6-6327-57a3-1a84",
             "primary": false,
-            "targetId": "0082-dd64-4a23-b0b9"
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Infantry",
+            "id": "cfb6-eb9d-83da-fff9",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Imperium",
+            "id": "c6f2-5fa5-a231-a834",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Platoon",
@@ -32357,22 +32369,10 @@
             "targetId": "c1e5-bc35-92d5-36a9"
           },
           {
-            "name": "Grenades",
-            "id": "5bc6-6327-57a3-1a84",
+            "name": "Krieg",
+            "id": "079f-ac06-3ac5-59d7",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Imperium",
-            "id": "c6f2-5fa5-a231-a834",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Infantry",
-            "id": "cfb6-eb9d-83da-fff9",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "0082-dd64-4a23-b0b9"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -33539,10 +33539,22 @@
             "targetId": "c1e5-bc35-92d5-36a9"
           },
           {
+            "name": "Death Korps of Krieg",
+            "id": "4bee-ffa4-7cd1-1ff5",
+            "primary": false,
+            "targetId": "6d78-8ec9-444a-f61f"
+          },
+          {
             "name": "Platoon",
             "id": "7477-1e45-f6aa-ede1",
             "primary": false,
             "targetId": "e00e-f474-7d13-2669"
+          },
+          {
+            "name": "Infantry",
+            "id": "e13c-182f-d3c1-6096",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Grenades",
@@ -33555,18 +33567,6 @@
             "id": "98f9-a9a6-17c4-acb8",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Death Korps of Krieg",
-            "id": "4bee-ffa4-7cd1-1ff5",
-            "primary": false,
-            "targetId": "6d78-8ec9-444a-f61f"
-          },
-          {
-            "name": "Infantry",
-            "id": "e13c-182f-d3c1-6096",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -35014,16 +35014,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Grenades",
-            "id": "7b71-f448-a8e5-b7de",
+            "name": "Mounted",
+            "id": "cfbe-b57c-3341-3101",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Officer",
-            "id": "8907-7a26-e163-48ee",
-            "primary": false,
-            "targetId": "eea4-0684-d8de-db11"
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Death Rider Commissar",
@@ -35032,10 +35026,16 @@
             "targetId": "28b7-8c28-fd45-0b54"
           },
           {
-            "name": "Mounted",
-            "id": "cfbe-b57c-3341-3101",
+            "name": "Officer",
+            "id": "8907-7a26-e163-48ee",
             "primary": false,
-            "targetId": "14a0-40c9-2748-ae6e"
+            "targetId": "eea4-0684-d8de-db11"
+          },
+          {
+            "name": "Grenades",
+            "id": "7b71-f448-a8e5-b7de",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -35931,6 +35931,12 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Squadron",
+            "id": "d0ac-be44-4fd3-f37c",
+            "primary": false,
+            "targetId": "9748-7a2a-5c82-d85a"
+          },
+          {
             "name": "Imperium",
             "id": "a748-f5cf-e16b-d49d",
             "primary": false,
@@ -35943,22 +35949,10 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Vehicle",
-            "id": "08ff-dc0c-555d-6a7d",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Squadron",
-            "id": "d0ac-be44-4fd3-f37c",
+            "name": "Frame",
+            "id": "7b25-e4c2-e823-e17f",
             "primary": false,
-            "targetId": "9748-7a2a-5c82-d85a"
-          },
-          {
-            "name": "Artillery",
-            "id": "2476-b73f-ba61-e142",
-            "primary": false,
-            "targetId": "8cab-448d-37b7-32bc"
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Deathstrike",
@@ -35967,10 +35961,16 @@
             "targetId": "a67d-9107-9b77-3025"
           },
           {
-            "name": "Frame",
-            "id": "7b25-e4c2-e823-e17f",
+            "name": "Artillery",
+            "id": "2476-b73f-ba61-e142",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "8cab-448d-37b7-32bc"
+          },
+          {
+            "name": "Vehicle",
+            "id": "08ff-dc0c-555d-6a7d",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -36641,16 +36641,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Imperium",
-            "id": "e02f-77e5-9171-b7a6",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Frame",
-            "id": "0c1b-dde6-e4f4-0e93",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "name": "Vehicle",
+            "id": "730f-cb64-054e-6d07",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Titanic",
@@ -36659,22 +36653,28 @@
             "targetId": "5929-ad51-d006-e008"
           },
           {
-            "name": "Vehicle",
-            "id": "730f-cb64-054e-6d07",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Frame",
+            "id": "0c1b-dde6-e4f4-0e93",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Dominus Armoured Siege Bombard",
-            "id": "427a-cc4e-47a7-c275",
+            "name": "Imperium",
+            "id": "e02f-77e5-9171-b7a6",
             "primary": false,
-            "targetId": "f991-16ce-6026-32d6"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Smoke",
             "id": "f9cb-20fd-d6cc-fe26",
             "primary": false,
             "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Dominus Armoured Siege Bombard",
+            "id": "427a-cc4e-47a7-c275",
+            "primary": false,
+            "targetId": "f991-16ce-6026-32d6"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -37717,10 +37717,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Transport",
-            "id": "b7ed-bbd2-6ba9-3797",
+            "name": "Frame",
+            "id": "30a6-4bfc-2e12-1926",
             "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Doomhammer",
@@ -37729,22 +37729,16 @@
             "targetId": "b00e-59f2-20f4-1a33"
           },
           {
-            "name": "Frame",
-            "id": "30a6-4bfc-2e12-1926",
+            "name": "Transport",
+            "id": "b7ed-bbd2-6ba9-3797",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Vehicle",
-            "id": "4711-5de7-6a3c-3fd0",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Titanic",
-            "id": "4f1d-6741-d55d-85d5",
+            "name": "Imperium",
+            "id": "0598-fc6d-e576-f5ea",
             "primary": false,
-            "targetId": "5929-ad51-d006-e008"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Smoke",
@@ -37753,10 +37747,16 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Imperium",
-            "id": "0598-fc6d-e576-f5ea",
+            "name": "Titanic",
+            "id": "4f1d-6741-d55d-85d5",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Vehicle",
+            "id": "4711-5de7-6a3c-3fd0",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -38637,12 +38637,6 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Imperium",
-            "id": "a209-c244-69ae-df9f",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Grenades",
             "id": "9273-70f9-3d92-3904",
             "primary": false,
@@ -38659,6 +38653,12 @@
             "id": "bf8e-12b9-1fd0-6f59",
             "primary": false,
             "targetId": "0f69-14be-0b37-5577"
+          },
+          {
+            "name": "Imperium",
+            "id": "a209-c244-69ae-df9f",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -38928,18 +38928,6 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
-            "name": "Imperium",
-            "id": "4cc4-6ffd-92a3-4c07",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Artillery",
-            "id": "c854-30eb-4ac7-4f41",
-            "primary": false,
-            "targetId": "8cab-448d-37b7-32bc"
-          },
-          {
             "name": "Frame",
             "id": "7cb2-a830-b076-1f46",
             "primary": false,
@@ -38950,6 +38938,18 @@
             "id": "9e35-f08f-49ad-7b3b",
             "primary": false,
             "targetId": "5285-6185-ba36-12e5"
+          },
+          {
+            "name": "Artillery",
+            "id": "c854-30eb-4ac7-4f41",
+            "primary": false,
+            "targetId": "8cab-448d-37b7-32bc"
+          },
+          {
+            "name": "Imperium",
+            "id": "4cc4-6ffd-92a3-4c07",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -39241,28 +39241,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Smoke",
-            "id": "4aa9-76a0-5f55-02df",
+            "name": "Elysian Drop Sentinel",
+            "id": "bf62-a6fa-dabe-1848",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Squadron",
-            "id": "ca81-e7db-39e4-133f",
-            "primary": false,
-            "targetId": "9748-7a2a-5c82-d85a"
-          },
-          {
-            "name": "Regiment",
-            "id": "938e-8e09-d65e-5266",
-            "primary": false,
-            "targetId": "c1e5-bc35-92d5-36a9"
-          },
-          {
-            "name": "Imperium",
-            "id": "c761-2c07-94c3-fc94",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "f953-85eb-59fe-8c29"
           },
           {
             "name": "Walker",
@@ -39277,10 +39259,28 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Elysian Drop Sentinel",
-            "id": "bf62-a6fa-dabe-1848",
+            "name": "Imperium",
+            "id": "c761-2c07-94c3-fc94",
             "primary": false,
-            "targetId": "f953-85eb-59fe-8c29"
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Regiment",
+            "id": "938e-8e09-d65e-5266",
+            "primary": false,
+            "targetId": "c1e5-bc35-92d5-36a9"
+          },
+          {
+            "name": "Squadron",
+            "id": "ca81-e7db-39e4-133f",
+            "primary": false,
+            "targetId": "9748-7a2a-5c82-d85a"
+          },
+          {
+            "name": "Smoke",
+            "id": "4aa9-76a0-5f55-02df",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -39898,22 +39898,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Grenades",
-            "id": "98b9-5150-2aae-d72b",
+            "name": "Regiment",
+            "id": "074e-f804-58ff-88c8",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Imperium",
-            "id": "690a-694a-2b5d-6af6",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Infantry",
-            "id": "c3fd-7e6e-7a05-f42e",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "c1e5-bc35-92d5-36a9"
           },
           {
             "name": "Elysian Sniper Squad",
@@ -39922,10 +39910,22 @@
             "targetId": "c9ff-5d70-4de9-e085"
           },
           {
-            "name": "Regiment",
-            "id": "074e-f804-58ff-88c8",
+            "name": "Infantry",
+            "id": "c3fd-7e6e-7a05-f42e",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Imperium",
+            "id": "690a-694a-2b5d-6af6",
             "primary": false,
-            "targetId": "c1e5-bc35-92d5-36a9"
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Grenades",
+            "id": "98b9-5150-2aae-d72b",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -40836,16 +40836,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Officer",
-            "id": "6c44-2c95-7c65-1660",
+            "name": "Gaunt's Ghosts",
+            "id": "225e-4408-6b83-3769",
             "primary": false,
-            "targetId": "eea4-0684-d8de-db11"
-          },
-          {
-            "name": "Infantry",
-            "id": "e0dc-ac18-8aec-1623",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "1e4c-4b99-8234-bfef"
           },
           {
             "name": "Imperium",
@@ -40854,10 +40848,16 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Gaunt's Ghosts",
-            "id": "225e-4408-6b83-3769",
+            "name": "Grenades",
+            "id": "6db5-2648-1ac9-2f26",
             "primary": false,
-            "targetId": "1e4c-4b99-8234-bfef"
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Infantry",
+            "id": "e0dc-ac18-8aec-1623",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Character",
@@ -40866,10 +40866,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Grenades",
-            "id": "6db5-2648-1ac9-2f26",
+            "name": "Officer",
+            "id": "6c44-2c95-7c65-1660",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "eea4-0684-d8de-db11"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -41530,22 +41530,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Smoke",
-            "id": "1feb-6104-3f8a-4a5b",
+            "name": "Frame",
+            "id": "0436-5568-f8c4-e6af",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Transport",
-            "id": "88a4-99b8-8f2d-37c6",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
-            "name": "Gorgon Heavy Transport",
-            "id": "0380-d44d-60bd-35f9",
-            "primary": false,
-            "targetId": "921f-abb2-777e-0da9"
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Titanic",
@@ -41560,16 +41548,28 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
+            "name": "Gorgon Heavy Transport",
+            "id": "0380-d44d-60bd-35f9",
+            "primary": false,
+            "targetId": "921f-abb2-777e-0da9"
+          },
+          {
+            "name": "Transport",
+            "id": "88a4-99b8-8f2d-37c6",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Smoke",
+            "id": "1feb-6104-3f8a-4a5b",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
             "name": "Imperium",
             "id": "d18d-8467-fb00-0e47",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Frame",
-            "id": "0436-5568-f8c4-e6af",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -42432,6 +42432,30 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Vehicle",
+            "id": "7737-fba7-03fe-e35d",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Artillery",
+            "id": "c1c6-9652-575b-2e3c",
+            "primary": false,
+            "targetId": "8cab-448d-37b7-32bc"
+          },
+          {
+            "name": "Frame",
+            "id": "9557-a3bd-2557-a764",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Imperium",
+            "id": "dfbb-d40c-e033-1482",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Squadron",
             "id": "d25a-60b7-eebe-970d",
             "primary": false,
@@ -42448,30 +42472,6 @@
             "id": "7d61-31bf-d516-bc73",
             "primary": false,
             "targetId": "1b25-db52-8435-fad7"
-          },
-          {
-            "name": "Frame",
-            "id": "9557-a3bd-2557-a764",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Vehicle",
-            "id": "7737-fba7-03fe-e35d",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Artillery",
-            "id": "c1c6-9652-575b-2e3c",
-            "primary": false,
-            "targetId": "8cab-448d-37b7-32bc"
-          },
-          {
-            "name": "Imperium",
-            "id": "dfbb-d40c-e033-1482",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -43177,28 +43177,28 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "856d-752c-fd5e-dc44",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Imperium",
             "id": "83a2-ba97-0ad5-b76b",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Hades Breaching Drill",
-            "id": "5094-90ca-b173-933b",
-            "primary": false,
-            "targetId": "8af1-604e-ac56-716f"
-          },
-          {
             "name": "Frame",
             "id": "85cf-0f51-fb8e-6bbe",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Vehicle",
+            "id": "856d-752c-fd5e-dc44",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Hades Breaching Drill",
+            "id": "5094-90ca-b173-933b",
+            "primary": false,
+            "targetId": "8af1-604e-ac56-716f"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -43736,16 +43736,22 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "f5b9-98f8-59ac-55f2",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Artillery",
             "id": "96de-a233-cdbd-85bd",
             "primary": false,
             "targetId": "8cab-448d-37b7-32bc"
+          },
+          {
+            "name": "Heavy Quad Launcher Team",
+            "id": "90c2-bd37-6a3c-f1ef",
+            "primary": false,
+            "targetId": "5c26-48c2-9c55-9264"
+          },
+          {
+            "name": "Infantry",
+            "id": "f5b9-98f8-59ac-55f2",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Imperium",
@@ -43764,12 +43770,6 @@
             "id": "df90-356b-4f50-b769",
             "primary": false,
             "targetId": "c1e5-bc35-92d5-36a9"
-          },
-          {
-            "name": "Heavy Quad Launcher Team",
-            "id": "90c2-bd37-6a3c-f1ef",
-            "primary": false,
-            "targetId": "5c26-48c2-9c55-9264"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -44727,10 +44727,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Frame",
-            "id": "e2ed-02c2-c698-4a69",
+            "name": "Hellhammer",
+            "id": "66b9-ef6c-71b4-8d46",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "7620-ec2c-5946-e508"
           },
           {
             "name": "Smoke",
@@ -44739,28 +44739,28 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Vehicle",
-            "id": "c1e5-5d4c-2ec9-5e04",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Titanic",
             "id": "4136-70cc-83c6-513f",
             "primary": false,
             "targetId": "5929-ad51-d006-e008"
           },
           {
+            "name": "Vehicle",
+            "id": "c1e5-5d4c-2ec9-5e04",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Frame",
+            "id": "e2ed-02c2-c698-4a69",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
             "name": "Imperium",
             "id": "0a49-c7b1-be12-3e9b",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Hellhammer",
-            "id": "66b9-ef6c-71b4-8d46",
-            "primary": false,
-            "targetId": "7620-ec2c-5946-e508"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -47650,22 +47650,10 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Hydra",
-            "id": "6716-b354-8ecc-daee",
-            "primary": false,
-            "targetId": "e70e-a5bb-0476-7abb"
-          },
-          {
-            "name": "Squadron",
-            "id": "3a37-a5c4-b137-14f0",
-            "primary": false,
-            "targetId": "9748-7a2a-5c82-d85a"
-          },
-          {
-            "name": "Imperium",
-            "id": "a808-a7b3-40f2-ec86",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "name": "Vehicle",
+            "id": "18da-9318-24fa-83c3",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Smoke",
@@ -47674,10 +47662,22 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Vehicle",
-            "id": "18da-9318-24fa-83c3",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Imperium",
+            "id": "a808-a7b3-40f2-ec86",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Squadron",
+            "id": "3a37-a5c4-b137-14f0",
+            "primary": false,
+            "targetId": "9748-7a2a-5c82-d85a"
+          },
+          {
+            "name": "Hydra",
+            "id": "6716-b354-8ecc-daee",
+            "primary": false,
+            "targetId": "e70e-a5bb-0476-7abb"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -48613,24 +48613,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Regiment",
-            "id": "ad00-c112-a6dd-940a",
-            "primary": false,
-            "targetId": "c1e5-bc35-92d5-36a9"
-          },
-          {
-            "name": "Imperium",
-            "id": "c701-d84f-53ef-e0a6",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Grenades",
-            "id": "acb6-755b-0577-ff6b",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Kasrkin",
             "id": "e062-fa6f-4f11-4bd4",
             "primary": false,
@@ -48641,6 +48623,24 @@
             "id": "59a2-816f-0138-bb8e",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Grenades",
+            "id": "acb6-755b-0577-ff6b",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Imperium",
+            "id": "c701-d84f-53ef-e0a6",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Regiment",
+            "id": "ad00-c112-a6dd-940a",
+            "primary": false,
+            "targetId": "c1e5-bc35-92d5-36a9"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -54294,22 +54294,10 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Leman Russ Battle Tank",
-            "id": "f41a-9cd4-4586-4b8f",
+            "name": "Squadron",
+            "id": "57e8-1900-cce9-e26b",
             "primary": false,
-            "targetId": "bf63-f735-b682-4e5a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "50ff-6b29-a61f-d86e",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Smoke",
-            "id": "c626-2fa3-62c9-4960",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "9748-7a2a-5c82-d85a"
           },
           {
             "name": "Imperium",
@@ -54318,10 +54306,22 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Squadron",
-            "id": "57e8-1900-cce9-e26b",
+            "name": "Leman Russ Battle Tank",
+            "id": "f41a-9cd4-4586-4b8f",
             "primary": false,
-            "targetId": "9748-7a2a-5c82-d85a"
+            "targetId": "bf63-f735-b682-4e5a"
+          },
+          {
+            "name": "Smoke",
+            "id": "c626-2fa3-62c9-4960",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Vehicle",
+            "id": "50ff-6b29-a61f-d86e",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -55729,10 +55729,34 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Vehicle",
+            "id": "309a-5e3c-2226-e7d2",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Smoke",
             "id": "cff0-a870-54d2-e79b",
             "primary": false,
             "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Squadron",
+            "id": "04e0-b88d-3be4-4375",
+            "primary": false,
+            "targetId": "9748-7a2a-5c82-d85a"
+          },
+          {
+            "name": "Officer",
+            "id": "47dc-123b-bc44-742f",
+            "primary": false,
+            "targetId": "eea4-0684-d8de-db11"
+          },
+          {
+            "name": "Frame",
+            "id": "2761-50a3-e3c1-0cc1",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Leman Russ Commander",
@@ -55745,30 +55769,6 @@
             "id": "94ce-0498-a497-61ff",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Officer",
-            "id": "47dc-123b-bc44-742f",
-            "primary": false,
-            "targetId": "eea4-0684-d8de-db11"
-          },
-          {
-            "name": "Vehicle",
-            "id": "309a-5e3c-2226-e7d2",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Squadron",
-            "id": "04e0-b88d-3be4-4375",
-            "primary": false,
-            "targetId": "9748-7a2a-5c82-d85a"
-          },
-          {
-            "name": "Frame",
-            "id": "2761-50a3-e3c1-0cc1",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -57827,6 +57827,30 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Imperium",
+            "id": "8910-84b1-8519-3923",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Frame",
+            "id": "641b-c755-1e62-8a6b",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Leman Russ Demolisher",
+            "id": "e94a-13c0-b032-bfc7",
+            "primary": false,
+            "targetId": "1e8f-954c-b4ba-4ba7"
+          },
+          {
+            "name": "Smoke",
+            "id": "4bc6-779e-6508-a5a7",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
             "name": "Vehicle",
             "id": "0b72-1d84-25d9-a275",
             "primary": true,
@@ -57837,30 +57861,6 @@
             "id": "d035-b05a-d7fd-1a7d",
             "primary": false,
             "targetId": "9748-7a2a-5c82-d85a"
-          },
-          {
-            "name": "Leman Russ Demolisher",
-            "id": "e94a-13c0-b032-bfc7",
-            "primary": false,
-            "targetId": "1e8f-954c-b4ba-4ba7"
-          },
-          {
-            "name": "Imperium",
-            "id": "8910-84b1-8519-3923",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Smoke",
-            "id": "4bc6-779e-6508-a5a7",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Frame",
-            "id": "641b-c755-1e62-8a6b",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -59262,22 +59262,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Frame",
-            "id": "293a-b36d-a30c-bf42",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Leman Russ Eradicator",
             "id": "cfcb-1ae5-5c7d-22d7",
             "primary": false,
             "targetId": "858f-a332-e999-a207"
-          },
-          {
-            "name": "Smoke",
-            "id": "9629-58bd-8afe-c402",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Imperium",
@@ -59292,10 +59280,22 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
+            "name": "Smoke",
+            "id": "9629-58bd-8afe-c402",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
             "name": "Squadron",
             "id": "4dd9-6ed8-4b29-e044",
             "primary": false,
             "targetId": "9748-7a2a-5c82-d85a"
+          },
+          {
+            "name": "Frame",
+            "id": "293a-b36d-a30c-bf42",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -60697,6 +60697,24 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Vehicle",
+            "id": "acd6-7ffa-661a-22ae",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Frame",
+            "id": "55f8-65a7-8255-ef25",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Squadron",
+            "id": "0ce3-00e7-9654-bd12",
+            "primary": false,
+            "targetId": "9748-7a2a-5c82-d85a"
+          },
+          {
             "name": "Imperium",
             "id": "a5a0-1a0b-4034-4229",
             "primary": false,
@@ -60707,24 +60725,6 @@
             "id": "959c-43c5-4a3d-999f",
             "primary": false,
             "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "acd6-7ffa-661a-22ae",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Squadron",
-            "id": "0ce3-00e7-9654-bd12",
-            "primary": false,
-            "targetId": "9748-7a2a-5c82-d85a"
-          },
-          {
-            "name": "Frame",
-            "id": "55f8-65a7-8255-ef25",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Leman Russ Executioner",
@@ -62176,12 +62176,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Leman Russ Exterminator",
-            "id": "55f8-7985-8412-567a",
-            "primary": false,
-            "targetId": "04de-1f34-f3e7-2005"
-          },
-          {
             "name": "Vehicle",
             "id": "2678-26ea-2f92-4700",
             "primary": true,
@@ -62204,6 +62198,12 @@
             "id": "5e0e-6165-98ed-31a9",
             "primary": false,
             "targetId": "9748-7a2a-5c82-d85a"
+          },
+          {
+            "name": "Leman Russ Exterminator",
+            "id": "55f8-7985-8412-567a",
+            "primary": false,
+            "targetId": "04de-1f34-f3e7-2005"
           },
           {
             "name": "Frame",
@@ -63617,16 +63617,10 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Leman Russ Punisher",
-            "id": "17d7-3c9a-55a5-efa2",
+            "name": "Imperium",
+            "id": "e525-b911-831c-90b6",
             "primary": false,
-            "targetId": "2897-1371-5838-09e1"
-          },
-          {
-            "name": "Frame",
-            "id": "d992-4358-48af-4b87",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Squadron",
@@ -63641,10 +63635,16 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Imperium",
-            "id": "e525-b911-831c-90b6",
+            "name": "Frame",
+            "id": "d992-4358-48af-4b87",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Leman Russ Punisher",
+            "id": "17d7-3c9a-55a5-efa2",
+            "primary": false,
+            "targetId": "2897-1371-5838-09e1"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -65046,10 +65046,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Squadron",
-            "id": "5287-1563-e26d-46c1",
-            "primary": false,
-            "targetId": "9748-7a2a-5c82-d85a"
+            "name": "Vehicle",
+            "id": "8be5-bf3e-073d-f4dd",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Smoke",
@@ -65064,6 +65064,12 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
+            "name": "Squadron",
+            "id": "5287-1563-e26d-46c1",
+            "primary": false,
+            "targetId": "9748-7a2a-5c82-d85a"
+          },
+          {
             "name": "Leman Russ Vanquisher",
             "id": "3645-2662-649d-074d",
             "primary": false,
@@ -65074,12 +65080,6 @@
             "id": "6244-6fa4-adb5-b14e",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Vehicle",
-            "id": "8be5-bf3e-073d-f4dd",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -66908,18 +66908,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Imperium",
-            "id": "7079-99f3-5417-8309",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Lord Solar Leontus",
-            "id": "d702-3864-1ecb-e89a",
-            "primary": false,
-            "targetId": "e6a5-0abf-fbbc-849a"
-          },
-          {
             "name": "Mounted",
             "id": "4144-323f-827c-c108",
             "primary": false,
@@ -66930,6 +66918,18 @@
             "id": "fd78-8703-f69f-dd2b",
             "primary": false,
             "targetId": "eea4-0684-d8de-db11"
+          },
+          {
+            "name": "Lord Solar Leontus",
+            "id": "d702-3864-1ecb-e89a",
+            "primary": false,
+            "targetId": "e6a5-0abf-fbbc-849a"
+          },
+          {
+            "name": "Imperium",
+            "id": "7079-99f3-5417-8309",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -67375,12 +67375,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Titanic",
-            "id": "e520-7f62-62a6-2e86",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
             "name": "Vehicle",
             "id": "6e2a-accf-a9fd-e3e8",
             "primary": true,
@@ -67391,6 +67385,12 @@
             "id": "855d-b7a7-c5c9-8f8c",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Titanic",
+            "id": "e520-7f62-62a6-2e86",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Imperium",
@@ -68412,16 +68412,10 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Titanic",
-            "id": "1699-60b2-acbe-0cd0",
+            "name": "Imperium",
+            "id": "d7e5-7f42-ba7a-62b0",
             "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Macharius Omega",
-            "id": "c477-1e84-2358-2430",
-            "primary": false,
-            "targetId": "e248-ba69-3ca2-ed81"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Smoke",
@@ -68430,10 +68424,16 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Imperium",
-            "id": "d7e5-7f42-ba7a-62b0",
+            "name": "Macharius Omega",
+            "id": "c477-1e84-2358-2430",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "e248-ba69-3ca2-ed81"
+          },
+          {
+            "name": "Titanic",
+            "id": "1699-60b2-acbe-0cd0",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -69416,6 +69416,30 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Vehicle",
+            "id": "6483-2994-bf29-0c82",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Frame",
+            "id": "c9e1-1e02-658d-4dd5",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Titanic",
+            "id": "1951-2624-1d9e-1f0f",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Imperium",
+            "id": "aedb-1b11-66b3-a4f1",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Macharius Vanquisher",
             "id": "5bbd-bb1a-1ff2-f616",
             "primary": false,
@@ -69426,30 +69450,6 @@
             "id": "853a-3fd6-047e-55b6",
             "primary": false,
             "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Imperium",
-            "id": "aedb-1b11-66b3-a4f1",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Titanic",
-            "id": "1951-2624-1d9e-1f0f",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Frame",
-            "id": "c9e1-1e02-658d-4dd5",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Vehicle",
-            "id": "6483-2994-bf29-0c82",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -70447,12 +70447,6 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Frame",
-            "id": "ace8-a701-6572-7382",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Macharius Vulcan",
             "id": "672a-54e7-075c-a70b",
             "primary": false,
@@ -70475,6 +70469,12 @@
             "id": "a505-da5c-de9d-52a6",
             "primary": false,
             "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Frame",
+            "id": "ace8-a701-6572-7382",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -71466,24 +71466,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "a113-41c3-dc9b-ca19",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Imperium",
-            "id": "87e4-46d1-b3a4-4e18",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Frame",
-            "id": "b965-4786-6dcd-9ac6",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Malcador",
             "id": "d61a-f9bf-3a3e-7d16",
             "primary": false,
@@ -71500,6 +71482,24 @@
             "id": "8f0b-6149-1c13-16d5",
             "primary": false,
             "targetId": "9748-7a2a-5c82-d85a"
+          },
+          {
+            "name": "Imperium",
+            "id": "87e4-46d1-b3a4-4e18",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Frame",
+            "id": "b965-4786-6dcd-9ac6",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Vehicle",
+            "id": "a113-41c3-dc9b-ca19",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -72754,16 +72754,16 @@
             "targetId": "7ee0-d7c6-13ac-b34d"
           },
           {
-            "name": "Frame",
-            "id": "87ce-a045-88e8-393e",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Vehicle",
             "id": "ed48-f4be-b46a-111e",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Frame",
+            "id": "87ce-a045-88e8-393e",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Imperium",
@@ -73762,12 +73762,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Malcador Defender",
-            "id": "489d-bb95-02c8-972b",
-            "primary": false,
-            "targetId": "c87f-46a8-a21e-6158"
-          },
-          {
             "name": "Smoke",
             "id": "1994-f535-c715-12ee",
             "primary": false,
@@ -73796,6 +73790,12 @@
             "id": "f29e-08b0-ea0f-b8bb",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Malcador Defender",
+            "id": "489d-bb95-02c8-972b",
+            "primary": false,
+            "targetId": "c87f-46a8-a21e-6158"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -74662,6 +74662,24 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Imperium",
+            "id": "e35f-94c3-a1c8-72ee",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Malcador Infernus",
+            "id": "4198-5609-c328-3464",
+            "primary": false,
+            "targetId": "9716-ec00-9a6f-f0b7"
+          },
+          {
+            "name": "Smoke",
+            "id": "4eef-2d36-1871-642e",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
             "name": "Squadron",
             "id": "a5c6-0ce3-2717-b09d",
             "primary": false,
@@ -74672,24 +74690,6 @@
             "id": "86c1-8e93-4b2b-483e",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Smoke",
-            "id": "4eef-2d36-1871-642e",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Malcador Infernus",
-            "id": "4198-5609-c328-3464",
-            "primary": false,
-            "targetId": "9716-ec00-9a6f-f0b7"
-          },
-          {
-            "name": "Imperium",
-            "id": "e35f-94c3-a1c8-72ee",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Frame",
@@ -75822,10 +75822,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Artillery",
-            "id": "5b3f-9038-1807-9cdd",
+            "name": "Squadron",
+            "id": "c666-ffc8-f977-791e",
             "primary": false,
-            "targetId": "8cab-448d-37b7-32bc"
+            "targetId": "9748-7a2a-5c82-d85a"
           },
           {
             "name": "Manticore",
@@ -75834,16 +75834,16 @@
             "targetId": "8d1a-65c9-8d83-1b1b"
           },
           {
+            "name": "Artillery",
+            "id": "5b3f-9038-1807-9cdd",
+            "primary": false,
+            "targetId": "8cab-448d-37b7-32bc"
+          },
+          {
             "name": "Vehicle",
             "id": "9e43-dc3e-3760-3df5",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Squadron",
-            "id": "c666-ffc8-f977-791e",
-            "primary": false,
-            "targetId": "9748-7a2a-5c82-d85a"
           },
           {
             "name": "Smoke",
@@ -75852,16 +75852,16 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Imperium",
-            "id": "c56a-637a-3d0f-2040",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Frame",
             "id": "3be6-841f-377a-851c",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Imperium",
+            "id": "c56a-637a-3d0f-2040",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -76524,12 +76524,6 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
-            "name": "Manticore Platform",
-            "id": "c4e9-e870-85e9-8d64",
-            "primary": false,
-            "targetId": "ff0c-49eb-6b8a-7593"
-          },
-          {
             "name": "Frame",
             "id": "11a4-470e-a0ec-0bff",
             "primary": false,
@@ -76546,6 +76540,12 @@
             "id": "7c54-be56-77d3-a57b",
             "primary": false,
             "targetId": "8cab-448d-37b7-32bc"
+          },
+          {
+            "name": "Manticore Platform",
+            "id": "c4e9-e870-85e9-8d64",
+            "primary": false,
+            "targetId": "ff0c-49eb-6b8a-7593"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -76837,10 +76837,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Aircraft",
-            "id": "cfff-f3e6-71ea-c0a4",
+            "name": "Fly",
+            "id": "ff99-01e8-41ee-5f48",
             "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Marauder Bomber",
@@ -76855,22 +76855,22 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Fly",
-            "id": "ff99-01e8-41ee-5f48",
+            "name": "Aircraft",
+            "id": "cfff-f3e6-71ea-c0a4",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Vehicle",
-            "id": "660d-c9aa-5fb3-683b",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "63f1-e6e8-f6f6-a4f0"
           },
           {
             "name": "Titanic",
             "id": "a6bf-5746-efde-3397",
             "primary": false,
             "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Vehicle",
+            "id": "660d-c9aa-5fb3-683b",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -77366,10 +77366,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Marauder Destroyer",
-            "id": "b6a5-898e-e4d0-1dbf",
+            "name": "Imperium",
+            "id": "0ed1-11ae-d972-0814",
             "primary": false,
-            "targetId": "6ef3-3099-1de6-c6f6"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Aircraft",
@@ -77396,10 +77396,10 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Imperium",
-            "id": "0ed1-11ae-d972-0814",
+            "name": "Marauder Destroyer",
+            "id": "b6a5-898e-e4d0-1dbf",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "6ef3-3099-1de6-c6f6"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -77917,16 +77917,16 @@
             "targetId": "8cab-448d-37b7-32bc"
           },
           {
-            "name": "Imperium",
-            "id": "ac06-e149-2e0b-f950",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Medusa Carriage Battery",
             "id": "b6a5-8c15-dbc0-1cbc",
             "primary": false,
             "targetId": "eed8-9a1a-5843-9935"
+          },
+          {
+            "name": "Imperium",
+            "id": "ac06-e149-2e0b-f950",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Regiment",
@@ -78202,6 +78202,18 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Militarum Tempestus",
+            "id": "3b6b-5ce2-7f25-da54",
+            "primary": false,
+            "targetId": "c864-befa-5d0d-4bf2"
+          },
+          {
+            "name": "Grenades",
+            "id": "5652-5e4b-fb94-f0f7",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
             "name": "Imperium",
             "id": "81cc-c626-e0c6-fc68",
             "primary": false,
@@ -78224,18 +78236,6 @@
             "id": "6a13-5453-9cfd-d24d",
             "primary": false,
             "targetId": "03c7-9f66-263e-8d32"
-          },
-          {
-            "name": "Militarum Tempestus",
-            "id": "3b6b-5ce2-7f25-da54",
-            "primary": false,
-            "targetId": "c864-befa-5d0d-4bf2"
-          },
-          {
-            "name": "Grenades",
-            "id": "5652-5e4b-fb94-f0f7",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Militarum Tempestus Command Squad",
@@ -80002,6 +80002,12 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Ministorum Priest",
+            "id": "5156-2a77-4676-440c",
+            "primary": false,
+            "targetId": "cc88-9467-86ac-4ca2"
+          },
+          {
             "name": "Imperium",
             "id": "4367-b3f1-fc11-4715",
             "primary": false,
@@ -80018,12 +80024,6 @@
             "id": "c33e-09a4-5abf-8098",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Ministorum Priest",
-            "id": "5156-2a77-4676-440c",
-            "primary": false,
-            "targetId": "cc88-9467-86ac-4ca2"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -80647,16 +80647,16 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Vehicle",
-            "id": "018c-7ed7-e4fb-4242",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Frame",
             "id": "f8d1-7170-dadb-8205",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Vehicle",
+            "id": "018c-7ed7-e4fb-4242",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Minotaur",
@@ -80665,16 +80665,16 @@
             "targetId": "e44d-a849-eda5-cde0"
           },
           {
-            "name": "Transport",
-            "id": "3c15-2ad3-24af-7297",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
             "name": "Smoke",
             "id": "e7f4-0e43-1af7-8388",
             "primary": false,
             "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Transport",
+            "id": "3c15-2ad3-24af-7297",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -80959,16 +80959,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Mukaali Riders",
-            "id": "dda2-c24f-5112-9123",
+            "name": "Imperium",
+            "id": "325f-1a4a-9ce5-9024",
             "primary": false,
-            "targetId": "07fe-8d93-f00d-fe5c"
-          },
-          {
-            "name": "Regiment",
-            "id": "5dd9-a262-a43d-b181",
-            "primary": false,
-            "targetId": "c1e5-bc35-92d5-36a9"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Grenades",
@@ -80977,10 +80971,16 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Imperium",
-            "id": "325f-1a4a-9ce5-9024",
+            "name": "Regiment",
+            "id": "5dd9-a262-a43d-b181",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "c1e5-bc35-92d5-36a9"
+          },
+          {
+            "name": "Mukaali Riders",
+            "id": "dda2-c24f-5112-9123",
+            "primary": false,
+            "targetId": "07fe-8d93-f00d-fe5c"
           },
           {
             "name": "Mounted",
@@ -82272,10 +82272,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "ea5d-2c83-c840-5b64",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Munitorum Servitors",
+            "id": "fe68-f2d5-2096-3c8e",
+            "primary": false,
+            "targetId": "6880-c2c7-64a7-4f5a"
           },
           {
             "name": "Imperium",
@@ -82284,10 +82284,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Munitorum Servitors",
-            "id": "fe68-f2d5-2096-3c8e",
-            "primary": false,
-            "targetId": "6880-c2c7-64a7-4f5a"
+            "name": "Infantry",
+            "id": "ea5d-2c83-c840-5b64",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -82918,22 +82918,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Loyal Protector",
-            "id": "7b67-3bb3-4094-766f",
+            "name": "Infantry",
+            "id": "8895-d439-04a0-57cb",
             "primary": false,
-            "targetId": "2beb-c542-f354-a0a5"
-          },
-          {
-            "name": "Imperium",
-            "id": "bb6e-4699-88ed-097f",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Grenades",
-            "id": "53b9-b33a-5e64-5245",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Nork Deddog",
@@ -82942,10 +82930,22 @@
             "targetId": "de47-45bb-1752-12ad"
           },
           {
-            "name": "Infantry",
-            "id": "8895-d439-04a0-57cb",
+            "name": "Character",
+            "id": "99a7-bd51-0940-8e82",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Grenades",
+            "id": "53b9-b33a-5e64-5245",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Imperium",
+            "id": "bb6e-4699-88ed-097f",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Ogryn",
@@ -82954,10 +82954,10 @@
             "targetId": "4d9a-174d-4d70-39f0"
           },
           {
-            "name": "Character",
-            "id": "99a7-bd51-0940-8e82",
+            "name": "Loyal Protector",
+            "id": "7b67-3bb3-4094-766f",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "2beb-c542-f354-a0a5"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -83260,10 +83260,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Imperium",
-            "id": "2d5c-e2ab-8620-ebcb",
+            "name": "Infantry",
+            "id": "cefa-cc1a-011d-11c5",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Ogryn",
+            "id": "c839-0863-8185-a047",
+            "primary": false,
+            "targetId": "4d9a-174d-4d70-39f0"
           },
           {
             "name": "Grenades",
@@ -83272,22 +83278,16 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Infantry",
-            "id": "cefa-cc1a-011d-11c5",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Bodyguard",
             "id": "b4bf-0455-0ed1-896a",
             "primary": false,
             "targetId": "0629-b4d7-03dc-1987"
           },
           {
-            "name": "Ogryn",
-            "id": "c839-0863-8185-a047",
+            "name": "Imperium",
+            "id": "2d5c-e2ab-8620-ebcb",
             "primary": false,
-            "targetId": "4d9a-174d-4d70-39f0"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Loyal Protector",
@@ -84184,16 +84184,16 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Infantry",
-            "id": "35ca-8515-cd1e-4f72",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Imperium",
             "id": "c26b-619a-a33d-ecc9",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Infantry",
+            "id": "35ca-8515-cd1e-4f72",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Ogryn",
@@ -84586,16 +84586,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Praetor",
-            "id": "deb5-5bfe-156c-dcd1",
-            "primary": false,
-            "targetId": "67df-9386-898b-d5f3"
-          },
-          {
             "name": "Smoke",
             "id": "5dd9-5f79-65e1-9a3d",
             "primary": false,
             "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Praetor",
+            "id": "deb5-5bfe-156c-dcd1",
+            "primary": false,
+            "targetId": "67df-9386-898b-d5f3"
           },
           {
             "name": "Squadron",
@@ -85216,16 +85216,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "b81f-6f73-ec83-3303",
+            "name": "Psyker",
+            "id": "f1ea-bf43-d861-b385",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Primaris Psyker",
-            "id": "3581-08dd-dc55-a3c8",
-            "primary": false,
-            "targetId": "6be1-7504-c8a6-65f6"
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Imperium",
@@ -85234,10 +85228,16 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Psyker",
-            "id": "f1ea-bf43-d861-b385",
+            "name": "Primaris Psyker",
+            "id": "3581-08dd-dc55-a3c8",
             "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
+            "targetId": "6be1-7504-c8a6-65f6"
+          },
+          {
+            "name": "Infantry",
+            "id": "b81f-6f73-ec83-3303",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -86073,6 +86073,12 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Grenades",
+            "id": "3810-e271-d44f-d021",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
             "name": "Quartermaster Cadre Squad",
             "id": "274c-4fcf-715f-c9a9",
             "primary": false,
@@ -86083,12 +86089,6 @@
             "id": "0320-5b18-d12f-e12f",
             "primary": false,
             "targetId": "c1e5-bc35-92d5-36a9"
-          },
-          {
-            "name": "Grenades",
-            "id": "3810-e271-d44f-d021",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Imperium",
@@ -86548,16 +86548,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Rapier Laser Destroyer Battery",
-            "id": "a659-446e-f165-42f1",
-            "primary": false,
-            "targetId": "b933-dbea-6f0f-d007"
-          },
-          {
             "name": "Imperium",
             "id": "14bd-3e61-9e9c-3b3a",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Rapier Laser Destroyer Battery",
+            "id": "a659-446e-f165-42f1",
+            "primary": false,
+            "targetId": "b933-dbea-6f0f-d007"
           },
           {
             "name": "Regiment",
@@ -86566,10 +86566,10 @@
             "targetId": "c1e5-bc35-92d5-36a9"
           },
           {
-            "name": "Grenades",
-            "id": "f838-ad55-294d-bc21",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "name": "Infantry",
+            "id": "ccbc-ff8f-361d-adab",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Artillery",
@@ -86578,10 +86578,10 @@
             "targetId": "8cab-448d-37b7-32bc"
           },
           {
-            "name": "Infantry",
-            "id": "ccbc-ff8f-361d-adab",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Grenades",
+            "id": "f838-ad55-294d-bc21",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -87021,10 +87021,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "1af3-cf03-dd0d-9503",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Ratlings",
+            "id": "0b8c-6889-eed7-07fc",
+            "primary": false,
+            "targetId": "dea9-1066-2a0f-cd0a"
           },
           {
             "name": "Imperium",
@@ -87033,10 +87033,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Ratlings",
-            "id": "0b8c-6889-eed7-07fc",
-            "primary": false,
-            "targetId": "dea9-1066-2a0f-cd0a"
+            "name": "Infantry",
+            "id": "1af3-cf03-dd0d-9503",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -87766,10 +87766,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "5c07-a594-86ad-21cd",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Psyker",
+            "id": "cb0a-8952-b3dd-aaa9",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Imperium",
@@ -87778,16 +87778,16 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Psyker",
-            "id": "cb0a-8952-b3dd-aaa9",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
             "name": "Regimental Attachés",
             "id": "3a56-9f4c-0e58-b7d2",
             "primary": false,
             "targetId": "4f43-9961-32ef-d1a8"
+          },
+          {
+            "name": "Infantry",
+            "id": "5c07-a594-86ad-21cd",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -88159,10 +88159,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Rein and Raus",
-            "id": "e2b2-5b86-c9b2-40b1",
+            "name": "Infantry",
+            "id": "11ee-a572-2c96-a3b5",
             "primary": false,
-            "targetId": "7d9b-53e2-ae20-db10"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Imperium",
@@ -88171,16 +88171,16 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Infantry",
-            "id": "11ee-a572-2c96-a3b5",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Character",
             "id": "a415-d5fc-e428-4149",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Rein and Raus",
+            "id": "e2b2-5b86-c9b2-40b1",
+            "primary": false,
+            "targetId": "7d9b-53e2-ae20-db10"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -88568,10 +88568,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Rogal Dorn Battle Tank",
-            "id": "96dc-b778-1ff3-9cbf",
+            "name": "Squadron",
+            "id": "ad9d-a7d7-d578-6121",
             "primary": false,
-            "targetId": "a7bd-2e20-ea76-25b2"
+            "targetId": "9748-7a2a-5c82-d85a"
           },
           {
             "name": "Frame",
@@ -88580,16 +88580,10 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Squadron",
-            "id": "ad9d-a7d7-d578-6121",
+            "name": "Rogal Dorn Battle Tank",
+            "id": "96dc-b778-1ff3-9cbf",
             "primary": false,
-            "targetId": "9748-7a2a-5c82-d85a"
-          },
-          {
-            "name": "Imperium",
-            "id": "2d91-3805-cdf4-054f",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "a7bd-2e20-ea76-25b2"
           },
           {
             "name": "Vehicle",
@@ -88602,6 +88596,12 @@
             "id": "6ab9-b254-bb75-bdc2",
             "primary": false,
             "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Imperium",
+            "id": "2d91-3805-cdf4-054f",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -91829,16 +91829,22 @@
             "targetId": "f82f-6fc7-9a59-bc1d"
           },
           {
-            "name": "Frame",
-            "id": "5c91-9dab-7a97-1c7d",
+            "name": "Smoke",
+            "id": "c0ee-5025-c91d-b1bf",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Vehicle",
             "id": "34ed-2291-cc36-292d",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Frame",
+            "id": "5c91-9dab-7a97-1c7d",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Imperium",
@@ -91851,12 +91857,6 @@
             "id": "f276-d672-2ef1-65cb",
             "primary": false,
             "targetId": "9748-7a2a-5c82-d85a"
-          },
-          {
-            "name": "Smoke",
-            "id": "c0ee-5025-c91d-b1bf",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -92511,16 +92511,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "46dc-87c8-daaf-3547",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Smoke",
+            "id": "d9dd-e7c2-9f94-351a",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Frame",
-            "id": "8bfc-32a2-aaeb-46bb",
+            "name": "Squadron",
+            "id": "7559-4912-a536-1539",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "9748-7a2a-5c82-d85a"
           },
           {
             "name": "Imperium",
@@ -92529,22 +92529,22 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Smoke",
-            "id": "d9dd-e7c2-9f94-351a",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
             "name": "Salamander Scout Vehicle",
             "id": "a096-6971-155e-cad4",
             "primary": false,
             "targetId": "c767-84c0-f69e-d0d9"
           },
           {
-            "name": "Squadron",
-            "id": "7559-4912-a536-1539",
+            "name": "Frame",
+            "id": "8bfc-32a2-aaeb-46bb",
             "primary": false,
-            "targetId": "9748-7a2a-5c82-d85a"
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Vehicle",
+            "id": "46dc-87c8-daaf-3547",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -93206,10 +93206,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Squadron",
-            "id": "1451-ee28-4d1d-ab7d",
+            "name": "Smoke",
+            "id": "036d-0e92-dd91-cace",
             "primary": false,
-            "targetId": "9748-7a2a-5c82-d85a"
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Vehicle",
@@ -93224,12 +93224,6 @@
             "targetId": "6dda-e157-334d-e93a"
           },
           {
-            "name": "Smoke",
-            "id": "036d-0e92-dd91-cace",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
             "name": "Imperium",
             "id": "8eae-135a-0fe3-3571",
             "primary": false,
@@ -93240,6 +93234,12 @@
             "id": "805f-2780-b9b6-b217",
             "primary": false,
             "targetId": "c1e5-bc35-92d5-36a9"
+          },
+          {
+            "name": "Squadron",
+            "id": "1451-ee28-4d1d-ab7d",
+            "primary": false,
+            "targetId": "9748-7a2a-5c82-d85a"
           },
           {
             "name": "Scout Sentinels",
@@ -94431,34 +94431,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Walker",
-            "id": "d215-ca29-1c1f-3997",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Imperium",
-            "id": "5d61-d5fa-5032-bae5",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Smoke",
             "id": "0cb9-b55b-c9a0-5ebb",
             "primary": false,
             "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "2368-c041-4ef6-f0ff",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Regiment",
-            "id": "a3ed-e47a-3bd3-79f6",
-            "primary": false,
-            "targetId": "c1e5-bc35-92d5-36a9"
           },
           {
             "name": "Squadron",
@@ -94467,10 +94443,34 @@
             "targetId": "9748-7a2a-5c82-d85a"
           },
           {
+            "name": "Regiment",
+            "id": "a3ed-e47a-3bd3-79f6",
+            "primary": false,
+            "targetId": "c1e5-bc35-92d5-36a9"
+          },
+          {
+            "name": "Imperium",
+            "id": "5d61-d5fa-5032-bae5",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Sentinel Powerlifter",
             "id": "695d-df51-7685-8378",
             "primary": false,
             "targetId": "387c-4246-f799-069f"
+          },
+          {
+            "name": "Walker",
+            "id": "d215-ca29-1c1f-3997",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Vehicle",
+            "id": "2368-c041-4ef6-f0ff",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -94709,18 +94709,6 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Character",
-            "id": "47ba-3f27-aa7f-39ed",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Infantry",
-            "id": "7b3d-71f3-737d-beb7",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Sergeant Harker",
             "id": "14d2-1cae-4f2b-4d07",
             "primary": false,
@@ -94737,6 +94725,18 @@
             "id": "f4d0-c20c-2ed0-57dc",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Character",
+            "id": "47ba-3f27-aa7f-39ed",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Infantry",
+            "id": "7b3d-71f3-737d-beb7",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -95093,22 +95093,16 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Smoke",
-            "id": "5322-5cab-f4f6-a283",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
             "name": "Shadowsword",
             "id": "00ae-5724-1eeb-2a25",
             "primary": false,
             "targetId": "de09-21c4-e715-639c"
           },
           {
-            "name": "Titanic",
-            "id": "5d99-cc59-70f2-3fdb",
+            "name": "Frame",
+            "id": "99d7-939c-829b-71ee",
             "primary": false,
-            "targetId": "5929-ad51-d006-e008"
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Imperium",
@@ -95117,10 +95111,16 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Frame",
-            "id": "99d7-939c-829b-71ee",
+            "name": "Titanic",
+            "id": "5d99-cc59-70f2-3fdb",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Smoke",
+            "id": "5322-5cab-f4f6-a283",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -95980,6 +95980,12 @@
             "targetId": "c1e5-bc35-92d5-36a9"
           },
           {
+            "name": "Imperium",
+            "id": "a49b-6023-7c95-f745",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Grenades",
             "id": "7c09-f2a8-0518-66ad",
             "primary": false,
@@ -95996,12 +96002,6 @@
             "id": "5256-24d5-c36c-0a3e",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Imperium",
-            "id": "a49b-6023-7c95-f745",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -96288,34 +96288,10 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Vehicle",
-            "id": "0c7d-9479-aa0f-281f",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Frame",
-            "id": "6351-452e-d14a-dd5a",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Squadron",
-            "id": "2dca-cd0b-acb5-b85b",
-            "primary": false,
-            "targetId": "9748-7a2a-5c82-d85a"
-          },
-          {
             "name": "Storm Chimera",
             "id": "9901-7e8e-ab73-cd45",
             "primary": false,
             "targetId": "4ee8-ce15-bfad-ea4d"
-          },
-          {
-            "name": "Imperium",
-            "id": "084e-89f8-a07a-2008",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Smoke",
@@ -96328,6 +96304,30 @@
             "id": "d823-7335-f4e0-bb89",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Squadron",
+            "id": "2dca-cd0b-acb5-b85b",
+            "primary": false,
+            "targetId": "9748-7a2a-5c82-d85a"
+          },
+          {
+            "name": "Imperium",
+            "id": "084e-89f8-a07a-2008",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Frame",
+            "id": "6351-452e-d14a-dd5a",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Vehicle",
+            "id": "0c7d-9479-aa0f-281f",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -97176,6 +97176,18 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Vehicle",
+            "id": "dd67-b30f-c026-8eee",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Titanic",
+            "id": "c4c9-4d2b-c5be-534c",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
             "name": "Frame",
             "id": "dcac-976a-251d-2813",
             "primary": false,
@@ -97198,18 +97210,6 @@
             "id": "4a76-a70e-5e2a-a674",
             "primary": false,
             "targetId": "d5d3-e7a0-43d2-cb6c"
-          },
-          {
-            "name": "Vehicle",
-            "id": "dd67-b30f-c026-8eee",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Titanic",
-            "id": "c4c9-4d2b-c5be-534c",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -98432,16 +98432,16 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Stormlord",
-            "id": "c9b0-a78f-0a24-5e7c",
-            "primary": false,
-            "targetId": "2e46-7978-95f8-3ae3"
-          },
-          {
             "name": "Frame",
             "id": "6e23-bf9f-00ef-1754",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Stormlord",
+            "id": "c9b0-a78f-0a24-5e7c",
+            "primary": false,
+            "targetId": "2e46-7978-95f8-3ae3"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -99348,28 +99348,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "0b5f-6762-7464-7fce",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Smoke",
             "id": "e2d1-1e8e-3472-767b",
             "primary": false,
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Imperium",
-            "id": "04a1-85e1-9595-8b88",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Stormsword",
-            "id": "e2cb-d846-1e34-cdf8",
-            "primary": false,
-            "targetId": "7d65-3a1c-e9cd-dd58"
+            "name": "Vehicle",
+            "id": "0b5f-6762-7464-7fce",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Titanic",
@@ -99378,10 +99366,22 @@
             "targetId": "5929-ad51-d006-e008"
           },
           {
+            "name": "Imperium",
+            "id": "04a1-85e1-9595-8b88",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Frame",
             "id": "6832-273b-25a9-5451",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Stormsword",
+            "id": "e2cb-d846-1e34-cdf8",
+            "primary": false,
+            "targetId": "7d65-3a1c-e9cd-dd58"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -101447,18 +101447,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Tauros",
-            "id": "273d-023e-2114-b832",
-            "primary": false,
-            "targetId": "9921-6b88-539f-0429"
-          },
-          {
-            "name": "Imperium",
-            "id": "b3a5-427f-e7c7-1e7a",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Frame",
             "id": "00c2-db18-33dd-be80",
             "primary": false,
@@ -101481,6 +101469,18 @@
             "id": "9529-844d-d430-97b5",
             "primary": false,
             "targetId": "4891-2078-ff5a-e382"
+          },
+          {
+            "name": "Tauros",
+            "id": "273d-023e-2114-b832",
+            "primary": false,
+            "targetId": "9921-6b88-539f-0429"
+          },
+          {
+            "name": "Imperium",
+            "id": "b3a5-427f-e7c7-1e7a",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -102107,16 +102107,22 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Frame",
+            "id": "16f9-03db-7c33-ee6d",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
             "name": "Tauros",
             "id": "8e46-f34a-40c0-511b",
             "primary": false,
             "targetId": "9921-6b88-539f-0429"
           },
           {
-            "name": "Regiment",
-            "id": "32b7-400c-3522-3ca9",
+            "name": "Tauros Venator",
+            "id": "9bac-3767-8bf1-b469",
             "primary": false,
-            "targetId": "c1e5-bc35-92d5-36a9"
+            "targetId": "4b19-7489-273e-9291"
           },
           {
             "name": "Imperium",
@@ -102125,16 +102131,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Frame",
-            "id": "16f9-03db-7c33-ee6d",
+            "name": "Regiment",
+            "id": "32b7-400c-3522-3ca9",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Tauros Venator",
-            "id": "9bac-3767-8bf1-b469",
-            "primary": false,
-            "targetId": "4b19-7489-273e-9291"
+            "targetId": "c1e5-bc35-92d5-36a9"
           },
           {
             "name": "Mounted",
@@ -102722,24 +102722,6 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Vehicle",
-            "id": "157f-ee16-bcf5-4c1b",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Imperium",
-            "id": "96a6-8f71-37ad-447f",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Transport",
-            "id": "1cbd-91dd-88ee-8845",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
             "name": "Frame",
             "id": "1d25-920c-52d0-5551",
             "primary": false,
@@ -102752,10 +102734,28 @@
             "targetId": "9748-7a2a-5c82-d85a"
           },
           {
+            "name": "Imperium",
+            "id": "96a6-8f71-37ad-447f",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Vehicle",
+            "id": "157f-ee16-bcf5-4c1b",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Taurox",
             "id": "2c01-fa6d-e35e-461a",
             "primary": false,
             "targetId": "6f4f-c455-5f1c-0094"
+          },
+          {
+            "name": "Transport",
+            "id": "1cbd-91dd-88ee-8845",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -103185,10 +103185,16 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Transport",
-            "id": "979b-afb7-fbf0-ae0c",
+            "name": "Frame",
+            "id": "d133-e395-238d-6ca3",
             "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Squadron",
+            "id": "43e6-0142-7550-9977",
+            "primary": false,
+            "targetId": "9748-7a2a-5c82-d85a"
           },
           {
             "name": "Imperium",
@@ -103203,16 +103209,10 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Squadron",
-            "id": "43e6-0142-7550-9977",
+            "name": "Transport",
+            "id": "979b-afb7-fbf0-ae0c",
             "primary": false,
-            "targetId": "9748-7a2a-5c82-d85a"
-          },
-          {
-            "name": "Frame",
-            "id": "d133-e395-238d-6ca3",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Taurox Prime",
@@ -104185,16 +104185,16 @@
             "targetId": "8d49-0491-0096-a00f"
           },
           {
-            "name": "Infantry",
-            "id": "b497-5819-4952-eb49",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Imperium",
             "id": "2318-2793-9955-d6e3",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Infantry",
+            "id": "b497-5819-4952-eb49",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -106760,12 +106760,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Imperium",
-            "id": "8e19-6917-defe-ebb2",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Militarum Tempestus",
             "id": "71c9-f718-5747-789f",
             "primary": false,
@@ -106778,12 +106772,6 @@
             "targetId": "b7ea-3f29-02ab-1acf"
           },
           {
-            "name": "Regiment",
-            "id": "05d3-c8d8-ae22-9c28",
-            "primary": false,
-            "targetId": "c1e5-bc35-92d5-36a9"
-          },
-          {
             "name": "Infantry",
             "id": "1447-832d-1657-033f",
             "primary": true,
@@ -106794,6 +106782,18 @@
             "id": "194e-091e-8332-2b98",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Imperium",
+            "id": "8e19-6917-defe-ebb2",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Regiment",
+            "id": "05d3-c8d8-ae22-9c28",
+            "primary": false,
+            "targetId": "c1e5-bc35-92d5-36a9"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -108627,28 +108627,22 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "7877-3dfb-9152-2629",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Squadron",
             "id": "373f-c8ad-53a1-cbfc",
             "primary": false,
             "targetId": "9748-7a2a-5c82-d85a"
           },
           {
-            "name": "Frame",
-            "id": "f9c7-f1b6-96bd-82a0",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "name": "Vehicle",
+            "id": "7877-3dfb-9152-2629",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Imperium",
-            "id": "5131-6cd5-a04d-d557",
+            "name": "Smoke",
+            "id": "2900-3b2f-a65d-c4c7",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Trojan Support Vehicle",
@@ -108657,10 +108651,16 @@
             "targetId": "0694-a34c-fcac-fe32"
           },
           {
-            "name": "Smoke",
-            "id": "2900-3b2f-a65d-c4c7",
+            "name": "Imperium",
+            "id": "5131-6cd5-a04d-d557",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Frame",
+            "id": "f9c7-f1b6-96bd-82a0",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -109248,10 +109248,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Imperium",
-            "id": "129b-66b7-d724-3b1d",
+            "name": "Ursula Creed",
+            "id": "0ebf-314d-f1f4-94e4",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "7d5d-a5bc-139c-e9bb"
           },
           {
             "name": "Officer",
@@ -109260,10 +109260,10 @@
             "targetId": "eea4-0684-d8de-db11"
           },
           {
-            "name": "Ursula Creed",
-            "id": "0ebf-314d-f1f4-94e4",
+            "name": "Imperium",
+            "id": "129b-66b7-d724-3b1d",
             "primary": false,
-            "targetId": "7d5d-a5bc-139c-e9bb"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Character",
@@ -109603,16 +109603,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Titanic",
-            "id": "4524-8e21-8edc-8e4a",
+            "name": "Frame",
+            "id": "785e-dae6-885a-76d1",
             "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Valdor",
-            "id": "f6e4-86d4-f0d5-d532",
-            "primary": false,
-            "targetId": "2324-dadb-bed3-5051"
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Smoke",
@@ -109621,22 +109615,28 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Imperium",
-            "id": "789c-ee32-40e0-be8d",
+            "name": "Valdor",
+            "id": "f6e4-86d4-f0d5-d532",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Frame",
-            "id": "785e-dae6-885a-76d1",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "2324-dadb-bed3-5051"
           },
           {
             "name": "Vehicle",
             "id": "2e4c-9aab-6878-e014",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Titanic",
+            "id": "4524-8e21-8edc-8e4a",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Imperium",
+            "id": "789c-ee32-40e0-be8d",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -110679,12 +110679,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Transport",
-            "id": "6ee6-bd2c-c32c-a9d1",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
             "name": "Imperium",
             "id": "bdba-bd99-94cd-0d14",
             "primary": false,
@@ -110701,6 +110695,12 @@
             "id": "0b9e-d43f-4bcd-2413",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Transport",
+            "id": "6ee6-bd2c-c32c-a9d1",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Valkyrie",
@@ -112103,10 +112103,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vendetta Gunship",
-            "id": "e0a3-a497-78d6-8a21",
+            "name": "Fly",
+            "id": "fb71-2c05-093c-1351",
             "primary": false,
-            "targetId": "c9f5-be6c-4dc1-0feb"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Vehicle",
@@ -112115,22 +112115,22 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Fly",
-            "id": "fb71-2c05-093c-1351",
+            "name": "Vendetta Gunship",
+            "id": "e0a3-a497-78d6-8a21",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Imperium",
-            "id": "c433-0eb1-1a59-251e",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "c9f5-be6c-4dc1-0feb"
           },
           {
             "name": "Transport",
             "id": "cd25-37b8-7bdf-5bf7",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Imperium",
+            "id": "c433-0eb1-1a59-251e",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -112644,16 +112644,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "507e-3cca-2938-d2b1",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Fly",
-            "id": "6e03-1e33-cd2e-839b",
+            "name": "Imperium",
+            "id": "c6b4-0465-b933-03f2",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Aircraft",
@@ -112662,10 +112656,16 @@
             "targetId": "63f1-e6e8-f6f6-a4f0"
           },
           {
-            "name": "Imperium",
-            "id": "c6b4-0465-b933-03f2",
+            "name": "Fly",
+            "id": "6e03-1e33-cd2e-839b",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Vehicle",
+            "id": "507e-3cca-2938-d2b1",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Voss-pattern Lightning",
@@ -113072,28 +113072,28 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "b863-d8ba-76ba-b363",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Vulture Gunship",
             "id": "e5dc-22e8-f713-6036",
             "primary": false,
             "targetId": "3137-25ec-339d-c165"
           },
           {
-            "name": "Fly",
-            "id": "1707-2906-4229-be0f",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "name": "Vehicle",
+            "id": "b863-d8ba-76ba-b363",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Imperium",
             "id": "17d6-5376-1007-a616",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Fly",
+            "id": "1707-2906-4229-be0f",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Faction: Astra Militarum",
@@ -113656,34 +113656,22 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Squadron",
-            "id": "1e9a-5aca-07de-d5f8",
-            "primary": false,
-            "targetId": "9748-7a2a-5c82-d85a"
-          },
-          {
             "name": "Wyvern",
             "id": "aea7-8507-50a1-5ef4",
             "primary": false,
             "targetId": "a49d-c40d-0893-6922"
           },
           {
-            "name": "Smoke",
-            "id": "df07-1be4-e6b4-d22c",
+            "name": "Squadron",
+            "id": "1e9a-5aca-07de-d5f8",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "9748-7a2a-5c82-d85a"
           },
           {
-            "name": "Frame",
-            "id": "5d0b-6566-14f7-181d",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Imperium",
-            "id": "fc3c-6e9d-5a1b-9ddc",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "name": "Vehicle",
+            "id": "31d9-9ff0-348b-76fd",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Artillery",
@@ -113692,10 +113680,22 @@
             "targetId": "8cab-448d-37b7-32bc"
           },
           {
-            "name": "Vehicle",
-            "id": "31d9-9ff0-348b-76fd",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Smoke",
+            "id": "df07-1be4-e6b4-d22c",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Imperium",
+            "id": "fc3c-6e9d-5a1b-9ddc",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Frame",
+            "id": "5d0b-6566-14f7-181d",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Faction: Astra Militarum",

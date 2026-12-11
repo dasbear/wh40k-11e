@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 10,
+    "revision": 11,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -670,10 +670,22 @@
         "description": "The first time this model is destroyed, roll one D6 at the end of the phase. On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with its full wounds remaining."
       },
       {
+        "name": "Strategic Commander",
+        "id": "fcc5-3d1a-20af-0e9c",
+        "hidden": false,
+        "description": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1 CP."
+      },
+      {
         "name": "Surge of Wrath (Psychic)",
         "id": "713f-547a-bc98-d54d",
         "hidden": false,
         "description": "Each time this model makes a melee attack that targets a MONSTER or VEHICLE unit, you can re-roll the Hit roll, you can re-roll the Wound roll and you can re-roll the Damage roll."
+      },
+      {
+        "name": "Tactical Leader (Once per battle round, per army)",
+        "id": "73b0-2a22-9319-d553",
+        "hidden": false,
+        "description": "When you target this unit with a core stratagem, that use is -1 CP."
       },
       {
         "name": "Techmarine",
@@ -692,12 +704,6 @@
         "id": "8403-0f68-7229-bc74",
         "hidden": false,
         "description": "While this model is leading a unit, models in that unit have the Feel No Pain 4+ ability against mortal wounds."
-      },
-      {
-        "name": "Warrior Strategist",
-        "id": "1020-1a90-b2c4-b10f",
-        "hidden": false,
-        "description": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP."
       },
       {
         "name": "Wisdom of the Ancients (Aura)",
@@ -836,10 +842,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Grenades",
-            "id": "d590-48c6-877b-d973",
+            "name": "Terminator",
+            "id": "76e2-15fc-83a3-74fb",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "740a-892c-8958-defa"
           },
           {
             "name": "Imperium",
@@ -866,10 +872,10 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
-            "name": "Terminator",
-            "id": "76e2-15fc-83a3-74fb",
+            "name": "Grenades",
+            "id": "d590-48c6-877b-d973",
             "primary": false,
-            "targetId": "740a-892c-8958-defa"
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: Grey Knights",
@@ -1065,8 +1071,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "430d-d2fb-760c-a5d3",
-                    "childName": "Brotherhood Terminator Squad",
+                    "childId": "89c5-ef9f-bc64-637d",
+                    "childName": "Paladin Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -1074,8 +1080,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "89c5-ef9f-bc64-637d",
-                    "childName": "Paladin Squad",
+                    "childId": "430d-d2fb-760c-a5d3",
+                    "childName": "Brotherhood Terminator Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -1869,8 +1875,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "89c5-ef9f-bc64-637d",
-                    "childName": "Paladin Squad",
+                    "childId": "430d-d2fb-760c-a5d3",
+                    "childName": "Brotherhood Terminator Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -1878,8 +1884,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "430d-d2fb-760c-a5d3",
-                    "childName": "Brotherhood Terminator Squad",
+                    "childId": "89c5-ef9f-bc64-637d",
+                    "childName": "Paladin Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -2361,10 +2367,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Psyker",
-            "id": "5699-de70-f18c-9e62",
+            "name": "Terminator",
+            "id": "44ee-0218-808c-1626",
             "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
+            "targetId": "740a-892c-8958-defa"
           },
           {
             "name": "Brotherhood Chaplain",
@@ -2379,10 +2385,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Terminator",
-            "id": "44ee-0218-808c-1626",
+            "name": "Psyker",
+            "id": "5699-de70-f18c-9e62",
             "primary": false,
-            "targetId": "740a-892c-8958-defa"
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Faction: Grey Knights",
@@ -2395,7 +2401,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -2720,7 +2726,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Brotherhood Chaplain\nLoadout: This model is equipped with: storm bolter; crozius arcanum.\nCosts: 1 model = 70 pts\nELIGIBLE_ENH:b0a1-14fe-baf9-07ed,023a-cc2f-b0ab-5bff,94b4-f131-8c20-ae4e,88d0-351c-626a-22f6,1534-123e-8bf1-90f6,316a-3c4a-7a80-1e7b,3543-48b9-f1c3-6f8c,46b8-d172-5445-75b8,f374-b564-c1e8-932b,fdfe-9859-bd2a-3859,7a28-ee44-f4b8-2fde,9cdd-6726-9c24-3635,a10e-76b2-3948-d385,0f75-89f9-ed69-3e15,9595-386d-3b9a-a8f9,9426-21ae-30b2-8a9f,cf14-701d-0cf4-e189,50bd-0e47-060c-f390,1223-2e5d-ef76-2750,a6f1-e03a-89ee-a81f,0e51-8832-f26c-3827,070e-e191-4fd8-a4a5,e92b-ef25-e6ae-3c83,ed92-fbf0-77fd-e972,3c7d-28ce-48e5-b352,4cc1-d86d-b99d-8e21,d7b6-e844-4cdf-1d1d,3683-81c0-2f47-6582,f2af-ff10-b8a3-be1b"
+        "comment": "Composition: 1 Brotherhood Chaplain\nLoadout: This model is equipped with: storm bolter; crozius arcanum.\nCosts: 1 model = 60 pts\nELIGIBLE_ENH:b0a1-14fe-baf9-07ed,023a-cc2f-b0ab-5bff,94b4-f131-8c20-ae4e,88d0-351c-626a-22f6,1534-123e-8bf1-90f6,316a-3c4a-7a80-1e7b,3543-48b9-f1c3-6f8c,46b8-d172-5445-75b8,f374-b564-c1e8-932b,fdfe-9859-bd2a-3859,7a28-ee44-f4b8-2fde,9cdd-6726-9c24-3635,a10e-76b2-3948-d385,0f75-89f9-ed69-3e15,9595-386d-3b9a-a8f9,9426-21ae-30b2-8a9f,cf14-701d-0cf4-e189,50bd-0e47-060c-f390,1223-2e5d-ef76-2750,a6f1-e03a-89ee-a81f,0e51-8832-f26c-3827,070e-e191-4fd8-a4a5,e92b-ef25-e6ae-3c83,ed92-fbf0-77fd-e972,3c7d-28ce-48e5-b352,4cc1-d86d-b99d-8e21,d7b6-e844-4cdf-1d1d,3683-81c0-2f47-6582,f2af-ff10-b8a3-be1b"
       },
       {
         "name": "Brotherhood Librarian",
@@ -2736,10 +2742,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Psyker",
-            "id": "f3c6-86d9-d162-5fa6",
+            "name": "Brotherhood Librarian",
+            "id": "4cb1-a29a-906b-8bef",
             "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
+            "targetId": "c6dd-b242-0389-4c69"
           },
           {
             "name": "Infantry",
@@ -2748,10 +2754,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Brotherhood Librarian",
-            "id": "4cb1-a29a-906b-8bef",
+            "name": "Terminator",
+            "id": "e6a6-6429-8d16-dcbd",
             "primary": false,
-            "targetId": "c6dd-b242-0389-4c69"
+            "targetId": "740a-892c-8958-defa"
           },
           {
             "name": "Imperium",
@@ -2760,10 +2766,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Terminator",
-            "id": "e6a6-6429-8d16-dcbd",
+            "name": "Psyker",
+            "id": "f3c6-86d9-d162-5fa6",
             "primary": false,
-            "targetId": "740a-892c-8958-defa"
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Faction: Grey Knights",
@@ -2776,7 +2782,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -3359,7 +3365,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Brotherhood Librarian\nLoadout: This model is equipped with: Nemesis force weapon; Vortex of Doom.\nCosts: 1 model = 95 pts; 1 model = 105 pts\nELIGIBLE_ENH:b0a1-14fe-baf9-07ed,023a-cc2f-b0ab-5bff,94b4-f131-8c20-ae4e,88d0-351c-626a-22f6,1534-123e-8bf1-90f6,316a-3c4a-7a80-1e7b,3543-48b9-f1c3-6f8c,46b8-d172-5445-75b8,f374-b564-c1e8-932b,fdfe-9859-bd2a-3859,7a28-ee44-f4b8-2fde,9cdd-6726-9c24-3635,a10e-76b2-3948-d385,0f75-89f9-ed69-3e15,9595-386d-3b9a-a8f9,9426-21ae-30b2-8a9f,cf14-701d-0cf4-e189,50bd-0e47-060c-f390,1223-2e5d-ef76-2750,a6f1-e03a-89ee-a81f,0e51-8832-f26c-3827,070e-e191-4fd8-a4a5,e92b-ef25-e6ae-3c83,ed92-fbf0-77fd-e972,3c7d-28ce-48e5-b352,4cc1-d86d-b99d-8e21,d7b6-e844-4cdf-1d1d,3683-81c0-2f47-6582,f2af-ff10-b8a3-be1b"
+        "comment": "Composition: 1 Brotherhood Librarian\nLoadout: This model is equipped with: Nemesis force weapon; Vortex of Doom.\nCosts: 1 model = 85 pts; 1 model = 95 pts\nELIGIBLE_ENH:b0a1-14fe-baf9-07ed,023a-cc2f-b0ab-5bff,94b4-f131-8c20-ae4e,88d0-351c-626a-22f6,1534-123e-8bf1-90f6,316a-3c4a-7a80-1e7b,3543-48b9-f1c3-6f8c,46b8-d172-5445-75b8,f374-b564-c1e8-932b,fdfe-9859-bd2a-3859,7a28-ee44-f4b8-2fde,9cdd-6726-9c24-3635,a10e-76b2-3948-d385,0f75-89f9-ed69-3e15,9595-386d-3b9a-a8f9,9426-21ae-30b2-8a9f,cf14-701d-0cf4-e189,50bd-0e47-060c-f390,1223-2e5d-ef76-2750,a6f1-e03a-89ee-a81f,0e51-8832-f26c-3827,070e-e191-4fd8-a4a5,e92b-ef25-e6ae-3c83,ed92-fbf0-77fd-e972,3c7d-28ce-48e5-b352,4cc1-d86d-b99d-8e21,d7b6-e844-4cdf-1d1d,3683-81c0-2f47-6582,f2af-ff10-b8a3-be1b"
       },
       {
         "name": "Brotherhood Techmarine",
@@ -3387,6 +3393,12 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
+            "name": "Infantry",
+            "id": "0d81-ae05-58fa-8c06",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Brotherhood Techmarine",
             "id": "e0aa-4fbb-0670-2d89",
             "primary": false,
@@ -3397,12 +3409,6 @@
             "id": "11dd-4d2d-f4e4-f4ae",
             "primary": false,
             "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
-            "name": "Infantry",
-            "id": "0d81-ae05-58fa-8c06",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Grey Knights",
@@ -3730,15 +3736,6 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "434b-9ac7-9f90-a09d",
-                    "childName": "Strike Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "6351-d152-9118-2d1f",
                     "childName": "Purifier Squad",
                     "field": "selections",
@@ -3750,6 +3747,15 @@
                   {
                     "childId": "7ffb-41ed-7b9e-54e3",
                     "childName": "Purgation Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "434b-9ac7-9f90-a09d",
+                    "childName": "Strike Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -5487,15 +5493,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "3d95-2c9c-4502-b6c1",
+            "hidden": false,
+            "targetId": "fcc5-3d1a-20af-0e9c",
+            "type": "rule"
+          },
+          {
             "name": "Champion of the Order of Purifiers (Psychic)",
-            "id": "cf59-ce18-17bf-cca5",
+            "id": "8573-b6e7-a757-9a9b",
             "hidden": false,
             "targetId": "d42c-e0a7-cd83-8457",
             "type": "rule"
           },
           {
             "name": "Foresight (Psychic)",
-            "id": "8cf5-f00a-2a44-9fa3",
+            "id": "d773-0bf5-eef0-d51b",
             "hidden": false,
             "targetId": "c2fb-c985-a125-26f6",
             "type": "rule"
@@ -5757,8 +5770,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "89c5-ef9f-bc64-637d",
-                    "childName": "Paladin Squad",
+                    "childId": "430d-d2fb-760c-a5d3",
+                    "childName": "Brotherhood Terminator Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -5766,8 +5779,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "430d-d2fb-760c-a5d3",
-                    "childName": "Brotherhood Terminator Squad",
+                    "childId": "89c5-ef9f-bc64-637d",
+                    "childName": "Paladin Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -5821,15 +5834,22 @@
             "type": "rule"
           },
           {
-            "name": "Warrior Strategist",
-            "id": "027c-a221-cc66-ae9d",
+            "name": "Strategic Commander",
+            "id": "e3ae-c157-b063-abe8",
             "hidden": false,
-            "targetId": "1020-1a90-b2c4-b10f",
+            "targetId": "fcc5-3d1a-20af-0e9c",
+            "type": "rule"
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "5543-aa93-c819-ca7c",
+            "hidden": false,
+            "targetId": "73b0-2a22-9319-d553",
             "type": "rule"
           },
           {
             "name": "Might of Titan (Psychic)",
-            "id": "7def-79ef-445d-6ffb",
+            "id": "5368-e91f-96f1-8e09",
             "hidden": false,
             "targetId": "5c85-bec8-3d31-8550",
             "type": "rule"
@@ -6288,6 +6308,18 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Grand Master in Nemesis Dreadknight",
+            "id": "dcfb-7829-3b23-9b0f",
+            "primary": false,
+            "targetId": "7fbb-aba6-e74b-8b1f"
+          },
+          {
+            "name": "Imperium",
+            "id": "7c24-596d-394f-f12a",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Psyker",
             "id": "814f-d2b9-5db0-205b",
             "primary": false,
@@ -6300,22 +6332,10 @@
             "targetId": "6dda-e157-334d-e93a"
           },
           {
-            "name": "Imperium",
-            "id": "7c24-596d-394f-f12a",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Vehicle",
             "id": "d1f4-2144-6508-e28e",
             "primary": false,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Grand Master in Nemesis Dreadknight",
-            "id": "dcfb-7829-3b23-9b0f",
-            "primary": false,
-            "targetId": "7fbb-aba6-e74b-8b1f"
           },
           {
             "name": "Faction: Grey Knights",
@@ -6854,17 +6874,24 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "773e-7d62-1ae2-3dfa",
+            "hidden": false,
+            "targetId": "fcc5-3d1a-20af-0e9c",
+            "type": "rule"
+          },
+          {
             "name": "Surge of Wrath (Psychic)",
-            "id": "a377-b0cb-1b0e-2e4c",
+            "id": "afd4-55e1-b401-1bd8",
             "hidden": false,
             "targetId": "713f-547a-bc98-d54d",
             "type": "rule"
           },
           {
-            "name": "Warrior Strategist",
-            "id": "ebf5-3202-142f-4c61",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "b98b-ee39-6e13-b7aa",
             "hidden": false,
-            "targetId": "1020-1a90-b2c4-b10f",
+            "targetId": "73b0-2a22-9319-d553",
             "type": "rule"
           }
         ],
@@ -7429,7 +7456,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 120
           },
           {
             "name": "Crusade Points",
@@ -7700,8 +7727,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "430d-d2fb-760c-a5d3",
-                    "childName": "Brotherhood Terminator Squad",
+                    "childId": "89c5-ef9f-bc64-637d",
+                    "childName": "Paladin Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -7709,8 +7736,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "89c5-ef9f-bc64-637d",
-                    "childName": "Paladin Squad",
+                    "childId": "430d-d2fb-760c-a5d3",
+                    "childName": "Brotherhood Terminator Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -7745,15 +7772,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "ed58-5355-7487-eb12",
+            "hidden": false,
+            "targetId": "fcc5-3d1a-20af-0e9c",
+            "type": "rule"
+          },
+          {
             "name": "Sanctuary (Psychic)",
-            "id": "0bdd-99fa-e985-eeeb",
+            "id": "e2b3-2438-27b9-6d78",
             "hidden": false,
             "targetId": "8f48-67d9-e5d9-a57f",
             "type": "rule"
           },
           {
             "name": "Hammer Aflame (Psychic)",
-            "id": "5abb-9cf7-90f5-4529",
+            "id": "4e17-49c0-b852-b58f",
             "hidden": false,
             "targetId": "120c-a388-9fed-f2d4",
             "type": "rule"
@@ -7770,7 +7804,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Grand Master Voldus - EPIC HERO\nLoadout: This model is equipped with: Searing Purity; storm bolter; Malleus Argyrum.\nCosts: 1 model = 130 pts"
+        "comment": "Composition: 1 Grand Master Voldus - EPIC HERO\nLoadout: This model is equipped with: Searing Purity; storm bolter; Malleus Argyrum.\nCosts: 1 model = 120 pts"
       },
       {
         "name": "Grey Knights Dreadnought [Legends]",
@@ -9382,6 +9416,12 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
+            "name": "Frame",
+            "id": "92cf-ee58-28a1-24a5",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
             "name": "Imperium",
             "id": "ab15-854a-8195-de96",
             "primary": false,
@@ -10378,6 +10418,18 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Frame",
+            "id": "96af-dc07-55f7-39b0",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Thunderhawk Gunship",
+            "id": "07dc-5183-25bf-b08f",
+            "primary": false,
+            "targetId": "0938-48ca-acda-fb95"
+          },
+          {
             "name": "Vehicle",
             "id": "dd79-f1d3-e387-ce31",
             "primary": true,
@@ -10406,18 +10458,6 @@
             "id": "8f95-c16a-77e0-8fdd",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Thunderhawk Gunship",
-            "id": "07dc-5183-25bf-b08f",
-            "primary": false,
-            "targetId": "0938-48ca-acda-fb95"
-          },
-          {
-            "name": "Frame",
-            "id": "96af-dc07-55f7-39b0",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Grey Knights Thunderhawk Gunship",
@@ -12456,8 +12496,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "89c5-ef9f-bc64-637d",
-                    "childName": "Paladin Squad",
+                    "childId": "430d-d2fb-760c-a5d3",
+                    "childName": "Brotherhood Terminator Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -12465,8 +12505,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "430d-d2fb-760c-a5d3",
-                    "childName": "Brotherhood Terminator Squad",
+                    "childId": "89c5-ef9f-bc64-637d",
+                    "childName": "Paladin Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -14854,7 +14894,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 205
+            "value": 195
           },
           {
             "name": "Crusade Points",
@@ -15577,7 +15617,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Nemesis Dreadknight\nLoadout: This model is equipped with: dreadfists.\nCosts: 1 model = 205 pts; 1 model = 220 pts; per Heavy psycannon = 15 pts"
+        "comment": "Composition: 1 Nemesis Dreadknight\nLoadout: This model is equipped with: dreadfists.\nCosts: 1 model = 195 pts; 1 model = 210 pts; per Heavy psycannon = 15 pts"
       },
       {
         "name": "Paladin Squad",
@@ -16043,7 +16083,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 200
+                    "value": 185
                   },
                   {
                     "name": "Crusade Points",
@@ -16092,7 +16132,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 305
+                    "value": 275
                   },
                   {
                     "name": "Crusade Points",
@@ -16885,7 +16925,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Paragon; 3-9 Paladins\nLoadout: Every model is equipped with: storm bolter; Nemesis force weapon.\nCosts: 4 models = 185 pts; 5 models = 230 pts; 8 models = 385 pts; 10 models = 490 pts; 4 models = 225 pts; 5 models = 270 pts; 8 models = 425 pts; 10 models = 530 pts; per Psycannon = 5 pts"
+        "comment": "Composition: 1 Paragon; 3-9 Paladins\nLoadout: Every model is equipped with: storm bolter; Nemesis force weapon.\nCosts: 4 models = 185 pts; 5 models = 230 pts; 8 models = 370 pts; 10 models = 460 pts; 4 models = 225 pts; 5 models = 270 pts; 8 models = 410 pts; 10 models = 500 pts; per Psycannon = 5 pts"
       },
       {
         "name": "Purgation Squad",
@@ -18778,7 +18818,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -19474,7 +19514,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Razorback\nLoadout: This model is equipped with: twin heavy bolter; armoured tracks.\nCosts: 1 model = 75 pts; 1 model = 85 pts"
+        "comment": "Composition: 1 Razorback\nLoadout: This model is equipped with: twin heavy bolter; armoured tracks.\nCosts: 1 model = 80 pts; 1 model = 90 pts"
       },
       {
         "name": "Rhino",
@@ -19536,7 +19576,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -20018,7 +20058,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Rhino\nLoadout: This model is equipped with: storm bolter; armoured tracks.\nCosts: 1 model = 70 pts; 1 model = 80 pts"
+        "comment": "Composition: 1 Rhino\nLoadout: This model is equipped with: storm bolter; armoured tracks.\nCosts: 1 model = 75 pts; 1 model = 85 pts"
       },
       {
         "name": "Servitors [Legends]",
@@ -20763,16 +20803,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Imperium",
-            "id": "69fc-32a9-03ec-322f",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Stormhawk Interceptor",
             "id": "b99a-e5d4-3bfe-3a82",
             "primary": false,
             "targetId": "7b7b-a2db-b0c2-f6a9"
+          },
+          {
+            "name": "Imperium",
+            "id": "69fc-32a9-03ec-322f",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Smoke",
@@ -21633,6 +21673,18 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Transport",
+            "id": "2fa0-74a1-345c-3e3e",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Vehicle",
+            "id": "aea6-eafa-8079-abec",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Fly",
             "id": "1fc9-2540-18b0-5695",
             "primary": false,
@@ -21649,18 +21701,6 @@
             "id": "25b2-75a9-f91d-1ebc",
             "primary": false,
             "targetId": "6a6b-41db-f6eb-d2eb"
-          },
-          {
-            "name": "Vehicle",
-            "id": "aea6-eafa-8079-abec",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Transport",
-            "id": "2fa0-74a1-345c-3e3e",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Faction: Grey Knights",
@@ -24428,16 +24468,28 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Walker",
-            "id": "5c72-5e9b-dbd8-09fe",
+            "name": "Imperium",
+            "id": "b2ab-3e39-cc98-af30",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Venerable Dreadnought",
+            "id": "b31a-2056-4955-fe4d",
+            "primary": false,
+            "targetId": "9201-eff4-d864-3890"
           },
           {
             "name": "Vehicle",
             "id": "5df6-2a99-0fd6-ab0c",
             "primary": false,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Walker",
+            "id": "5c72-5e9b-dbd8-09fe",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Psyker",
@@ -24450,18 +24502,6 @@
             "id": "3f87-8449-9e6d-1146",
             "primary": false,
             "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Imperium",
-            "id": "b2ab-3e39-cc98-af30",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Venerable Dreadnought",
-            "id": "b31a-2056-4955-fe4d",
-            "primary": false,
-            "targetId": "9201-eff4-d864-3890"
           },
           {
             "name": "Faction: Grey Knights",

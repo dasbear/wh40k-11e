@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 8,
+    "revision": 9,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -619,7 +619,7 @@
         "name": "Ion Aegis (Aura)",
         "id": "a082-c00f-a82f-61bd",
         "hidden": false,
-        "description": "Friendly ARMIGER units within 6\" of this unit have Feel No Pain 6+."
+        "description": "While a friendly Armiger model is within 6\" of this model, each time a ranged attack targets that model, it has the Benefit of Cover against that attack."
       },
       {
         "name": "Lancer's Duty (Bondsman)",
@@ -748,6 +748,12 @@
         "description": "In your Shooting phase, after this model has shot, select one unit (excluding MONSTERS and VEHICLES) hit by one or more of those attacks. Until the start of your next turn, while this model is on the battlefield, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll."
       },
       {
+        "name": "Strategic Commander",
+        "id": "83e7-c421-2f53-d735",
+        "hidden": false,
+        "description": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+      },
+      {
         "name": "Styrix's Duty (Bondsman)",
         "id": "8d45-cab1-1358-d901",
         "hidden": false,
@@ -763,7 +769,7 @@
         "name": "Super-heavy Walker",
         "id": "906e-b9a1-4b7f-b16d",
         "hidden": false,
-        "description": "Each time a unit with this ability makes a Normal, Advance or Fall Back move: Models in that unit can move through enemy models (including MONSTER/VEHICLE models, but excluding TITANIC models) and can move horizontally through sections of terrain features that are 4\" or less in height. Before moving that unit, you can select for all models in that unit to have the MOBILE keyword until that move ends. If you do, when that move ends, roll one D6: on a 1, that unit suffers D3 mortal wounds."
+        "description": "Each time a model with this ability makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC models) and sections of terrain features that are 4\" or less in height. When doing so:\n\n- It can move within Engagement Range of enemy models, but cannot end that move within Engagement Range of them.\n- It can also move through sections of terrain features that are more than 4\" in height, but if it does, after it has moved, roll one D6: on a 1, that model is Battle-shocked."
       },
       {
         "name": "Suppression Protocols",
@@ -920,18 +926,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Titanic",
-            "id": "5fc9-c163-e8bf-cfe0",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Towering",
-            "id": "d61f-b5e6-264c-5844",
-            "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
-          },
-          {
             "name": "Acastus",
             "id": "ea03-6d5b-2168-dccd",
             "primary": false,
@@ -954,6 +948,18 @@
             "id": "9bb6-ac45-0698-491c",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Towering",
+            "id": "d61f-b5e6-264c-5844",
+            "primary": false,
+            "targetId": "d666-e2c9-b6cc-5716"
+          },
+          {
+            "name": "Titanic",
+            "id": "5fc9-c163-e8bf-cfe0",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Walker",
@@ -2385,18 +2391,6 @@
             "targetId": "4c40-ab9-54af-d290"
           },
           {
-            "name": "Vehicle",
-            "id": "9b03-665b-8701-888d",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Walker",
-            "id": "a0f8-270b-693f-3e9d",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
             "name": "Imperium",
             "id": "d0ae-ebb6-bb84-7e57",
             "primary": false,
@@ -2407,6 +2401,18 @@
             "id": "e65e-0477-72ad-64d7",
             "primary": false,
             "targetId": "4651-bea2-1e86-a4d2"
+          },
+          {
+            "name": "Walker",
+            "id": "a0f8-270b-693f-3e9d",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Vehicle",
+            "id": "9b03-665b-8701-888d",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Armiger Helverin",
@@ -2939,18 +2945,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Moirax",
-            "id": "89de-7b3a-37f1-b95c",
-            "primary": false,
-            "targetId": "274b-5518-152d-08a2"
-          },
-          {
-            "name": "Armiger",
-            "id": "ad69-a9c2-6dba-576c",
-            "primary": false,
-            "targetId": "4c40-ab9-54af-d290"
-          },
-          {
             "name": "Vehicle",
             "id": "57ba-c8cd-c54d-604b",
             "primary": true,
@@ -2967,6 +2961,18 @@
             "id": "c12d-2dcc-9138-bb16",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Moirax",
+            "id": "89de-7b3a-37f1-b95c",
+            "primary": false,
+            "targetId": "274b-5518-152d-08a2"
+          },
+          {
+            "name": "Armiger",
+            "id": "ad69-a9c2-6dba-576c",
+            "primary": false,
+            "targetId": "4c40-ab9-54af-d290"
           },
           {
             "name": "Armiger Moirax",
@@ -4384,16 +4390,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Warglaive",
-            "id": "7ff5-ef8d-0afb-ae21",
+            "name": "Walker",
+            "id": "667e-a47d-fba4-e7d2",
             "primary": false,
-            "targetId": "af8c-cc41-6b19-f589"
-          },
-          {
-            "name": "Armiger",
-            "id": "60f3-f841-4359-2bc6",
-            "primary": false,
-            "targetId": "4c40-ab9-54af-d290"
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Vehicle",
@@ -4402,16 +4402,22 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Walker",
-            "id": "667e-a47d-fba4-e7d2",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
             "name": "Imperium",
             "id": "cdc0-db78-954f-e06e",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Armiger",
+            "id": "60f3-f841-4359-2bc6",
+            "primary": false,
+            "targetId": "4c40-ab9-54af-d290"
+          },
+          {
+            "name": "Warglaive",
+            "id": "7ff5-ef8d-0afb-ae21",
+            "primary": false,
+            "targetId": "af8c-cc41-6b19-f589"
           },
           {
             "name": "Armiger Warglaive",
@@ -4994,22 +5000,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Canis Rex",
-            "id": "176e-1160-cdec-be3c",
-            "primary": false,
-            "targetId": "2a3f-dd6f-49b5-3db2"
-          },
-          {
             "name": "Vehicle",
             "id": "489a-89c2-c4c5-1c9c",
             "primary": false,
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Walker",
-            "id": "f9a3-7e4d-4758-49f7",
+            "name": "Canis Rex",
+            "id": "176e-1160-cdec-be3c",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "targetId": "2a3f-dd6f-49b5-3db2"
           },
           {
             "name": "Imperium",
@@ -5030,16 +5030,22 @@
             "targetId": "e4d6-1a77-132b-f39d"
           },
           {
-            "name": "Towering",
-            "id": "33c1-aa49-b81e-677e",
-            "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
-          },
-          {
             "name": "Titanic",
             "id": "8478-b2d3-7cf7-8ef1",
             "primary": false,
             "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Walker",
+            "id": "f9a3-7e4d-4758-49f7",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Towering",
+            "id": "33c1-aa49-b81e-677e",
+            "primary": false,
+            "targetId": "d666-e2c9-b6cc-5716"
           },
           {
             "name": "Faction: Imperial Knights",
@@ -5472,6 +5478,12 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Titanic",
+            "id": "1dcd-8c82-4095-6c5a",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
             "name": "Towering",
             "id": "f119-0dce-e2af-a734",
             "primary": false,
@@ -5484,22 +5496,16 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Knight Acheron",
-            "id": "1101-be4b-846d-d7c7",
-            "primary": false,
-            "targetId": "8257-4978-6473-5c4e"
-          },
-          {
-            "name": "Titanic",
-            "id": "1dcd-8c82-4095-6c5a",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
             "name": "Cerastus",
             "id": "20a5-d99a-e98e-b71b",
             "primary": false,
             "targetId": "481c-3b2e-5c99-c248"
+          },
+          {
+            "name": "Knight Acheron",
+            "id": "1101-be4b-846d-d7c7",
+            "primary": false,
+            "targetId": "8257-4978-6473-5c4e"
           },
           {
             "name": "Vehicle",
@@ -5679,7 +5685,7 @@
               },
               {
                 "name": "A",
-                "$text": "D6+6",
+                "$text": "2D6",
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
@@ -5689,12 +5695,12 @@
               },
               {
                 "name": "S",
-                "$text": "10",
+                "$text": "8",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "-2",
+                "$text": "-1",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
@@ -5704,7 +5710,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "torrent",
+                "$text": "ignores cover, torrent",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -5974,6 +5980,24 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Titanic",
+            "id": "7bbb-7189-c399-0323",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Towering",
+            "id": "b277-5298-b570-b416",
+            "primary": false,
+            "targetId": "d666-e2c9-b6cc-5716"
+          },
+          {
+            "name": "Imperium",
+            "id": "e8ab-b489-6a90-f7ad",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Cerastus",
             "id": "a22b-9dab-0f92-50ba",
             "primary": false,
@@ -5986,34 +6010,16 @@
             "targetId": "9127-ca7d-9345-0a0e"
           },
           {
-            "name": "Towering",
-            "id": "b277-5298-b570-b416",
+            "name": "Vehicle",
+            "id": "90cf-22a9-ed36-1d77",
             "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
-          },
-          {
-            "name": "Titanic",
-            "id": "7bbb-7189-c399-0323",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Imperium",
-            "id": "e8ab-b489-6a90-f7ad",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Walker",
             "id": "86d4-1303-64ad-327b",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "90cf-22a9-ed36-1d77",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Cerastus Knight Atrapos",
@@ -6550,6 +6556,36 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Imperium",
+            "id": "78c3-046a-9469-487d",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Cerastus",
+            "id": "56c4-c67d-4d7e-b3b6",
+            "primary": false,
+            "targetId": "481c-3b2e-5c99-c248"
+          },
+          {
+            "name": "Knight Castigator",
+            "id": "59df-cd84-c958-0abc",
+            "primary": false,
+            "targetId": "7f40-1fe0-1fcb-bf75"
+          },
+          {
+            "name": "Vehicle",
+            "id": "fb80-ea87-e0c0-17fe",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Walker",
+            "id": "533d-0886-7e38-48c8",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
             "name": "Titanic",
             "id": "a942-4746-8d3c-cfc6",
             "primary": false,
@@ -6560,36 +6596,6 @@
             "id": "1994-5dbd-a57f-3b7e",
             "primary": false,
             "targetId": "d666-e2c9-b6cc-5716"
-          },
-          {
-            "name": "Knight Castigator",
-            "id": "59df-cd84-c958-0abc",
-            "primary": false,
-            "targetId": "7f40-1fe0-1fcb-bf75"
-          },
-          {
-            "name": "Cerastus",
-            "id": "56c4-c67d-4d7e-b3b6",
-            "primary": false,
-            "targetId": "481c-3b2e-5c99-c248"
-          },
-          {
-            "name": "Imperium",
-            "id": "78c3-046a-9469-487d",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Walker",
-            "id": "533d-0886-7e38-48c8",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "fb80-ea87-e0c0-17fe",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Cerastus Knight Castigator",
@@ -6782,7 +6788,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "ignores cover, twin-linked",
+                "$text": "twin-linked",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -7008,12 +7014,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Knight Lancer",
-            "id": "c2b1-5869-d9d3-2dff",
-            "primary": false,
-            "targetId": "bc88-e012-2727-4935"
-          },
-          {
             "name": "Imperium",
             "id": "4ec5-bc1c-c5ed-5750",
             "primary": false,
@@ -7026,6 +7026,24 @@
             "targetId": "481c-3b2e-5c99-c248"
           },
           {
+            "name": "Knight Lancer",
+            "id": "c2b1-5869-d9d3-2dff",
+            "primary": false,
+            "targetId": "bc88-e012-2727-4935"
+          },
+          {
+            "name": "Vehicle",
+            "id": "42a9-cbda-27a4-1936",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Walker",
+            "id": "b9cb-0482-e61c-3504",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
             "name": "Titanic",
             "id": "001c-328a-a9b3-6ba2",
             "primary": false,
@@ -7036,18 +7054,6 @@
             "id": "a561-0493-6fb6-c03a",
             "primary": false,
             "targetId": "d666-e2c9-b6cc-5716"
-          },
-          {
-            "name": "Walker",
-            "id": "b9cb-0482-e61c-3504",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "42a9-cbda-27a4-1936",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Cerastus Knight Lancer",
@@ -7452,10 +7458,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Imperium",
-            "id": "26e3-916b-7a8f-c933",
+            "name": "Towering",
+            "id": "137e-0065-0544-4415",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "d666-e2c9-b6cc-5716"
           },
           {
             "name": "Vehicle",
@@ -7464,16 +7470,16 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
+            "name": "Walker",
+            "id": "7486-6605-3bf6-f0cd",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
             "name": "Titanic",
             "id": "7ef0-2e84-ae0f-054f",
             "primary": false,
             "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Towering",
-            "id": "137e-0065-0544-4415",
-            "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
           },
           {
             "name": "Dominus",
@@ -7482,16 +7488,16 @@
             "targetId": "af4c-b971-a31c-669c"
           },
           {
+            "name": "Imperium",
+            "id": "26e3-916b-7a8f-c933",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Knight Castellan",
             "id": "49cb-be94-48ae-ec91",
             "primary": false,
             "targetId": "c715-9d2d-60b2-8d92"
-          },
-          {
-            "name": "Walker",
-            "id": "7486-6605-3bf6-f0cd",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Faction: Imperial Knights",
@@ -7504,7 +7510,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 435
+            "value": 425
           },
           {
             "name": "Crusade Points",
@@ -7648,7 +7654,7 @@
             "characteristics": [
               {
                 "name": "Range",
-                "$text": "36\"",
+                "$text": "48\"",
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
@@ -7663,7 +7669,7 @@
               },
               {
                 "name": "S",
-                "$text": "9",
+                "$text": "8",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
@@ -7692,7 +7698,7 @@
             "characteristics": [
               {
                 "name": "Range",
-                "$text": "36\"",
+                "$text": "48\"",
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
@@ -7707,7 +7713,7 @@
               },
               {
                 "name": "S",
-                "$text": "10",
+                "$text": "9",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
@@ -8307,16 +8313,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Walker",
-            "id": "d405-f19f-bf76-b74a",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
             "name": "Vehicle",
             "id": "ce06-0ec9-b455-bb74",
             "primary": false,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Walker",
+            "id": "d405-f19f-bf76-b74a",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Titanic",
@@ -9397,12 +9403,6 @@
             "targetId": "5929-ad51-d006-e008"
           },
           {
-            "name": "Walker",
-            "id": "1866-34b0-2cfa-63ab",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
             "name": "Towering",
             "id": "0fa2-63da-aae4-52c3",
             "primary": false,
@@ -9431,6 +9431,12 @@
             "id": "4fad-4099-eeaf-1905",
             "primary": false,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Walker",
+            "id": "1866-34b0-2cfa-63ab",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Faction: Imperial Knights",
@@ -9660,7 +9666,7 @@
               },
               {
                 "name": "S",
-                "$text": "9",
+                "$text": "8",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
@@ -9704,7 +9710,7 @@
               },
               {
                 "name": "S",
-                "$text": "10",
+                "$text": "9",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
@@ -9989,34 +9995,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Titanic",
-            "id": "a104-10e8-c6d5-f3fd",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Bellatus",
-            "id": "99c0-4cb4-988d-abcc",
-            "primary": false,
-            "targetId": "1cf9-0660-4ef2-4d18"
-          },
-          {
-            "name": "Imperium",
-            "id": "7fd3-9050-a653-833a",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Knight Destrier",
             "id": "c1e3-3677-fd88-9d58",
             "primary": false,
             "targetId": "0c47-e64d-2e3d-2f5b"
-          },
-          {
-            "name": "Towering",
-            "id": "b886-628f-32fa-3275",
-            "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
           },
           {
             "name": "Vehicle",
@@ -10029,6 +10011,30 @@
             "id": "9a37-841c-e7aa-166b",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Imperium",
+            "id": "7fd3-9050-a653-833a",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Titanic",
+            "id": "a104-10e8-c6d5-f3fd",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Towering",
+            "id": "b886-628f-32fa-3275",
+            "primary": false,
+            "targetId": "d666-e2c9-b6cc-5716"
+          },
+          {
+            "name": "Bellatus",
+            "id": "99c0-4cb4-988d-abcc",
+            "primary": false,
+            "targetId": "1cf9-0660-4ef2-4d18"
           },
           {
             "name": "Faction: Imperial Knights",
@@ -11228,6 +11234,18 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Vehicle",
+            "id": "e176-f598-925a-f3d0",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Walker",
+            "id": "c6d2-ef0b-7a75-7e58",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
             "name": "Titanic",
             "id": "fc98-b210-bae3-e8b0",
             "primary": false,
@@ -11252,22 +11270,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Walker",
-            "id": "c6d2-ef0b-7a75-7e58",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
             "name": "Knight Errant",
             "id": "fb31-d1c8-b98a-df7e",
             "primary": false,
             "targetId": "ff23-025c-af6e-f53a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "e176-f598-925a-f3d0",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Imperial Knights",
@@ -11888,7 +11894,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "5",
+                            "$text": "4",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -11932,7 +11938,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "15",
+                            "$text": "12",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -12027,7 +12033,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "5",
+                            "$text": "4",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -12071,7 +12077,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "10",
+                            "$text": "8",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -12427,28 +12433,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Imperium",
-            "id": "48f5-c0d0-0406-a889",
+            "name": "Vehicle",
+            "id": "273d-891b-9b94-673d",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Knight Gallant",
-            "id": "9135-433e-cdb7-abff",
-            "primary": false,
-            "targetId": "d0be-ca07-7779-a14e"
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Walker",
             "id": "8956-3523-aa5a-25b2",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "273d-891b-9b94-673d",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Titanic",
@@ -12467,6 +12461,18 @@
             "id": "821c-5cd1-325a-f0e4",
             "primary": false,
             "targetId": "e4d6-1a77-132b-f39d"
+          },
+          {
+            "name": "Imperium",
+            "id": "48f5-c0d0-0406-a889",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Knight Gallant",
+            "id": "9135-433e-cdb7-abff",
+            "primary": false,
+            "targetId": "d0be-ca07-7779-a14e"
           },
           {
             "name": "Faction: Imperial Knights",
@@ -13453,22 +13459,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Vehicle",
+            "id": "7bdc-b16a-0cc8-6398",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Walker",
             "id": "a934-6a7b-bd63-196b",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Imperium",
-            "id": "0834-943d-3aca-3c83",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Questoris",
-            "id": "291f-b6fc-3308-c15b",
-            "primary": false,
-            "targetId": "e4d6-1a77-132b-f39d"
           },
           {
             "name": "Titanic",
@@ -13483,10 +13483,16 @@
             "targetId": "d666-e2c9-b6cc-5716"
           },
           {
-            "name": "Vehicle",
-            "id": "7bdc-b16a-0cc8-6398",
+            "name": "Questoris",
+            "id": "291f-b6fc-3308-c15b",
             "primary": false,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "e4d6-1a77-132b-f39d"
+          },
+          {
+            "name": "Imperium",
+            "id": "0834-943d-3aca-3c83",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Knight Paladin",
@@ -14113,7 +14119,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "5",
+                            "$text": "4",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -14157,7 +14163,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "15",
+                            "$text": "12",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -14252,7 +14258,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "5",
+                            "$text": "4",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -14296,7 +14302,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "10",
+                            "$text": "8",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -14652,6 +14658,18 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Towering",
+            "id": "841f-c155-63b3-de11",
+            "primary": false,
+            "targetId": "d666-e2c9-b6cc-5716"
+          },
+          {
+            "name": "Questoris",
+            "id": "d9ec-a90d-49bd-0877",
+            "primary": false,
+            "targetId": "e4d6-1a77-132b-f39d"
+          },
+          {
             "name": "Imperium",
             "id": "8306-fbd5-c972-63aa",
             "primary": false,
@@ -14670,12 +14688,6 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Questoris",
-            "id": "d9ec-a90d-49bd-0877",
-            "primary": false,
-            "targetId": "e4d6-1a77-132b-f39d"
-          },
-          {
             "name": "Walker",
             "id": "073b-ab10-1e39-fe1f",
             "primary": false,
@@ -14686,12 +14698,6 @@
             "id": "4f91-20b0-2e81-17b4",
             "primary": false,
             "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Towering",
-            "id": "841f-c155-63b3-de11",
-            "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
           },
           {
             "name": "Faction: Imperial Knights",
@@ -15451,7 +15457,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "5",
+                            "$text": "4",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -15495,7 +15501,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "15",
+                            "$text": "12",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -15590,7 +15596,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "5",
+                            "$text": "4",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -15634,7 +15640,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "10",
+                            "$text": "8",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -15990,10 +15996,34 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Walker",
+            "id": "fed5-165f-20de-c7d1",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
             "name": "Imperium",
             "id": "10d9-0ca1-fb59-bd05",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Vehicle",
+            "id": "bc93-1d1c-4fee-04dd",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Titanic",
+            "id": "1288-2372-c5bb-8b11",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Towering",
+            "id": "a38e-565b-12f6-5d2d",
+            "primary": false,
+            "targetId": "d666-e2c9-b6cc-5716"
           },
           {
             "name": "Dominus",
@@ -16008,30 +16038,6 @@
             "targetId": "6d01-4dff-a797-b278"
           },
           {
-            "name": "Vehicle",
-            "id": "bc93-1d1c-4fee-04dd",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Towering",
-            "id": "a38e-565b-12f6-5d2d",
-            "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
-          },
-          {
-            "name": "Titanic",
-            "id": "1288-2372-c5bb-8b11",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Walker",
-            "id": "fed5-165f-20de-c7d1",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
             "name": "Faction: Imperial Knights",
             "id": "e73a-5742-2518-06f3",
             "primary": false,
@@ -16042,7 +16048,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 400
+            "value": 390
           },
           {
             "name": "Crusade Points",
@@ -16191,7 +16197,7 @@
               },
               {
                 "name": "A",
-                "$text": "D6+6",
+                "$text": "3D6",
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
@@ -16201,12 +16207,12 @@
               },
               {
                 "name": "S",
-                "$text": "10",
+                "$text": "8",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "-2",
+                "$text": "-1",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
@@ -16216,7 +16222,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "torrent",
+                "$text": "ignores cover, torrent",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -16801,16 +16807,28 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Knight Warden",
-            "id": "4037-c608-0877-698a",
+            "name": "Vehicle",
+            "id": "70b7-aaa4-2ee2-2429",
             "primary": false,
-            "targetId": "7b94-515f-cd43-1287"
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Walker",
+            "id": "e20e-77ad-c009-6b71",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Questoris",
             "id": "a515-3010-958e-6752",
             "primary": false,
             "targetId": "e4d6-1a77-132b-f39d"
+          },
+          {
+            "name": "Knight Warden",
+            "id": "4037-c608-0877-698a",
+            "primary": false,
+            "targetId": "7b94-515f-cd43-1287"
           },
           {
             "name": "Imperium",
@@ -16829,18 +16847,6 @@
             "id": "a9b9-700b-5699-6229",
             "primary": false,
             "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Walker",
-            "id": "e20e-77ad-c009-6b71",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "70b7-aaa4-2ee2-2429",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Imperial Knights",
@@ -17505,7 +17511,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "5",
+                            "$text": "4",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -17549,7 +17555,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "15",
+                            "$text": "12",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -17644,7 +17650,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "5",
+                            "$text": "4",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -17688,7 +17694,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "10",
+                            "$text": "8",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -18044,34 +18050,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Vehicle",
+            "id": "12e9-afee-674c-2368",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Walker",
             "id": "1729-bb6a-3e46-3bd4",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Knight Magaera",
-            "id": "6e01-8383-4450-c518",
-            "primary": false,
-            "targetId": "5b17-ad60-4ecb-9f67"
-          },
-          {
-            "name": "Questoris",
-            "id": "c5e6-9a23-2977-a5bf",
-            "primary": false,
-            "targetId": "e4d6-1a77-132b-f39d"
-          },
-          {
-            "name": "Imperium",
-            "id": "af5f-b2d6-c761-b1c7",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Towering",
-            "id": "4de8-b8f0-1bd7-aa7c",
-            "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
           },
           {
             "name": "Titanic",
@@ -18080,10 +18068,28 @@
             "targetId": "5929-ad51-d006-e008"
           },
           {
-            "name": "Vehicle",
-            "id": "12e9-afee-674c-2368",
+            "name": "Towering",
+            "id": "4de8-b8f0-1bd7-aa7c",
             "primary": false,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "d666-e2c9-b6cc-5716"
+          },
+          {
+            "name": "Imperium",
+            "id": "af5f-b2d6-c761-b1c7",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Questoris",
+            "id": "c5e6-9a23-2977-a5bf",
+            "primary": false,
+            "targetId": "e4d6-1a77-132b-f39d"
+          },
+          {
+            "name": "Knight Magaera",
+            "id": "6e01-8383-4450-c518",
+            "primary": false,
+            "targetId": "5b17-ad60-4ecb-9f67"
           },
           {
             "name": "Questoris Knight Magaera",
@@ -18803,18 +18809,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Knight Styrix",
-            "id": "308b-8c66-5042-3089",
-            "primary": false,
-            "targetId": "6756-776c-4c9e-104d"
-          },
-          {
-            "name": "Questoris",
-            "id": "056c-4912-91e4-09fb",
-            "primary": false,
-            "targetId": "e4d6-1a77-132b-f39d"
-          },
-          {
             "name": "Vehicle",
             "id": "18cd-8a43-fc2a-2c25",
             "primary": false,
@@ -18843,6 +18837,18 @@
             "id": "1000-5fa4-f5f6-b031",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Questoris",
+            "id": "056c-4912-91e4-09fb",
+            "primary": false,
+            "targetId": "e4d6-1a77-132b-f39d"
+          },
+          {
+            "name": "Knight Styrix",
+            "id": "308b-8c66-5042-3089",
+            "primary": false,
+            "targetId": "6756-776c-4c9e-104d"
           },
           {
             "name": "Questoris Knight Styrix",
@@ -19562,16 +19568,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Infantry",
-            "id": "3f44-d9e7-a8e7-3cea",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Character",
             "id": "6508-25cb-57d2-214f",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Sir Hekhtur",
+            "id": "363a-c0f2-5681-fe64",
+            "primary": false,
+            "targetId": "2dc1-17ea-6cf5-8802"
           },
           {
             "name": "Imperium",
@@ -19580,10 +19586,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Sir Hekhtur",
-            "id": "363a-c0f2-5681-fe64",
+            "name": "Infantry",
+            "id": "3f44-d9e7-a8e7-3cea",
             "primary": false,
-            "targetId": "2dc1-17ea-6cf5-8802"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Imperial Knights",
@@ -19848,16 +19854,16 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Skitarii",
-            "id": "d2eb-043b-5159-e66d",
-            "primary": false,
-            "targetId": "8f5b-2d66-974b-017a"
-          },
-          {
             "name": "Infantry",
             "id": "b278-4ced-5e8c-c2ec",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Skitarii",
+            "id": "d2eb-043b-5159-e66d",
+            "primary": false,
+            "targetId": "8f5b-2d66-974b-017a"
           },
           {
             "name": "Marshal",
@@ -19878,23 +19884,23 @@
             "targetId": "d541-9927-7e32-b000"
           },
           {
-            "name": "Faction: Adeptus Mechanicus",
-            "id": "754d-5d77-edf0-a3fc",
-            "primary": false,
-            "targetId": "5418-f86b-6e76-c5a"
-          },
-          {
             "name": "Faction: Imperial Knights",
             "id": "5083-defa-ae27-f7e1",
             "primary": false,
             "targetId": "b5e4-3253-c157-54fd"
+          },
+          {
+            "name": "Faction: Adeptus Mechanicus",
+            "id": "754d-5d77-edf0-a3fc",
+            "primary": false,
+            "targetId": "5418-f86b-6e76-c5a"
           }
         ],
         "costs": [
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 35
+            "value": 30
           },
           {
             "name": "Crusade Points",
@@ -20220,7 +20226,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Skitarii Marshal\nLoadout: This model is equipped with: Mechanicus pistol; control stave.\nCosts: 1 model = 35 pts"
+        "comment": "Composition: 1 Skitarii Marshal\nLoadout: This model is equipped with: Mechanicus pistol; control stave.\nCosts: 1 model = 30 pts"
       },
       {
         "name": "Skitarii Rangers",
@@ -20236,16 +20242,10 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Rangers",
-            "id": "b5aa-e3f0-b17a-1e15",
+            "name": "Infantry",
+            "id": "3407-b51b-dbbc-5c3f",
             "primary": false,
-            "targetId": "3c10-e057-98fb-c84e"
-          },
-          {
-            "name": "Skitarii",
-            "id": "aa78-2c61-e664-d899",
-            "primary": false,
-            "targetId": "8f5b-2d66-974b-017a"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Imperium",
@@ -20254,10 +20254,16 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Infantry",
-            "id": "3407-b51b-dbbc-5c3f",
+            "name": "Skitarii",
+            "id": "aa78-2c61-e664-d899",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "8f5b-2d66-974b-017a"
+          },
+          {
+            "name": "Rangers",
+            "id": "b5aa-e3f0-b17a-1e15",
+            "primary": false,
+            "targetId": "3c10-e057-98fb-c84e"
           },
           {
             "name": "Allied Stub",
@@ -20425,7 +20431,7 @@
           },
           {
             "name": "Close combat weapon",
-            "id": "e9f1-b6f8-f626-d43b",
+            "id": "a66a-b4d1-a78c-eca9",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -20624,7 +20630,7 @@
                     "profiles": [
                       {
                         "name": "Galvanic rifle",
-                        "id": "550b-b9eb-7af5-95c3",
+                        "id": "0a05-fcec-79bc-e001",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -20719,7 +20725,7 @@
                     "profiles": [
                       {
                         "name": "Mechanicus pistol",
-                        "id": "99f4-cd44-e8d9-8622",
+                        "id": "f847-9c59-414e-80da",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -20945,7 +20951,7 @@
                 "profiles": [
                   {
                     "name": "Alpha combat weapon",
-                    "id": "5648-6323-dd06-cafe",
+                    "id": "64cd-75e1-42f0-b629",
                     "hidden": false,
                     "typeId": "8a40-4aaa-c780-9046",
                     "typeName": "Melee Weapons",
@@ -21051,7 +21057,7 @@
                 "profiles": [
                   {
                     "name": "Arc rifle",
-                    "id": "5e70-c957-2bcd-43e5",
+                    "id": "707d-2bce-0bbf-0907",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
@@ -21157,7 +21163,7 @@
                 "profiles": [
                   {
                     "name": "Plasma caliver - standard",
-                    "id": "490b-3a26-314d-a035",
+                    "id": "2f03-fb91-958b-412e",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
@@ -21201,7 +21207,7 @@
                   },
                   {
                     "name": "Plasma caliver - supercharge",
-                    "id": "dd7f-a2d1-3c63-ec14",
+                    "id": "eec5-d3b1-c367-8f0a",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
@@ -21307,7 +21313,7 @@
                 "profiles": [
                   {
                     "name": "Transuranic arquebus",
-                    "id": "362d-3815-f696-5762",
+                    "id": "0d58-0917-692a-3c29",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
@@ -21370,16 +21376,16 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Imperium",
-            "id": "3842-ba6f-cccd-4704",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Skitarii",
             "id": "8972-dfbe-cba8-7198",
             "primary": false,
             "targetId": "8f5b-2d66-974b-017a"
+          },
+          {
+            "name": "Vanguard",
+            "id": "eb0f-1cd1-96c8-f9b2",
+            "primary": false,
+            "targetId": "52f5-5217-fc83-b86a"
           },
           {
             "name": "Infantry",
@@ -21388,10 +21394,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Vanguard",
-            "id": "eb0f-1cd1-96c8-f9b2",
+            "name": "Imperium",
+            "id": "3842-ba6f-cccd-4704",
             "primary": false,
-            "targetId": "52f5-5217-fc83-b86a"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Allied Stub",
@@ -21406,23 +21412,23 @@
             "targetId": "d188-3fe4-3d9c-cece"
           },
           {
-            "name": "Faction: Adeptus Mechanicus",
-            "id": "22cf-aa06-b64f-ee71",
-            "primary": false,
-            "targetId": "5418-f86b-6e76-c5a"
-          },
-          {
             "name": "Faction: Imperial Knights",
             "id": "d34a-4ab5-9bc8-fb75",
             "primary": false,
             "targetId": "b5e4-3253-c157-54fd"
+          },
+          {
+            "name": "Faction: Adeptus Mechanicus",
+            "id": "22cf-aa06-b64f-ee71",
+            "primary": false,
+            "targetId": "5418-f86b-6e76-c5a"
           }
         ],
         "costs": [
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -21559,7 +21565,7 @@
           },
           {
             "name": "Close combat weapon",
-            "id": "d08a-bc09-5dfb-4250",
+            "id": "cccf-02ee-b426-620d",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -21751,7 +21757,7 @@
                     "profiles": [
                       {
                         "name": "Radium carbine",
-                        "id": "cf8c-66b7-dd0b-4ff3",
+                        "id": "51cd-576a-c934-75a8",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -21846,7 +21852,7 @@
                     "profiles": [
                       {
                         "name": "Mechanicus pistol",
-                        "id": "b426-50e8-babd-3838",
+                        "id": "1da9-9e7f-5d22-e6db",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -22072,7 +22078,7 @@
                 "profiles": [
                   {
                     "name": "Alpha combat weapon",
-                    "id": "0e1e-f439-96c6-9988",
+                    "id": "14b1-9602-09cc-d5be",
                     "hidden": false,
                     "typeId": "8a40-4aaa-c780-9046",
                     "typeName": "Melee Weapons",
@@ -22178,7 +22184,7 @@
                 "profiles": [
                   {
                     "name": "Arc rifle",
-                    "id": "4ce3-558e-3208-b79f",
+                    "id": "0f01-8ddb-3a3d-eb8a",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
@@ -22283,52 +22289,8 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Plasma caliver - standard",
-                    "id": "6788-b854-7084-9710",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "$text": "30\"",
-                        "typeId": "9896-9419-16a1-92fc"
-                      },
-                      {
-                        "name": "A",
-                        "$text": "2",
-                        "typeId": "3bb-c35f-f54-fb08"
-                      },
-                      {
-                        "name": "BS",
-                        "$text": "4+",
-                        "typeId": "94d-8a98-cf90-183e"
-                      },
-                      {
-                        "name": "S",
-                        "$text": "7",
-                        "typeId": "2229-f494-25db-c5d3"
-                      },
-                      {
-                        "name": "AP",
-                        "$text": "-2",
-                        "typeId": "9ead-8a10-520-de15"
-                      },
-                      {
-                        "name": "D",
-                        "$text": "1",
-                        "typeId": "a354-c1c8-a745-f9e3"
-                      },
-                      {
-                        "name": "Keywords",
-                        "$text": "-",
-                        "typeId": "7f1b-8591-2fcf-d01c"
-                      }
-                    ]
-                  },
-                  {
                     "name": "Plasma caliver - supercharge",
-                    "id": "3841-97af-c403-1aae",
+                    "id": "3043-9d35-3e58-d8c5",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
@@ -22366,6 +22328,50 @@
                       {
                         "name": "Keywords",
                         "$text": "hazardous",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Plasma caliver - standard",
+                    "id": "fcb0-3687-4138-4f89",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "30\"",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "2",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "4+",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "7",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "1",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "-",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -22434,7 +22440,7 @@
                 "profiles": [
                   {
                     "name": "Transuranic arquebus",
-                    "id": "4d86-d6e4-0032-7204",
+                    "id": "160a-ae34-dfb2-92f8",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
@@ -22481,7 +22487,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Skitarii Vanguard Alpha; 9 Skitarii Vanguard\nLoadout: Every model is equipped with: radium carbine; close combat weapon.\nCosts: 10 models = 85 pts"
+        "comment": "Composition: 1 Skitarii Vanguard Alpha; 9 Skitarii Vanguard\nLoadout: Every model is equipped with: radium carbine; close combat weapon.\nCosts: 10 models = 80 pts"
       },
       {
         "name": "Tech-priest Dominus",
@@ -22503,6 +22509,12 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
+            "name": "Infantry",
+            "id": "1485-c54c-7ea5-edab",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Dominus",
             "id": "1170-f34b-db6f-6a94",
             "primary": false,
@@ -22521,12 +22533,6 @@
             "targetId": "218c-8884-7168-670f"
           },
           {
-            "name": "Infantry",
-            "id": "1485-c54c-7ea5-edab",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Allied Stub",
             "id": "83f9-df9e-dc1d-2688",
             "primary": false,
@@ -22539,16 +22545,16 @@
             "targetId": "ad58-34d1-4f19-12ad"
           },
           {
-            "name": "Faction: Adeptus Mechanicus",
-            "id": "9e02-08dc-da52-91a6",
-            "primary": false,
-            "targetId": "5418-f86b-6e76-c5a"
-          },
-          {
             "name": "Faction: Imperial Knights",
             "id": "a771-64d7-1d78-9328",
             "primary": false,
             "targetId": "b5e4-3253-c157-54fd"
+          },
+          {
+            "name": "Faction: Adeptus Mechanicus",
+            "id": "9e02-08dc-da52-91a6",
+            "primary": false,
+            "targetId": "5418-f86b-6e76-c5a"
           }
         ],
         "costs": [
@@ -22678,7 +22684,7 @@
           },
           {
             "name": "Omnissian axe",
-            "id": "be53-3eca-09d0-74af",
+            "id": "cef3-e45b-4876-712f",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -22805,22 +22811,29 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "88c2-30d6-6b40-b041",
+            "hidden": false,
+            "targetId": "83e7-c421-2f53-d735",
+            "type": "rule"
+          },
+          {
             "name": "Leader",
-            "id": "6419-6176-f337-9acf",
+            "id": "75fb-a54f-a880-20d8",
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
           },
           {
             "name": "Lord of the Machine Cult",
-            "id": "3db1-5a9d-a657-fff3",
+            "id": "3c02-adf8-986f-526e",
             "hidden": false,
             "targetId": "1eae-14b2-c277-8b4a",
             "type": "rule"
           },
           {
             "name": "Data-spike",
-            "id": "99fd-2fb9-9b1f-558c",
+            "id": "9ca8-b4fc-3a83-81ff",
             "hidden": false,
             "targetId": "fd42-979e-16b6-e028",
             "type": "rule"
@@ -22920,7 +22933,7 @@
                     "profiles": [
                       {
                         "name": "Macrostubber",
-                        "id": "f549-4bcc-4235-26b0",
+                        "id": "a9b0-c70e-33ee-b5bf",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -23015,7 +23028,7 @@
                     "profiles": [
                       {
                         "name": "Phosphor serpenta",
-                        "id": "2267-dedc-e469-91e7",
+                        "id": "4dd0-a145-969f-0627",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -23137,7 +23150,7 @@
                     "profiles": [
                       {
                         "name": "Volkite blaster",
-                        "id": "3e57-aff6-02eb-ddb5",
+                        "id": "53d0-4392-28bc-a861",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -23231,52 +23244,8 @@
                     ],
                     "profiles": [
                       {
-                        "name": "Eradication ray - dissipated",
-                        "id": "3ca4-8e46-69a2-1b2d",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {
-                            "name": "Range",
-                            "$text": "24\"",
-                            "typeId": "9896-9419-16a1-92fc"
-                          },
-                          {
-                            "name": "A",
-                            "$text": "D3",
-                            "typeId": "3bb-c35f-f54-fb08"
-                          },
-                          {
-                            "name": "BS",
-                            "$text": "3+",
-                            "typeId": "94d-8a98-cf90-183e"
-                          },
-                          {
-                            "name": "S",
-                            "$text": "6",
-                            "typeId": "2229-f494-25db-c5d3"
-                          },
-                          {
-                            "name": "AP",
-                            "$text": "-1",
-                            "typeId": "9ead-8a10-520-de15"
-                          },
-                          {
-                            "name": "D",
-                            "$text": "1",
-                            "typeId": "a354-c1c8-a745-f9e3"
-                          },
-                          {
-                            "name": "Keywords",
-                            "$text": "-",
-                            "typeId": "7f1b-8591-2fcf-d01c"
-                          }
-                        ]
-                      },
-                      {
                         "name": "Eradication ray - focused",
-                        "id": "dd04-7899-32fa-bd3a",
+                        "id": "64fe-913f-6bec-fba0",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -23317,6 +23286,50 @@
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
+                      },
+                      {
+                        "name": "Eradication ray - dissipated",
+                        "id": "0bfd-983f-4712-3329",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "24\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "D3",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "6",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "-",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
                       }
                     ]
                   }
@@ -23341,22 +23354,22 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Manipulus",
-            "id": "d1bf-d2f7-b225-4353",
-            "primary": false,
-            "targetId": "ffa4-5a6d-1ffa-caa5"
-          },
-          {
             "name": "Tech-Priest",
             "id": "9830-045c-3181-79c0",
             "primary": false,
             "targetId": "59a9-b5cc-7c11-aaad"
           },
           {
-            "name": "Cult Mechanicus",
-            "id": "0891-6e3f-b8e1-e929",
+            "name": "Manipulus",
+            "id": "d1bf-d2f7-b225-4353",
             "primary": false,
-            "targetId": "218c-8884-7168-670f"
+            "targetId": "ffa4-5a6d-1ffa-caa5"
+          },
+          {
+            "name": "Imperium",
+            "id": "c16f-4962-29f3-d5a1",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Infantry",
@@ -23365,10 +23378,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Imperium",
-            "id": "c16f-4962-29f3-d5a1",
+            "name": "Cult Mechanicus",
+            "id": "0891-6e3f-b8e1-e929",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "218c-8884-7168-670f"
           },
           {
             "name": "Allied Stub",
@@ -23522,7 +23535,7 @@
           },
           {
             "name": "Omnissian staff",
-            "id": "2187-a423-6773-03cf",
+            "id": "9b2a-2bb2-aec4-aa6a",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -23649,22 +23662,29 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "aca1-0f16-e30a-f3b8",
+            "hidden": false,
+            "targetId": "83e7-c421-2f53-d735",
+            "type": "rule"
+          },
+          {
             "name": "Leader",
-            "id": "76b0-6446-b189-4109",
+            "id": "f203-916e-bfa2-b83d",
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
           },
           {
             "name": "Galvanic Field",
-            "id": "f8ca-390a-db56-6bc6",
+            "id": "f77f-6911-623d-ad2e",
             "hidden": false,
             "targetId": "ae01-b5b5-aa95-a3fc",
             "type": "rule"
           },
           {
             "name": "Defend the Divine Work",
-            "id": "e591-d701-0eab-bff9",
+            "id": "f161-119b-579e-3007",
             "hidden": false,
             "targetId": "20cc-d878-3a9f-61b8",
             "type": "rule"
@@ -23764,7 +23784,7 @@
                     "profiles": [
                       {
                         "name": "Magnarail lance",
-                        "id": "033a-9fb7-7932-783c",
+                        "id": "c3e0-59b4-46ed-a0f8",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",

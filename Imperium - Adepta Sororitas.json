@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 27,
+    "revision": 28,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -660,12 +660,6 @@
         "description": "Each time this unit is selected to fight, you can choose to invoke its extremis trigger word. If you do, then until the end of the phase, arco-flails equipped by models in this unit have an Attacks characteristic of 6 and the [HAZARDOUS] ability."
       },
       {
-        "name": "Fiery Conviction",
-        "id": "1a1c-0ab6-f3c5-ac04",
-        "hidden": false,
-        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP."
-      },
-      {
         "name": "Fury of the Righteous",
         "id": "fa08-baba-ba1e-309f",
         "hidden": false,
@@ -822,12 +816,6 @@
         "description": "Models in this unit have the Feel No Pain 4+ ability against Psychic Attacks and mortal wounds."
       },
       {
-        "name": "Sacred Command",
-        "id": "4a2d-74eb-59e7-ff3b",
-        "hidden": false,
-        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP."
-      },
-      {
         "name": "Sacred Healing",
         "id": "367e-c633-8098-6f04",
         "hidden": false,
@@ -870,10 +858,22 @@
         "description": "Each time a model in this unit makes a ranged attack, that model can re-roll a Hit roll of 1 and re-roll a Wound roll of 1. If such an attack targets an enemy unit that has destroyed one or more ADEPTA SORORITAS units from your army during the battle, add 1 to the Hit roll and add 1 to the Wound roll as well."
       },
       {
+        "name": "Strategic Commander",
+        "id": "0f8a-cc61-4383-ef9b",
+        "hidden": false,
+        "description": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+      },
+      {
         "name": "Sworn Protectors",
         "id": "75bd-7688-1e02-7ab1",
         "hidden": false,
         "description": "While an ADEPTA SORORITAS CHARACTER is leading this unit, each time an attack targets this unit, subtract 1 from the Wound roll."
+      },
+      {
+        "name": "Tactical Leader (Once per battle round, per army)",
+        "id": "cca8-f360-60b2-b293",
+        "hidden": false,
+        "description": "When you target this unit with a core stratagem, that use is -1 CP."
       },
       {
         "name": "The Emperor's Grace",
@@ -1042,16 +1042,10 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Character",
-            "id": "bfa8-f44d-0c70-8a1c",
+            "name": "Imperium",
+            "id": "4a1f-f8f2-454e-6103",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Agathae Dolan",
-            "id": "69fb-1a64-9a9d-93be",
-            "primary": false,
-            "targetId": "e854-7f88-1609-67a2"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Aestred Thurga",
@@ -1060,10 +1054,16 @@
             "targetId": "8ff4-55bb-c20f-0156"
           },
           {
-            "name": "Imperium",
-            "id": "4a1f-f8f2-454e-6103",
+            "name": "Agathae Dolan",
+            "id": "69fb-1a64-9a9d-93be",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "e854-7f88-1609-67a2"
+          },
+          {
+            "name": "Character",
+            "id": "bfa8-f44d-0c70-8a1c",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Aestred Thurga And Agathae Dolan",
@@ -1397,33 +1397,6 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "cd23-866f-6c47-93cd",
-                    "childName": "Retributor Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "fcf4-89d0-f7d8-a159",
-                    "childName": "Dominion Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "7023-e2c9-3828-cefa",
-                    "childName": "Sisters Novitiate Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "f60e-36ea-c7d1-c734",
                     "childName": "Celestian Sacresants",
                     "field": "selections",
@@ -1451,8 +1424,35 @@
                     "value": 1
                   },
                   {
+                    "childId": "fcf4-89d0-f7d8-a159",
+                    "childName": "Dominion Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "bce7-1458-99a8-7bd5",
                     "childName": "Crusaders",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7023-e2c9-3828-cefa",
+                    "childName": "Sisters Novitiate Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "cd23-866f-6c47-93cd",
+                    "childName": "Retributor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -1515,18 +1515,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Imperium",
-            "id": "31c7-f15d-0e44-fb9e",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Infantry",
-            "id": "6a56-0310-ce37-f7bf",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Arco-flagellants",
             "id": "317f-77c4-aa26-8e76",
             "primary": false,
@@ -1537,6 +1525,18 @@
             "id": "2f44-37ba-254c-7461",
             "primary": false,
             "targetId": "3d87-ccb3-ae35-efc2"
+          },
+          {
+            "name": "Imperium",
+            "id": "31c7-f15d-0e44-fb9e",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Infantry",
+            "id": "6a56-0310-ce37-f7bf",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -1886,10 +1886,10 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
-            "name": "Imperium",
-            "id": "6be0-54a0-4bd6-e65e",
+            "name": "Battle Sanctum",
+            "id": "0a18-bf9d-9e70-7cd5",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "3e59-427e-fce6-5ea7"
           },
           {
             "name": "Towering",
@@ -1898,16 +1898,16 @@
             "targetId": "d666-e2c9-b6cc-5716"
           },
           {
-            "name": "Battle Sanctum",
-            "id": "0a18-bf9d-9e70-7cd5",
-            "primary": false,
-            "targetId": "3e59-427e-fce6-5ea7"
-          },
-          {
             "name": "Frame",
             "id": "3806-79b5-9b04-5f3a",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Imperium",
+            "id": "6be0-54a0-4bd6-e65e",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -2168,16 +2168,16 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Grenades",
-            "id": "8b66-7b30-afa1-c1e1",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Infantry",
             "id": "0536-2141-2ae6-1848",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Grenades",
+            "id": "8b66-7b30-afa1-c1e1",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Imperium",
@@ -4325,16 +4325,16 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Infantry",
-            "id": "8c67-be0b-407c-6039",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Canoness",
             "id": "e8a2-fd41-54b4-4440",
             "primary": false,
             "targetId": "4e45-6c76-3d7f-bffc"
+          },
+          {
+            "name": "Infantry",
+            "id": "8c67-be0b-407c-6039",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -4456,7 +4456,7 @@
           },
           {
             "name": "Null Rod",
-            "id": "0696-9792-2090-3c20",
+            "id": "e6e7-c19f-88e1-470c",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -4470,7 +4470,7 @@
           },
           {
             "name": "Rod of Office",
-            "id": "fc9e-984d-8c2c-e75c",
+            "id": "6050-4925-b865-2cda",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -4484,7 +4484,7 @@
           },
           {
             "name": "One Shot",
-            "id": "de45-156b-532b-0575",
+            "id": "302c-912e-1572-a9a1",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -4551,8 +4551,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "cd23-866f-6c47-93cd",
-                    "childName": "Retributor Squad",
+                    "childId": "f60e-36ea-c7d1-c734",
+                    "childName": "Celestian Sacresants",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -4578,8 +4578,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "bce7-1458-99a8-7bd5",
-                    "childName": "Crusaders",
+                    "childId": "cd23-866f-6c47-93cd",
+                    "childName": "Retributor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -4596,8 +4596,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "f60e-36ea-c7d1-c734",
-                    "childName": "Celestian Sacresants",
+                    "childId": "bce7-1458-99a8-7bd5",
+                    "childName": "Crusaders",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -4644,15 +4644,22 @@
             "type": "rule"
           },
           {
-            "name": "Sacred Command",
-            "id": "c5f3-ca86-d9d9-ba47",
+            "name": "Strategic Commander",
+            "id": "8ee9-63af-7292-b641",
             "hidden": false,
-            "targetId": "4a2d-74eb-59e7-ff3b",
+            "targetId": "0f8a-cc61-4383-ef9b",
+            "type": "rule"
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "db34-e42f-fdc1-d8fa",
+            "hidden": false,
+            "targetId": "cca8-f360-60b2-b293",
             "type": "rule"
           },
           {
             "name": "The Emperor's Grace",
-            "id": "7b04-9986-955a-c15f",
+            "id": "b456-afcb-8368-19c7",
             "hidden": false,
             "targetId": "9a2e-be5d-536c-ecb8",
             "type": "rule"
@@ -5629,28 +5636,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Jump Pack",
-            "id": "c8e5-f65c-5550-0b83",
-            "primary": false,
-            "targetId": "dda2-bb0a-215e-ad9c"
-          },
-          {
             "name": "Infantry",
             "id": "8496-c5a8-4723-3318",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Canoness",
-            "id": "1c2b-1a8f-cc33-5efe",
+            "name": "Jump Pack",
+            "id": "c8e5-f65c-5550-0b83",
             "primary": false,
-            "targetId": "4e45-6c76-3d7f-bffc"
-          },
-          {
-            "name": "Imperium",
-            "id": "3821-77c4-b4b4-3691",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "dda2-bb0a-215e-ad9c"
           },
           {
             "name": "Fly",
@@ -5663,6 +5658,18 @@
             "id": "3b3c-712a-ed48-3383",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Imperium",
+            "id": "3821-77c4-b4b4-3691",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Canoness",
+            "id": "1c2b-1a8f-cc33-5efe",
+            "primary": false,
+            "targetId": "4e45-6c76-3d7f-bffc"
           },
           {
             "name": "Canoness with Jump Pack",
@@ -5884,15 +5891,22 @@
             "type": "rule"
           },
           {
-            "name": "Sacred Command",
-            "id": "6134-5cac-7d01-b582",
+            "name": "Strategic Commander",
+            "id": "24ab-1974-c959-6830",
             "hidden": false,
-            "targetId": "4a2d-74eb-59e7-ff3b",
+            "targetId": "0f8a-cc61-4383-ef9b",
+            "type": "rule"
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "3974-1f57-94b2-a964",
+            "hidden": false,
+            "targetId": "cca8-f360-60b2-b293",
             "type": "rule"
           },
           {
             "name": "Divine Deliverance",
-            "id": "eb65-6493-2191-c1f2",
+            "id": "a6d9-6f98-52b9-65f4",
             "hidden": false,
             "targetId": "17fa-c4c4-bf32-6e02",
             "type": "rule"
@@ -6306,10 +6320,10 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Vehicle",
-            "id": "e206-76ad-3d0a-79ad",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Imperium",
+            "id": "5955-1858-0a03-be27",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Smoke",
@@ -6318,10 +6332,10 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Imperium",
-            "id": "5955-1858-0a03-be27",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "name": "Vehicle",
+            "id": "e206-76ad-3d0a-79ad",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -7081,7 +7095,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Castigator\nLoadout: This model is equipped with: Castigator autocannons; 3 heavy bolters; armoured tracks.\nCosts: 1 model = 165 pts; 1 model = 185 pts"
+        "comment": "Composition: 1 Castigator\nLoadout: This model is equipped with: Castigator autocannons; 3 heavy bolters; armoured tracks.\nCosts: 1 model = 175 pts; 1 model = 195 pts"
       },
       {
         "name": "Celestian Insidiants",
@@ -7090,6 +7104,18 @@
         "import": true,
         "type": "unit",
         "categoryLinks": [
+          {
+            "name": "Celestian",
+            "id": "5e41-4e62-6e2d-4d6c",
+            "primary": false,
+            "targetId": "a090-8d31-2c53-52f3"
+          },
+          {
+            "name": "Celestian Insidiants",
+            "id": "f421-9b28-f8dc-93bc",
+            "primary": false,
+            "targetId": "9789-8448-7e51-51a8"
+          },
           {
             "name": "Infantry",
             "id": "09b7-b078-be4f-b002",
@@ -7107,18 +7133,6 @@
             "id": "9ce5-e146-5a44-dc47",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Celestian Insidiants",
-            "id": "f421-9b28-f8dc-93bc",
-            "primary": false,
-            "targetId": "9789-8448-7e51-51a8"
-          },
-          {
-            "name": "Celestian",
-            "id": "5e41-4e62-6e2d-4d6c",
-            "primary": false,
-            "targetId": "a090-8d31-2c53-52f3"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -7296,6 +7310,46 @@
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "d48f-5fb3-7a80-ee75",
+                        "childName": "Celestian Insidiants",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -8256,7 +8310,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Celestian Insidiant Superior; 9 Celestian Insidiants\nLoadout: Each model is equipped with: condemnor bolt pistol; null mace.\nCosts: 10 models = 115 pts"
+        "comment": "Composition: 1 Celestian Insidiant Superior; 9 Celestian Insidiants\nLoadout: Each model is equipped with: condemnor bolt pistol; null mace.\nCosts: 10 models = 115 pts; 10 models = 125 pts"
       },
       {
         "name": "Celestian Sacresant Aveline [Legends]",
@@ -8272,22 +8326,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Grenades",
-            "id": "3782-5024-c0e0-981d",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Celestian Sacresant Aveline",
             "id": "d5a9-e3bc-8ca3-2a9c",
             "primary": false,
             "targetId": "ca2c-bb0a-9e11-50ce"
-          },
-          {
-            "name": "Infantry",
-            "id": "f4ca-92d2-f6fc-fba3",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Character",
@@ -8296,10 +8338,22 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Grenades",
+            "id": "3782-5024-c0e0-981d",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
             "name": "Imperium",
             "id": "e73a-5ba8-9e0e-1454",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Infantry",
+            "id": "f4ca-92d2-f6fc-fba3",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -8585,22 +8639,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Celestian Sacresants",
-            "id": "4319-b778-42d0-a478",
-            "primary": false,
-            "targetId": "f60e-36ea-c7d1-c734"
-          },
-          {
-            "name": "Celestian",
-            "id": "8468-f449-f706-a5a5",
-            "primary": false,
-            "targetId": "a090-8d31-2c53-52f3"
-          },
-          {
-            "name": "Imperium",
-            "id": "6d2c-b2db-5720-cbbc",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "name": "Infantry",
+            "id": "7c4d-9724-bfd7-ebae",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Grenades",
@@ -8609,10 +8651,22 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Infantry",
-            "id": "7c4d-9724-bfd7-ebae",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Imperium",
+            "id": "6d2c-b2db-5720-cbbc",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Celestian",
+            "id": "8468-f449-f706-a5a5",
+            "primary": false,
+            "targetId": "a090-8d31-2c53-52f3"
+          },
+          {
+            "name": "Celestian Sacresants",
+            "id": "4319-b778-42d0-a478",
+            "primary": false,
+            "targetId": "f60e-36ea-c7d1-c734"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -9730,6 +9784,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Imperium",
+            "id": "a49e-d30b-b1ca-b0d8",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Crusaders",
             "id": "0f38-88d1-0eaf-f78c",
             "primary": false,
@@ -9740,12 +9800,6 @@
             "id": "a792-19b1-eadd-7acf",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Imperium",
-            "id": "a49e-d30b-b1ca-b0d8",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -10125,10 +10179,10 @@
             "targetId": "d241-7b00-0c78-cb39"
           },
           {
-            "name": "Infantry",
-            "id": "68d9-7229-acb2-833a",
+            "name": "Character",
+            "id": "f26c-3911-ec9d-963a",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Grenades",
@@ -10137,10 +10191,10 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Character",
-            "id": "f26c-3911-ec9d-963a",
+            "name": "Infantry",
+            "id": "68d9-7229-acb2-833a",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Imperium",
@@ -10514,16 +10568,16 @@
             "targetId": "38d8-7269-0596-54b6"
           },
           {
-            "name": "Infantry",
-            "id": "ed73-9ae2-4ed3-89ec",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Imperium",
             "id": "f76a-ec00-9eca-f8b3",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Infantry",
+            "id": "ed73-9ae2-4ed3-89ec",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -11174,6 +11228,15 @@
                     "value": 1
                   },
                   {
+                    "childId": "f60e-36ea-c7d1-c734",
+                    "childName": "Celestian Sacresants",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "fcf4-89d0-f7d8-a159",
                     "childName": "Dominion Squad",
                     "field": "selections",
@@ -11183,8 +11246,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "f60e-36ea-c7d1-c734",
-                    "childName": "Celestian Sacresants",
+                    "childId": "cd23-866f-6c47-93cd",
+                    "childName": "Retributor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -11201,15 +11264,6 @@
                     "value": 1
                   },
                   {
-                    "childId": "bce7-1458-99a8-7bd5",
-                    "childName": "Crusaders",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "9789-8448-7e51-51a8",
                     "childName": "Celestian Insidiants",
                     "field": "selections",
@@ -11219,8 +11273,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "cd23-866f-6c47-93cd",
-                    "childName": "Retributor Squad",
+                    "childId": "bce7-1458-99a8-7bd5",
+                    "childName": "Crusaders",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -11301,7 +11355,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Dialogus\nLoadout: This model is equipped with: bolt pistol; Dialogus staff.\nCosts: 1 model = 40 pts\nELIGIBLE_ENH:dc4b-edac-0d5b-b470,4d48-5ed2-b094-a597,8db7-26e7-a589-caab,076c-6a52-387d-5125,3e5f-261d-d907-9dfb,3ceb-3c90-e035-807f,b8ec-3e41-9af7-0d88,4e30-f9ec-e875-8cd1,1154-3c66-b147-ed63,3eb3-397a-e91f-a8fd,bffe-a5cd-78ec-abf4,39ec-8c63-ef02-fb3d,4576-0630-1aaa-cbfc,316d-37c5-dd9f-2dfa,69fb-cc0d-da53-d736,449e-760c-5c8e-5abb,fd48-8231-d04c-0d6c,130a-0ed1-3fb5-9ccc"
+        "comment": "Composition: 1 Dialogus\nLoadout: This model is equipped with: bolt pistol; Dialogus staff.\nCosts: 1 model = 30 pts\nELIGIBLE_ENH:dc4b-edac-0d5b-b470,4d48-5ed2-b094-a597,8db7-26e7-a589-caab,076c-6a52-387d-5125,3e5f-261d-d907-9dfb,3ceb-3c90-e035-807f,b8ec-3e41-9af7-0d88,4e30-f9ec-e875-8cd1,1154-3c66-b147-ed63,3eb3-397a-e91f-a8fd,bffe-a5cd-78ec-abf4,39ec-8c63-ef02-fb3d,4576-0630-1aaa-cbfc,316d-37c5-dd9f-2dfa,69fb-cc0d-da53-d736,449e-760c-5c8e-5abb,fd48-8231-d04c-0d6c,130a-0ed1-3fb5-9ccc"
       },
       {
         "name": "Dogmata",
@@ -11317,18 +11371,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Grenades",
-            "id": "0a4e-3b1b-0078-cb3e",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Infantry",
-            "id": "1ae1-189e-1dac-7ff8",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Imperium",
             "id": "75ed-4d79-b078-e53b",
             "primary": false,
@@ -11339,6 +11381,18 @@
             "id": "f65d-a04b-4a47-4948",
             "primary": false,
             "targetId": "b76e-f436-d15a-78da"
+          },
+          {
+            "name": "Infantry",
+            "id": "1ae1-189e-1dac-7ff8",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Grenades",
+            "id": "0a4e-3b1b-0078-cb3e",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Support",
@@ -11584,8 +11638,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "bce7-1458-99a8-7bd5",
-                    "childName": "Crusaders",
+                    "childId": "f60e-36ea-c7d1-c734",
+                    "childName": "Celestian Sacresants",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -11602,8 +11656,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "cd23-866f-6c47-93cd",
-                    "childName": "Retributor Squad",
+                    "childId": "bce7-1458-99a8-7bd5",
+                    "childName": "Crusaders",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -11611,8 +11665,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "f60e-36ea-c7d1-c734",
-                    "childName": "Celestian Sacresants",
+                    "childId": "cd23-866f-6c47-93cd",
+                    "childName": "Retributor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -11711,7 +11765,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Dogmata\nLoadout: This model is equipped with: bolt pistol; mace of the righteous.\nCosts: 1 model = 45 pts\nELIGIBLE_ENH:dc4b-edac-0d5b-b470,4d48-5ed2-b094-a597,8db7-26e7-a589-caab,076c-6a52-387d-5125,3e5f-261d-d907-9dfb,3ceb-3c90-e035-807f,b8ec-3e41-9af7-0d88,4e30-f9ec-e875-8cd1,1154-3c66-b147-ed63,3eb3-397a-e91f-a8fd,bffe-a5cd-78ec-abf4,39ec-8c63-ef02-fb3d,4576-0630-1aaa-cbfc,316d-37c5-dd9f-2dfa,69fb-cc0d-da53-d736,449e-760c-5c8e-5abb,fd48-8231-d04c-0d6c,130a-0ed1-3fb5-9ccc"
+        "comment": "Composition: 1 Dogmata\nLoadout: This model is equipped with: bolt pistol; mace of the righteous.\nCosts: 1 model = 35 pts\nELIGIBLE_ENH:dc4b-edac-0d5b-b470,4d48-5ed2-b094-a597,8db7-26e7-a589-caab,076c-6a52-387d-5125,3e5f-261d-d907-9dfb,3ceb-3c90-e035-807f,b8ec-3e41-9af7-0d88,4e30-f9ec-e875-8cd1,1154-3c66-b147-ed63,3eb3-397a-e91f-a8fd,bffe-a5cd-78ec-abf4,39ec-8c63-ef02-fb3d,4576-0630-1aaa-cbfc,316d-37c5-dd9f-2dfa,69fb-cc0d-da53-d736,449e-760c-5c8e-5abb,fd48-8231-d04c-0d6c,130a-0ed1-3fb5-9ccc"
       },
       {
         "name": "Dominion Squad",
@@ -11720,6 +11774,12 @@
         "import": true,
         "type": "unit",
         "categoryLinks": [
+          {
+            "name": "Grenades",
+            "id": "b856-3f47-4646-d521",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
           {
             "name": "Dominion Squad",
             "id": "3f59-2319-d459-c55f",
@@ -11737,12 +11797,6 @@
             "id": "2efb-7d43-0b4f-ac2d",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Grenades",
-            "id": "b856-3f47-4646-d521",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -13333,7 +13387,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Dominion Superior; 9 Dominions\nLoadout: Every model is equipped with: bolt pistol; boltgun; close combat weapon.\nCosts: 10 models = 90 pts; 10 models = 100 pts; per Meltagun = 5 pts"
+        "comment": "Composition: 1 Dominion Superior; 9 Dominions\nLoadout: Every model is equipped with: bolt pistol; boltgun; close combat weapon.\nCosts: 10 models = 100 pts; 10 models = 110 pts; per Meltagun = 5 pts"
       },
       {
         "name": "Exorcist",
@@ -13342,6 +13396,24 @@
         "import": true,
         "type": "model",
         "categoryLinks": [
+          {
+            "name": "Vehicle",
+            "id": "1af4-f8dc-3dfe-be19",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Smoke",
+            "id": "6abc-5b71-ffbc-46db",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Imperium",
+            "id": "7635-3200-6052-bf3c",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
           {
             "name": "Frame",
             "id": "e6b4-71c0-4871-9be7",
@@ -13353,24 +13425,6 @@
             "id": "8916-9f0e-7a93-b9e6",
             "primary": false,
             "targetId": "5f64-9412-6dbe-9620"
-          },
-          {
-            "name": "Imperium",
-            "id": "7635-3200-6052-bf3c",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Smoke",
-            "id": "6abc-5b71-ffbc-46db",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "1af4-f8dc-3dfe-be19",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -14035,7 +14089,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Exorcist\nLoadout: This model is equipped with: Exorcist missile launcher; heavy bolter; armoured tracks.\nCosts: 1 model = 175 pts; 1 model = 215 pts\nELIGIBLE_ENH:333a-064b-b7fa-dc56"
+        "comment": "Composition: 1 Exorcist\nLoadout: This model is equipped with: Exorcist missile launcher; heavy bolter; armoured tracks.\nCosts: 1 model = 180 pts; 1 model = 220 pts\nELIGIBLE_ENH:333a-064b-b7fa-dc56"
       },
       {
         "name": "Hospitaller",
@@ -14051,16 +14105,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Imperium",
-            "id": "21ab-4fbc-d1c2-0f3e",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Hospitaller",
             "id": "f778-98fb-3eac-d8e6",
             "primary": false,
             "targetId": "31ff-8907-ee83-ef07"
+          },
+          {
+            "name": "Imperium",
+            "id": "21ab-4fbc-d1c2-0f3e",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Infantry",
@@ -14312,35 +14366,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "fcf4-89d0-f7d8-a159",
-                    "childName": "Dominion Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "7023-e2c9-3828-cefa",
-                    "childName": "Sisters Novitiate Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "bce7-1458-99a8-7bd5",
-                    "childName": "Crusaders",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "f60e-36ea-c7d1-c734",
-                    "childName": "Celestian Sacresants",
+                    "childId": "9789-8448-7e51-51a8",
+                    "childName": "Celestian Insidiants",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -14366,8 +14393,35 @@
                     "value": 1
                   },
                   {
-                    "childId": "9789-8448-7e51-51a8",
-                    "childName": "Celestian Insidiants",
+                    "childId": "bce7-1458-99a8-7bd5",
+                    "childName": "Crusaders",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "fcf4-89d0-f7d8-a159",
+                    "childName": "Dominion Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f60e-36ea-c7d1-c734",
+                    "childName": "Celestian Sacresants",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7023-e2c9-3828-cefa",
+                    "childName": "Sisters Novitiate Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -14504,12 +14558,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Imperium",
-            "id": "2338-f45a-4304-920e",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Infantry",
             "id": "3820-d0b1-6970-7427",
             "primary": false,
@@ -14526,6 +14574,12 @@
             "id": "1617-17a7-6d1d-780a",
             "primary": false,
             "targetId": "72ae-bc6a-9f84-e5fe"
+          },
+          {
+            "name": "Imperium",
+            "id": "2338-f45a-4304-920e",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Support",
@@ -14815,8 +14869,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "bce7-1458-99a8-7bd5",
-                    "childName": "Crusaders",
+                    "childId": "9789-8448-7e51-51a8",
+                    "childName": "Celestian Insidiants",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -14824,8 +14878,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "9789-8448-7e51-51a8",
-                    "childName": "Celestian Insidiants",
+                    "childId": "f60e-36ea-c7d1-c734",
+                    "childName": "Celestian Sacresants",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -14851,8 +14905,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "cd23-866f-6c47-93cd",
-                    "childName": "Retributor Squad",
+                    "childId": "bce7-1458-99a8-7bd5",
+                    "childName": "Crusaders",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -14860,8 +14914,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "f60e-36ea-c7d1-c734",
-                    "childName": "Celestian Sacresants",
+                    "childId": "cd23-866f-6c47-93cd",
+                    "childName": "Retributor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -14942,7 +14996,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Imagifier\nLoadout: This model is equipped with: bolt pistol; boltgun; close combat weapon.\nCosts: 1 model = 55 pts\nELIGIBLE_ENH:dc4b-edac-0d5b-b470,4d48-5ed2-b094-a597,8db7-26e7-a589-caab,076c-6a52-387d-5125,3e5f-261d-d907-9dfb,3ceb-3c90-e035-807f,b8ec-3e41-9af7-0d88,4e30-f9ec-e875-8cd1,1154-3c66-b147-ed63,3eb3-397a-e91f-a8fd,bffe-a5cd-78ec-abf4,39ec-8c63-ef02-fb3d,4576-0630-1aaa-cbfc,316d-37c5-dd9f-2dfa,69fb-cc0d-da53-d736,449e-760c-5c8e-5abb,fd48-8231-d04c-0d6c,130a-0ed1-3fb5-9ccc"
+        "comment": "Composition: 1 Imagifier\nLoadout: This model is equipped with: bolt pistol; boltgun; close combat weapon.\nCosts: 1 model = 45 pts\nELIGIBLE_ENH:dc4b-edac-0d5b-b470,4d48-5ed2-b094-a597,8db7-26e7-a589-caab,076c-6a52-387d-5125,3e5f-261d-d907-9dfb,3ceb-3c90-e035-807f,b8ec-3e41-9af7-0d88,4e30-f9ec-e875-8cd1,1154-3c66-b147-ed63,3eb3-397a-e91f-a8fd,bffe-a5cd-78ec-abf4,39ec-8c63-ef02-fb3d,4576-0630-1aaa-cbfc,316d-37c5-dd9f-2dfa,69fb-cc0d-da53-d736,449e-760c-5c8e-5abb,fd48-8231-d04c-0d6c,130a-0ed1-3fb5-9ccc"
       },
       {
         "name": "Immolator",
@@ -14956,6 +15010,12 @@
             "id": "4e1d-1a27-f3d7-594f",
             "primary": true,
             "targetId": "ba07-411c-2832-1f79"
+          },
+          {
+            "name": "Frame",
+            "id": "b977-1ee2-6b20-f2b6",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Vehicle",
@@ -14976,22 +15036,16 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Imperium",
-            "id": "92f8-1a92-4e33-6bc9",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Frame",
-            "id": "b977-1ee2-6b20-f2b6",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Immolator",
             "id": "cba2-f2df-0d41-dfe0",
             "primary": false,
             "targetId": "56b0-a79d-2443-4fc9"
+          },
+          {
+            "name": "Imperium",
+            "id": "92f8-1a92-4e33-6bc9",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -15740,7 +15794,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Immolator\nLoadout: This model is equipped with: heavy bolter; immolation flamers; armoured tracks.\nCosts: 1 model = 100 pts; 1 model = 115 pts; per Twin multi-melta = 15 pts"
+        "comment": "Composition: 1 Immolator\nLoadout: This model is equipped with: heavy bolter; immolation flamers; armoured tracks.\nCosts: 1 model = 110 pts; 1 model = 125 pts; per Twin multi-melta = 15 pts"
       },
       {
         "name": "Intranzia Fraye",
@@ -15754,6 +15808,12 @@
             "id": "5f0f-2724-ee8e-0fd0",
             "primary": true,
             "targetId": "4f3a-f0f7-6647-348d"
+          },
+          {
+            "name": "Intranzia Fraye",
+            "id": "79b0-ba75-686d-4f31",
+            "primary": false,
+            "targetId": "5e7c-c673-b4d5-7a96"
           },
           {
             "name": "Penitent",
@@ -15784,12 +15844,6 @@
             "id": "4115-7d8d-ddb2-04c9",
             "primary": false,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Intranzia Fraye",
-            "id": "79b0-ba75-686d-4f31",
-            "primary": false,
-            "targetId": "5e7c-c673-b4d5-7a96"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -16153,15 +16207,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "6122-364b-796c-e76a",
+            "hidden": false,
+            "targetId": "0f8a-cc61-4383-ef9b",
+            "type": "rule"
+          },
+          {
             "name": "Righteous Denunciation",
-            "id": "1cd7-00ca-ad9b-cdbe",
+            "id": "9a35-cf35-d65f-4f67",
             "hidden": false,
             "targetId": "533e-8edc-8a47-891e",
             "type": "rule"
           },
           {
             "name": "Judged for Execution",
-            "id": "1da4-896e-4526-68e4",
+            "id": "f3a5-ea16-4f99-e348",
             "hidden": false,
             "targetId": "1d84-acd8-890d-f4dc",
             "type": "rule"
@@ -16178,7 +16239,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Intranzia Fraye - EPIC HERO\nLoadout: This model is equipped with: 2 heavy bolters, 2 Ministorum heavy flamers; 1 melta missile array; 1 Mace of Saint Praxedes; 1 Throne of Blame.\nCosts: 1 model = 135 pts"
+        "comment": "Composition: 1 Intranzia Fraye - EPIC HERO\nLoadout: This model is equipped with: 2 heavy bolters, 2 Ministorum heavy flamers; 1 melta missile array; 1 Mace of Saint Praxedes; 1 Throne of Blame.\nCosts: 1 model = 155 pts"
       },
       {
         "name": "Junith Eruita",
@@ -16194,10 +16255,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Fly",
-            "id": "585a-786b-ab4a-abc9",
+            "name": "Mounted",
+            "id": "a79b-5009-b1f5-4508",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Character",
@@ -16206,10 +16267,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Mounted",
-            "id": "a79b-5009-b1f5-4508",
+            "name": "Fly",
+            "id": "585a-786b-ab4a-abc9",
             "primary": false,
-            "targetId": "14a0-40c9-2748-ae6e"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Junith Eruita",
@@ -16488,8 +16549,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "f60e-36ea-c7d1-c734",
-                    "childName": "Celestian Sacresants",
+                    "childId": "bce7-1458-99a8-7bd5",
+                    "childName": "Crusaders",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -16497,8 +16558,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "bce7-1458-99a8-7bd5",
-                    "childName": "Crusaders",
+                    "childId": "cd23-866f-6c47-93cd",
+                    "childName": "Retributor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -16515,8 +16576,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "cd23-866f-6c47-93cd",
-                    "childName": "Retributor Squad",
+                    "childId": "f60e-36ea-c7d1-c734",
+                    "childName": "Celestian Sacresants",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -16551,17 +16612,24 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "56b5-4b6a-24eb-f500",
+            "hidden": false,
+            "targetId": "0f8a-cc61-4383-ef9b",
+            "type": "rule"
+          },
+          {
             "name": "The Pulpit of Saint Holline's Basilica",
-            "id": "9dd2-a403-298f-1b9e",
+            "id": "dc2d-8b8d-98bd-a596",
             "hidden": false,
             "targetId": "88f4-3960-f665-82ac",
             "type": "rule"
           },
           {
-            "name": "Fiery Conviction",
-            "id": "8241-b362-04cc-70ea",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "6a2d-726d-e508-7e59",
             "hidden": false,
-            "targetId": "1a1c-0ab6-f3c5-ac04",
+            "targetId": "cca8-f360-60b2-b293",
             "type": "rule"
           }
         ],
@@ -16598,10 +16666,10 @@
             "targetId": "cc88-9467-86ac-4ca2"
           },
           {
-            "name": "Penitent",
-            "id": "a170-c474-e902-a3ac",
+            "name": "Infantry",
+            "id": "0716-39c4-d2fa-acb8",
             "primary": false,
-            "targetId": "3d87-ccb3-ae35-efc2"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Imperium",
@@ -16610,10 +16678,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Infantry",
-            "id": "0716-39c4-d2fa-acb8",
+            "name": "Penitent",
+            "id": "a170-c474-e902-a3ac",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "3d87-ccb3-ae35-efc2"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -16779,15 +16847,6 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "fcf4-89d0-f7d8-a159",
-                    "childName": "Dominion Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "2623-e235-7b5b-7ce2",
                     "childName": "Arco-flagellants",
                     "field": "selections",
@@ -16797,8 +16856,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "7023-e2c9-3828-cefa",
-                    "childName": "Sisters Novitiate Squad",
+                    "childId": "fcf4-89d0-f7d8-a159",
+                    "childName": "Dominion Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -16808,6 +16867,15 @@
                   {
                     "childId": "bce7-1458-99a8-7bd5",
                     "childName": "Crusaders",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7023-e2c9-3828-cefa",
+                    "childName": "Sisters Novitiate Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -17240,16 +17308,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Walker",
-            "id": "d0fa-f739-e5c5-4454",
+            "name": "Mortifiers",
+            "id": "cd85-16c1-3e20-28c8",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "c12b-00de-b21e-ac3d",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "d4a9-514c-8e65-dcc6"
           },
           {
             "name": "Imperium",
@@ -17258,16 +17320,22 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Mortifiers",
-            "id": "cd85-16c1-3e20-28c8",
+            "name": "Walker",
+            "id": "d0fa-f739-e5c5-4454",
             "primary": false,
-            "targetId": "d4a9-514c-8e65-dcc6"
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Penitent",
             "id": "ab5f-6f3f-22b2-6522",
             "primary": false,
             "targetId": "3d87-ccb3-ae35-efc2"
+          },
+          {
+            "name": "Vehicle",
+            "id": "c12b-00de-b21e-ac3d",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -18176,7 +18244,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1-2 Mortifiers\nLoadout: Every model is equipped with: 2 heavy bolters; twin penitent buzz-blades.\nCosts: 1 model = 70 pts; 2 models = 130 pts"
+        "comment": "Composition: 1-2 Mortifiers\nLoadout: Every model is equipped with: 2 heavy bolters; twin penitent buzz-blades.\nCosts: 1 model = 70 pts; 2 models = 140 pts"
       },
       {
         "name": "Morvenn Vahl",
@@ -18192,10 +18260,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Morvenn Vahl",
-            "id": "b2a2-12ca-3de4-072f",
+            "name": "Character",
+            "id": "5cca-2091-c1b4-8435",
             "primary": false,
-            "targetId": "98e6-04a9-386b-1a1f"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Imperium",
@@ -18204,10 +18272,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Walker",
-            "id": "b8f0-a914-dd2f-d3f0",
+            "name": "Morvenn Vahl",
+            "id": "b2a2-12ca-3de4-072f",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "targetId": "98e6-04a9-386b-1a1f"
           },
           {
             "name": "Vehicle",
@@ -18216,10 +18284,10 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Character",
-            "id": "5cca-2091-c1b4-8435",
+            "name": "Walker",
+            "id": "b8f0-a914-dd2f-d3f0",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -18341,7 +18409,7 @@
           },
           {
             "name": "SUPREME COMMANDER",
-            "id": "73d5-d3aa-7822-cc3e",
+            "id": "2af8-f8c4-e6db-640d",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -18641,15 +18709,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "7a0d-31f9-e4a6-12cb",
+            "hidden": false,
+            "targetId": "0f8a-cc61-4383-ef9b",
+            "type": "rule"
+          },
+          {
             "name": "Abbess Sanctorum",
-            "id": "a4b2-6508-12f9-c21e",
+            "id": "8eaa-d34d-978e-c0a0",
             "hidden": false,
             "targetId": "c2d8-dd15-ce3a-67a8",
             "type": "rule"
           },
           {
             "name": "Righteous Repugnance",
-            "id": "8289-b056-0a19-3f0f",
+            "id": "428d-15b9-be03-aece",
             "hidden": false,
             "targetId": "1321-0e8a-2b2c-fcf2",
             "type": "rule"
@@ -18666,7 +18741,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Morvenn Vahl - EPIC HERO\nLoadout: This model is equipped with: Fidelis; Paragon missile launcher; Lance of Illumination.\nCosts: 1 model = 215 pts"
+        "comment": "Composition: 1 Morvenn Vahl - EPIC HERO\nLoadout: This model is equipped with: Fidelis; Paragon missile launcher; Lance of Illumination.\nCosts: 1 model = 245 pts"
       },
       {
         "name": "Palatine",
@@ -18688,12 +18763,6 @@
             "targetId": "69a1-6436-49d5-8da4"
           },
           {
-            "name": "Infantry",
-            "id": "230f-810f-7922-50b6",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Imperium",
             "id": "4249-0634-395d-eb3d",
             "primary": false,
@@ -18704,6 +18773,12 @@
             "id": "6545-6d95-6b8d-8e8c",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Infantry",
+            "id": "230f-810f-7922-50b6",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -18899,44 +18974,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "bce7-1458-99a8-7bd5",
-                    "childName": "Crusaders",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "01ab-720d-9801-8a79",
-                    "childName": "Battle Sisters Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "cd23-866f-6c47-93cd",
                     "childName": "Retributor Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "f60e-36ea-c7d1-c734",
-                    "childName": "Celestian Sacresants",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "9789-8448-7e51-51a8",
-                    "childName": "Celestian Insidiants",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -18953,8 +18992,44 @@
                     "value": 1
                   },
                   {
+                    "childId": "f60e-36ea-c7d1-c734",
+                    "childName": "Celestian Sacresants",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "bce7-1458-99a8-7bd5",
+                    "childName": "Crusaders",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "7023-e2c9-3828-cefa",
                     "childName": "Sisters Novitiate Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "01ab-720d-9801-8a79",
+                    "childName": "Battle Sisters Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "9789-8448-7e51-51a8",
+                    "childName": "Celestian Insidiants",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -19316,22 +19391,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Paragon Warsuits",
-            "id": "fdaf-0fbb-97ed-52f8",
-            "primary": false,
-            "targetId": "22e0-9dfb-d286-e7e4"
-          },
-          {
-            "name": "Walker",
-            "id": "37c1-bd3f-f98d-05c7",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
             "name": "Vehicle",
             "id": "05a7-3383-d6fb-7382",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Imperium",
+            "id": "b0a3-55e8-a6a2-6055",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Grenades",
@@ -19340,10 +19409,16 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Imperium",
-            "id": "b0a3-55e8-a6a2-6055",
+            "name": "Walker",
+            "id": "37c1-bd3f-f98d-05c7",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Paragon Warsuits",
+            "id": "fdaf-0fbb-97ed-52f8",
+            "primary": false,
+            "targetId": "22e0-9dfb-d286-e7e4"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -20117,7 +20192,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Paragon Superior; 2 Paragons\nLoadout: Every model is equipped with: bolt pistol; heavy bolter; Paragon storm bolters; Paragon war blade.\nCosts: 3 models = 165 pts; 3 models = 175 pts; per Multi-melta = 10 pts"
+        "comment": "Composition: 1 Paragon Superior; 2 Paragons\nLoadout: Every model is equipped with: bolt pistol; heavy bolter; Paragon storm bolters; Paragon war blade.\nCosts: 3 models = 185 pts; 3 models = 195 pts; per Multi-melta = 5 pts"
       },
       {
         "name": "Penitent Engines",
@@ -20127,22 +20202,16 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Walker",
+            "id": "24a3-4026-0f36-06f7",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
             "name": "Imperium",
             "id": "0bca-b4bd-589f-2495",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Penitent Engines",
-            "id": "fb41-41d0-ba18-2e88",
-            "primary": false,
-            "targetId": "6727-5307-c851-bc8e"
-          },
-          {
-            "name": "Penitent",
-            "id": "0ab8-7ab1-c104-3b69",
-            "primary": false,
-            "targetId": "3d87-ccb3-ae35-efc2"
           },
           {
             "name": "Vehicle",
@@ -20151,10 +20220,16 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Walker",
-            "id": "24a3-4026-0f36-06f7",
+            "name": "Penitent",
+            "id": "0ab8-7ab1-c104-3b69",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "targetId": "3d87-ccb3-ae35-efc2"
+          },
+          {
+            "name": "Penitent Engines",
+            "id": "fb41-41d0-ba18-2e88",
+            "primary": false,
+            "targetId": "6727-5307-c851-bc8e"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -20799,22 +20874,16 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Repentia Squad",
+            "id": "0b5e-d867-023d-29e5",
+            "primary": false,
+            "targetId": "b1b6-7ac3-d1a4-c722"
+          },
+          {
             "name": "Penitent",
             "id": "741f-c9a8-f5c1-7d7a",
             "primary": false,
             "targetId": "3d87-ccb3-ae35-efc2"
-          },
-          {
-            "name": "Infantry",
-            "id": "79e4-255b-1bca-4660",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Grenades",
-            "id": "dfb7-f6a2-69d2-5eac",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Imperium",
@@ -20823,10 +20892,16 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Repentia Squad",
-            "id": "0b5e-d867-023d-29e5",
+            "name": "Grenades",
+            "id": "dfb7-f6a2-69d2-5eac",
             "primary": false,
-            "targetId": "b1b6-7ac3-d1a4-c722"
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Infantry",
+            "id": "79e4-255b-1bca-4660",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -21332,7 +21407,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Repentia Superior; 4-9 Sisters Repentia\nLoadout: The Repentia Superior is equipped with: bolt pistol; neural whips. Each Sister Repentia is equipped with: penitent eviscerator.\nCosts: 5 models = 70 pts; 10 models = 140 pts"
+        "comment": "Composition: 1 Repentia Superior; 4-9 Sisters Repentia\nLoadout: The Repentia Superior is equipped with: bolt pistol; neural whips. Each Sister Repentia is equipped with: penitent eviscerator.\nCosts: 5 models = 70 pts; 10 models = 150 pts; 5 models = 80 pts; 10 models = 160 pts"
       },
       {
         "name": "Repressor [Legends]",
@@ -21348,16 +21423,10 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Imperium",
-            "id": "f600-7adf-4bee-786c",
+            "name": "Transport",
+            "id": "d903-ab6c-d61c-9e99",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Vehicle",
-            "id": "2522-b727-587a-d2e2",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Smoke",
@@ -21366,10 +21435,10 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Transport",
-            "id": "d903-ab6c-d61c-9e99",
+            "name": "Vehicle",
+            "id": "2522-b727-587a-d2e2",
             "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Frame",
@@ -21382,6 +21451,12 @@
             "id": "4157-ddd4-69c6-fcc9",
             "primary": false,
             "targetId": "b47f-88d8-eb8d-247b"
+          },
+          {
+            "name": "Imperium",
+            "id": "f600-7adf-4bee-786c",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -22034,16 +22109,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Retributor Squad",
-            "id": "e4d7-8fb2-9af0-0484",
-            "primary": false,
-            "targetId": "cd23-866f-6c47-93cd"
-          },
-          {
-            "name": "Imperium",
-            "id": "fd8e-0165-8c98-35ca",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "name": "Infantry",
+            "id": "9112-e7b6-7c5a-8fc4",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Grenades",
@@ -22052,10 +22121,16 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Infantry",
-            "id": "9112-e7b6-7c5a-8fc4",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Imperium",
+            "id": "fd8e-0165-8c98-35ca",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Retributor Squad",
+            "id": "e4d7-8fb2-9af0-0484",
+            "primary": false,
+            "targetId": "cd23-866f-6c47-93cd"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -23584,12 +23659,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Grenades",
-            "id": "0001-cdba-c1d7-9fed",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Infantry",
             "id": "0017-be64-b5e2-d60d",
             "primary": false,
@@ -23612,6 +23681,12 @@
             "id": "7505-57cf-0ea5-a0d4",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Grenades",
+            "id": "0001-cdba-c1d7-9fed",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Jump Pack",
@@ -24072,7 +24147,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Celestine - EPIC HERO; 2 Geminae Superia\nLoadout: Saint Celestine is equipped with: the Ardent Blade. Each Geminae Superia is equipped with: bolt pistol; power weapon.\nCosts: 3 models = 135 pts"
+        "comment": "Composition: 1 Celestine - EPIC HERO; 2 Geminae Superia\nLoadout: Saint Celestine is equipped with: the Ardent Blade. Each Geminae Superia is equipped with: bolt pistol; power weapon.\nCosts: 3 models = 125 pts"
       },
       {
         "name": "Sanctifiers",
@@ -26767,12 +26842,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Grenades",
-            "id": "6867-6a99-85e7-5bfe",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Sisters Novitiate Squad",
             "id": "57ec-c5d6-60a5-b666",
             "primary": false,
@@ -26783,6 +26852,12 @@
             "id": "d5ed-e01c-9f85-161d",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Grenades",
+            "id": "6867-6a99-85e7-5bfe",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Imperium",
@@ -27993,30 +28068,6 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Vehicle",
-            "id": "d498-bd7d-6793-d816",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Sororitas Rhino",
-            "id": "553d-d4ce-42f4-5447",
-            "primary": false,
-            "targetId": "da9d-e96d-0d1e-812a"
-          },
-          {
-            "name": "Frame",
-            "id": "adf2-fc77-c6bc-8f44",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Imperium",
-            "id": "d6f4-8e2a-47ed-c7d6",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Smoke",
             "id": "2840-af62-9935-1d8d",
             "primary": false,
@@ -28027,6 +28078,30 @@
             "id": "f121-cf34-e5e1-b064",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Vehicle",
+            "id": "d498-bd7d-6793-d816",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Imperium",
+            "id": "d6f4-8e2a-47ed-c7d6",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Frame",
+            "id": "adf2-fc77-c6bc-8f44",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Sororitas Rhino",
+            "id": "553d-d4ce-42f4-5447",
+            "primary": false,
+            "targetId": "da9d-e96d-0d1e-812a"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -28468,7 +28543,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Sororitas Rhino\nLoadout: This model is equipped with: storm bolter; armoured tracks.\nCosts: 1 model = 65 pts; 1 model = 75 pts"
+        "comment": "Composition: 1 Sororitas Rhino\nLoadout: This model is equipped with: storm bolter; armoured tracks.\nCosts: 1 model = 75 pts; 1 model = 85 pts"
       },
       {
         "name": "Triumph Of Saint Katherine",
@@ -28484,6 +28559,12 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Infantry",
+            "id": "c673-9ee5-5408-161f",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Imperium",
             "id": "763c-e08c-cd5d-6faa",
             "primary": false,
@@ -28496,22 +28577,16 @@
             "targetId": "e034-7803-7eef-31ce"
           },
           {
-            "name": "Grenades",
-            "id": "b28d-a9aa-7d00-514a",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Character",
             "id": "ed4c-940e-5d4a-8b7c",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "c673-9ee5-5408-161f",
+            "name": "Grenades",
+            "id": "b28d-a9aa-7d00-514a",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -28912,7 +28987,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Triumph of Saint Katherine - EPIC HERO\nLoadout: This model is equipped with: bolt pistols; relic weapons.\nCosts: 1 model = 245 pts"
+        "comment": "Composition: 1 Triumph of Saint Katherine - EPIC HERO\nLoadout: This model is equipped with: bolt pistols; relic weapons.\nCosts: 1 model = 260 pts"
       },
       {
         "name": "Zephyrim Squad",
@@ -28921,6 +28996,30 @@
         "import": true,
         "type": "unit",
         "categoryLinks": [
+          {
+            "name": "Infantry",
+            "id": "47dd-ae35-757b-eb53",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Jump Pack",
+            "id": "770a-33e6-b11d-33e4",
+            "primary": false,
+            "targetId": "dda2-bb0a-215e-ad9c"
+          },
+          {
+            "name": "Fly",
+            "id": "06ff-ed56-f146-7a53",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Grenades",
+            "id": "0c66-d2a4-b731-0a57",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
           {
             "name": "Zephyrim Squad",
             "id": "bbf0-ebb5-f0ed-dd20",
@@ -28932,30 +29031,6 @@
             "id": "4380-6f92-b186-6eb8",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Grenades",
-            "id": "0c66-d2a4-b731-0a57",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Fly",
-            "id": "06ff-ed56-f146-7a53",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Jump Pack",
-            "id": "770a-33e6-b11d-33e4",
-            "primary": false,
-            "targetId": "dda2-bb0a-215e-ad9c"
-          },
-          {
-            "name": "Infantry",
-            "id": "47dd-ae35-757b-eb53",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Adepta Sororitas",
@@ -30432,18 +30507,18 @@
             ],
             "categoryLinks": [
               {
-                "name": "Take and Hold",
-                "id": "9c75-dc67-9ff9-bcb8",
-                "hidden": false,
-                "primary": false,
-                "targetId": "1cc1-f11a-4e8f-1bcc"
-              },
-              {
                 "name": "Priority Assets",
                 "id": "0833-a852-aa3c-34a4",
                 "hidden": false,
                 "primary": false,
                 "targetId": "0936-9767-1cc7-52ae"
+              },
+              {
+                "name": "Take and Hold",
+                "id": "9c75-dc67-9ff9-bcb8",
+                "hidden": false,
+                "primary": false,
+                "targetId": "1cc1-f11a-4e8f-1bcc"
               },
               {
                 "name": "3DP Detachment",

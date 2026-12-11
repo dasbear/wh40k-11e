@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 10,
+    "revision": 11,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1425,6 +1425,12 @@
         "description": "This unit is eligible to declare a charge in a turn in which it Advanced or Fell Back."
       },
       {
+        "name": "Acrobatic Escape",
+        "id": "b17e-1aaa-1987-de9f",
+        "hidden": false,
+        "description": "When a unit embarked within this unit is selected to make an emergency disembark move, +1 to those hazard rolls."
+      },
+      {
         "name": "Acrobatic Grace",
         "id": "40e0-1f6d-ed57-a38a",
         "hidden": false,
@@ -1470,7 +1476,7 @@
         "name": "Battle Focus",
         "id": "495f-cd53-43f6-b2dc",
         "hidden": false,
-        "description": "If your Army Faction is Asuryani, at the start of the battle round, you receive a number of Battle Focus tokens based on the battle size, as shown in the table below.\n\nBATTLE SIZEBATTLE FOCUS TOKENS\nIncursion2\nStrike Force4\nOnslaught6\n\nEach time one of the triggers shown in the Agile Manoeuvres section below occurs, you can spend one Battle Focus token to enable the relevant eligible unit to perform that Agile Manoeuvre. A unit is eligible to perform an Agile Manoeuvre if it has this ability and has not already performed an Agile Manoeuvre in the same phase. Unless otherwise stated, you cannot trigger the same Agile Manoeuvre more than once per phase. At the end of the battle round, all unspent Battle Focus tokens are lost.\n\nAGILE MANOEUVRES\nSWIFT AS THE WIND\n\nTRIGGER: When an eligible unit from your army is selected to make a Normal, Advance or Fall Back move. You can trigger this Agile Manoeuvre more than once per phase (provided a different unit performs it each time).\n\nEFFECT: Until the end of the phase, add 2\" to the Move characteristic of models in that unit.\n\nFLITTING SHADOWS\n\nTRIGGER: When an eligible unit from your army is selected to make a Normal, Advance or Fall Back move, is set up on the battlefield, or declares a charge.\n\nEFFECT: Until the end of the turn, enemy units cannot use the Fire Overwatch Stratagem to shoot at that unit.\n\nSTAR ENGINES\n\nTRIGGER: When an eligible Vehicle unit from your army is selected to make a Normal move.\n\nEFFECT: Until the end of the phase, add D6+1\" to the Move characteristic of models in that unit.\n\nSUDDEN STRIKE\n\nTRIGGER: When an eligible unit from your army ends a charge move.\n\nEFFECT: Until the end of the turn, each time a model in that unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\".\n\nOPPORTUNITY SEIZED\n\nTRIGGER: When an enemy unit ends a Fall Back move.\n\nEFFECT: One eligible unit from your army (excluding TITANIC units) that started the phase within Engagement Range of that enemy unit can make a Normal move of up to D6+1\".\n\nFADE BACK\n\nTRIGGER: In your opponent's Shooting phase, just after an enemy unit has shot.\n\nEFFECT: One eligible unit from your army (excluding TITANIC units) that was hit by one or more of those attacks can make a Normal move of up to D6+1\"."
+        "description": "If your Army Faction is Asuryani, at the start of the battle round, you receive a number of Battle Focus tokens based on the battle size, as shown in the table below.\n\nBATTLE SIZEBATTLE FOCUS TOKENS\nIncursion2\nStrike Force4\nOnslaught6\n\nEach time one of the triggers shown in the Agile Manoeuvres section below occurs, you can spend one Battle Focus token to enable the relevant eligible unit to perform that Agile Manoeuvre. A unit is eligible to perform an Agile Manoeuvre if it has this ability and has not already performed an Agile Manoeuvre in the same phase. Unless otherwise stated, you cannot trigger the same Agile Manoeuvre more than once per phase. At the end of the battle round, all unspent Battle Focus tokens are lost.\n\nAGILE MANOEUVRES\nSWIFT AS THE WIND\n\nTRIGGER: When an eligible unit from your army is selected to make a Normal, Advance or Fall Back move. You can trigger this Agile Manoeuvre more than once per phase (provided a different unit performs it each time).\n\nEFFECT: Until the end of the phase, add 2\" to the Move characteristic of models in that unit.\n\nFLITTING SHADOWS\n\nTRIGGER: When an eligible unit from your army is selected to make a Normal, Advance or Fall Back move, is set up on the battlefield, or declares a charge.\n\nEFFECT: Until the end of the turn, enemy units cannot use the Fire Overwatch Stratagem to shoot at that unit.\n\nSTAR ENGINES\n\nTRIGGER: When an eligible VEHICLE unit from your army is selected to make an Normal move.\n\nEFFECT: Until the end of the phase, add D6+1\" to the Move characteristic of models in that unit.\n\nSUDDEN STRIKE\n\nTRIGGER: When an eligible unit from your army ends a charge move.\n\nEFFECT: Until the end of the turn, each time a model in that unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\".\n\nOPPORTUNITY SEIZED\n\nTRIGGER: When an enemy unit ends a Fall Back move.\n\nEFFECT: One eligible unit from your army (excluding TITANIC units) that started the phase within Engagement Range of that enemy unit can make a Normal move of up to D6+1\".\n\nFADE BACK\n\nTRIGGER: In your opponent's Shooting phase, just after an enemy unit has shot.\n\nEFFECT: One eligible unit from your army (excluding TITANIC units) that was hit by one or more of those attacks can make a Normal move of up to D6+1\"."
       },
       {
         "name": "Blade of the Clans",
@@ -1629,12 +1635,6 @@
         "description": "When mustering your army, you can include Harlequins units in your army, even though they do not have the Asuryani Faction keyword. Unless otherwise stated, you cannot select HARLEQUINS or Ynnari as your Army Faction."
       },
       {
-        "name": "Diviner of Futures",
-        "id": "6409-fc9e-1a42-1f7a",
-        "hidden": false,
-        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP."
-      },
-      {
         "name": "Doom (Psychic)",
         "id": "eeaf-72f6-408e-caa9",
         "hidden": false,
@@ -1752,7 +1752,7 @@
         "name": "Hallucinogen Grenades",
         "id": "9e3f-2bdd-ac9d-787a",
         "hidden": false,
-        "description": "In your Shooting phase, when this unit has shot, select up to one enemy unit (excluding MONSTER/VEHICLE units) hit by those Starfang Grenade Launcher attacks. That enemy unit is hallucinating until the start of your next turn: While a unit is hallucinating, that unit's ranged attacks have -6\" R (to a minimum of 6\" R)."
+        "description": "At the start of your opponent's Shooting phase, this unit can use this ability. If it does, select one Aeldari Infantry unit from your army visible to and within 36\" of this unit: until the end of the phase, that unit has the Stealth ability."
       },
       {
         "name": "Hand of Asuryan",
@@ -1762,9 +1762,9 @@
       },
       {
         "name": "Harassment Fire",
-        "id": "f629-9c70-0507-0413",
+        "id": "b5ff-37f2-c9f2-3fd5",
         "hidden": false,
-        "description": "In your Shooting phase, when this unit has shot, if this unit is unengaged, you can use this ability. If you do: This unit can make a normal move of up to D6\". This unit is not eligible to declare a charge until the end of the turn."
+        "description": "In your Shooting phase, when this unit has shot, if this unit is unengaged, you can use this ability. If you do:\n\n- This unit can make a normal move of up to D6\".\n- This unit is not eligible to declare a charge until the end of the turn."
       },
       {
         "name": "Harvester of Souls",
@@ -1776,7 +1776,7 @@
         "name": "Herald of Ynnead",
         "id": "165e-41d6-4705-b640",
         "hidden": false,
-        "description": "At the start of the Fight phase, select one enemy unit within Engagement Range of this model. Until the end of the phase, each time a friendly AELDARI model makes an attack that targets that unit, that model's attacks can: Re-roll hit rolls of 1. Re-roll wound rolls of 1."
+        "description": "At the start of the Fight phase, select one enemy unit within Engagement Range of this model. Until the end of the phase, each time a friendly AELDARI model makes an attack that targets that unit, you can re-roll a Wound roll of 1."
       },
       {
         "name": "Horrify (Psychic)",
@@ -1908,7 +1908,13 @@
         "name": "Path of Command",
         "id": "4c36-51f1-06be-f41f",
         "hidden": false,
-        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP."
+        "description": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that Stratagem by 1CP."
+      },
+      {
+        "name": "Path of Command (Once per battle round, per army)",
+        "id": "b593-308c-4f39-9cee",
+        "hidden": false,
+        "description": "When you target this unit with a core stratagem, that use is -1 CP."
       },
       {
         "name": "Path of the Outcast",
@@ -1933,12 +1939,6 @@
         "id": "7f66-f4c3-75c6-50ac",
         "hidden": false,
         "description": "At the start of the battle, select one unit from your opponent's army. Weapons equipped by models in this unit have the [LETHAL HITS] and [PRECISION] abilities while targeting that unit."
-      },
-      {
-        "name": "Point-blank Devastation",
-        "id": "3853-6492-1fbd-1eae",
-        "hidden": false,
-        "description": "Relentless Fusillade: When this unit is selected to make a fall-back move, that fall-back move does not prevent this unit from being eligible to shoot."
       },
       {
         "name": "Polychromatic Camouflage",
@@ -2022,13 +2022,19 @@
         "name": "Reborn Mastermind",
         "id": "a92d-5ab7-9333-c200",
         "hidden": false,
-        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP."
+        "description": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that Stratagem by 1CP."
       },
       {
         "name": "Reckless Abandon",
         "id": "4cf2-763b-5bb6-6df9",
         "hidden": false,
         "description": "You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that stratagem this phase. If you do:\n\n- That use is -1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase."
+      },
+      {
+        "name": "Relentless Fusillade",
+        "id": "9cd4-97dd-0656-671e",
+        "hidden": false,
+        "description": "When this unit is selected to make a fall-back move, that fall-back move does not prevent this unit from being eligible to shoot."
       },
       {
         "name": "Revenant Jet Pack",
@@ -2050,7 +2056,7 @@
       },
       {
         "name": "Runes of Fortune (Psychic)",
-        "id": "561c-6b0a-9dcc-d0b6",
+        "id": "8e53-4a7b-e839-d4c9",
         "hidden": false,
         "description": "Each time an enemy unit declares a charge, if one or more units with this ability are selected as a target of that charge, subtract 1 from the Charge roll."
       },
@@ -2139,6 +2145,12 @@
         "description": "Each time this model makes a ranged attack that targets a unit that cannot FLY, add 1 to the Hit roll."
       },
       {
+        "name": "Strategic Commander",
+        "id": "f867-1b2e-94e9-7382",
+        "hidden": false,
+        "description": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+      },
+      {
         "name": "Structural Collapse",
         "id": "6934-43e2-f960-2179",
         "hidden": false,
@@ -2173,6 +2185,12 @@
         "id": "95dc-7e6e-8f20-d26b",
         "hidden": false,
         "description": "While this model is leading a unit, in your Shooting phase, after that unit has shot, it can make a Normal move of up to 6\". If it does, until the end of the turn, that unit is not eligible to declare a charge."
+      },
+      {
+        "name": "Tactical Leader (Once per battle round, per army)",
+        "id": "0232-f15d-68e6-b391",
+        "hidden": false,
+        "description": "When you target this unit with a core stratagem, that use is -1 CP."
       },
       {
         "name": "Target Acquisition",
@@ -2437,22 +2455,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Infantry",
+            "id": "36af-5cb2-b270-2e98",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Character",
             "id": "1c50-8df8-c73b-f683",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Grenades",
-            "id": "a58f-c3dc-e8cc-5e67",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Aeldari",
-            "id": "45d0-2024-025e-5a72",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Amallyn Shadowguide",
@@ -2461,10 +2473,16 @@
             "targetId": "c258-495c-6935-9b24"
           },
           {
-            "name": "Infantry",
-            "id": "36af-5cb2-b270-2e98",
+            "name": "Aeldari",
+            "id": "45d0-2024-025e-5a72",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "19a4-1345-41af-6add"
+          },
+          {
+            "name": "Grenades",
+            "id": "a58f-c3dc-e8cc-5e67",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: Asuryani",
@@ -2763,16 +2781,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Infantry",
-            "id": "295a-14cf-2216-24e1",
+            "name": "Phoenix Lord",
+            "id": "a163-5c2d-17d9-5a6f",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Aspect Warrior",
-            "id": "3172-4fb9-b111-4ff0",
-            "primary": false,
-            "targetId": "70e9-cff5-6a04-bf85"
+            "targetId": "77d1-f5f1-d946-2722"
           },
           {
             "name": "Asurmen",
@@ -2781,10 +2793,10 @@
             "targetId": "25f3-4029-e194-4eab"
           },
           {
-            "name": "Phoenix Lord",
-            "id": "a163-5c2d-17d9-5a6f",
+            "name": "Aspect Warrior",
+            "id": "3172-4fb9-b111-4ff0",
             "primary": false,
-            "targetId": "77d1-f5f1-d946-2722"
+            "targetId": "70e9-cff5-6a04-bf85"
           },
           {
             "name": "Grenades",
@@ -2793,16 +2805,22 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
+            "name": "Aeldari",
+            "id": "48ba-7a91-04bd-4bd6",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
+          },
+          {
             "name": "Character",
             "id": "9366-039b-6c97-eb30",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Aeldari",
-            "id": "48ba-7a91-04bd-4bd6",
+            "name": "Infantry",
+            "id": "295a-14cf-2216-24e1",
             "primary": false,
-            "targetId": "19a4-1345-41af-6add"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Asuryani",
@@ -2815,7 +2833,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 125
+            "value": 135
           },
           {
             "name": "Crusade Points",
@@ -3118,10 +3136,10 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Aeldari",
-            "id": "9cb7-afe2-3e61-b1c3",
+            "name": "Autarch",
+            "id": "aa83-a965-6770-0138",
             "primary": false,
-            "targetId": "19a4-1345-41af-6add"
+            "targetId": "a75a-2422-c27a-b2d6"
           },
           {
             "name": "Infantry",
@@ -3130,22 +3148,22 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Autarch",
-            "id": "aa83-a965-6770-0138",
+            "name": "Aeldari",
+            "id": "9cb7-afe2-3e61-b1c3",
             "primary": false,
-            "targetId": "a75a-2422-c27a-b2d6"
-          },
-          {
-            "name": "Faction: Asuryani",
-            "id": "fce8-872d-7439-d70a",
-            "primary": false,
-            "targetId": "4378-1827-4988-be4e"
+            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Faction: Ynnari",
             "id": "5b78-123b-40f0-7ef0",
             "primary": false,
             "targetId": "9a21-190a-9d31-35d2"
+          },
+          {
+            "name": "Faction: Asuryani",
+            "id": "fce8-872d-7439-d70a",
+            "primary": false,
+            "targetId": "4378-1827-4988-be4e"
           }
         ],
         "costs": [
@@ -3261,7 +3279,7 @@
           },
           {
             "name": "ASPECT TRAINING",
-            "id": "03ca-4758-36aa-c272",
+            "id": "3e02-6b9c-4589-8262",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -3305,26 +3323,26 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "29ea-f447-8f80-cc69",
-                    "childName": "Dire Avengers",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "109d-7907-6105-6df5",
-                    "childName": "Storm Guardians",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "8f1b-c8a2-bfe7-6990",
                     "childName": "Striking Scorpions",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "641e-a903-70fd-beb9",
+                    "childName": "Guardian Defenders",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "1633-9a11-30ed-e9ee",
+                    "childName": "Dark Reapers",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -3350,8 +3368,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "641e-a903-70fd-beb9",
-                    "childName": "Guardian Defenders",
+                    "childId": "29ea-f447-8f80-cc69",
+                    "childName": "Dire Avengers",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -3359,8 +3377,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "1633-9a11-30ed-e9ee",
-                    "childName": "Dark Reapers",
+                    "childId": "109d-7907-6105-6df5",
+                    "childName": "Storm Guardians",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -3407,17 +3425,24 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "005c-8ee3-6859-f108",
+            "hidden": false,
+            "targetId": "f867-1b2e-94e9-7382",
+            "type": "rule"
+          },
+          {
             "name": "Superlative Strategist",
-            "id": "eb09-6480-6fc8-112d",
+            "id": "f0c0-0133-eb58-0252",
             "hidden": false,
             "targetId": "058a-fbd1-be84-0636",
             "type": "rule"
           },
           {
-            "name": "Path of Command",
-            "id": "fb5c-85b2-22a3-1e1f",
+            "name": "Path of Command (Once per battle round, per army)",
+            "id": "298d-f816-b35f-6283",
             "hidden": false,
-            "targetId": "4c36-51f1-06be-f41f",
+            "targetId": "b593-308c-4f39-9cee",
             "type": "rule"
           }
         ],
@@ -4337,10 +4362,10 @@
             "targetId": "a75a-2422-c27a-b2d6"
           },
           {
-            "name": "Fly",
-            "id": "b072-6991-4384-e84d",
+            "name": "Aeldari",
+            "id": "7384-a5b1-fa0d-ca26",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Mounted",
@@ -4349,10 +4374,10 @@
             "targetId": "14a0-40c9-2748-ae6e"
           },
           {
-            "name": "Aeldari",
-            "id": "7384-a5b1-fa0d-ca26",
+            "name": "Fly",
+            "id": "b072-6991-4384-e84d",
             "primary": false,
-            "targetId": "19a4-1345-41af-6add"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Faction: Asuryani",
@@ -5094,10 +5119,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Grenades",
-            "id": "cf0b-2882-70a7-42cf",
+            "name": "Jump Pack",
+            "id": "4af8-ba6b-56a4-6bef",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "dda2-bb0a-215e-ad9c"
           },
           {
             "name": "Fly",
@@ -5106,22 +5131,22 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Aeldari",
-            "id": "a316-adde-ced9-ad43",
+            "name": "Grenades",
+            "id": "cf0b-2882-70a7-42cf",
             "primary": false,
-            "targetId": "19a4-1345-41af-6add"
-          },
-          {
-            "name": "Jump Pack",
-            "id": "4af8-ba6b-56a4-6bef",
-            "primary": false,
-            "targetId": "dda2-bb0a-215e-ad9c"
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Autarch Wayleaper",
             "id": "2c86-6c60-a432-8344",
             "primary": false,
             "targetId": "ad04-b6cf-b6a9-45ef"
+          },
+          {
+            "name": "Aeldari",
+            "id": "a316-adde-ced9-ad43",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Faction: Asuryani",
@@ -5343,17 +5368,24 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "c3fe-2855-5e4f-fedd",
+            "hidden": false,
+            "targetId": "f867-1b2e-94e9-7382",
+            "type": "rule"
+          },
+          {
             "name": "Indomitable Strength of Will",
-            "id": "ffcc-423f-4012-44c6",
+            "id": "bfe6-111e-aa5c-1950",
             "hidden": false,
             "targetId": "1a5e-7baa-95a8-cfc8",
             "type": "rule"
           },
           {
-            "name": "Path of Command",
-            "id": "47ed-6a28-8188-0ba3",
+            "name": "Path of Command (Once per battle round, per army)",
+            "id": "bcf5-af62-0a42-782c",
             "hidden": false,
-            "targetId": "4c36-51f1-06be-f41f",
+            "targetId": "b593-308c-4f39-9cee",
             "type": "rule"
           }
         ],
@@ -6261,10 +6293,22 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Monster",
+            "id": "c641-dd92-1ed8-8946",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
             "name": "Avatar of Khaine",
             "id": "3ed4-b23d-9e1a-2ce4",
             "primary": false,
             "targetId": "5fa9-6069-0972-6be8"
+          },
+          {
+            "name": "Daemon",
+            "id": "13c9-a4a9-5485-78dd",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Character",
@@ -6277,18 +6321,6 @@
             "id": "dcb4-d79c-2934-d6d8",
             "primary": false,
             "targetId": "19a4-1345-41af-6add"
-          },
-          {
-            "name": "Monster",
-            "id": "c641-dd92-1ed8-8946",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
-            "name": "Daemon",
-            "id": "13c9-a4a9-5485-78dd",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Faction: Asuryani",
@@ -6618,22 +6650,10 @@
             "targetId": "70e9-cff5-6a04-bf85"
           },
           {
-            "name": "Phoenix Lord",
-            "id": "f351-b5e8-8f3b-8cbc",
+            "name": "Jump Pack",
+            "id": "06c0-faea-ec6e-46f6",
             "primary": false,
-            "targetId": "77d1-f5f1-d946-2722"
-          },
-          {
-            "name": "Baharroth",
-            "id": "8948-9d24-2949-87d5",
-            "primary": false,
-            "targetId": "e9bf-578f-ce8b-f691"
-          },
-          {
-            "name": "Grenades",
-            "id": "fde6-4b06-6016-e6fc",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "dda2-bb0a-215e-ad9c"
           },
           {
             "name": "Fly",
@@ -6660,10 +6680,22 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Jump Pack",
-            "id": "06c0-faea-ec6e-46f6",
+            "name": "Grenades",
+            "id": "fde6-4b06-6016-e6fc",
             "primary": false,
-            "targetId": "dda2-bb0a-215e-ad9c"
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Phoenix Lord",
+            "id": "f351-b5e8-8f3b-8cbc",
+            "primary": false,
+            "targetId": "77d1-f5f1-d946-2722"
+          },
+          {
+            "name": "Baharroth",
+            "id": "8948-9d24-2949-87d5",
+            "primary": false,
+            "targetId": "e9bf-578f-ce8b-f691"
           },
           {
             "name": "Faction: Asuryani",
@@ -6986,16 +7018,16 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Bonesinger",
-            "id": "4b1b-c7e4-815f-df22",
-            "primary": false,
-            "targetId": "44a6-addc-138a-e3ab"
-          },
-          {
             "name": "Aeldari",
             "id": "9dcd-8dd9-bb79-4ce6",
             "primary": false,
             "targetId": "19a4-1345-41af-6add"
+          },
+          {
+            "name": "Bonesinger",
+            "id": "4b1b-c7e4-815f-df22",
+            "primary": false,
+            "targetId": "44a6-addc-138a-e3ab"
           },
           {
             "name": "Psyker",
@@ -7004,16 +7036,16 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
-            "name": "Faction: Ynnari",
-            "id": "095d-6fbe-7da5-cb7e",
-            "primary": false,
-            "targetId": "9a21-190a-9d31-35d2"
-          },
-          {
             "name": "Faction: Asuryani",
             "id": "7887-1e3c-3dc6-b26d",
             "primary": false,
             "targetId": "4378-1827-4988-be4e"
+          },
+          {
+            "name": "Faction: Ynnari",
+            "id": "095d-6fbe-7da5-cb7e",
+            "primary": false,
+            "targetId": "9a21-190a-9d31-35d2"
           }
         ],
         "costs": [
@@ -7343,18 +7375,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Mounted",
-            "id": "2a13-147c-c759-3c49",
-            "primary": false,
-            "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
-            "name": "Aeldari",
-            "id": "3c7c-bb52-78a4-db34",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
-          },
-          {
             "name": "Exodite",
             "id": "2dde-5af4-493f-3eee",
             "primary": false,
@@ -7367,22 +7387,34 @@
             "targetId": "355c-0ee6-3cde-6c71"
           },
           {
+            "name": "Aeldari",
+            "id": "3c7c-bb52-78a4-db34",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
+          },
+          {
+            "name": "Mounted",
+            "id": "2a13-147c-c759-3c49",
+            "primary": false,
+            "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
             "name": "Clanblade",
             "id": "c098-156e-4820-47f1",
             "primary": false,
             "targetId": "0f08-3a59-9273-9179"
           },
           {
-            "name": "Faction: Asuryani",
-            "id": "b1fd-b218-8427-0e2a",
-            "primary": false,
-            "targetId": "4378-1827-4988-be4e"
-          },
-          {
             "name": "Faction: Ynnari",
             "id": "c347-713e-c45d-c968",
             "primary": false,
             "targetId": "9a21-190a-9d31-35d2"
+          },
+          {
+            "name": "Faction: Asuryani",
+            "id": "b1fd-b218-8427-0e2a",
+            "primary": false,
+            "targetId": "4378-1827-4988-be4e"
           }
         ],
         "costs": [
@@ -7764,6 +7796,12 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
+            "name": "Titanic",
+            "id": "747b-49c5-0156-bb2e",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
             "name": "Vehicle",
             "id": "4a8b-4f19-9cfd-4418",
             "primary": true,
@@ -7774,12 +7812,6 @@
             "id": "062d-dfb3-c110-1175",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Titanic",
-            "id": "747b-49c5-0156-bb2e",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Faction: Asuryani",
@@ -8639,16 +8671,10 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Anhrathe",
-            "id": "200a-a1a0-f063-f688",
-            "primary": false,
-            "targetId": "2e2a-f1b3-01a1-dd0b"
-          },
-          {
-            "name": "Aeldari",
-            "id": "e95a-4688-5fcb-2095",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
+            "name": "Mounted",
+            "id": "3f85-e097-5e92-a119",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Corsair Cloud Dancer Band",
@@ -8657,22 +8683,28 @@
             "targetId": "dcc7-e0ad-3da8-73f0"
           },
           {
-            "name": "Mounted",
-            "id": "3f85-e097-5e92-a119",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
+            "name": "Aeldari",
+            "id": "e95a-4688-5fcb-2095",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Faction: Asuryani",
-            "id": "79a2-db5c-8f45-22b5",
+            "name": "Anhrathe",
+            "id": "200a-a1a0-f063-f688",
             "primary": false,
-            "targetId": "4378-1827-4988-be4e"
+            "targetId": "2e2a-f1b3-01a1-dd0b"
           },
           {
             "name": "Faction: Ynnari",
             "id": "d212-0c9b-6985-7d1d",
             "primary": false,
             "targetId": "9a21-190a-9d31-35d2"
+          },
+          {
+            "name": "Faction: Asuryani",
+            "id": "79a2-db5c-8f45-22b5",
+            "primary": false,
+            "targetId": "4378-1827-4988-be4e"
           }
         ],
         "costs": [
@@ -9916,16 +9948,22 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Aeldari",
-            "id": "af8b-0414-674d-4d4f",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
+            "name": "Infantry",
+            "id": "2453-74c7-9cfb-0b7f",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Corsair Reaver Band",
             "id": "2ea6-bc00-2912-cbe4",
             "primary": false,
             "targetId": "2c4a-72f5-7d58-88b1"
+          },
+          {
+            "name": "Aeldari",
+            "id": "af8b-0414-674d-4d4f",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Anhrathe",
@@ -9938,12 +9976,6 @@
             "id": "0b36-8c6f-54fa-4af9",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Infantry",
-            "id": "2453-74c7-9cfb-0b7f",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Ynnari",
@@ -11633,28 +11665,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Aeldari",
-            "id": "8fa2-6fba-48d7-1498",
+            "name": "Corsair Skyreavers",
+            "id": "d25d-7671-6d05-4877",
             "primary": false,
-            "targetId": "19a4-1345-41af-6add"
-          },
-          {
-            "name": "Anhrathe",
-            "id": "b260-2711-5b88-e896",
-            "primary": false,
-            "targetId": "2e2a-f1b3-01a1-dd0b"
-          },
-          {
-            "name": "Jump Pack",
-            "id": "970a-f638-45c7-eb4e",
-            "primary": false,
-            "targetId": "dda2-bb0a-215e-ad9c"
-          },
-          {
-            "name": "Infantry",
-            "id": "6e37-a85e-65aa-70d8",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "27fe-c7c8-5685-117c"
           },
           {
             "name": "Grenades",
@@ -11663,35 +11677,53 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Corsair Skyreavers",
-            "id": "d25d-7671-6d05-4877",
-            "primary": false,
-            "targetId": "27fe-c7c8-5685-117c"
-          },
-          {
             "name": "Fly",
             "id": "bbf4-55b7-2284-a283",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Faction: Ynnari",
-            "id": "c798-8f74-9733-0320",
+            "name": "Jump Pack",
+            "id": "970a-f638-45c7-eb4e",
             "primary": false,
-            "targetId": "9a21-190a-9d31-35d2"
+            "targetId": "dda2-bb0a-215e-ad9c"
+          },
+          {
+            "name": "Anhrathe",
+            "id": "b260-2711-5b88-e896",
+            "primary": false,
+            "targetId": "2e2a-f1b3-01a1-dd0b"
+          },
+          {
+            "name": "Aeldari",
+            "id": "8fa2-6fba-48d7-1498",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
+          },
+          {
+            "name": "Infantry",
+            "id": "6e37-a85e-65aa-70d8",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Asuryani",
             "id": "d284-486f-a3e0-3644",
             "primary": false,
             "targetId": "4378-1827-4988-be4e"
+          },
+          {
+            "name": "Faction: Ynnari",
+            "id": "c798-8f74-9733-0320",
+            "primary": false,
+            "targetId": "9a21-190a-9d31-35d2"
           }
         ],
         "costs": [
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -12046,7 +12078,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 70
+                    "value": 65
                   },
                   {
                     "name": "Crusade Points",
@@ -12834,10 +12866,10 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Grenades",
-            "id": "54a1-9872-9d5d-e008",
+            "name": "Corsair Voidreavers",
+            "id": "27fe-0b3b-fd12-5f46",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "a2b0-4508-5f7b-6967"
           },
           {
             "name": "Anhrathe",
@@ -12846,10 +12878,10 @@
             "targetId": "2e2a-f1b3-01a1-dd0b"
           },
           {
-            "name": "Corsair Voidreavers",
-            "id": "27fe-0b3b-fd12-5f46",
+            "name": "Grenades",
+            "id": "54a1-9872-9d5d-e008",
             "primary": false,
-            "targetId": "a2b0-4508-5f7b-6967"
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Infantry",
@@ -14222,6 +14254,18 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Infantry",
+            "id": "cfd3-f28e-dead-7ed8",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Corsair Voidscarred",
+            "id": "a085-c3b5-c93d-f51e",
+            "primary": false,
+            "targetId": "7b2d-8747-a8c4-0705"
+          },
+          {
             "name": "Psyker",
             "id": "60e5-1ef7-8567-b3ae",
             "primary": false,
@@ -14234,28 +14278,16 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Anhrathe",
-            "id": "4658-ebcf-05db-6b62",
-            "primary": false,
-            "targetId": "2e2a-f1b3-01a1-dd0b"
-          },
-          {
-            "name": "Infantry",
-            "id": "cfd3-f28e-dead-7ed8",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Aeldari",
             "id": "d1ab-f07e-8bf4-cf9e",
             "primary": false,
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Corsair Voidscarred",
-            "id": "a085-c3b5-c93d-f51e",
+            "name": "Anhrathe",
+            "id": "4658-ebcf-05db-6b62",
             "primary": false,
-            "targetId": "7b2d-8747-a8c4-0705"
+            "targetId": "2e2a-f1b3-01a1-dd0b"
           },
           {
             "name": "Faction: Ynnari",
@@ -14738,7 +14770,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 55
+                    "value": 70
                   },
                   {
                     "name": "Crusade Points",
@@ -16272,28 +16304,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Crimson Hunter",
-            "id": "62d5-d63e-814e-aaa4",
-            "primary": false,
-            "targetId": "df9b-0590-fa2a-0cec"
-          },
-          {
-            "name": "Aspect Warrior",
-            "id": "89c3-9cee-5731-cb47",
-            "primary": false,
-            "targetId": "70e9-cff5-6a04-bf85"
-          },
-          {
             "name": "Vehicle",
             "id": "d7ab-c683-b63b-9ced",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Aeldari",
-            "id": "3baa-5d8a-da46-4ff3",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Fly",
@@ -16308,23 +16322,41 @@
             "targetId": "63f1-e6e8-f6f6-a4f0"
           },
           {
-            "name": "Faction: Asuryani",
-            "id": "5c7d-c3e2-5b05-c4cd",
+            "name": "Aspect Warrior",
+            "id": "89c3-9cee-5731-cb47",
             "primary": false,
-            "targetId": "4378-1827-4988-be4e"
+            "targetId": "70e9-cff5-6a04-bf85"
+          },
+          {
+            "name": "Crimson Hunter",
+            "id": "62d5-d63e-814e-aaa4",
+            "primary": false,
+            "targetId": "df9b-0590-fa2a-0cec"
+          },
+          {
+            "name": "Aeldari",
+            "id": "3baa-5d8a-da46-4ff3",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Faction: Ynnari",
             "id": "abb8-b74f-b0c9-2b2c",
             "primary": false,
             "targetId": "9a21-190a-9d31-35d2"
+          },
+          {
+            "name": "Faction: Asuryani",
+            "id": "5c7d-c3e2-5b05-c4cd",
+            "primary": false,
+            "targetId": "4378-1827-4988-be4e"
           }
         ],
         "costs": [
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 145
+            "value": 160
           },
           {
             "name": "Crusade Points",
@@ -16805,16 +16837,10 @@
             "targetId": "8241-f14f-09a3-0b8c"
           },
           {
-            "name": "Support Weapon",
-            "id": "375d-5c75-e443-2042",
-            "primary": false,
-            "targetId": "4451-5cb6-8d3c-d971"
-          },
-          {
-            "name": "Frame",
-            "id": "640d-a035-3f43-401e",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "name": "Infantry",
+            "id": "80ea-ec32-f72d-e608",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Aeldari",
@@ -16823,22 +16849,28 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Infantry",
-            "id": "80ea-ec32-f72d-e608",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Frame",
+            "id": "640d-a035-3f43-401e",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Faction: Ynnari",
-            "id": "1990-dcdc-f341-f84c",
+            "name": "Support Weapon",
+            "id": "375d-5c75-e443-2042",
             "primary": false,
-            "targetId": "9a21-190a-9d31-35d2"
+            "targetId": "4451-5cb6-8d3c-d971"
           },
           {
             "name": "Faction: Asuryani",
             "id": "8414-bcf6-e397-96ca",
             "primary": false,
             "targetId": "4378-1827-4988-be4e"
+          },
+          {
+            "name": "Faction: Ynnari",
+            "id": "1990-dcdc-f341-f84c",
+            "primary": false,
+            "targetId": "9a21-190a-9d31-35d2"
           }
         ],
         "costs": [
@@ -17184,18 +17216,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Aspect Warriors",
-            "id": "c807-ed80-8986-988f",
-            "primary": false,
-            "targetId": "af40-b08b-1fb7-ee58"
-          },
-          {
-            "name": "Aeldari",
-            "id": "0e24-4bc8-1bd9-265e",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
-          },
-          {
             "name": "Infantry",
             "id": "b2eb-3eb9-b7be-73be",
             "primary": true,
@@ -17206,6 +17226,18 @@
             "id": "6942-7973-3fc8-5334",
             "primary": false,
             "targetId": "1633-9a11-30ed-e9ee"
+          },
+          {
+            "name": "Aspect Warriors",
+            "id": "c807-ed80-8986-988f",
+            "primary": false,
+            "targetId": "af40-b08b-1fb7-ee58"
+          },
+          {
+            "name": "Aeldari",
+            "id": "0e24-4bc8-1bd9-265e",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Faction: Asuryani",
@@ -18053,7 +18085,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 60
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -18363,10 +18395,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "2855-c637-e686-23f8",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Grenades",
+            "id": "c083-960b-bde8-787d",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Aeldari",
@@ -18375,22 +18407,22 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Grenades",
-            "id": "c083-960b-bde8-787d",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Aspect Warriors",
-            "id": "fae6-f939-f35e-9ebc",
-            "primary": false,
-            "targetId": "af40-b08b-1fb7-ee58"
+            "name": "Infantry",
+            "id": "2855-c637-e686-23f8",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Dire Avengers",
             "id": "79e7-b598-bf57-f718",
             "primary": false,
             "targetId": "29ea-f447-8f80-cc69"
+          },
+          {
+            "name": "Aspect Warriors",
+            "id": "fae6-f939-f35e-9ebc",
+            "primary": false,
+            "targetId": "af40-b08b-1fb7-ee58"
           },
           {
             "name": "Faction: Asuryani",
@@ -19192,6 +19224,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Exodite",
+            "id": "9c01-97b0-b5ee-3f1d",
+            "primary": false,
+            "targetId": "2049-c450-192e-e769"
+          },
+          {
             "name": "Mounted",
             "id": "8dfe-28d6-8455-7220",
             "primary": true,
@@ -19202,12 +19240,6 @@
             "id": "50b8-a967-74d3-8dec",
             "primary": false,
             "targetId": "19a4-1345-41af-6add"
-          },
-          {
-            "name": "Exodite",
-            "id": "9c01-97b0-b5ee-3f1d",
-            "primary": false,
-            "targetId": "2049-c450-192e-e769"
           },
           {
             "name": "Mobile",
@@ -19834,16 +19866,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Psyker",
-            "id": "6785-f9a0-5eba-143d",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
             "name": "Farseer",
             "id": "e17d-8003-d5f1-bdb0",
             "primary": false,
             "targetId": "2557-6c92-6181-c539"
+          },
+          {
+            "name": "Psyker",
+            "id": "6785-f9a0-5eba-143d",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Eldrad Ulthran",
@@ -19868,7 +19900,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 120
           },
           {
             "name": "Crusade Points",
@@ -20177,15 +20209,22 @@
             "type": "rule"
           },
           {
-            "name": "Diviner of Futures",
-            "id": "d6a2-e68a-efc2-9068",
+            "name": "Strategic Commander",
+            "id": "1154-fc95-ebc1-a825",
             "hidden": false,
-            "targetId": "6409-fc9e-1a42-1f7a",
+            "targetId": "f867-1b2e-94e9-7382",
+            "type": "rule"
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "1b99-7449-f1a8-c3a3",
+            "hidden": false,
+            "targetId": "0232-f15d-68e6-b391",
             "type": "rule"
           },
           {
             "name": "Doom (Psychic)",
-            "id": "c0ec-4345-32a3-8828",
+            "id": "b22d-ab0a-bb09-fbdf",
             "hidden": false,
             "targetId": "eeaf-72f6-408e-caa9",
             "type": "rule"
@@ -20218,10 +20257,10 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Falcon",
-            "id": "a33c-7c3c-b1d8-0aa0",
+            "name": "Transport",
+            "id": "f217-1391-3155-0b26",
             "primary": false,
-            "targetId": "b281-9ce2-2a14-0944"
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Frame",
@@ -20230,16 +20269,16 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
+            "name": "Falcon",
+            "id": "a33c-7c3c-b1d8-0aa0",
+            "primary": false,
+            "targetId": "b281-9ce2-2a14-0944"
+          },
+          {
             "name": "Fly",
             "id": "45f0-1e85-19c8-4be0",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Transport",
-            "id": "f217-1391-3155-0b26",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Vehicle",
@@ -20248,16 +20287,16 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Faction: Ynnari",
-            "id": "7575-800b-175d-ce44",
-            "primary": false,
-            "targetId": "9a21-190a-9d31-35d2"
-          },
-          {
             "name": "Faction: Asuryani",
             "id": "abb8-125b-b77c-22a1",
             "primary": false,
             "targetId": "4378-1827-4988-be4e"
+          },
+          {
+            "name": "Faction: Ynnari",
+            "id": "7575-800b-175d-ce44",
+            "primary": false,
+            "targetId": "9a21-190a-9d31-35d2"
           }
         ],
         "costs": [
@@ -21332,10 +21371,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Aeldari",
-            "id": "7d22-45eb-a9e6-4a75",
+            "name": "Farseer",
+            "id": "6579-3172-a8ec-5895",
             "primary": false,
-            "targetId": "19a4-1345-41af-6add"
+            "targetId": "2557-6c92-6181-c539"
           },
           {
             "name": "Psyker",
@@ -21344,10 +21383,10 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
-            "name": "Farseer",
-            "id": "6579-3172-a8ec-5895",
+            "name": "Aeldari",
+            "id": "7d22-45eb-a9e6-4a75",
             "primary": false,
-            "targetId": "2557-6c92-6181-c539"
+            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Faction: Ynnari",
@@ -21971,28 +22010,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Farseer Skyrunner",
-            "id": "f681-3fa9-c85d-9ce6",
-            "primary": false,
-            "targetId": "9c42-1daa-2bad-f606"
-          },
-          {
             "name": "Farseer",
             "id": "3a34-dff9-aed9-f980",
             "primary": false,
             "targetId": "2557-6c92-6181-c539"
           },
           {
-            "name": "Fly",
-            "id": "212f-d924-d9e0-8b3e",
+            "name": "Farseer Skyrunner",
+            "id": "f681-3fa9-c85d-9ce6",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Mounted",
-            "id": "3c06-231c-e1e2-88ef",
-            "primary": false,
-            "targetId": "14a0-40c9-2748-ae6e"
+            "targetId": "9c42-1daa-2bad-f606"
           },
           {
             "name": "Aeldari",
@@ -22001,22 +22028,34 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
+            "name": "Mounted",
+            "id": "3c06-231c-e1e2-88ef",
+            "primary": false,
+            "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
+            "name": "Fly",
+            "id": "212f-d924-d9e0-8b3e",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
             "name": "Psyker",
             "id": "d867-83a0-62b8-85a5",
             "primary": false,
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
-            "name": "Faction: Ynnari",
-            "id": "5ca2-780e-9369-7f04",
-            "primary": false,
-            "targetId": "9a21-190a-9d31-35d2"
-          },
-          {
             "name": "Faction: Asuryani",
             "id": "82e7-b7ee-141c-cef3",
             "primary": false,
             "targetId": "4378-1827-4988-be4e"
+          },
+          {
+            "name": "Faction: Ynnari",
+            "id": "5ca2-780e-9369-7f04",
+            "primary": false,
+            "targetId": "9a21-190a-9d31-35d2"
           }
         ],
         "costs": [
@@ -23538,28 +23577,28 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Aeldari",
-            "id": "d42d-b951-09ff-20b9",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
-          },
-          {
-            "name": "Fly",
-            "id": "3f5a-577c-6ae5-622d",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
             "name": "Frame",
             "id": "bf34-ff56-f06d-8dee",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
+            "name": "Aeldari",
+            "id": "d42d-b951-09ff-20b9",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
+          },
+          {
             "name": "Vehicle",
             "id": "d218-3190-a443-0077",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Fly",
+            "id": "3f5a-577c-6ae5-622d",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Fire Prism",
@@ -23584,7 +23623,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 150
           },
           {
             "name": "Crusade Points",
@@ -23867,46 +23906,6 @@
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
-              }
-            ]
-          },
-          {
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 10,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 2,
-                    "conditions": [
-                      {
-                        "childId": "any",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "before",
-                        "value": 1
-                      },
-                      {
-                        "childId": "4e48-b2be-9024-ed2b",
-                        "childName": "Fire Prism",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
               }
             ]
           }
@@ -24725,28 +24724,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Grenades",
-            "id": "4623-65d7-b423-f09d",
+            "name": "Phoenix Lord",
+            "id": "cd4c-4459-57fd-5f32",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Infantry",
-            "id": "7006-7772-06f6-53a1",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Character",
-            "id": "2b34-2676-5bf2-5a89",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Aeldari",
-            "id": "0af0-1166-e8dd-3f46",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
+            "targetId": "77d1-f5f1-d946-2722"
           },
           {
             "name": "Aspect Warrior",
@@ -24755,10 +24736,28 @@
             "targetId": "70e9-cff5-6a04-bf85"
           },
           {
-            "name": "Phoenix Lord",
-            "id": "cd4c-4459-57fd-5f32",
+            "name": "Grenades",
+            "id": "4623-65d7-b423-f09d",
             "primary": false,
-            "targetId": "77d1-f5f1-d946-2722"
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Aeldari",
+            "id": "0af0-1166-e8dd-3f46",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
+          },
+          {
+            "name": "Character",
+            "id": "2b34-2676-5bf2-5a89",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Infantry",
+            "id": "7006-7772-06f6-53a1",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Fuegan",
@@ -25118,18 +25117,6 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Infantry",
-            "id": "409f-3119-1c4f-d1b6",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Aeldari",
-            "id": "ff1c-77a0-a343-1e56",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
-          },
-          {
             "name": "Grenades",
             "id": "cfa6-4937-5eab-7008",
             "primary": false,
@@ -25148,16 +25135,28 @@
             "targetId": "641e-a903-70fd-beb9"
           },
           {
-            "name": "Faction: Ynnari",
-            "id": "f4bb-78d0-3843-dc24",
+            "name": "Infantry",
+            "id": "409f-3119-1c4f-d1b6",
             "primary": false,
-            "targetId": "9a21-190a-9d31-35d2"
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Aeldari",
+            "id": "ff1c-77a0-a343-1e56",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Faction: Asuryani",
             "id": "5643-1f79-0dce-9eb3",
             "primary": false,
             "targetId": "4378-1827-4988-be4e"
+          },
+          {
+            "name": "Faction: Ynnari",
+            "id": "f4bb-78d0-3843-dc24",
+            "primary": false,
+            "targetId": "9a21-190a-9d31-35d2"
           }
         ],
         "costs": [
@@ -26012,6 +26011,18 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Vehicle",
+            "id": "367a-06dd-2a9d-af26",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Aircraft",
+            "id": "25fa-bd80-3743-b5cb",
+            "primary": false,
+            "targetId": "63f1-e6e8-f6f6-a4f0"
+          },
+          {
             "name": "Psyker",
             "id": "ba07-f3df-61b2-3658",
             "primary": false,
@@ -26030,16 +26041,10 @@
             "targetId": "9431-986f-4e12-bb1f"
           },
           {
-            "name": "Aircraft",
-            "id": "25fa-bd80-3743-b5cb",
+            "name": "Fly",
+            "id": "afe4-d522-c629-9efe",
             "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
-          },
-          {
-            "name": "Vehicle",
-            "id": "367a-06dd-2a9d-af26",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Aeldari",
@@ -26048,29 +26053,23 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Fly",
-            "id": "afe4-d522-c629-9efe",
+            "name": "Faction: Asuryani",
+            "id": "8030-6222-9892-c1f9",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "4378-1827-4988-be4e"
           },
           {
             "name": "Faction: Ynnari",
             "id": "769d-c0fd-4f59-e5bd",
             "primary": false,
             "targetId": "9a21-190a-9d31-35d2"
-          },
-          {
-            "name": "Faction: Asuryani",
-            "id": "8030-6222-9892-c1f9",
-            "primary": false,
-            "targetId": "4378-1827-4988-be4e"
           }
         ],
         "costs": [
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 155
           },
           {
             "name": "Crusade Points",
@@ -26318,16 +26317,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "6587-5dd5-f472-ed00",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Fly",
-            "id": "5e32-7283-ca05-6ca2",
+            "name": "Hornet",
+            "id": "b815-60b4-f36a-25cf",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "6c0f-3b9c-b0bf-12e6"
           },
           {
             "name": "Aeldari",
@@ -26336,22 +26329,28 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Hornet",
-            "id": "b815-60b4-f36a-25cf",
+            "name": "Fly",
+            "id": "5e32-7283-ca05-6ca2",
             "primary": false,
-            "targetId": "6c0f-3b9c-b0bf-12e6"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Faction: Ynnari",
-            "id": "18df-c1ce-5332-1822",
-            "primary": false,
-            "targetId": "9a21-190a-9d31-35d2"
+            "name": "Vehicle",
+            "id": "6587-5dd5-f472-ed00",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Asuryani",
             "id": "496f-aaf9-ed3f-dfca",
             "primary": false,
             "targetId": "4378-1827-4988-be4e"
+          },
+          {
+            "name": "Faction: Ynnari",
+            "id": "18df-c1ce-5332-1822",
+            "primary": false,
+            "targetId": "9a21-190a-9d31-35d2"
           }
         ],
         "costs": [
@@ -27230,18 +27229,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Howling Banshees",
-            "id": "25be-3130-148d-aac0",
-            "primary": false,
-            "targetId": "637f-2969-e885-8cf4"
-          },
-          {
-            "name": "Aspect Warriors",
-            "id": "d6ff-d245-221f-4a9a",
-            "primary": false,
-            "targetId": "af40-b08b-1fb7-ee58"
-          },
-          {
             "name": "Aeldari",
             "id": "825c-0cf8-3910-035a",
             "primary": false,
@@ -27252,6 +27239,18 @@
             "id": "346e-e6ed-df85-2828",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Howling Banshees",
+            "id": "25be-3130-148d-aac0",
+            "primary": false,
+            "targetId": "637f-2969-e885-8cf4"
+          },
+          {
+            "name": "Aspect Warriors",
+            "id": "d6ff-d245-221f-4a9a",
+            "primary": false,
+            "targetId": "af40-b08b-1fb7-ee58"
           },
           {
             "name": "Faction: Asuryani",
@@ -28235,12 +28234,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Illic Nightspear",
-            "id": "0b22-cb14-e4f3-5416",
-            "primary": false,
-            "targetId": "a6fa-b2bb-7668-59d7"
-          },
-          {
             "name": "Infantry",
             "id": "c37c-6ed4-c00f-164b",
             "primary": false,
@@ -28257,6 +28250,12 @@
             "id": "0895-f79b-f4ae-aca4",
             "primary": false,
             "targetId": "19a4-1345-41af-6add"
+          },
+          {
+            "name": "Illic Nightspear",
+            "id": "0b22-cb14-e4f3-5416",
+            "primary": false,
+            "targetId": "a6fa-b2bb-7668-59d7"
           },
           {
             "name": "Faction: Asuryani",
@@ -28657,16 +28656,34 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Jump Pack",
-            "id": "a4c6-142c-895c-ec69",
+            "name": "Infantry",
+            "id": "dbe4-6011-7a6c-9ea1",
             "primary": false,
-            "targetId": "dda2-bb0a-215e-ad9c"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Phoenix Lord",
             "id": "e27e-9e51-2abe-b27c",
             "primary": false,
             "targetId": "77d1-f5f1-d946-2722"
+          },
+          {
+            "name": "Aeldari",
+            "id": "414d-e237-5843-8008",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
+          },
+          {
+            "name": "Irillyth",
+            "id": "54c4-bcb0-33b6-18eb",
+            "primary": false,
+            "targetId": "5b0d-a81a-7bf3-504c"
+          },
+          {
+            "name": "Jump Pack",
+            "id": "a4c6-142c-895c-ec69",
+            "primary": false,
+            "targetId": "dda2-bb0a-215e-ad9c"
           },
           {
             "name": "Fly",
@@ -28679,24 +28696,6 @@
             "id": "6c15-c5f0-9e3d-b55e",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Infantry",
-            "id": "dbe4-6011-7a6c-9ea1",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Irillyth",
-            "id": "54c4-bcb0-33b6-18eb",
-            "primary": false,
-            "targetId": "5b0d-a81a-7bf3-504c"
-          },
-          {
-            "name": "Aeldari",
-            "id": "414d-e237-5843-8008",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Faction: Asuryani",
@@ -29039,6 +29038,12 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Character",
+            "id": "7308-49ac-cbcd-753c",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Infantry",
             "id": "57ac-90e4-6f54-467b",
             "primary": false,
@@ -29067,12 +29072,6 @@
             "id": "992b-18da-25d0-1fb4",
             "primary": false,
             "targetId": "1dc3-adf9-2dda-c0c4"
-          },
-          {
-            "name": "Character",
-            "id": "7308-49ac-cbcd-753c",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Faction: Asuryani",
@@ -29401,12 +29400,6 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Karandras",
-            "id": "e37d-d168-7a07-a316",
-            "primary": false,
-            "targetId": "b5f0-f15e-2d0f-f034"
-          },
-          {
             "name": "Infantry",
             "id": "bb2e-95e9-2931-0ac4",
             "primary": false,
@@ -29417,6 +29410,12 @@
             "id": "f403-4bd0-2a24-20f2",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Karandras",
+            "id": "e37d-d168-7a07-a316",
+            "primary": false,
+            "targetId": "b5f0-f15e-2d0f-f034"
           },
           {
             "name": "Faction: Asuryani",
@@ -29810,10 +29809,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "57b8-bc57-356d-9f56",
+            "name": "Kharseth",
+            "id": "2f72-eb79-49e6-e787",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "4bdf-c841-5f60-3fde"
           },
           {
             "name": "Psyker",
@@ -29828,22 +29827,22 @@
             "targetId": "2e2a-f1b3-01a1-dd0b"
           },
           {
-            "name": "Kharseth",
-            "id": "2f72-eb79-49e6-e787",
+            "name": "Character",
+            "id": "57b8-bc57-356d-9f56",
             "primary": false,
-            "targetId": "4bdf-c841-5f60-3fde"
-          },
-          {
-            "name": "Infantry",
-            "id": "6f36-219e-0126-16eb",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Aeldari",
             "id": "d420-2b16-37e8-22d7",
             "primary": false,
             "targetId": "19a4-1345-41af-6add"
+          },
+          {
+            "name": "Infantry",
+            "id": "6f36-219e-0126-16eb",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Asuryani",
@@ -30178,22 +30177,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Aeldari",
-            "id": "a424-a5c6-1223-cb84",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
-          },
-          {
             "name": "Mounted",
             "id": "68a2-1d7a-01ee-1174",
             "primary": false,
             "targetId": "14a0-40c9-2748-ae6e"
           },
           {
-            "name": "Mobile",
-            "id": "1b52-b641-7556-4a54",
+            "name": "Aeldari",
+            "id": "a424-a5c6-1223-cb84",
             "primary": false,
-            "targetId": "355c-0ee6-3cde-6c71"
+            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Exodite",
@@ -30202,22 +30195,28 @@
             "targetId": "2049-c450-192e-e769"
           },
           {
+            "name": "Mobile",
+            "id": "1b52-b641-7556-4a54",
+            "primary": false,
+            "targetId": "355c-0ee6-3cde-6c71"
+          },
+          {
             "name": "Leystalker",
             "id": "28b3-53e4-4feb-fa2e",
             "primary": false,
             "targetId": "3a09-8d67-4bf0-ebd9"
           },
           {
-            "name": "Faction: Ynnari",
-            "id": "aa89-c9f6-677c-0bf5",
-            "primary": false,
-            "targetId": "9a21-190a-9d31-35d2"
-          },
-          {
             "name": "Faction: Asuryani",
             "id": "8eda-66ff-cb71-e73a",
             "primary": false,
             "targetId": "4378-1827-4988-be4e"
+          },
+          {
+            "name": "Faction: Ynnari",
+            "id": "aa89-c9f6-677c-0bf5",
+            "primary": false,
+            "targetId": "9a21-190a-9d31-35d2"
           }
         ],
         "costs": [
@@ -30563,18 +30562,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Lhykhis",
-            "id": "2ead-c83e-71f1-e9db",
-            "primary": false,
-            "targetId": "8d94-e846-a762-d2d7"
-          },
-          {
-            "name": "Infantry",
-            "id": "dfbe-a0d9-2f7a-2591",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Character",
             "id": "ecc8-e54c-51b5-ab20",
             "primary": false,
@@ -30599,6 +30586,12 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
+            "name": "Infantry",
+            "id": "dfbe-a0d9-2f7a-2591",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Aspect Warrior",
             "id": "ed0b-e0ea-bda9-ccc2",
             "primary": false,
@@ -30609,6 +30602,12 @@
             "id": "9ff2-f797-3d63-fbbe",
             "primary": false,
             "targetId": "77d1-f5f1-d946-2722"
+          },
+          {
+            "name": "Lhykhis",
+            "id": "2ead-c83e-71f1-e9db",
+            "primary": false,
+            "targetId": "8d94-e846-a762-d2d7"
           },
           {
             "name": "Faction: Asuryani",
@@ -30963,16 +30962,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Lynx",
-            "id": "ae7e-4955-e614-2060",
-            "primary": false,
-            "targetId": "45bb-4dc6-b53c-e5f4"
-          },
-          {
             "name": "Vehicle",
             "id": "7fce-d5cc-643c-8507",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Fly",
+            "id": "1a0e-da0a-fdcd-3ffd",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Aeldari",
@@ -30981,10 +30980,10 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Fly",
-            "id": "1a0e-da0a-fdcd-3ffd",
+            "name": "Lynx",
+            "id": "ae7e-4955-e614-2060",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "45bb-4dc6-b53c-e5f4"
           },
           {
             "name": "Faction: Asuryani",
@@ -31850,24 +31849,6 @@
             "targetId": "882d-a07b-00f6-49fd"
           },
           {
-            "name": "Infantry",
-            "id": "d9ef-097b-2a18-3518",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Character",
-            "id": "7b83-5f28-e174-f9ee",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Aeldari",
-            "id": "34c3-2b84-e2e9-2cb4",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
-          },
-          {
             "name": "Phoenix Lord",
             "id": "27ff-c6bf-2baa-2f36",
             "primary": false,
@@ -31880,6 +31861,24 @@
             "targetId": "70e9-cff5-6a04-bf85"
           },
           {
+            "name": "Aeldari",
+            "id": "34c3-2b84-e2e9-2cb4",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
+          },
+          {
+            "name": "Infantry",
+            "id": "d9ef-097b-2a18-3518",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Character",
+            "id": "7b83-5f28-e174-f9ee",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Faction: Asuryani",
             "id": "b638-c264-f091-3fc9",
             "primary": false,
@@ -31890,7 +31889,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -32199,16 +32198,16 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Vehicle",
-            "id": "09ae-d4ab-2da5-4dc5",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Aeldari",
             "id": "e332-267a-75de-e2fd",
             "primary": false,
             "targetId": "19a4-1345-41af-6add"
+          },
+          {
+            "name": "Vehicle",
+            "id": "09ae-d4ab-2da5-4dc5",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Asuryani",
@@ -32227,7 +32226,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 155
+            "value": 165
           },
           {
             "name": "Crusade Points",
@@ -32756,12 +32755,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Aircraft",
-            "id": "15ab-f0fd-e65b-0ef1",
-            "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
-          },
-          {
             "name": "Fly",
             "id": "7768-0261-8e67-a393",
             "primary": false,
@@ -32774,28 +32767,34 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Aeldari",
-            "id": "7b07-b519-c8e5-c363",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
-          },
-          {
             "name": "Nightwing",
             "id": "a61c-4a6a-0c2d-b437",
             "primary": false,
             "targetId": "5bd5-8227-7a88-a682"
           },
           {
-            "name": "Faction: Asuryani",
-            "id": "a008-5c6c-d66d-1009",
+            "name": "Aircraft",
+            "id": "15ab-f0fd-e65b-0ef1",
             "primary": false,
-            "targetId": "4378-1827-4988-be4e"
+            "targetId": "63f1-e6e8-f6f6-a4f0"
+          },
+          {
+            "name": "Aeldari",
+            "id": "7b07-b519-c8e5-c363",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Faction: Ynnari",
             "id": "9207-49b5-daea-fcf8",
             "primary": false,
             "targetId": "9a21-190a-9d31-35d2"
+          },
+          {
+            "name": "Faction: Asuryani",
+            "id": "a008-5c6c-d66d-1009",
+            "primary": false,
+            "targetId": "4378-1827-4988-be4e"
           }
         ],
         "costs": [
@@ -33136,16 +33135,16 @@
             "targetId": "4f1d-fe9c-65f0-13f6"
           },
           {
-            "name": "Walker",
-            "id": "356b-814c-0ba8-290c",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
             "name": "Towering",
             "id": "f1a4-9ca7-a601-392f",
             "primary": false,
             "targetId": "d666-e2c9-b6cc-5716"
+          },
+          {
+            "name": "Monster",
+            "id": "21a6-75d1-1ca4-bfb7",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Titanic",
@@ -33154,10 +33153,10 @@
             "targetId": "5929-ad51-d006-e008"
           },
           {
-            "name": "Monster",
-            "id": "21a6-75d1-1ca4-bfb7",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
+            "name": "Walker",
+            "id": "356b-814c-0ba8-290c",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Faction: Ynnari",
@@ -35137,18 +35136,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Phoenix",
-            "id": "55ae-d8e3-bf5a-af4c",
-            "primary": false,
-            "targetId": "6024-d0fc-834a-3b09"
-          },
-          {
-            "name": "Aeldari",
-            "id": "6c87-abf9-9265-eb73",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
-          },
-          {
             "name": "Vehicle",
             "id": "c71d-00ca-fef8-c12a",
             "primary": true,
@@ -35167,16 +35154,28 @@
             "targetId": "63f1-e6e8-f6f6-a4f0"
           },
           {
-            "name": "Faction: Asuryani",
-            "id": "8673-399b-12a4-3bf2",
+            "name": "Aeldari",
+            "id": "6c87-abf9-9265-eb73",
             "primary": false,
-            "targetId": "4378-1827-4988-be4e"
+            "targetId": "19a4-1345-41af-6add"
+          },
+          {
+            "name": "Phoenix",
+            "id": "55ae-d8e3-bf5a-af4c",
+            "primary": false,
+            "targetId": "6024-d0fc-834a-3b09"
           },
           {
             "name": "Faction: Ynnari",
             "id": "d45e-e138-61cf-3566",
             "primary": false,
             "targetId": "9a21-190a-9d31-35d2"
+          },
+          {
+            "name": "Faction: Asuryani",
+            "id": "8673-399b-12a4-3bf2",
+            "primary": false,
+            "targetId": "4378-1827-4988-be4e"
           }
         ],
         "costs": [
@@ -35556,10 +35555,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Infantry",
-            "id": "54ec-c613-bf68-a595",
+            "name": "Prince Yriel",
+            "id": "b566-3d85-7610-a028",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "8b36-52e4-5025-1e2c"
           },
           {
             "name": "Aeldari",
@@ -35580,10 +35579,10 @@
             "targetId": "2e2a-f1b3-01a1-dd0b"
           },
           {
-            "name": "Prince Yriel",
-            "id": "b566-3d85-7610-a028",
+            "name": "Infantry",
+            "id": "54ec-c613-bf68-a595",
             "primary": false,
-            "targetId": "8b36-52e4-5025-1e2c"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Asuryani",
@@ -35867,8 +35866,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "a2b0-4508-5f7b-6967",
-                    "childName": "Corsair Voidreavers",
+                    "childId": "7b2d-8747-a8c4-0705",
+                    "childName": "Corsair Voidscarred",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -35885,8 +35884,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "7b2d-8747-a8c4-0705",
-                    "childName": "Corsair Voidscarred",
+                    "childId": "a2b0-4508-5f7b-6967",
+                    "childName": "Corsair Voidreavers",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -35921,15 +35920,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "9c5e-a11f-07c4-3b4b",
+            "hidden": false,
+            "targetId": "f867-1b2e-94e9-7382",
+            "type": "rule"
+          },
+          {
             "name": "Piratical Hero",
-            "id": "aa3f-8705-47ed-c2e3",
+            "id": "f43e-131a-3dfa-db48",
             "hidden": false,
             "targetId": "8f63-8b9a-cc63-2d2e",
             "type": "rule"
           },
           {
             "name": "Prince of Corsairs",
-            "id": "8d6c-3159-d14d-a843",
+            "id": "e4ce-326d-7df4-18c6",
             "hidden": false,
             "targetId": "cb8b-67d8-b411-06a1",
             "type": "rule"
@@ -35956,10 +35962,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Rangers",
-            "id": "8e24-3916-a5af-b31c",
-            "primary": false,
-            "targetId": "fd02-d574-81ef-8d8e"
+            "name": "Infantry",
+            "id": "0a00-b324-e609-7ef2",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Aeldari",
@@ -35968,10 +35974,10 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Infantry",
-            "id": "0a00-b324-e609-7ef2",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Rangers",
+            "id": "8e24-3916-a5af-b31c",
+            "primary": false,
+            "targetId": "fd02-d574-81ef-8d8e"
           },
           {
             "name": "Faction: Asuryani",
@@ -36441,10 +36447,22 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Monster",
+            "id": "6a88-61d4-4dc9-e97a",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
             "name": "Aeldari",
             "id": "528b-6de4-7e44-e694",
             "primary": false,
             "targetId": "19a4-1345-41af-6add"
+          },
+          {
+            "name": "Wraith Construct",
+            "id": "cead-aed4-ffae-903e",
+            "primary": false,
+            "targetId": "4f1d-fe9c-65f0-13f6"
           },
           {
             "name": "Fly",
@@ -36453,10 +36471,10 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Walker",
-            "id": "69db-98fc-44dd-7778",
+            "name": "Revenant Titan",
+            "id": "b719-a038-8599-2f5e",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "targetId": "11de-7b80-a47d-3471"
           },
           {
             "name": "Towering",
@@ -36471,22 +36489,10 @@
             "targetId": "5929-ad51-d006-e008"
           },
           {
-            "name": "Monster",
-            "id": "6a88-61d4-4dc9-e97a",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
-            "name": "Wraith Construct",
-            "id": "cead-aed4-ffae-903e",
+            "name": "Walker",
+            "id": "69db-98fc-44dd-7778",
             "primary": false,
-            "targetId": "4f1d-fe9c-65f0-13f6"
-          },
-          {
-            "name": "Revenant Titan",
-            "id": "b719-a038-8599-2f5e",
-            "primary": false,
-            "targetId": "11de-7b80-a47d-3471"
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Faction: Ynnari",
@@ -37245,12 +37251,6 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Titanic",
-            "id": "b9b8-e47d-bc9e-4572",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
             "name": "Fly",
             "id": "4e66-fbec-2918-8354",
             "primary": false,
@@ -37263,22 +37263,28 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
+            "name": "Titanic",
+            "id": "b9b8-e47d-bc9e-4572",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
             "name": "Scorpion",
             "id": "08a7-1455-53a0-a72c",
             "primary": false,
             "targetId": "ee2d-0132-e62c-b9d0"
           },
           {
-            "name": "Faction: Asuryani",
-            "id": "3132-d013-f886-b2a2",
-            "primary": false,
-            "targetId": "4378-1827-4988-be4e"
-          },
-          {
             "name": "Faction: Ynnari",
             "id": "a37e-57f1-48ae-57cc",
             "primary": false,
             "targetId": "9a21-190a-9d31-35d2"
+          },
+          {
+            "name": "Faction: Asuryani",
+            "id": "3132-d013-f886-b2a2",
+            "primary": false,
+            "targetId": "4378-1827-4988-be4e"
           }
         ],
         "costs": [
@@ -38126,12 +38132,6 @@
             "targetId": "7607-4e7b-b5d1-1dc9"
           },
           {
-            "name": "Aeldari",
-            "id": "aed1-3009-4392-9152",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
-          },
-          {
             "name": "Infantry",
             "id": "9cad-99cb-d432-d1e7",
             "primary": true,
@@ -38144,22 +38144,28 @@
             "targetId": "dda2-bb0a-215e-ad9c"
           },
           {
+            "name": "Aeldari",
+            "id": "aed1-3009-4392-9152",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
+          },
+          {
             "name": "Fly",
             "id": "080c-d826-5c92-0192",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Faction: Ynnari",
-            "id": "ddb3-7712-8ed7-3e7f",
-            "primary": false,
-            "targetId": "9a21-190a-9d31-35d2"
-          },
-          {
             "name": "Faction: Asuryani",
             "id": "4b91-7b6c-aaaf-4e34",
             "primary": false,
             "targetId": "4378-1827-4988-be4e"
+          },
+          {
+            "name": "Faction: Ynnari",
+            "id": "ddb3-7712-8ed7-3e7f",
+            "primary": false,
+            "targetId": "9a21-190a-9d31-35d2"
           }
         ],
         "costs": [
@@ -38702,6 +38708,18 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Infantry",
+            "id": "b549-dcf1-0d62-20ad",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Frame",
+            "id": "5a95-2cd1-c23c-526d",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
             "name": "Support Weapon",
             "id": "e498-e1a5-6009-42e3",
             "primary": false,
@@ -38714,34 +38732,22 @@
             "targetId": "bdab-bf3c-98ca-bc5e"
           },
           {
-            "name": "Frame",
-            "id": "5a95-2cd1-c23c-526d",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Infantry",
-            "id": "b549-dcf1-0d62-20ad",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Aeldari",
             "id": "5d08-9147-d382-5c45",
             "primary": false,
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Faction: Asuryani",
-            "id": "0925-3ff7-e8c9-ea95",
-            "primary": false,
-            "targetId": "4378-1827-4988-be4e"
-          },
-          {
             "name": "Faction: Ynnari",
             "id": "a9df-2c19-f6d5-57fd",
             "primary": false,
             "targetId": "9a21-190a-9d31-35d2"
+          },
+          {
+            "name": "Faction: Asuryani",
+            "id": "0925-3ff7-e8c9-ea95",
+            "primary": false,
+            "targetId": "4378-1827-4988-be4e"
           }
         ],
         "costs": [
@@ -39059,16 +39065,16 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
-            "name": "Shadowseer",
-            "id": "aede-923c-9998-ae93",
-            "primary": false,
-            "targetId": "e831-ba50-2727-eead"
-          },
-          {
             "name": "Aeldari",
             "id": "d5c3-c677-b0ce-5f5b",
             "primary": false,
             "targetId": "19a4-1345-41af-6add"
+          },
+          {
+            "name": "Shadowseer",
+            "id": "aede-923c-9998-ae93",
+            "primary": false,
+            "targetId": "e831-ba50-2727-eead"
           },
           {
             "name": "Grenades",
@@ -39637,16 +39643,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Aeldari",
-            "id": "04ef-ce1a-ae1d-2539",
+            "name": "Shining Spears",
+            "id": "86d4-a682-b12e-8874",
             "primary": false,
-            "targetId": "19a4-1345-41af-6add"
-          },
-          {
-            "name": "Fly",
-            "id": "bcb7-5d4e-0550-76ff",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "10f3-7c7d-0136-08cd"
           },
           {
             "name": "Aspect Warriors",
@@ -39655,10 +39655,16 @@
             "targetId": "af40-b08b-1fb7-ee58"
           },
           {
-            "name": "Shining Spears",
-            "id": "86d4-a682-b12e-8874",
+            "name": "Fly",
+            "id": "bcb7-5d4e-0550-76ff",
             "primary": false,
-            "targetId": "10f3-7c7d-0136-08cd"
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Aeldari",
+            "id": "04ef-ce1a-ae1d-2539",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Mounted",
@@ -39667,16 +39673,16 @@
             "targetId": "14a0-40c9-2748-ae6e"
           },
           {
-            "name": "Faction: Asuryani",
-            "id": "9d54-a105-559d-0b59",
-            "primary": false,
-            "targetId": "4378-1827-4988-be4e"
-          },
-          {
             "name": "Faction: Ynnari",
             "id": "cc0a-305b-2a03-2765",
             "primary": false,
             "targetId": "9a21-190a-9d31-35d2"
+          },
+          {
+            "name": "Faction: Asuryani",
+            "id": "9d54-a105-559d-0b59",
+            "primary": false,
+            "targetId": "4378-1827-4988-be4e"
           }
         ],
         "costs": [
@@ -40708,22 +40714,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Shroud Runners",
-            "id": "31a4-b4c3-d4fd-2c1f",
-            "primary": false,
-            "targetId": "5c6c-c1ea-2633-e171"
-          },
-          {
             "name": "Fly",
             "id": "d035-a432-324e-dfb7",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Aeldari",
-            "id": "a6b5-0c33-00db-333a",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Mounted",
@@ -40732,23 +40726,35 @@
             "targetId": "14a0-40c9-2748-ae6e"
           },
           {
-            "name": "Faction: Ynnari",
-            "id": "fc6a-484b-bbb9-14d7",
+            "name": "Aeldari",
+            "id": "a6b5-0c33-00db-333a",
             "primary": false,
-            "targetId": "9a21-190a-9d31-35d2"
+            "targetId": "19a4-1345-41af-6add"
+          },
+          {
+            "name": "Shroud Runners",
+            "id": "31a4-b4c3-d4fd-2c1f",
+            "primary": false,
+            "targetId": "5c6c-c1ea-2633-e171"
           },
           {
             "name": "Faction: Asuryani",
             "id": "29f7-5075-c315-9aa0",
             "primary": false,
             "targetId": "4378-1827-4988-be4e"
+          },
+          {
+            "name": "Faction: Ynnari",
+            "id": "fc6a-484b-bbb9-14d7",
+            "primary": false,
+            "targetId": "9a21-190a-9d31-35d2"
           }
         ],
         "costs": [
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -41191,7 +41197,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 80
+                    "value": 75
                   },
                   {
                     "name": "Crusade Points",
@@ -41243,10 +41249,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Skathach Wraithknight",
-            "id": "541e-510e-c0b7-93c7",
+            "name": "Wraith Construct",
+            "id": "25d9-b9fb-b3c4-b2d7",
             "primary": false,
-            "targetId": "6680-93a0-24ec-b7aa"
+            "targetId": "4f1d-fe9c-65f0-13f6"
           },
           {
             "name": "Monster",
@@ -41255,28 +41261,16 @@
             "targetId": "9693-cf84-fe69-37a9"
           },
           {
+            "name": "Skathach Wraithknight",
+            "id": "541e-510e-c0b7-93c7",
+            "primary": false,
+            "targetId": "6680-93a0-24ec-b7aa"
+          },
+          {
             "name": "Towering",
             "id": "bbd1-3f48-fad4-6a33",
             "primary": false,
             "targetId": "d666-e2c9-b6cc-5716"
-          },
-          {
-            "name": "Walker",
-            "id": "474f-5aa7-0509-a660",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Aeldari",
-            "id": "6033-48ef-8366-4780",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
-          },
-          {
-            "name": "Wraith Construct",
-            "id": "25d9-b9fb-b3c4-b2d7",
-            "primary": false,
-            "targetId": "4f1d-fe9c-65f0-13f6"
           },
           {
             "name": "Titanic",
@@ -41285,16 +41279,28 @@
             "targetId": "5929-ad51-d006-e008"
           },
           {
-            "name": "Faction: Asuryani",
-            "id": "6b73-86b1-98b8-3c2b",
+            "name": "Aeldari",
+            "id": "6033-48ef-8366-4780",
             "primary": false,
-            "targetId": "4378-1827-4988-be4e"
+            "targetId": "19a4-1345-41af-6add"
+          },
+          {
+            "name": "Walker",
+            "id": "474f-5aa7-0509-a660",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Faction: Ynnari",
             "id": "f868-485c-08a3-1401",
             "primary": false,
             "targetId": "9a21-190a-9d31-35d2"
+          },
+          {
+            "name": "Faction: Asuryani",
+            "id": "6b73-86b1-98b8-3c2b",
+            "primary": false,
+            "targetId": "4378-1827-4988-be4e"
           }
         ],
         "costs": [
@@ -42297,12 +42303,6 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Mounted",
-            "id": "568f-e78a-b191-0ad4",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
             "name": "Fly",
             "id": "c4bd-56cb-9574-cd06",
             "primary": false,
@@ -42313,6 +42313,12 @@
             "id": "84e6-974e-bbe8-2b60",
             "primary": false,
             "targetId": "19a4-1345-41af-6add"
+          },
+          {
+            "name": "Mounted",
+            "id": "568f-e78a-b191-0ad4",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Skyweavers",
@@ -42331,7 +42337,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -42698,7 +42704,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 80
+                    "value": 90
                   },
                   {
                     "name": "Crusade Points",
@@ -42956,6 +42962,18 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Infantry",
+            "id": "7adb-6a44-bf4e-dfb0",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Character",
+            "id": "879f-01e1-0e87-a637",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Solitaire",
             "id": "9616-b48c-a7f5-e4e5",
             "primary": false,
@@ -42968,18 +42986,6 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Character",
-            "id": "879f-01e1-0e87-a637",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Infantry",
-            "id": "7adb-6a44-bf4e-dfb0",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Faction: Harlequins",
             "id": "af59-d2b5-3aac-0db3",
             "primary": false,
@@ -42990,7 +42996,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -43237,22 +43243,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Aeldari",
-            "id": "2614-b02a-4a00-9187",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
-          },
-          {
             "name": "Infantry",
             "id": "55d6-ad20-53e1-8e6d",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Spiritseer",
-            "id": "71ee-c73e-9861-f50d",
+            "name": "Aeldari",
+            "id": "2614-b02a-4a00-9187",
             "primary": false,
-            "targetId": "237b-1e50-f545-bba9"
+            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Psyker",
@@ -43261,16 +43261,22 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
-            "name": "Faction: Ynnari",
-            "id": "6667-1f8a-f158-1cb9",
+            "name": "Spiritseer",
+            "id": "71ee-c73e-9861-f50d",
             "primary": false,
-            "targetId": "9a21-190a-9d31-35d2"
+            "targetId": "237b-1e50-f545-bba9"
           },
           {
             "name": "Faction: Asuryani",
             "id": "03f8-7655-b0a3-9c34",
             "primary": false,
             "targetId": "4378-1827-4988-be4e"
+          },
+          {
+            "name": "Faction: Ynnari",
+            "id": "6667-1f8a-f158-1cb9",
+            "primary": false,
+            "targetId": "9a21-190a-9d31-35d2"
           }
         ],
         "costs": [
@@ -43565,10 +43571,10 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Fly",
-            "id": "525b-d5c8-81fb-c445",
+            "name": "Anhrathe",
+            "id": "add1-f8d2-0cdf-83ec",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "2e2a-f1b3-01a1-dd0b"
           },
           {
             "name": "Vehicle",
@@ -43577,10 +43583,10 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Smoke",
-            "id": "aa15-9eba-7373-8e8e",
+            "name": "Starfangs",
+            "id": "90a9-e8b6-3d03-2314",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "d669-874c-c4b6-70b8"
           },
           {
             "name": "Grenades",
@@ -43589,16 +43595,16 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Starfangs",
-            "id": "90a9-e8b6-3d03-2314",
+            "name": "Smoke",
+            "id": "aa15-9eba-7373-8e8e",
             "primary": false,
-            "targetId": "d669-874c-c4b6-70b8"
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Anhrathe",
-            "id": "add1-f8d2-0cdf-83ec",
+            "name": "Fly",
+            "id": "525b-d5c8-81fb-c445",
             "primary": false,
-            "targetId": "2e2a-f1b3-01a1-dd0b"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Faction: Asuryani",
@@ -44060,22 +44066,10 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Fly",
-            "id": "20b6-4f98-d6ed-c553",
+            "name": "Transport",
+            "id": "b113-efd6-4395-ec5a",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Starweaver",
-            "id": "6922-63a2-486e-7418",
-            "primary": false,
-            "targetId": "daa2-f1cd-1775-208a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "1f14-d37c-6213-4d7c",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Aeldari",
@@ -44084,10 +44078,10 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Smoke",
-            "id": "1b99-90d7-4db7-12cb",
+            "name": "Vehicle",
+            "id": "1f14-d37c-6213-4d7c",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Frame",
@@ -44096,10 +44090,22 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Transport",
-            "id": "b113-efd6-4395-ec5a",
+            "name": "Starweaver",
+            "id": "6922-63a2-486e-7418",
             "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
+            "targetId": "daa2-f1cd-1775-208a"
+          },
+          {
+            "name": "Fly",
+            "id": "20b6-4f98-d6ed-c553",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Smoke",
+            "id": "1b99-90d7-4db7-12cb",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Faction: Harlequins",
@@ -44416,6 +44422,13 @@
             "hidden": false,
             "targetId": "2198-cbb4-866f-2408",
             "type": "rule"
+          },
+          {
+            "name": "Acrobatic Escape",
+            "id": "e455-29e8-474c-821f",
+            "hidden": false,
+            "targetId": "b17e-1aaa-1987-de9f",
+            "type": "rule"
           }
         ],
         "comment": "Composition: 1 Starweaver\nLoadout: This model is equipped with: 2 shuriken cannons; close combat weapon.\nCosts: 1 model = 70 pts; 1 model = 80 pts"
@@ -44434,16 +44447,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Psyker",
-            "id": "a346-524d-5c7f-aba0",
+            "name": "Exodite",
+            "id": "40d6-09a3-3f4c-b3c1",
             "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
-            "name": "Mounted",
-            "id": "2a5f-bc4f-9413-317e",
-            "primary": false,
-            "targetId": "14a0-40c9-2748-ae6e"
+            "targetId": "2049-c450-192e-e769"
           },
           {
             "name": "Aeldari",
@@ -44452,16 +44459,22 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Exodite",
-            "id": "40d6-09a3-3f4c-b3c1",
+            "name": "Mounted",
+            "id": "2a5f-bc4f-9413-317e",
             "primary": false,
-            "targetId": "2049-c450-192e-e769"
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Mobile",
             "id": "e31f-17c0-0790-9bae",
             "primary": false,
             "targetId": "355c-0ee6-3cde-6c71"
+          },
+          {
+            "name": "Psyker",
+            "id": "a346-524d-5c7f-aba0",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Support",
@@ -44476,16 +44489,16 @@
             "targetId": "e224-e415-140d-edaa"
           },
           {
-            "name": "Faction: Asuryani",
-            "id": "2429-6a32-2edf-d1b8",
-            "primary": false,
-            "targetId": "4378-1827-4988-be4e"
-          },
-          {
             "name": "Faction: Ynnari",
             "id": "d984-5e3c-b57e-1838",
             "primary": false,
             "targetId": "9a21-190a-9d31-35d2"
+          },
+          {
+            "name": "Faction: Asuryani",
+            "id": "2429-6a32-2edf-d1b8",
+            "primary": false,
+            "targetId": "4378-1827-4988-be4e"
           }
         ],
         "costs": [
@@ -44942,6 +44955,12 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
+            "name": "Storm Guardians",
+            "id": "5e48-120a-5240-c6da",
+            "primary": false,
+            "targetId": "109d-7907-6105-6df5"
+          },
+          {
             "name": "Infantry",
             "id": "28d3-5b12-6165-8793",
             "primary": false,
@@ -44964,12 +44983,6 @@
             "id": "c466-733a-3209-67b8",
             "primary": false,
             "targetId": "d7e4-bc94-da9b-bfe7"
-          },
-          {
-            "name": "Storm Guardians",
-            "id": "5e48-120a-5240-c6da",
-            "primary": false,
-            "targetId": "109d-7907-6105-6df5"
           },
           {
             "name": "Faction: Ynnari",
@@ -45622,6 +45635,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Infantry",
+            "id": "0ea5-a9d5-9235-b4dc",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Aeldari",
             "id": "0501-a88c-b5c9-6c98",
             "primary": false,
@@ -45640,12 +45659,6 @@
             "targetId": "8f1b-c8a2-bfe7-6990"
           },
           {
-            "name": "Infantry",
-            "id": "0ea5-a9d5-9235-b4dc",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Faction: Ynnari",
             "id": "012e-644e-1734-2009",
             "primary": false,
@@ -45662,7 +45675,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -46027,7 +46040,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 60
+                    "value": 70
                   },
                   {
                     "name": "Crusade Points",
@@ -46487,22 +46500,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Jump Pack",
-            "id": "f6b1-a4d2-c94e-a7cd",
-            "primary": false,
-            "targetId": "dda2-bb0a-215e-ad9c"
-          },
-          {
-            "name": "Aeldari",
-            "id": "fa0d-aa2c-a0b1-ce99",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
-          },
-          {
             "name": "Infantry",
             "id": "72e1-2f63-4697-8900",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Jump Pack",
+            "id": "f6b1-a4d2-c94e-a7cd",
+            "primary": false,
+            "targetId": "dda2-bb0a-215e-ad9c"
           },
           {
             "name": "Aspect Warriors",
@@ -46511,10 +46518,10 @@
             "targetId": "af40-b08b-1fb7-ee58"
           },
           {
-            "name": "Grenades",
-            "id": "d0ea-3684-70e0-f690",
+            "name": "Swooping Hawks",
+            "id": "8cff-f55d-ff12-a743",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "4a39-46e9-fe33-afcd"
           },
           {
             "name": "Fly",
@@ -46523,29 +46530,35 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Swooping Hawks",
-            "id": "8cff-f55d-ff12-a743",
+            "name": "Grenades",
+            "id": "d0ea-3684-70e0-f690",
             "primary": false,
-            "targetId": "4a39-46e9-fe33-afcd"
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Faction: Ynnari",
-            "id": "c0bd-d0d6-ee7e-954a",
+            "name": "Aeldari",
+            "id": "fa0d-aa2c-a0b1-ce99",
             "primary": false,
-            "targetId": "9a21-190a-9d31-35d2"
+            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Faction: Asuryani",
             "id": "c955-3bf1-397a-a1b7",
             "primary": false,
             "targetId": "4378-1827-4988-be4e"
+          },
+          {
+            "name": "Faction: Ynnari",
+            "id": "c0bd-d0d6-ee7e-954a",
+            "primary": false,
+            "targetId": "9a21-190a-9d31-35d2"
           }
         ],
         "costs": [
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 95
           },
           {
             "name": "Crusade Points",
@@ -46980,7 +46993,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 100
+                    "value": 95
                   },
                   {
                     "name": "Crusade Points",
@@ -47509,16 +47522,16 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "The Visarch",
-            "id": "a12e-8262-6ba9-b7ca",
-            "primary": false,
-            "targetId": "7375-2f2a-e9ca-34cb"
-          },
-          {
             "name": "Character",
             "id": "42d9-2a6b-c7fb-26a3",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "The Visarch",
+            "id": "a12e-8262-6ba9-b7ca",
+            "primary": false,
+            "targetId": "7375-2f2a-e9ca-34cb"
           },
           {
             "name": "Support",
@@ -47972,28 +47985,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Daemon",
-            "id": "c5d1-b3fc-fdbb-0e47",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
             "name": "The Yncarne",
             "id": "a3c5-520f-9605-bd2e",
             "primary": false,
             "targetId": "0840-cb6a-40f1-c455"
           },
           {
-            "name": "Character",
-            "id": "1f84-3c24-eee7-8ef0",
+            "name": "Daemon",
+            "id": "c5d1-b3fc-fdbb-0e47",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Psyker",
-            "id": "4d9e-3ff0-9f12-7e31",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Monster",
@@ -48002,16 +48003,28 @@
             "targetId": "9693-cf84-fe69-37a9"
           },
           {
-            "name": "Fly",
-            "id": "4a90-2d74-ff2e-a184",
+            "name": "Character",
+            "id": "1f84-3c24-eee7-8ef0",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Aeldari",
             "id": "bfc0-de58-8192-ce24",
             "primary": false,
             "targetId": "19a4-1345-41af-6add"
+          },
+          {
+            "name": "Fly",
+            "id": "4a90-2d74-ff2e-a184",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Psyker",
+            "id": "4d9e-3ff0-9f12-7e31",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Faction: Ynnari",
@@ -48362,10 +48375,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Grenades",
-            "id": "100e-99c8-139c-66d4",
+            "name": "Troupe",
+            "id": "3c1e-aa57-79eb-72ff",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "4dfd-ba31-2e4b-64e9"
           },
           {
             "name": "Aeldari",
@@ -48380,10 +48393,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Troupe",
-            "id": "3c1e-aa57-79eb-72ff",
+            "name": "Grenades",
+            "id": "100e-99c8-139c-66d4",
             "primary": false,
-            "targetId": "4dfd-ba31-2e4b-64e9"
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: Harlequins",
@@ -48396,7 +48409,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -48851,7 +48864,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 100
+                    "value": 105
                   },
                   {
                     "name": "Crusade Points",
@@ -48900,7 +48913,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 105
+                    "value": 120
                   },
                   {
                     "name": "Crusade Points",
@@ -49281,10 +49294,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Aeldari",
-            "id": "48f0-d519-58e0-0ba7",
+            "name": "Grenades",
+            "id": "3788-d813-9405-7642",
             "primary": false,
-            "targetId": "19a4-1345-41af-6add"
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Troupe Master",
@@ -49299,10 +49312,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Grenades",
-            "id": "3788-d813-9405-7642",
+            "name": "Aeldari",
+            "id": "48f0-d519-58e0-0ba7",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Faction: Harlequins",
@@ -50120,18 +50133,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Titanic",
-            "id": "3347-85d8-9d59-58a5",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Vampire Hunter",
-            "id": "8cc5-5bfa-6192-29ed",
-            "primary": false,
-            "targetId": "e4a5-f1f0-9b2d-b0b8"
-          },
-          {
             "name": "Vehicle",
             "id": "023b-66f5-2d26-bed3",
             "primary": true,
@@ -50150,22 +50151,34 @@
             "targetId": "63f1-e6e8-f6f6-a4f0"
           },
           {
+            "name": "Titanic",
+            "id": "3347-85d8-9d59-58a5",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Vampire Hunter",
+            "id": "8cc5-5bfa-6192-29ed",
+            "primary": false,
+            "targetId": "e4a5-f1f0-9b2d-b0b8"
+          },
+          {
             "name": "Aeldari",
             "id": "a29a-fa3d-d985-3d1c",
             "primary": false,
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Faction: Asuryani",
-            "id": "0506-ef61-4520-3967",
-            "primary": false,
-            "targetId": "4378-1827-4988-be4e"
-          },
-          {
             "name": "Faction: Ynnari",
             "id": "1a8c-b384-bd98-1955",
             "primary": false,
             "targetId": "9a21-190a-9d31-35d2"
+          },
+          {
+            "name": "Faction: Asuryani",
+            "id": "0506-ef61-4520-3967",
+            "primary": false,
+            "targetId": "4378-1827-4988-be4e"
           }
         ],
         "costs": [
@@ -50553,16 +50566,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Fly",
-            "id": "3c65-a0c9-1774-3109",
+            "name": "Titanic",
+            "id": "8d2e-3d6e-905a-63e4",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "5929-ad51-d006-e008"
           },
           {
-            "name": "Vehicle",
-            "id": "c780-56f1-a538-1cc9",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Vampire Raider",
+            "id": "05d0-9a08-11d1-c879",
+            "primary": false,
+            "targetId": "1e9b-b4c7-43e1-d698"
           },
           {
             "name": "Aeldari",
@@ -50577,28 +50590,28 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Titanic",
-            "id": "8d2e-3d6e-905a-63e4",
+            "name": "Fly",
+            "id": "3c65-a0c9-1774-3109",
             "primary": false,
-            "targetId": "5929-ad51-d006-e008"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Vampire Raider",
-            "id": "05d0-9a08-11d1-c879",
-            "primary": false,
-            "targetId": "1e9b-b4c7-43e1-d698"
-          },
-          {
-            "name": "Faction: Ynnari",
-            "id": "791e-f79e-b1b0-aca6",
-            "primary": false,
-            "targetId": "9a21-190a-9d31-35d2"
+            "name": "Vehicle",
+            "id": "c780-56f1-a538-1cc9",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Asuryani",
             "id": "1dea-56bd-26d3-f80a",
             "primary": false,
             "targetId": "4378-1827-4988-be4e"
+          },
+          {
+            "name": "Faction: Ynnari",
+            "id": "791e-f79e-b1b0-aca6",
+            "primary": false,
+            "targetId": "9a21-190a-9d31-35d2"
           }
         ],
         "costs": [
@@ -50963,6 +50976,24 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Frame",
+            "id": "e0cb-39ae-2a6a-dab6",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Infantry",
+            "id": "ef1b-ddef-100e-af5c",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Aeldari",
+            "id": "1b34-e7bb-8d05-d150",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
+          },
+          {
             "name": "Vibro Cannon Platform",
             "id": "2045-0a4c-3c07-a39f",
             "primary": false,
@@ -50973,24 +51004,6 @@
             "id": "a7ca-9795-44e8-ce21",
             "primary": false,
             "targetId": "4451-5cb6-8d3c-d971"
-          },
-          {
-            "name": "Frame",
-            "id": "e0cb-39ae-2a6a-dab6",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Aeldari",
-            "id": "1b34-e7bb-8d05-d150",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
-          },
-          {
-            "name": "Infantry",
-            "id": "ef1b-ddef-100e-af5c",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Asuryani",
@@ -51320,10 +51333,10 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Aeldari",
-            "id": "1d0f-1a49-9cbd-424a",
+            "name": "Fly",
+            "id": "2580-9954-6efd-8210",
             "primary": false,
-            "targetId": "19a4-1345-41af-6add"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Vehicle",
@@ -51332,10 +51345,10 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Fly",
-            "id": "2580-9954-6efd-8210",
+            "name": "Aeldari",
+            "id": "1d0f-1a49-9cbd-424a",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Faction: Harlequins",
@@ -51348,7 +51361,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 115
           },
           {
             "name": "Crusade Points",
@@ -51881,22 +51894,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Vypers",
-            "id": "ae82-a458-8f73-f89a",
-            "primary": false,
-            "targetId": "b2bd-9715-fabf-685c"
-          },
-          {
             "name": "Fly",
             "id": "8488-a811-a20e-88ea",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Aeldari",
-            "id": "5f44-9364-6069-dfb1",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Vehicle",
@@ -51905,16 +51906,28 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Faction: Asuryani",
-            "id": "b315-c080-7212-6d5c",
+            "name": "Aeldari",
+            "id": "5f44-9364-6069-dfb1",
             "primary": false,
-            "targetId": "4378-1827-4988-be4e"
+            "targetId": "19a4-1345-41af-6add"
+          },
+          {
+            "name": "Vypers",
+            "id": "ae82-a458-8f73-f89a",
+            "primary": false,
+            "targetId": "b2bd-9715-fabf-685c"
           },
           {
             "name": "Faction: Ynnari",
             "id": "5477-ac48-807d-021b",
             "primary": false,
             "targetId": "9a21-190a-9d31-35d2"
+          },
+          {
+            "name": "Faction: Asuryani",
+            "id": "b315-c080-7212-6d5c",
+            "primary": false,
+            "targetId": "4378-1827-4988-be4e"
           }
         ],
         "costs": [
@@ -52197,9 +52210,9 @@
           },
           {
             "name": "Harassment Fire",
-            "id": "36a1-bf30-74c3-0e05",
+            "id": "9c52-24d1-d732-ba2a",
             "hidden": false,
-            "targetId": "f629-9c70-0507-0413",
+            "targetId": "b5ff-37f2-c9f2-3fd5",
             "type": "rule"
           }
         ],
@@ -52694,16 +52707,16 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "War Walkers",
-            "id": "6d22-8d55-0692-ed12",
-            "primary": false,
-            "targetId": "39de-7deb-9359-6cb4"
-          },
-          {
             "name": "Walker",
             "id": "6b47-86b2-daec-c86c",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "War Walkers",
+            "id": "6d22-8d55-0692-ed12",
+            "primary": false,
+            "targetId": "39de-7deb-9359-6cb4"
           },
           {
             "name": "Aeldari",
@@ -52712,16 +52725,16 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Faction: Asuryani",
-            "id": "0b98-a1ec-3b27-9b34",
-            "primary": false,
-            "targetId": "4378-1827-4988-be4e"
-          },
-          {
             "name": "Faction: Ynnari",
             "id": "9a14-91ea-8a7c-7e31",
             "primary": false,
             "targetId": "9a21-190a-9d31-35d2"
+          },
+          {
+            "name": "Faction: Asuryani",
+            "id": "0b98-a1ec-3b27-9b34",
+            "primary": false,
+            "targetId": "4378-1827-4988-be4e"
           }
         ],
         "costs": [
@@ -53343,18 +53356,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Warlock",
-            "id": "9db0-0896-8970-6c9a",
-            "primary": false,
-            "targetId": "d93b-17e8-27fd-77db"
-          },
-          {
-            "name": "Infantry",
-            "id": "e554-2bbd-aef2-925d",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Aeldari",
             "id": "9ac8-03ab-ddd5-a330",
             "primary": false,
@@ -53365,6 +53366,18 @@
             "id": "7624-3e64-f073-6d30",
             "primary": false,
             "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
+            "name": "Infantry",
+            "id": "e554-2bbd-aef2-925d",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Warlock",
+            "id": "9db0-0896-8970-6c9a",
+            "primary": false,
+            "targetId": "d93b-17e8-27fd-77db"
           },
           {
             "name": "Support",
@@ -53616,8 +53629,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "641e-a903-70fd-beb9",
-                    "childName": "Guardian Defenders",
+                    "childId": "109d-7907-6105-6df5",
+                    "childName": "Storm Guardians",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -53625,8 +53638,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "109d-7907-6105-6df5",
-                    "childName": "Storm Guardians",
+                    "childId": "641e-a903-70fd-beb9",
+                    "childName": "Guardian Defenders",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -53674,9 +53687,9 @@
           },
           {
             "name": "Runes of Fortune (Psychic)",
-            "id": "22be-0982-785d-28e3",
+            "id": "de54-287f-5293-1b11",
             "hidden": false,
-            "targetId": "561c-6b0a-9dcc-d0b6",
+            "targetId": "8e53-4a7b-e839-d4c9",
             "type": "rule"
           },
           {
@@ -53988,6 +54001,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Aeldari",
+            "id": "3a8d-6b83-c7e5-ba2a",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
+          },
+          {
             "name": "Infantry",
             "id": "2179-1660-b032-75e7",
             "primary": true,
@@ -54010,12 +54029,6 @@
             "id": "4996-48d8-a3dd-f326",
             "primary": false,
             "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
-            "name": "Aeldari",
-            "id": "3a8d-6b83-c7e5-ba2a",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Support",
@@ -54667,24 +54680,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Mounted",
-            "id": "a06c-d7c7-92b3-ff00",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
-            "name": "Warlock Skyrunners",
-            "id": "b214-dcd1-f290-2244",
-            "primary": false,
-            "targetId": "73f2-1ade-9d2d-449b"
-          },
-          {
-            "name": "Aeldari",
-            "id": "3898-466c-03a9-9c7e",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
-          },
-          {
             "name": "Fly",
             "id": "4f5a-da99-b176-4160",
             "primary": false,
@@ -54697,10 +54692,28 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
+            "name": "Warlock Skyrunners",
+            "id": "b214-dcd1-f290-2244",
+            "primary": false,
+            "targetId": "73f2-1ade-9d2d-449b"
+          },
+          {
+            "name": "Mounted",
+            "id": "a06c-d7c7-92b3-ff00",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
             "name": "Warlocks",
             "id": "d701-fe10-61f0-0e0e",
             "primary": false,
             "targetId": "79bc-ecdc-34a9-a5b7"
+          },
+          {
+            "name": "Aeldari",
+            "id": "3898-466c-03a9-9c7e",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Support",
@@ -54709,16 +54722,16 @@
             "targetId": "7dcd-7f61-69a7-0294"
           },
           {
-            "name": "Faction: Asuryani",
-            "id": "6454-9492-3a3a-e742",
-            "primary": false,
-            "targetId": "4378-1827-4988-be4e"
-          },
-          {
             "name": "Faction: Ynnari",
             "id": "203c-8699-3d9b-987c",
             "primary": false,
             "targetId": "9a21-190a-9d31-35d2"
+          },
+          {
+            "name": "Faction: Asuryani",
+            "id": "6454-9492-3a3a-e742",
+            "primary": false,
+            "targetId": "4378-1827-4988-be4e"
           }
         ],
         "costs": [
@@ -55387,6 +55400,12 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Fly",
+            "id": "5160-ebc5-b987-cffb",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
             "name": "Vehicle",
             "id": "907b-811c-03c9-3688",
             "primary": true,
@@ -55403,12 +55422,6 @@
             "id": "5299-31d3-829b-d11b",
             "primary": false,
             "targetId": "4706-a44a-9832-cdcf"
-          },
-          {
-            "name": "Fly",
-            "id": "5160-ebc5-b987-cffb",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Faction: Asuryani",
@@ -55977,16 +55990,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Jump Pack",
-            "id": "0926-34ee-c156-ba81",
-            "primary": false,
-            "targetId": "dda2-bb0a-215e-ad9c"
-          },
-          {
-            "name": "Aspect Warriors",
-            "id": "2fac-ee5c-91ec-ec69",
-            "primary": false,
-            "targetId": "af40-b08b-1fb7-ee58"
+            "name": "Infantry",
+            "id": "9380-b7a3-ee0f-ec32",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Aeldari",
@@ -55995,16 +56002,22 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Infantry",
-            "id": "9380-b7a3-ee0f-ec32",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Fly",
             "id": "28cf-f347-b0b5-fc2a",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Aspect Warriors",
+            "id": "2fac-ee5c-91ec-ec69",
+            "primary": false,
+            "targetId": "af40-b08b-1fb7-ee58"
+          },
+          {
+            "name": "Jump Pack",
+            "id": "0926-34ee-c156-ba81",
+            "primary": false,
+            "targetId": "dda2-bb0a-215e-ad9c"
           },
           {
             "name": "Warp Spiders",
@@ -56013,23 +56026,23 @@
             "targetId": "5861-2b27-74b4-3b73"
           },
           {
-            "name": "Faction: Ynnari",
-            "id": "9790-dafc-69f7-72cd",
-            "primary": false,
-            "targetId": "9a21-190a-9d31-35d2"
-          },
-          {
             "name": "Faction: Asuryani",
             "id": "5a34-3a8d-4cb6-ffbb",
             "primary": false,
             "targetId": "4378-1827-4988-be4e"
+          },
+          {
+            "name": "Faction: Ynnari",
+            "id": "9790-dafc-69f7-72cd",
+            "primary": false,
+            "targetId": "9a21-190a-9d31-35d2"
           }
         ],
         "costs": [
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -56464,7 +56477,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 90
+                    "value": 95
                   },
                   {
                     "name": "Crusade Points",
@@ -57019,6 +57032,18 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Wasp Assault Walker",
+            "id": "d2ac-c809-4c1d-169d",
+            "primary": false,
+            "targetId": "c7bf-5189-ff4d-1104"
+          },
+          {
+            "name": "Aeldari",
+            "id": "2ea2-0129-62bb-6fa6",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
+          },
+          {
             "name": "Fly",
             "id": "01e0-c7c5-0696-235e",
             "primary": false,
@@ -57037,28 +57062,16 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Wasp Assault Walker",
-            "id": "d2ac-c809-4c1d-169d",
+            "name": "Faction: Asuryani",
+            "id": "72de-f3dc-8b8f-0c37",
             "primary": false,
-            "targetId": "c7bf-5189-ff4d-1104"
-          },
-          {
-            "name": "Aeldari",
-            "id": "2ea2-0129-62bb-6fa6",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
+            "targetId": "4378-1827-4988-be4e"
           },
           {
             "name": "Faction: Ynnari",
             "id": "f5f6-3baf-3f6c-8219",
             "primary": false,
             "targetId": "9a21-190a-9d31-35d2"
-          },
-          {
-            "name": "Faction: Asuryani",
-            "id": "72de-f3dc-8b8f-0c37",
-            "primary": false,
-            "targetId": "4378-1827-4988-be4e"
           }
         ],
         "costs": [
@@ -58394,6 +58407,12 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
+            "name": "Vehicle",
+            "id": "a5ae-19c4-6f6c-efb6",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Frame",
             "id": "ad03-c1cd-240a-dc53",
             "primary": false,
@@ -58406,22 +58425,16 @@
             "targetId": "0d25-fa16-f1a1-c646"
           },
           {
-            "name": "Fly",
-            "id": "34d2-1a3d-78d7-3098",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Vehicle",
-            "id": "a5ae-19c4-6f6c-efb6",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Aeldari",
             "id": "ca6c-8bff-0c3b-9868",
             "primary": false,
             "targetId": "19a4-1345-41af-6add"
+          },
+          {
+            "name": "Fly",
+            "id": "34d2-1a3d-78d7-3098",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Transport",
@@ -58430,16 +58443,16 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Faction: Ynnari",
-            "id": "3531-a8b2-938f-8dcc",
-            "primary": false,
-            "targetId": "9a21-190a-9d31-35d2"
-          },
-          {
             "name": "Faction: Asuryani",
             "id": "ee3f-9244-d739-b609",
             "primary": false,
             "targetId": "4378-1827-4988-be4e"
+          },
+          {
+            "name": "Faction: Ynnari",
+            "id": "3531-a8b2-938f-8dcc",
+            "primary": false,
+            "targetId": "9a21-190a-9d31-35d2"
           }
         ],
         "costs": [
@@ -58562,7 +58575,7 @@
             "characteristics": [
               {
                 "name": "Capacity",
-                "$text": "This model has a transport capacity of 12 AELDARI INFANTRY models. It cannot transport JUMP PACK models, and it cannot transport YNNARI models (excluding ASURYANI/YVRAINE/THE VISARCH models). Each WRAITH CONSTRUCT model takes up the space of 2 models.",
+                "$text": "This model has a transport capacity of 12 AELDARI INFANTRY models. It cannot transport JUMP PACK models, and it cannot transport YNNARI models (excluding ASURYANI/YVRAINE/THE VISARCH models). Each WRAITH CONSTRUCT model takes the space of 2 models.",
                 "typeId": "30f2-be70-861d-1b84"
               }
             ]
@@ -59497,6 +59510,12 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
+            "name": "Frame",
+            "id": "2975-4cd8-8384-7242",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
             "name": "Aeldari",
             "id": "b24a-3010-aa10-cc4b",
             "primary": false,
@@ -59509,22 +59528,16 @@
             "targetId": "bebc-d868-7b21-d33d"
           },
           {
-            "name": "Frame",
-            "id": "2975-4cd8-8384-7242",
+            "name": "Faction: Ynnari",
+            "id": "b981-0cc3-72e0-e5f6",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "9a21-190a-9d31-35d2"
           },
           {
             "name": "Faction: Asuryani",
             "id": "8d4d-ee75-5488-6c51",
             "primary": false,
             "targetId": "4378-1827-4988-be4e"
-          },
-          {
-            "name": "Faction: Ynnari",
-            "id": "b981-0cc3-72e0-e5f6",
-            "primary": false,
-            "targetId": "9a21-190a-9d31-35d2"
           }
         ],
         "costs": [
@@ -59773,16 +59786,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Mounted",
-            "id": "b666-f197-9c0c-b035",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
             "name": "Aeldari",
             "id": "fbb6-5e86-4331-e715",
             "primary": false,
             "targetId": "19a4-1345-41af-6add"
+          },
+          {
+            "name": "Windriders",
+            "id": "1a05-84f9-2a23-bb99",
+            "primary": false,
+            "targetId": "98b6-8393-0f98-26a4"
           },
           {
             "name": "Fly",
@@ -59791,10 +59804,10 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Windriders",
-            "id": "1a05-84f9-2a23-bb99",
-            "primary": false,
-            "targetId": "98b6-8393-0f98-26a4"
+            "name": "Mounted",
+            "id": "b666-f197-9c0c-b035",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Faction: Ynnari",
@@ -60387,10 +60400,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "bb56-c4c5-bf61-8f05",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Wraith Construct",
+            "id": "dd29-d6de-0e86-05f5",
+            "primary": false,
+            "targetId": "4f1d-fe9c-65f0-13f6"
           },
           {
             "name": "Aeldari",
@@ -60399,10 +60412,10 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Wraith Construct",
-            "id": "dd29-d6de-0e86-05f5",
-            "primary": false,
-            "targetId": "4f1d-fe9c-65f0-13f6"
+            "name": "Infantry",
+            "id": "bb56-c4c5-bf61-8f05",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Wraithblades",
@@ -60744,6 +60757,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Infantry",
+            "id": "8f27-797d-9de5-eeaf",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Aeldari",
             "id": "c532-ce80-27ee-3b7f",
             "primary": false,
@@ -60754,12 +60773,6 @@
             "id": "50fa-1faf-b529-8c3e",
             "primary": false,
             "targetId": "4f1d-fe9c-65f0-13f6"
-          },
-          {
-            "name": "Infantry",
-            "id": "8f27-797d-9de5-eeaf",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Wraithguard",
@@ -61131,22 +61144,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Wraithknight",
-            "id": "b308-cebe-d98a-4859",
+            "name": "Titanic",
+            "id": "6c78-41f5-4298-ce18",
             "primary": false,
-            "targetId": "d029-726c-a01b-b686"
+            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Monster",
             "id": "0d50-e0d9-9035-4aa9",
             "primary": true,
             "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
-            "name": "Titanic",
-            "id": "6c78-41f5-4298-ce18",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Towering",
@@ -61171,6 +61178,12 @@
             "id": "445c-5fdf-35c3-b9c6",
             "primary": false,
             "targetId": "4f1d-fe9c-65f0-13f6"
+          },
+          {
+            "name": "Wraithknight",
+            "id": "b308-cebe-d98a-4859",
+            "primary": false,
+            "targetId": "d029-726c-a01b-b686"
           },
           {
             "name": "Faction: Asuryani",
@@ -61597,10 +61610,10 @@
             "type": "rule"
           },
           {
-            "name": "Point-blank Devastation",
-            "id": "68e8-e593-a727-9952",
+            "name": "Relentless Fusillade",
+            "id": "adcf-ae37-edd0-4c70",
             "hidden": false,
-            "targetId": "3853-6492-1fbd-1eae",
+            "targetId": "9cd4-97dd-0656-671e",
             "type": "rule"
           }
         ],
@@ -62012,24 +62025,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Aeldari",
-            "id": "9f6e-e4c2-3d70-d28a",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
-          },
-          {
-            "name": "Monster",
-            "id": "34e8-517b-d1e3-6e5e",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
-            "name": "Titanic",
-            "id": "84fc-0ce7-821d-c31d",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
             "name": "Wraithknight with Ghostglaive",
             "id": "5ed4-a0ef-e038-5752",
             "primary": false,
@@ -62048,10 +62043,28 @@
             "targetId": "6dda-e157-334d-e93a"
           },
           {
+            "name": "Aeldari",
+            "id": "9f6e-e4c2-3d70-d28a",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
+          },
+          {
             "name": "Towering",
             "id": "7eac-2ebf-416f-4352",
             "primary": false,
             "targetId": "d666-e2c9-b6cc-5716"
+          },
+          {
+            "name": "Monster",
+            "id": "34e8-517b-d1e3-6e5e",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
+            "name": "Titanic",
+            "id": "84fc-0ce7-821d-c31d",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Faction: Asuryani",
@@ -62338,8 +62351,8 @@
             ]
           },
           {
-            "name": "Titanic ghostglaive - strike",
-            "id": "835d-9a7c-78f2-c49f",
+            "name": "Titanic Ghostglaive",
+            "id": "03fd-ce2b-a2a4-d7db",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -62351,7 +62364,7 @@
               },
               {
                 "name": "A",
-                "$text": "5",
+                "$text": "8",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -62361,7 +62374,7 @@
               },
               {
                 "name": "S",
-                "$text": "16",
+                "$text": "14",
                 "typeId": "ab33-d393-96ce-ccba"
               },
               {
@@ -62371,56 +62384,12 @@
               },
               {
                 "name": "D",
-                "$text": "6",
+                "$text": "5",
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
                 "name": "Keywords",
-                "$text": "-",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
-            "name": "Titanic ghostglaive - sweep",
-            "id": "c00d-e849-ac47-5ca8",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "15",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "3+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "8",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "-2",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "2",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "-",
+                "$text": "CLEAVE 2, DEVASTATING WOUNDS",
                 "typeId": "893f-9000-ccf7-648e"
               }
             ]
@@ -62713,22 +62682,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Wraithlord",
-            "id": "d755-dfcc-da78-081b",
-            "primary": false,
-            "targetId": "50f6-00b8-55ac-2b46"
-          },
-          {
-            "name": "Wraith Construct",
-            "id": "ecf7-2d7d-b590-0d24",
-            "primary": false,
-            "targetId": "4f1d-fe9c-65f0-13f6"
-          },
-          {
-            "name": "Walker",
-            "id": "28be-f728-c5bf-543f",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "name": "Monster",
+            "id": "6e99-8f55-4ab7-87ea",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Aeldari",
@@ -62737,10 +62694,22 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Monster",
-            "id": "6e99-8f55-4ab7-87ea",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
+            "name": "Walker",
+            "id": "28be-f728-c5bf-543f",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Wraith Construct",
+            "id": "ecf7-2d7d-b590-0d24",
+            "primary": false,
+            "targetId": "4f1d-fe9c-65f0-13f6"
+          },
+          {
+            "name": "Wraithlord",
+            "id": "d755-dfcc-da78-081b",
+            "primary": false,
+            "targetId": "50f6-00b8-55ac-2b46"
           },
           {
             "name": "Faction: Asuryani",
@@ -63620,10 +63589,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Walker",
-            "id": "97ea-8163-c60c-96e0",
+            "name": "Psyker",
+            "id": "2f0a-3094-d4e7-a655",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
+            "name": "Monster",
+            "id": "0aca-6a69-8023-d6be",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Wraithseer",
@@ -63638,22 +63613,16 @@
             "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Psyker",
-            "id": "2f0a-3094-d4e7-a655",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
             "name": "Wraith Construct",
             "id": "1564-5674-0831-9dde",
             "primary": false,
             "targetId": "4f1d-fe9c-65f0-13f6"
           },
           {
-            "name": "Monster",
-            "id": "0aca-6a69-8023-d6be",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
+            "name": "Walker",
+            "id": "97ea-8163-c60c-96e0",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Faction: Ynnari",
@@ -64629,6 +64598,12 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Infantry",
+            "id": "4ca3-1925-f274-d22c",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Archon",
             "id": "1724-5ce1-beb9-ac87",
             "primary": false,
@@ -64639,12 +64614,6 @@
             "id": "fdac-b297-2ba2-6bbc",
             "primary": false,
             "targetId": "19a4-1345-41af-6add"
-          },
-          {
-            "name": "Infantry",
-            "id": "4ca3-1925-f274-d22c",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Ynnari Archon",
@@ -65226,12 +65195,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Incubi",
-            "id": "de1f-e29e-633b-514e",
-            "primary": false,
-            "targetId": "b184-4a10-aacd-b634"
-          },
-          {
             "name": "Infantry",
             "id": "21c9-8d3e-a94d-06c1",
             "primary": true,
@@ -65242,6 +65205,12 @@
             "id": "397e-5ece-6229-b6df",
             "primary": false,
             "targetId": "19a4-1345-41af-6add"
+          },
+          {
+            "name": "Incubi",
+            "id": "de1f-e29e-633b-514e",
+            "primary": false,
+            "targetId": "b184-4a10-aacd-b634"
           },
           {
             "name": "Ynnari Incubi",
@@ -65425,7 +65394,7 @@
               },
               {
                 "name": "A",
-                "$text": "4",
+                "$text": "3",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -65435,7 +65404,7 @@
               },
               {
                 "name": "S",
-                "$text": "5",
+                "$text": "4",
                 "typeId": "ab33-d393-96ce-ccba"
               },
               {
@@ -65484,7 +65453,7 @@
               },
               {
                 "name": "AP",
-                "$text": "-2",
+                "$text": "-1",
                 "typeId": "41a0-1301-112a-e2f2"
               },
               {
@@ -65829,7 +65798,7 @@
                           },
                           {
                             "name": "S",
-                            "$text": "5",
+                            "$text": "4",
                             "typeId": "ab33-d393-96ce-ccba"
                           },
                           {
@@ -67177,6 +67146,18 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
+            "name": "Fly",
+            "id": "9beb-9851-faf3-f273",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Transport",
+            "id": "da32-8700-4501-8c8d",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
             "name": "Aeldari",
             "id": "385f-b636-7a3e-7920",
             "primary": false,
@@ -67189,28 +67170,16 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Transport",
-            "id": "da32-8700-4501-8c8d",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
-            "name": "Raider",
-            "id": "182f-5996-0043-21d6",
-            "primary": false,
-            "targetId": "d9f5-370a-1619-d529"
-          },
-          {
             "name": "Frame",
             "id": "fe19-3eb1-c91c-ff53",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Fly",
-            "id": "9beb-9851-faf3-f273",
+            "name": "Raider",
+            "id": "182f-5996-0043-21d6",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "d9f5-370a-1619-d529"
           },
           {
             "name": "Ynnari Raider",
@@ -68692,12 +68661,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Aeldari",
-            "id": "b6d4-96c6-781d-110a",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
-          },
-          {
             "name": "Succubus",
             "id": "bdcc-d56f-77d4-9aa0",
             "primary": false,
@@ -68708,6 +68671,12 @@
             "id": "9723-6a35-7a9a-40ad",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Aeldari",
+            "id": "b6d4-96c6-781d-110a",
+            "primary": false,
+            "targetId": "19a4-1345-41af-6add"
           },
           {
             "name": "Ynnari Succubus",
@@ -69249,16 +69218,10 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Transport",
-            "id": "5242-6011-3a92-7518",
+            "name": "Venom",
+            "id": "f114-5dcd-4150-0e89",
             "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
-            "name": "Aeldari",
-            "id": "60b7-781b-7054-f8a1",
-            "primary": false,
-            "targetId": "19a4-1345-41af-6add"
+            "targetId": "7907-89ce-758a-cff4"
           },
           {
             "name": "Vehicle",
@@ -69267,22 +69230,28 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Venom",
-            "id": "f114-5dcd-4150-0e89",
+            "name": "Aeldari",
+            "id": "60b7-781b-7054-f8a1",
             "primary": false,
-            "targetId": "7907-89ce-758a-cff4"
+            "targetId": "19a4-1345-41af-6add"
           },
           {
-            "name": "Frame",
-            "id": "dffe-6156-4901-f84d",
+            "name": "Transport",
+            "id": "5242-6011-3a92-7518",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Fly",
             "id": "1c79-ddfe-6c37-ab90",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Frame",
+            "id": "dffe-6156-4901-f84d",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Ynnari Venom",
@@ -69843,6 +69812,12 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
+            "name": "Wyches",
+            "id": "e3c8-78c3-6215-01bb",
+            "primary": false,
+            "targetId": "9376-08b3-414a-2d55"
+          },
+          {
             "name": "Grenades",
             "id": "dc06-b311-304b-b54a",
             "primary": false,
@@ -69853,12 +69828,6 @@
             "id": "ff74-1548-33d9-656f",
             "primary": false,
             "targetId": "19a4-1345-41af-6add"
-          },
-          {
-            "name": "Wyches",
-            "id": "e3c8-78c3-6215-01bb",
-            "primary": false,
-            "targetId": "9376-08b3-414a-2d55"
           },
           {
             "name": "Ynnari Wyches",
@@ -70345,18 +70314,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Psyker",
-            "id": "cc19-097a-8423-2d05",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
-            "name": "Yvraine",
-            "id": "4291-8adc-8679-df3d",
-            "primary": false,
-            "targetId": "90c7-cf52-b9d0-acd4"
-          },
-          {
             "name": "Aeldari",
             "id": "d9a7-55df-8fbc-3480",
             "primary": false,
@@ -70373,6 +70330,18 @@
             "id": "eb3c-06f8-42f1-a3f3",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Yvraine",
+            "id": "4291-8adc-8679-df3d",
+            "primary": false,
+            "targetId": "90c7-cf52-b9d0-acd4"
+          },
+          {
+            "name": "Psyker",
+            "id": "cc19-097a-8423-2d05",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Faction: Ynnari",
@@ -70916,15 +70885,15 @@
                 ]
               },
               {
-                "name": "Stratagem: LAYERED WARDS (1CP)",
-                "id": "3a80-537e-d121-41f1",
+                "name": "Stratagem: SOULSIGHT (1CP)",
+                "id": "f36c-03aa-1d29-788e",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Armoured Warhost Stratagem | Either player's turn | Any phase]\nWHEN: Any phase, when a friendly AELDARI VEHICLE unit suffers a mortal wound.\n\nTARGET: That AELDARI VEHICLE unit.\n\nEFFECT: Your unit has Feel No Pain 5+ against mortal wounds.",
+                    "$text": "[Armoured Warhost Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase, when a friendly AELDARI VEHICLE unit is selected to shoot.\n\nTARGET: That AELDARI VEHICLE unit.\n\nEFFECT: Your unit's attacks can re-roll:\n\n- One hit roll.\n- One wound roll.\n- One damage roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -70944,15 +70913,15 @@
                 ]
               },
               {
-                "name": "Stratagem: SOULSIGHT (1CP)",
-                "id": "f36c-03aa-1d29-788e",
+                "name": "Stratagem: LAYERED WARDS (1CP)",
+                "id": "3a80-537e-d121-41f1",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Armoured Warhost Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase, when a friendly AELDARI VEHICLE unit is selected to shoot.\n\nTARGET: That AELDARI VEHICLE unit.\n\nEFFECT: Your unit's attacks can re-roll:\n\n- One hit roll.\n- One wound roll.\n- One damage roll.",
+                    "$text": "[Armoured Warhost Stratagem | Either player's turn | Any phase]\nWHEN: Any phase, when a friendly AELDARI VEHICLE unit suffers a mortal wound.\n\nTARGET: That AELDARI VEHICLE unit.\n\nEFFECT: Your unit has Feel No Pain 5+ against mortal wounds.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -71057,15 +71026,15 @@
                 ]
               },
               {
-                "name": "Stratagem: PRETERNATURAL PRECISION (1CP)",
-                "id": "87c4-4098-77cd-0568",
+                "name": "Stratagem: DOOM INESCAPABLE (1CP)",
+                "id": "180e-51e0-72ee-26ad",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Aspect Host - Battle Tactic Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One Aspect Warriors unit from your army that has not been selected to shoot this phase.\n\nEFFECT: Each time you use this Stratagem, you can remove one Aspect Shrine token your unit has (see datasheets). Then, select one of the following abilities, or select two of the following abilities if you removed an Aspect Shrine token during this usage of this Stratagem: [IGNORES COVER], [LETHAL HITS], [SUSTAINED HITS 1]. Until the end of the phase, ranged weapons equipped by models in your unit have the selected abilities.",
+                    "$text": "[Aspect Host - Battle Tactic Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One Avatar of Khaine model from your army that has not been selected to shoot this phase.\n\nEFFECT: Until the end of the phase, your model's Wailing Doom ranged weapon has a Range characteristic of 18\" and a Damage characteristic of 8.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -71085,15 +71054,29 @@
                 ]
               },
               {
-                "name": "Stratagem: DOOM INESCAPABLE (1CP)",
-                "id": "180e-51e0-72ee-26ad",
+                "name": "Stratagem: PRETERNATURAL PRECISION (1CP)",
+                "id": "87c4-4098-77cd-0568",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Aspect Host - Battle Tactic Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One Avatar of Khaine model from your army that has not been selected to shoot this phase.\n\nEFFECT: Until the end of the phase, your model's Wailing Doom ranged weapon has a Range characteristic of 18\" and a Damage characteristic of 8.",
+                    "$text": "[Aspect Host - Battle Tactic Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One Aspect Warriors unit from your army that has not been selected to shoot this phase.\n\nEFFECT: Each time you use this Stratagem, you can remove one Aspect Shrine token your unit has (see datasheets). Then, select one of the following abilities, or select two of the following abilities if you removed an Aspect Shrine token during this usage of this Stratagem: [IGNORES COVER], [LETHAL HITS], [SUSTAINED HITS 1]. Until the end of the phase, ranged weapons equipped by models in your unit have the selected abilities.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: SKYBORNE SANCTUARY (1CP)",
+                "id": "a654-11ca-1708-57f6",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Aspect Host - Strategic Ploy Stratagem | Either player's turn | Fight phase]\nWHEN: End of the Fight phase.\n\nTARGET: One unengaged ASURYANI unit from your army that was eligible to fight this phase and one friendly TRANSPORT it is able to embark within.\n\nEFFECT: If your ASURYANI unit is wholly within 6\" of that TRANSPORT, it can embark within it.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -71122,20 +71105,6 @@
                   {
                     "name": "Description",
                     "$text": "[Aspect Host - Strategic Ploy Stratagem | Opponent's turn | Movement phase]\nWHEN: Your opponent's Movement phase, just after an enemy unit (excluding MONSTERS and VEHICLES) is selected to Fall Back.\n\nTARGET: One Aspect Warriors or Avatar of Khaine unit from your army that is within Engagement Range of that enemy unit.\n\nEFFECT: All models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
-                "name": "Stratagem: SKYBORNE SANCTUARY (1CP)",
-                "id": "a654-11ca-1708-57f6",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Aspect Host - Strategic Ploy Stratagem | Either player's turn | Fight phase]\nWHEN: End of the Fight phase.\n\nTARGET: One unengaged ASURYANI unit from your army that was eligible to fight this phase and one friendly TRANSPORT it is able to embark within.\n\nEFFECT: If your ASURYANI unit is wholly within 6\" of that TRANSPORT, it can embark within it.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -71254,15 +71223,15 @@
                 ]
               },
               {
-                "name": "Stratagem: VENGEFUL SORROW (1CP)",
-                "id": "3d9f-9ab4-c4fc-fc5e",
+                "name": "Stratagem: OUTCAST AMBUSH (1CP)",
+                "id": "3735-f480-3d4c-80b3",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Corsair Coterie - Strategic Ploy Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has shot.\n\nTARGET: One AELDARI INFANTRY unit from your army, if one or more models in that unit were destroyed as a result of those attacks, and if that AELDARI unit is neither Battle-shocked nor within Engagement Range of one or more enemy units.\n\nEFFECT: Your unit can make a surge move of up to D6+1\".",
+                    "$text": "[Corsair Coterie - Strategic Ploy Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One Rangers or Shroud Runners unit from your army that has not been selected to shoot this phase.\n\nEFFECT: Until the end of the phase, ranged weapons equipped by models in your unit have the [IGNORES COVER] and [RAPID FIRE 1] abilities, and until the end of the phase, improve the Armour Penetration characteristic of those weapons by 1.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -71282,20 +71251,6 @@
                 ]
               },
               {
-                "name": "Stratagem: CLOAK AND SHADOW (1CP)",
-                "id": "8c93-5294-78c6-a3eb",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Corsair Coterie - Strategic Ploy Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has selected its targets.\n\nTARGET: One Aeldari Infantry unit from your army that is within range of an objective marker that you control and that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, models in your unit have the Stealth ability and your unit can only be selected as the target of a ranged attack if the attacking model is within 18\".",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: INTO THE BREACH (1CP)",
                 "id": "4ee9-90c3-6451-9046",
                 "hidden": false,
@@ -71310,15 +71265,29 @@
                 ]
               },
               {
-                "name": "Stratagem: OUTCAST AMBUSH (1CP)",
-                "id": "3735-f480-3d4c-80b3",
+                "name": "Stratagem: VENGEFUL SORROW (1CP)",
+                "id": "3d9f-9ab4-c4fc-fc5e",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Corsair Coterie - Strategic Ploy Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One Rangers or Shroud Runners unit from your army that has not been selected to shoot this phase.\n\nEFFECT: Until the end of the phase, ranged weapons equipped by models in your unit have the [IGNORES COVER] and [RAPID FIRE 1] abilities, and until the end of the phase, improve the Armour Penetration characteristic of those weapons by 1.",
+                    "$text": "[Corsair Coterie - Strategic Ploy Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has shot.\n\nTARGET: One AELDARI INFANTRY unit from your army, if one or more models in that unit were destroyed as a result of those attacks, and if that AELDARI unit is neither Battle-shocked nor within Engagement Range of one or more enemy units.\n\nEFFECT: Your unit can make a surge move of up to D6+1\".",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: CLOAK AND SHADOW (1CP)",
+                "id": "8c93-5294-78c6-a3eb",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Corsair Coterie - Strategic Ploy Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has selected its targets.\n\nTARGET: One Aeldari Infantry unit from your army that is within range of an objective marker that you control and that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, models in your unit have the Stealth ability and your unit can only be selected as the target of a ranged attack if the attacking model is within 18\".",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -71409,20 +71378,6 @@
                 ]
               },
               {
-                "name": "Stratagem: EMISSARIES OF YNNEAD (1CP)",
-                "id": "c71e-938c-6703-5a54",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Devoted of Ynnead - Battle Tactic Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, just after a Ynnari Infantry unit from your army has selected its targets.\n\nTARGET: That YNNARI INFANTRY unit.\n\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, re-roll a Hit roll of 1. If your unit is below its Starting Strength, you can re-roll the Hit roll instead.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: MACABRE RESILIENCE (1CP)",
                 "id": "d32b-14f1-f812-23f6",
                 "hidden": false,
@@ -71451,7 +71406,21 @@
                 ]
               },
               {
-                "name": "Stratagem: PARTING THE VEIL (2CP)",
+                "name": "Stratagem: EMISSARIES OF YNNEAD (1CP)",
+                "id": "c71e-938c-6703-5a54",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Devoted of Ynnead - Battle Tactic Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, just after a Ynnari Infantry unit from your army has selected its targets.\n\nTARGET: That YNNARI INFANTRY unit.\n\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, re-roll a Hit roll of 1. If your unit is below its Starting Strength, you can re-roll the Hit roll instead.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: PARTING THE VEIL (1CP)",
                 "id": "10cc-e965-8cee-a010",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
@@ -71761,20 +71730,6 @@
                 ]
               },
               {
-                "name": "Stratagem: EXIT THE STAGE (1CP)",
-                "id": "101a-692a-0f12-55a6",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Fateful Performance Stratagem | Opponent's turn | Fight phase]\nWHEN: End of your opponent's Fight phase.\n\nTARGET: One friendly unengaged HARLEQUINS unit.\n\nEFFECT: Place your unit in strategic reserves",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: DECEPTIVE FEINT (1CP)",
                 "id": "a34d-f6d7-76a9-835a",
                 "hidden": false,
@@ -71798,6 +71753,20 @@
                   {
                     "name": "Description",
                     "$text": "[Fateful Performance Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, when an enemy unit targets a friendly HARLEQUINS unit.\n\nTARGET: That HARLEQUINS unit.\n\nEFFECT: When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6:\n\n- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: EXIT THE STAGE (1CP)",
+                "id": "101a-692a-0f12-55a6",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Fateful Performance Stratagem | Opponent's turn | Fight phase]\nWHEN: End of your opponent's Fight phase.\n\nTARGET: One friendly unengaged HARLEQUINS unit.\n\nEFFECT: Place your unit in strategic reserves",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -71888,29 +71857,15 @@
                 ]
               },
               {
-                "name": "Stratagem: STAGED DEATH (1CP)",
-                "id": "fbde-3575-6d08-d337",
+                "name": "Stratagem: TRICKSTERS' RETORT (1CP)",
+                "id": "f5aa-1d78-353b-8d0d",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Ghosts of the Webway - Strategic Ploy Stratagem | Either player's turn | Any phase]\nWHEN: Any phase.\n\nTARGET: One Harlequins Character model from your army that was just destroyed. You can use this Stratagem on that model even though it was just destroyed.\n\nEFFECT: At the end of the phase, set your model back up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with half of its starting number of wounds remaining.\n\nRESTRICTIONS: Each model can only be targeted with this Stratagem once per battle.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
-                "name": "Stratagem: EXIT THE STAGE (1CP)",
-                "id": "7466-da67-9cfb-1cad",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Ghosts of the Webway - Strategic Ploy Stratagem | Opponent's turn | Fight phase]\nWHEN: End of your opponent's Fight phase.\n\nTARGET: One Harlequins unit from your army that is not within Engagement Range of one or more enemy units.\n\nEFFECT: Remove your unit from the battlefield and place it into Strategic Reserves.",
+                    "$text": "[Ghosts of the Webway - Strategic Ploy Stratagem | Opponent's turn | Movement phase]\nWHEN: Your opponent's Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.\n\nTARGET: One Troupe unit from your army that is within 8\" of that enemy unit.\n\nEFFECT: Your unit can make a Normal move of up to 6\".",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -71930,15 +71885,15 @@
                 ]
               },
               {
-                "name": "Stratagem: TRICKSTERS' RETORT (1CP)",
-                "id": "f5aa-1d78-353b-8d0d",
+                "name": "Stratagem: STAGED DEATH (1CP)",
+                "id": "fbde-3575-6d08-d337",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Ghosts of the Webway - Strategic Ploy Stratagem | Opponent's turn | Movement phase]\nWHEN: Your opponent's Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.\n\nTARGET: One Troupe unit from your army that is within 8\" of that enemy unit.\n\nEFFECT: Your unit can make a Normal move of up to 6\".",
+                    "$text": "[Ghosts of the Webway - Strategic Ploy Stratagem | Either player's turn | Any phase]\nWHEN: Any phase.\n\nTARGET: One Harlequins Character model from your army that was just destroyed. You can use this Stratagem on that model even though it was just destroyed.\n\nEFFECT: At the end of the phase, set your model back up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with half of its starting number of wounds remaining.\n\nRESTRICTIONS: Each model can only be targeted with this Stratagem once per battle.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -71953,6 +71908,20 @@
                   {
                     "name": "Description",
                     "$text": "[Ghosts of the Webway - Strategic Ploy Stratagem | Your turn | Movement phase]\nWHEN: Your Movement phase, just after a Harlequins unit from your army Falls Back.\n\nTARGET: That HARLEQUINS unit.\n\nEFFECT: Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: EXIT THE STAGE (1CP)",
+                "id": "7466-da67-9cfb-1cad",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Ghosts of the Webway - Strategic Ploy Stratagem | Opponent's turn | Fight phase]\nWHEN: End of your opponent's Fight phase.\n\nTARGET: One Harlequins unit from your army that is not within Engagement Range of one or more enemy units.\n\nEFFECT: Remove your unit from the battlefield and place it into Strategic Reserves.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -72057,20 +72026,6 @@
                 ]
               },
               {
-                "name": "Stratagem: VAUL'S VENGEANCE (1CP)",
-                "id": "ef9f-2112-10fd-1ece",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Guardian Battlehost - Battle Tactic Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: Your opponent's Shooting phase or the Fight phase, just after an enemy unit destroys a Dire Avengers or Guardians unit from your army.\n\nTARGET: One War Walkers unit from your army.\n\nEFFECT: After that enemy unit has finished making its attacks, your unit can shoot as if it were your Shooting phase, but when resolving those attacks, it can only target that enemy unit (and only if it is an eligible target).\n\nRESTRICTIONS: You can only use this Stratagem once per battle round.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: SHIELD NODES (1CP)",
                 "id": "f0a4-b0e4-b2b3-d75e",
                 "hidden": false,
@@ -72080,6 +72035,20 @@
                   {
                     "name": "Description",
                     "$text": "[Guardian Battlehost - Battle Tactic Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: Your opponent's Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\nTARGET: One Dire Avengers or Guardians unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: If your unit is within range of one or more objective markers, until the end of the phase, each time an attack targets your unit, subtract 1 from the Wound roll.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: VAUL'S VENGEANCE (1CP)",
+                "id": "ef9f-2112-10fd-1ece",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Guardian Battlehost - Battle Tactic Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: Your opponent's Shooting phase or the Fight phase, just after an enemy unit destroys a Dire Avengers or Guardians unit from your army.\n\nTARGET: One War Walkers unit from your army.\n\nEFFECT: After that enemy unit has finished making its attacks, your unit can shoot as if it were your Shooting phase, but when resolving those attacks, it can only target that enemy unit (and only if it is an eligible target).\n\nRESTRICTIONS: You can only use this Stratagem once per battle round.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -72113,20 +72082,6 @@
                 ]
               },
               {
-                "name": "Stratagem: COST OF VICTORY (1CP)",
-                "id": "1776-d25e-9fd9-6d63",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Guardian Battlehost - Strategic Ploy Stratagem | Opponent's turn | Fight phase]\nWHEN: End of your opponent's Fight phase.\n\nTARGET: One Guardians unit from your army.\n\nEFFECT: If your unit is not within Engagement Range of one or more enemy units, remove it from the battlefield and place it into Strategic Reserves. When doing so, return every destroyed GUARDIANS model to your unit.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: TIME TO STRIKE (1CP)",
                 "id": "26c1-0b57-2526-d4f9",
                 "hidden": false,
@@ -72136,6 +72091,20 @@
                   {
                     "name": "Description",
                     "$text": "[Guardian Battlehost - Strategic Ploy Stratagem | Your turn | Movement phase]\nWHEN: Your Movement phase.\n\nTARGET: One Storm Guardians unit from your army that has not been selected to move this phase.\n\nEFFECT: Until the end of the phase, each time your unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit. Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: COST OF VICTORY (1CP)",
+                "id": "1776-d25e-9fd9-6d63",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Guardian Battlehost - Strategic Ploy Stratagem | Opponent's turn | Fight phase]\nWHEN: End of your opponent's Fight phase.\n\nTARGET: One Guardians unit from your army.\n\nEFFECT: If your unit is not within Engagement Range of one or more enemy units, remove it from the battlefield and place it into Strategic Reserves. When doing so, return every destroyed GUARDIANS model to your unit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -72226,15 +72195,15 @@
                 ]
               },
               {
-                "name": "Stratagem: NOMADS OF THE HIDDEN WAY (1CP)",
-                "id": "a9ab-a027-1f2f-115c",
+                "name": "Stratagem: ELDRITCH SUPPRESSION (1CP)",
+                "id": "6241-570b-02a6-1b62",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Path of the Outcast Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase, when a friendly RANGERS/SHROUD RUNNERS unit has shot.\n\nTARGET: That RANGERS/SHROUD RUNNERS unit.\n\nEFFECT:\n\n- Your unit can make a normal move of up to D6\".\n- Your unit is not eligible to declare a charge or embark within a TRANSPORT until the end of the turn.",
+                    "$text": "[Path of the Outcast Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase, when a friendly RANGERS/SHROUD RUNNERS unit has shot.\n\nTARGET: That RANGERS/SHROUD RUNNERS unit.\n\nEFFECT: Select one enemy unit hit by those ranged attacks. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll if a model in that enemy unit was destroyed by those attacks.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -72254,15 +72223,15 @@
                 ]
               },
               {
-                "name": "Stratagem: ELDRITCH SUPPRESSION (1CP)",
-                "id": "6241-570b-02a6-1b62",
+                "name": "Stratagem: NOMADS OF THE HIDDEN WAY (1CP)",
+                "id": "a9ab-a027-1f2f-115c",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Path of the Outcast Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase, when a friendly RANGERS/SHROUD RUNNERS unit has shot.\n\nTARGET: That RANGERS/SHROUD RUNNERS unit.\n\nEFFECT: Select one enemy unit hit by those ranged attacks. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll if a model in that enemy unit was destroyed by those attacks.",
+                    "$text": "[Path of the Outcast Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase, when a friendly RANGERS/SHROUD RUNNERS unit has shot.\n\nTARGET: That RANGERS/SHROUD RUNNERS unit.\n\nEFFECT:\n\n- Your unit can make a normal move of up to D6\".\n- Your unit is not eligible to declare a charge or embark within a TRANSPORT until the end of the turn.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

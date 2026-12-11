@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 16,
+    "revision": 17,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -604,18 +604,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Infantry",
-            "id": "cee5-1cf9-6099-ca3f",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Character",
-            "id": "3e99-4a6e-e68f-1cf0",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
             "name": "Terminator",
             "id": "12d0-c97e-627d-5e74",
             "primary": false,
@@ -628,22 +616,34 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
+            "name": "Infantry",
+            "id": "cee5-1cf9-6099-ca3f",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Character",
+            "id": "3e99-4a6e-e68f-1cf0",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Arjac Rockfist",
             "id": "e734-4f4e-5feb-e676",
             "primary": false,
             "targetId": "8364-f349-fc53-99ed"
           },
           {
-            "name": "Faction: Adeptus Astartes",
-            "id": "01dc-c2ea-378f-cd5a",
-            "primary": false,
-            "targetId": "6e7-40c-58d9-e402"
-          },
-          {
             "name": "Faction: Space Wolves",
             "id": "e3d9-da3b-72ac-4073",
             "primary": false,
             "targetId": "a0d9-c115-2a-8330"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "01dc-c2ea-378f-cd5a",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
           }
         ],
         "costs": [
@@ -877,6 +877,15 @@
                 "type": "or",
                 "conditions": [
                   {
+                    "childId": "52c5-fc4d-0c7f-f5df",
+                    "childName": "Terminator Assault Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "4448-94ed-7bb6-8f1d",
                     "childName": "Wolf Guard Terminators",
                     "field": "selections",
@@ -888,15 +897,6 @@
                   {
                     "childId": "ad9a-eca9-7fee-a14e",
                     "childName": "Terminator Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "52c5-fc4d-0c7f-f5df",
-                    "childName": "Terminator Assault Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -972,10 +972,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Smoke",
-            "id": "2572-f75e-940e-7267",
+            "name": "Walker",
+            "id": "4257-05c0-9a81-4f33",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Imperium",
@@ -984,16 +984,22 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
+            "name": "Dreadnought",
+            "id": "13f2-1b24-9977-24e8",
+            "primary": false,
+            "targetId": "c97c-376-e2e0-1dd2"
+          },
+          {
+            "name": "Smoke",
+            "id": "2572-f75e-940e-7267",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
             "name": "Vehicle",
             "id": "3604-d36f-aca3-7720",
             "primary": false,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Walker",
-            "id": "4257-05c0-9a81-4f33",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Character",
@@ -1002,28 +1008,22 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Dreadnought",
-            "id": "13f2-1b24-9977-24e8",
-            "primary": false,
-            "targetId": "c97c-376-e2e0-1dd2"
-          },
-          {
             "name": "Bjorn The Fell-handed",
             "id": "4bcf-e21e-4fcb-acd0",
             "primary": false,
             "targetId": "7c93-9473-fe36-653a"
           },
           {
-            "name": "Faction: Space Wolves",
-            "id": "970b-0183-613f-d649",
-            "primary": false,
-            "targetId": "a0d9-c115-2a-8330"
-          },
-          {
             "name": "Faction: Adeptus Astartes",
             "id": "b66d-0eaf-4b2a-f031",
             "primary": false,
             "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Faction: Space Wolves",
+            "id": "970b-0183-613f-d649",
+            "primary": false,
+            "targetId": "a0d9-c115-2a-8330"
           }
         ],
         "costs": [
@@ -1656,16 +1656,16 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Infantry",
-            "id": "c719-888b-87de-25a3",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Explosives",
             "id": "b459-a58b-f510-1b25",
             "primary": false,
             "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Infantry",
+            "id": "c719-888b-87de-25a3",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Imperium",
@@ -2523,16 +2523,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Beasts",
-            "id": "11a2-7c3a-2b99-9cec",
-            "primary": false,
-            "targetId": "aea0-6d20-3af6-3f98"
-          },
-          {
             "name": "Imperium",
             "id": "b4f8-8980-11fb-119f",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Beasts",
+            "id": "11a2-7c3a-2b99-9cec",
+            "primary": false,
+            "targetId": "aea0-6d20-3af6-3f98"
           },
           {
             "name": "Fenrisian Wolves",
@@ -2547,16 +2547,16 @@
             "targetId": "1160-70ae-a862-b1a8"
           },
           {
-            "name": "Faction: Adeptus Astartes",
-            "id": "6ffc-81b6-5f50-39e7",
-            "primary": false,
-            "targetId": "6e7-40c-58d9-e402"
-          },
-          {
             "name": "Faction: Space Wolves",
             "id": "4156-8beb-8fcc-d5b3",
             "primary": false,
             "targetId": "a0d9-c115-2a-8330"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "6ffc-81b6-5f50-39e7",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
           }
         ],
         "costs": [
@@ -2940,6 +2940,12 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
+            "name": "Tacticus",
+            "id": "4175-64d7-dca7-ed89",
+            "primary": false,
+            "targetId": "b3a0-96c1-85b4-5c16"
+          },
+          {
             "name": "Infantry",
             "id": "4c7e-410a-aa9a-a068",
             "primary": false,
@@ -2956,12 +2962,6 @@
             "id": "f301-c544-b46c-7d54",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Tacticus",
-            "id": "4175-64d7-dca7-ed89",
-            "primary": false,
-            "targetId": "b3a0-96c1-85b4-5c16"
           },
           {
             "name": "Grey Hunters",
@@ -3834,12 +3834,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "d986-3400-8a65-64ab",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Techmarine",
             "id": "f97d-9ba7-2f86-3833",
             "primary": false,
@@ -3850,6 +3844,12 @@
             "id": "bf6a-ff3e-915c-34d7",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Infantry",
+            "id": "d986-3400-8a65-64ab",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Iron Priest",
@@ -4145,8 +4145,26 @@
                 "type": "or",
                 "conditions": [
                   {
+                    "childId": "77b8-763a-c760-4738",
+                    "childName": "Grey Hunters",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "ad93-d8a7-d79d-1fa7",
                     "childName": "Blood Claws",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "74cc-6c14-c5ff-e4a8",
+                    "childName": "Assault Intercessor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -4163,26 +4181,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "77b8-763a-c760-4738",
-                    "childName": "Grey Hunters",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "98e6-51d3-4cda-7093",
                     "childName": "Wolf Guard Headtakers",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "74cc-6c14-c5ff-e4a8",
-                    "childName": "Assault Intercessor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -4286,12 +4286,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Imperium",
-            "id": "6770-9011-ae66-bc59",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Infantry",
             "id": "7b9d-d052-ff92-7cc5",
             "primary": false,
@@ -4316,6 +4310,12 @@
             "targetId": "740a-892c-8958-defa"
           },
           {
+            "name": "Imperium",
+            "id": "6770-9011-ae66-bc59",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Logan Grimnar",
             "id": "727d-d49d-ef3e-35af",
             "primary": false,
@@ -4338,7 +4338,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 150
           },
           {
             "name": "Crusade Points",
@@ -4653,6 +4653,15 @@
                 "type": "or",
                 "conditions": [
                   {
+                    "childId": "ad9a-eca9-7fee-a14e",
+                    "childName": "Terminator Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "4448-94ed-7bb6-8f1d",
                     "childName": "Wolf Guard Terminators",
                     "field": "selections",
@@ -4664,15 +4673,6 @@
                   {
                     "childId": "52c5-fc4d-0c7f-f5df",
                     "childName": "Terminator Assault Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "ad9a-eca9-7fee-a14e",
-                    "childName": "Terminator Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -4755,28 +4755,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Walker",
-            "id": "1a46-812b-dd22-3424",
+            "name": "Vehicle",
+            "id": "d484-a019-e9af-d77f",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Dreadnought",
-            "id": "2d54-aa58-0e0a-5da9",
-            "primary": false,
-            "targetId": "c97c-376-e2e0-1dd2"
-          },
-          {
-            "name": "Character",
-            "id": "9511-1114-de9a-44aa",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Wulfen",
-            "id": "fefd-41ef-d8be-e598",
-            "primary": false,
-            "targetId": "1110-6649-408e-a971"
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Imperium",
@@ -4785,10 +4767,28 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Vehicle",
-            "id": "d484-a019-e9af-d77f",
+            "name": "Wulfen",
+            "id": "fefd-41ef-d8be-e598",
             "primary": false,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "1110-6649-408e-a971"
+          },
+          {
+            "name": "Character",
+            "id": "9511-1114-de9a-44aa",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Dreadnought",
+            "id": "2d54-aa58-0e0a-5da9",
+            "primary": false,
+            "targetId": "c97c-376-e2e0-1dd2"
+          },
+          {
+            "name": "Walker",
+            "id": "1a46-812b-dd22-3424",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Murderfang",
@@ -4797,16 +4797,16 @@
             "targetId": "372f-be4e-a268-6483"
           },
           {
-            "name": "Faction: Space Wolves",
-            "id": "aa6d-ceab-2193-d5a5",
-            "primary": false,
-            "targetId": "a0d9-c115-2a-8330"
-          },
-          {
             "name": "Faction: Adeptus Astartes",
             "id": "66a0-2fe7-e725-2be0",
             "primary": false,
             "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Faction: Space Wolves",
+            "id": "aa6d-ceab-2193-d5a5",
+            "primary": false,
+            "targetId": "a0d9-c115-2a-8330"
           }
         ],
         "costs": [
@@ -5127,6 +5127,12 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Imperium",
+            "id": "aa7e-b342-8289-effe",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Psyker",
             "id": "4c1e-a3fd-75ae-beec",
             "primary": false,
@@ -5139,10 +5145,10 @@
             "targetId": "b3a0-96c1-85b4-5c16"
           },
           {
-            "name": "Imperium",
-            "id": "aa7e-b342-8289-effe",
+            "name": "Character",
+            "id": "798c-bd8d-6178-89a0",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Infantry",
@@ -5151,28 +5157,22 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Character",
-            "id": "798c-bd8d-6178-89a0",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
             "name": "Njal Stormcaller",
             "id": "f8a5-823b-ca00-4cc2",
             "primary": false,
             "targetId": "9f34-575c-152f-dd19"
           },
           {
-            "name": "Faction: Adeptus Astartes",
-            "id": "d5bc-d170-447c-6073",
-            "primary": false,
-            "targetId": "6e7-40c-58d9-e402"
-          },
-          {
             "name": "Faction: Space Wolves",
             "id": "4486-52d9-4112-675c",
             "primary": false,
             "targetId": "a0d9-c115-2a-8330"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "d5bc-d170-447c-6073",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
           }
         ],
         "costs": [
@@ -5536,26 +5536,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "98e6-51d3-4cda-7093",
-                    "childName": "Wolf Guard Headtakers",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "0a32-9db3-bf00-24ac",
                     "childName": "Bladeguard Veteran Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "ad93-d8a7-d79d-1fa7",
-                    "childName": "Blood Claws",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -5581,8 +5563,26 @@
                     "value": 1
                   },
                   {
+                    "childId": "98e6-51d3-4cda-7093",
+                    "childName": "Wolf Guard Headtakers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "77b8-763a-c760-4738",
                     "childName": "Grey Hunters",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ad93-d8a7-d79d-1fa7",
+                    "childName": "Blood Claws",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -5651,10 +5651,22 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Tacticus",
+            "id": "32e1-082b-90f3-ffbc",
+            "primary": false,
+            "targetId": "b3a0-96c1-85b4-5c16"
+          },
+          {
             "name": "Imperium",
             "id": "cf5b-7713-94e2-441d",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Explosives",
+            "id": "aca3-e514-179b-50fd",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Character",
@@ -5673,18 +5685,6 @@
             "id": "364d-975a-45c3-675a",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Tacticus",
-            "id": "32e1-082b-90f3-ffbc",
-            "primary": false,
-            "targetId": "b3a0-96c1-85b4-5c16"
-          },
-          {
-            "name": "Explosives",
-            "id": "aca3-e514-179b-50fd",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Ragnar Blackmane",
@@ -5936,8 +5936,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "ad93-d8a7-d79d-1fa7",
-                    "childName": "Blood Claws",
+                    "childId": "98e6-51d3-4cda-7093",
+                    "childName": "Wolf Guard Headtakers",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -5945,8 +5945,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "98e6-51d3-4cda-7093",
-                    "childName": "Wolf Guard Headtakers",
+                    "childId": "ad93-d8a7-d79d-1fa7",
+                    "childName": "Blood Claws",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -6022,16 +6022,16 @@
             "targetId": "14a0-40c9-2748-ae6e"
           },
           {
-            "name": "Imperium",
-            "id": "40dc-78f8-cc53-5edd",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Explosives",
             "id": "e4ea-d765-68f1-4458",
             "primary": false,
             "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Imperium",
+            "id": "40dc-78f8-cc53-5edd",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Thunderwolf Cavalry",
@@ -6040,16 +6040,16 @@
             "targetId": "a128-cdcd-5ed0-58be"
           },
           {
-            "name": "Faction: Adeptus Astartes",
-            "id": "0f0f-381d-e1c1-f07c",
-            "primary": false,
-            "targetId": "6e7-40c-58d9-e402"
-          },
-          {
             "name": "Faction: Space Wolves",
             "id": "60ae-633a-07e9-e9bb",
             "primary": false,
             "targetId": "a0d9-c115-2a-8330"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "0f0f-381d-e1c1-f07c",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
           }
         ],
         "costs": [
@@ -6525,7 +6525,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 125
+                    "value": 115
                   },
                   {
                     "name": "Crusade Points",
@@ -6733,7 +6733,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 10
+                    "value": 5
                   },
                   {
                     "name": "Crusade Points",
@@ -6837,16 +6837,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Imperium",
-            "id": "2a94-d808-8119-07c4",
+            "name": "Explosives",
+            "id": "9ea9-b004-4fb3-bb85",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Infantry",
-            "id": "5a9e-a6dc-32cb-e789",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Character",
@@ -6855,16 +6849,22 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Imperium",
+            "id": "2a94-d808-8119-07c4",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Wolf Priest",
             "id": "54df-362d-115f-a6a1",
             "primary": false,
             "targetId": "95f4-8115-a8a8-c5bc"
           },
           {
-            "name": "Explosives",
-            "id": "9ea9-b004-4fb3-bb85",
+            "name": "Infantry",
+            "id": "5a9e-a6dc-32cb-e789",
             "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Ulrik The Slayer",
@@ -7160,17 +7160,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "ad93-d8a7-d79d-1fa7",
-                    "childName": "Blood Claws",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "98e6-51d3-4cda-7093",
-                    "childName": "Wolf Guard Headtakers",
+                    "childId": "0a32-9db3-bf00-24ac",
+                    "childName": "Bladeguard Veteran Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -7187,8 +7178,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "0a32-9db3-bf00-24ac",
-                    "childName": "Bladeguard Veteran Squad",
+                    "childId": "98e6-51d3-4cda-7093",
+                    "childName": "Wolf Guard Headtakers",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -7198,6 +7189,15 @@
                   {
                     "childId": "77b8-763a-c760-4738",
                     "childName": "Grey Hunters",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ad93-d8a7-d79d-1fa7",
+                    "childName": "Blood Claws",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -7276,24 +7276,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Imperium",
-            "id": "86bc-062c-66b2-48fd",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Smoke",
-            "id": "0eae-8f75-3a82-8114",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Dreadnought",
-            "id": "e87c-bf93-25e6-6e9a",
-            "primary": false,
-            "targetId": "c97c-376-e2e0-1dd2"
-          },
-          {
             "name": "Vehicle",
             "id": "5d8f-81d3-ccd2-2880",
             "primary": true,
@@ -7306,29 +7288,47 @@
             "targetId": "6dda-e157-334d-e93a"
           },
           {
+            "name": "Smoke",
+            "id": "0eae-8f75-3a82-8114",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Imperium",
+            "id": "86bc-062c-66b2-48fd",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Dreadnought",
+            "id": "e87c-bf93-25e6-6e9a",
+            "primary": false,
+            "targetId": "c97c-376-e2e0-1dd2"
+          },
+          {
             "name": "Venerable Dreadnought",
             "id": "48a6-26f4-d592-4a98",
             "primary": false,
             "targetId": "ce9c-afd0-16a9-fd50"
           },
           {
-            "name": "Faction: Space Wolves",
-            "id": "4577-824c-0338-5452",
-            "primary": false,
-            "targetId": "a0d9-c115-2a-8330"
-          },
-          {
             "name": "Faction: Adeptus Astartes",
             "id": "c8b7-eeaf-6a43-ee6d",
             "primary": false,
             "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Faction: Space Wolves",
+            "id": "4577-824c-0338-5452",
+            "primary": false,
+            "targetId": "a0d9-c115-2a-8330"
           }
         ],
         "costs": [
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 130
           },
           {
             "name": "Crusade Points",
@@ -8447,12 +8447,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Tacticus",
-            "id": "e8fa-b270-91cb-6330",
-            "primary": false,
-            "targetId": "b3a0-96c1-85b4-5c16"
-          },
-          {
             "name": "Infantry",
             "id": "2b9d-f934-80a9-e3a5",
             "primary": false,
@@ -8465,22 +8459,28 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
+            "name": "Tacticus",
+            "id": "e8fa-b270-91cb-6330",
+            "primary": false,
+            "targetId": "b3a0-96c1-85b4-5c16"
+          },
+          {
             "name": "Wolf Guard Battle Leader",
             "id": "ba89-0ad3-2ebf-0b5f",
             "primary": false,
             "targetId": "8828-3770-aaa8-0f49"
           },
           {
-            "name": "Faction: Adeptus Astartes",
-            "id": "b070-8cfd-b270-0df5",
-            "primary": false,
-            "targetId": "6e7-40c-58d9-e402"
-          },
-          {
             "name": "Faction: Space Wolves",
             "id": "527c-446e-d2d4-3d3d",
             "primary": false,
             "targetId": "a0d9-c115-2a-8330"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "b070-8cfd-b270-0df5",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
           }
         ],
         "costs": [
@@ -8640,8 +8640,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "ad93-d8a7-d79d-1fa7",
-                    "childName": "Blood Claws",
+                    "childId": "77b8-763a-c760-4738",
+                    "childName": "Grey Hunters",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -8658,8 +8658,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "77b8-763a-c760-4738",
-                    "childName": "Grey Hunters",
+                    "childId": "74cc-6c14-c5ff-e4a8",
+                    "childName": "Assault Intercessor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -8676,8 +8676,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "74cc-6c14-c5ff-e4a8",
-                    "childName": "Assault Intercessor Squad",
+                    "childId": "98e6-51d3-4cda-7093",
+                    "childName": "Wolf Guard Headtakers",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -8685,8 +8685,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "98e6-51d3-4cda-7093",
-                    "childName": "Wolf Guard Headtakers",
+                    "childId": "ad93-d8a7-d79d-1fa7",
+                    "childName": "Blood Claws",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -9219,6 +9219,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Imperium",
+            "id": "51b4-bdf3-3222-155b",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Infantry",
             "id": "e143-1831-6cd1-d240",
             "primary": true,
@@ -9235,12 +9241,6 @@
             "id": "cbb3-219c-4da2-e955",
             "primary": false,
             "targetId": "aea0-6d20-3af6-3f98"
-          },
-          {
-            "name": "Imperium",
-            "id": "51b4-bdf3-3222-155b",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Wolf Guard Headtakers",
@@ -10423,7 +10423,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 205
+                    "value": 185
                   },
                   {
                     "name": "Crusade Points",
@@ -10839,7 +10839,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 10
+                    "value": 5
                   },
                   {
                     "name": "Crusade Points",
@@ -11314,15 +11314,6 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "74cc-6c14-c5ff-e4a8",
-                    "childName": "Assault Intercessor Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "98e6-51d3-4cda-7093",
                     "childName": "Wolf Guard Headtakers",
                     "field": "selections",
@@ -11332,8 +11323,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "ad93-d8a7-d79d-1fa7",
-                    "childName": "Blood Claws",
+                    "childId": "74cc-6c14-c5ff-e4a8",
+                    "childName": "Assault Intercessor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -11343,6 +11334,15 @@
                   {
                     "childId": "77b8-763a-c760-4738",
                     "childName": "Grey Hunters",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ad93-d8a7-d79d-1fa7",
+                    "childName": "Blood Claws",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -11451,10 +11451,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Smoke",
-            "id": "aa91-3e50-2718-d8f0",
+            "name": "Imperium",
+            "id": "b2a2-f743-e586-4089",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Infantry",
@@ -11463,16 +11463,16 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
+            "name": "Smoke",
+            "id": "aa91-3e50-2718-d8f0",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
             "name": "Explosives",
             "id": "f0c2-8311-9d9c-7380",
             "primary": false,
             "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
-            "name": "Imperium",
-            "id": "b2a2-f743-e586-4089",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Phobos",
@@ -11713,6 +11713,50 @@
             ]
           },
           {
+            "name": "Bolt Pistol",
+            "id": "c12c-f3d7-fdef-586c",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "12\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "1",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "3+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "5",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "-1",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "CLOSE-QUARTERS",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
             "name": "Plasma Pistol - Standard",
             "id": "7153-1d51-5ef5-da41",
             "hidden": false,
@@ -11796,6 +11840,50 @@
               {
                 "name": "Keywords",
                 "$text": "Hazardous, CLOSE-QUARTERS",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Thunderclap",
+            "id": "8785-3507-77ba-b1a6",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "12\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "2",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "3+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "5",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "-1",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "2",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "BLAST 1, PSYCHIC",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -12171,302 +12259,113 @@
             "id": "5f4f-3ece-e12c-7f98",
             "hidden": false,
             "sortIndex": 5,
-            "selectionEntryGroups": [
+            "selectionEntries": [
               {
-                "name": "Wolf Scout model: Plasma Pistol & Combat Knife Options",
-                "id": "ca71-1d0c-48f2-624f",
+                "name": "bolt pistol, 1 Thunderclap & runic stave",
+                "id": "c27c-695d-c10e-ca09",
                 "hidden": false,
-                "comment": "1 Wolf Scout model can have their Plasma Pistol and Combat Knife replaced with one of the following: 1 Bolt Pistol, 1 Runic Stave, 1 Thunderclap",
-                "selectionEntries": [
+                "import": true,
+                "type": "upgrade",
+                "comment": "1 Wolf Scout's plasma pistol and combat blade can be replaced with 1 bolt pistol, 1 Thunderclap and 1 runic stave.",
+                "costs": [
                   {
-                    "name": "Bolt Pistol",
-                    "id": "5a53-1855-c25e-2000",
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "costs": [
-                      {
-                        "name": "pts",
-                        "typeId": "51b2-306e-1021-d207",
-                        "value": 0
-                      },
-                      {
-                        "name": "Crusade Points",
-                        "typeId": "b03b-c239-15a5-da55",
-                        "value": 0
-                      },
-                      {
-                        "name": "Crusade: Battle Honours",
-                        "typeId": "75bb-ded1-c86d-bdf0",
-                        "value": 0
-                      },
-                      {
-                        "name": "Crusade: Experience",
-                        "typeId": "a623-fe74-1d33-cddf",
-                        "value": 0
-                      },
-                      {
-                        "name": "Crusade: Weapon Modifications",
-                        "typeId": "716d-91b7-d55a-1022",
-                        "value": 0
-                      },
-                      {
-                        "name": "Blackstone Fragments",
-                        "typeId": "ac6b-ced3-9b5e-9a6e",
-                        "value": 0
-                      },
-                      {
-                        "name": "Detachment Points",
-                        "typeId": "82ae-1066-5107-6ae0",
-                        "value": 0
-                      },
-                      {
-                        "name": "Enhancements",
-                        "typeId": "f759-1bc4-cb3a-f0d2",
-                        "value": 0
-                      }
-                    ],
-                    "profiles": [
-                      {
-                        "name": "Bolt Pistol",
-                        "id": "09af-5251-b679-540e",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {
-                            "name": "Range",
-                            "$text": "12\"",
-                            "typeId": "9896-9419-16a1-92fc"
-                          },
-                          {
-                            "name": "A",
-                            "$text": "1",
-                            "typeId": "3bb-c35f-f54-fb08"
-                          },
-                          {
-                            "name": "BS",
-                            "$text": "3+",
-                            "typeId": "94d-8a98-cf90-183e"
-                          },
-                          {
-                            "name": "S",
-                            "$text": "5",
-                            "typeId": "2229-f494-25db-c5d3"
-                          },
-                          {
-                            "name": "AP",
-                            "$text": "-1",
-                            "typeId": "9ead-8a10-520-de15"
-                          },
-                          {
-                            "name": "D",
-                            "$text": "1",
-                            "typeId": "a354-c1c8-a745-f9e3"
-                          },
-                          {
-                            "name": "Keywords",
-                            "$text": "CLOSE-QUARTERS",
-                            "typeId": "7f1b-8591-2fcf-d01c"
-                          }
-                        ]
-                      }
-                    ]
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 0
                   },
+                  {
+                    "name": "Crusade Points",
+                    "typeId": "b03b-c239-15a5-da55",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade: Battle Honours",
+                    "typeId": "75bb-ded1-c86d-bdf0",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade: Experience",
+                    "typeId": "a623-fe74-1d33-cddf",
+                    "value": 0
+                  },
+                  {
+                    "name": "Crusade: Weapon Modifications",
+                    "typeId": "716d-91b7-d55a-1022",
+                    "value": 0
+                  },
+                  {
+                    "name": "Blackstone Fragments",
+                    "typeId": "ac6b-ced3-9b5e-9a6e",
+                    "value": 0
+                  },
+                  {
+                    "name": "Detachment Points",
+                    "typeId": "82ae-1066-5107-6ae0",
+                    "value": 0
+                  },
+                  {
+                    "name": "Enhancements",
+                    "typeId": "f759-1bc4-cb3a-f0d2",
+                    "value": 0
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "7455-79cd-9ff7-135d",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "profiles": [
                   {
                     "name": "Runic Stave",
-                    "id": "0064-c3d8-808f-4f60",
+                    "id": "eeb9-8f4c-6be5-81f2",
                     "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "costs": [
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
                       {
-                        "name": "pts",
-                        "typeId": "51b2-306e-1021-d207",
-                        "value": 0
+                        "name": "Range",
+                        "$text": "Melee",
+                        "typeId": "914c-b413-91e3-a132"
                       },
                       {
-                        "name": "Crusade Points",
-                        "typeId": "b03b-c239-15a5-da55",
-                        "value": 0
+                        "name": "A",
+                        "$text": "3",
+                        "typeId": "2337-daa1-6682-b110"
                       },
                       {
-                        "name": "Crusade: Battle Honours",
-                        "typeId": "75bb-ded1-c86d-bdf0",
-                        "value": 0
+                        "name": "WS",
+                        "$text": "3+",
+                        "typeId": "95d1-95f-45b4-11d6"
                       },
                       {
-                        "name": "Crusade: Experience",
-                        "typeId": "a623-fe74-1d33-cddf",
-                        "value": 0
+                        "name": "S",
+                        "$text": "6",
+                        "typeId": "ab33-d393-96ce-ccba"
                       },
                       {
-                        "name": "Crusade: Weapon Modifications",
-                        "typeId": "716d-91b7-d55a-1022",
-                        "value": 0
+                        "name": "AP",
+                        "$text": "-1",
+                        "typeId": "41a0-1301-112a-e2f2"
                       },
                       {
-                        "name": "Blackstone Fragments",
-                        "typeId": "ac6b-ced3-9b5e-9a6e",
-                        "value": 0
+                        "name": "D",
+                        "$text": "2",
+                        "typeId": "3254-9fe6-d824-513e"
                       },
                       {
-                        "name": "Detachment Points",
-                        "typeId": "82ae-1066-5107-6ae0",
-                        "value": 0
-                      },
-                      {
-                        "name": "Enhancements",
-                        "typeId": "f759-1bc4-cb3a-f0d2",
-                        "value": 0
-                      }
-                    ],
-                    "profiles": [
-                      {
-                        "name": "Runic Stave",
-                        "id": "7b3d-1a76-c097-b34d",
-                        "hidden": false,
-                        "typeId": "8a40-4aaa-c780-9046",
-                        "typeName": "Melee Weapons",
-                        "characteristics": [
-                          {
-                            "name": "Range",
-                            "$text": "Melee",
-                            "typeId": "914c-b413-91e3-a132"
-                          },
-                          {
-                            "name": "A",
-                            "$text": "3",
-                            "typeId": "2337-daa1-6682-b110"
-                          },
-                          {
-                            "name": "WS",
-                            "$text": "3+",
-                            "typeId": "95d1-95f-45b4-11d6"
-                          },
-                          {
-                            "name": "S",
-                            "$text": "6",
-                            "typeId": "ab33-d393-96ce-ccba"
-                          },
-                          {
-                            "name": "AP",
-                            "$text": "-1",
-                            "typeId": "41a0-1301-112a-e2f2"
-                          },
-                          {
-                            "name": "D",
-                            "$text": "2",
-                            "typeId": "3254-9fe6-d824-513e"
-                          },
-                          {
-                            "name": "Keywords",
-                            "$text": "PSYCHIC",
-                            "typeId": "893f-9000-ccf7-648e"
-                          }
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Thunderclap",
-                    "id": "82f1-afca-1034-0e89",
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "costs": [
-                      {
-                        "name": "pts",
-                        "typeId": "51b2-306e-1021-d207",
-                        "value": 0
-                      },
-                      {
-                        "name": "Crusade Points",
-                        "typeId": "b03b-c239-15a5-da55",
-                        "value": 0
-                      },
-                      {
-                        "name": "Crusade: Battle Honours",
-                        "typeId": "75bb-ded1-c86d-bdf0",
-                        "value": 0
-                      },
-                      {
-                        "name": "Crusade: Experience",
-                        "typeId": "a623-fe74-1d33-cddf",
-                        "value": 0
-                      },
-                      {
-                        "name": "Crusade: Weapon Modifications",
-                        "typeId": "716d-91b7-d55a-1022",
-                        "value": 0
-                      },
-                      {
-                        "name": "Blackstone Fragments",
-                        "typeId": "ac6b-ced3-9b5e-9a6e",
-                        "value": 0
-                      },
-                      {
-                        "name": "Detachment Points",
-                        "typeId": "82ae-1066-5107-6ae0",
-                        "value": 0
-                      },
-                      {
-                        "name": "Enhancements",
-                        "typeId": "f759-1bc4-cb3a-f0d2",
-                        "value": 0
-                      }
-                    ],
-                    "profiles": [
-                      {
-                        "name": "Thunderclap",
-                        "id": "000c-fff0-e31e-4984",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {
-                            "name": "Range",
-                            "$text": "12\"",
-                            "typeId": "9896-9419-16a1-92fc"
-                          },
-                          {
-                            "name": "A",
-                            "$text": "2",
-                            "typeId": "3bb-c35f-f54-fb08"
-                          },
-                          {
-                            "name": "BS",
-                            "$text": "3+",
-                            "typeId": "94d-8a98-cf90-183e"
-                          },
-                          {
-                            "name": "S",
-                            "$text": "5",
-                            "typeId": "2229-f494-25db-c5d3"
-                          },
-                          {
-                            "name": "AP",
-                            "$text": "-1",
-                            "typeId": "9ead-8a10-520-de15"
-                          },
-                          {
-                            "name": "D",
-                            "$text": "2",
-                            "typeId": "a354-c1c8-a745-f9e3"
-                          },
-                          {
-                            "name": "Keywords",
-                            "$text": "BLAST 1, PSYCHIC",
-                            "typeId": "7f1b-8591-2fcf-d01c"
-                          }
-                        ]
+                        "name": "Keywords",
+                        "$text": "PSYCHIC",
+                        "typeId": "893f-9000-ccf7-648e"
                       }
                     ]
                   }
                 ]
-              }
-            ],
-            "selectionEntries": [
+              },
               {
                 "name": "Instigator Bolt Carbine",
                 "id": "4404-e09f-53e6-e87b",
@@ -12814,16 +12713,16 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Faction: Adeptus Astartes",
-            "id": "32e9-c893-b126-6b41",
-            "primary": false,
-            "targetId": "6e7-40c-58d9-e402"
-          },
-          {
             "name": "Faction: Space Wolves",
             "id": "e32b-3a08-cabf-93a4",
             "primary": false,
             "targetId": "a0d9-c115-2a-8330"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "32e9-c893-b126-6b41",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
           }
         ],
         "costs": [
@@ -13330,24 +13229,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Imperium",
-            "id": "1ac8-db0b-4e6a-aff1",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Wulfen",
-            "id": "225e-e7ea-35ee-7f4e",
-            "primary": false,
-            "targetId": "1110-6649-408e-a971"
-          },
-          {
-            "name": "Dreadnought",
-            "id": "7ee3-db61-cb89-3220",
-            "primary": false,
-            "targetId": "c97c-376-e2e0-1dd2"
-          },
-          {
             "name": "Walker",
             "id": "0e32-0109-7415-96be",
             "primary": false,
@@ -13358,6 +13239,24 @@
             "id": "97c6-8e85-4e1d-adbd",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Wulfen",
+            "id": "225e-e7ea-35ee-7f4e",
+            "primary": false,
+            "targetId": "1110-6649-408e-a971"
+          },
+          {
+            "name": "Imperium",
+            "id": "1ac8-db0b-4e6a-aff1",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Dreadnought",
+            "id": "7ee3-db61-cb89-3220",
+            "primary": false,
+            "targetId": "c97c-376-e2e0-1dd2"
           },
           {
             "name": "Wulfen Dreadnought",
@@ -14114,12 +14013,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "020e-5202-12d3-de48",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Wulfen",
             "id": "5874-62dd-9413-44f6",
             "primary": false,
@@ -14130,6 +14023,12 @@
             "id": "0777-b5ab-9a8a-862a",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Infantry",
+            "id": "020e-5202-12d3-de48",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Wulfen with Storm Shields",
@@ -14154,7 +14053,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 125
           },
           {
             "name": "Crusade Points",
@@ -14586,7 +14485,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 145
+                    "value": 125
                   },
                   {
                     "name": "Crusade Points",

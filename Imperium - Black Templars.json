@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 9,
+    "revision": 10,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -436,6 +436,12 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Imperium",
+            "id": "6d54-43e7-f945-d0c2",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Tacticus",
             "id": "fe55-ca5e-bea3-e5f8",
             "primary": false,
@@ -458,12 +464,6 @@
             "id": "08d3-7fca-790e-a27c",
             "primary": false,
             "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
-            "name": "Imperium",
-            "id": "6d54-43e7-f945-d0c2",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Support",
@@ -494,7 +494,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -633,35 +633,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "2330-185f-b05e-a449",
-                    "childName": "Assault Intercessor Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "1731-0276-469f-5d06",
-                    "childName": "Crusader Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "740d-8351-e46e-4fff",
                     "childName": "Company Heroes",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "a83f-3dd5-d9ec-6f28",
-                    "childName": "Sternguard Veteran Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -678,8 +651,26 @@
                     "value": 1
                   },
                   {
-                    "childId": "89bb-c868-b6f8-ea64",
-                    "childName": "Intercessor Squad",
+                    "childId": "a83f-3dd5-d9ec-6f28",
+                    "childName": "Sternguard Veteran Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "1731-0276-469f-5d06",
+                    "childName": "Crusader Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2330-185f-b05e-a449",
+                    "childName": "Assault Intercessor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -689,6 +680,15 @@
                   {
                     "childId": "5c41-6cec-1e5a-6a05",
                     "childName": "Infernus Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "89bb-c868-b6f8-ea64",
+                    "childName": "Intercessor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -1319,18 +1319,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "fe89-3ef6-2235-68ad",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Imperium",
-            "id": "bc6b-fa35-f091-f2de",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Chaplain",
             "id": "955b-add0-c9a3-015c",
             "primary": false,
@@ -1343,10 +1331,22 @@
             "targetId": "1bd7-bcc4-11b0-6c25"
           },
           {
+            "name": "Imperium",
+            "id": "bc6b-fa35-f091-f2de",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Infantry",
             "id": "e1aa-8a65-66cb-cc90",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Character",
+            "id": "fe89-3ef6-2235-68ad",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Chaplain Grimaldus",
@@ -1355,23 +1355,23 @@
             "targetId": "ae49-a4cb-54ec-0e08"
           },
           {
-            "name": "Faction: Black Templars",
-            "id": "e13d-d8cf-a3fc-e19f",
-            "primary": false,
-            "targetId": "9249-acae-2882-d95"
-          },
-          {
             "name": "Faction: Adeptus Astartes",
             "id": "6b3c-cc96-515a-7095",
             "primary": false,
             "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Faction: Black Templars",
+            "id": "e13d-d8cf-a3fc-e19f",
+            "primary": false,
+            "targetId": "9249-acae-2882-d95"
           }
         ],
         "costs": [
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 120
           },
           {
             "name": "Crusade Points",
@@ -1781,6 +1781,15 @@
                     "value": 1
                   },
                   {
+                    "childId": "1731-0276-469f-5d06",
+                    "childName": "Crusader Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "4427-6867-ddbc-84db",
                     "childName": "Sword Brethren Squad",
                     "field": "selections",
@@ -1792,15 +1801,6 @@
                   {
                     "childId": "5c41-6cec-1e5a-6a05",
                     "childName": "Infernus Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "1731-0276-469f-5d06",
-                    "childName": "Crusader Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -1898,10 +1898,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Tacticus",
-            "id": "0b2d-41d6-3b40-9374",
+            "name": "Explosives",
+            "id": "6f6f-5808-0083-289b",
             "primary": false,
-            "targetId": "1bd7-bcc4-11b0-6c25"
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Imperium",
@@ -1910,10 +1910,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Explosives",
-            "id": "6f6f-5808-0083-289b",
+            "name": "Tacticus",
+            "id": "0b2d-41d6-3b40-9374",
             "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
+            "targetId": "1bd7-bcc4-11b0-6c25"
           },
           {
             "name": "Support",
@@ -2171,8 +2171,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "4427-6867-ddbc-84db",
-                    "childName": "Sword Brethren Squad",
+                    "childId": "1731-0276-469f-5d06",
+                    "childName": "Crusader Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -2180,8 +2180,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "1731-0276-469f-5d06",
-                    "childName": "Crusader Squad",
+                    "childId": "4427-6867-ddbc-84db",
+                    "childName": "Sword Brethren Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -2278,18 +2278,6 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Imperium",
-            "id": "e337-818c-d6ce-a770",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Explosives",
-            "id": "8415-5887-82f6-fcdf",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
             "name": "Infantry",
             "id": "0464-886d-fe47-5016",
             "primary": false,
@@ -2300,6 +2288,18 @@
             "id": "f5bf-e35b-192d-61f6",
             "primary": false,
             "targetId": "1bd7-bcc4-11b0-6c25"
+          },
+          {
+            "name": "Explosives",
+            "id": "8415-5887-82f6-fcdf",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Imperium",
+            "id": "e337-818c-d6ce-a770",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Crusader Squad",
@@ -3722,16 +3722,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Infantry",
+            "id": "5984-8a99-8c3f-9ada",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Explosives",
             "id": "1b0f-7530-e584-40f6",
             "primary": false,
             "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
-            "name": "Tacticus",
-            "id": "737d-a422-6ab4-ded5",
-            "primary": false,
-            "targetId": "1bd7-bcc4-11b0-6c25"
           },
           {
             "name": "Imperium",
@@ -3740,10 +3740,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Infantry",
-            "id": "5984-8a99-8c3f-9ada",
+            "name": "Tacticus",
+            "id": "737d-a422-6ab4-ded5",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "1bd7-bcc4-11b0-6c25"
           },
           {
             "name": "Emperor's Champion",
@@ -3752,16 +3752,16 @@
             "targetId": "ce40-34b5-bccc-bd6e"
           },
           {
-            "name": "Faction: Adeptus Astartes",
-            "id": "47fe-15eb-ca9b-1f19",
-            "primary": false,
-            "targetId": "6e7-40c-58d9-e402"
-          },
-          {
             "name": "Faction: Black Templars",
             "id": "5995-02a4-aa93-f5a4",
             "primary": false,
             "targetId": "9249-acae-2882-d95"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "47fe-15eb-ca9b-1f19",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
           }
         ],
         "costs": [
@@ -4039,24 +4039,6 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "a83f-3dd5-d9ec-6f28",
-                    "childName": "Sternguard Veteran Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "4427-6867-ddbc-84db",
-                    "childName": "Sword Brethren Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "2330-185f-b05e-a449",
                     "childName": "Assault Intercessor Squad",
                     "field": "selections",
@@ -4068,6 +4050,24 @@
                   {
                     "childId": "1731-0276-469f-5d06",
                     "childName": "Crusader Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a83f-3dd5-d9ec-6f28",
+                    "childName": "Sternguard Veteran Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4427-6867-ddbc-84db",
+                    "childName": "Sword Brethren Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -4187,16 +4187,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "a95d-8b40-c95b-cb5d",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Chaplain",
             "id": "a11b-f556-cf3d-734b",
             "primary": false,
             "targetId": "c68c-c507-8632-28ff"
+          },
+          {
+            "name": "Infantry",
+            "id": "a95d-8b40-c95b-cb5d",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Imperium",
@@ -4205,16 +4205,16 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Explosives",
-            "id": "99a9-e2ad-38a2-b18e",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
             "name": "Tacticus",
             "id": "6848-595b-946a-b20f",
             "primary": false,
             "targetId": "1bd7-bcc4-11b0-6c25"
+          },
+          {
+            "name": "Explosives",
+            "id": "99a9-e2ad-38a2-b18e",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Execrator",
@@ -4858,16 +4858,16 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Frame",
+            "id": "9a93-b4bd-fa07-f75b",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
             "name": "Smoke",
             "id": "d6bb-2ed0-c1ba-a29e",
             "primary": false,
             "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "f0a9-7fc1-3187-1157",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Imperium",
@@ -4876,10 +4876,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Frame",
-            "id": "9a93-b4bd-fa07-f75b",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "name": "Vehicle",
+            "id": "f0a9-7fc1-3187-1157",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Gladiator Lancer",
@@ -5370,22 +5370,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Frame",
-            "id": "8cf8-8d26-0205-7671",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Vehicle",
             "id": "45ae-2234-2afd-33c3",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Imperium",
-            "id": "4923-ea32-5c54-f0ea",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Smoke",
@@ -5394,22 +5382,34 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
+            "name": "Imperium",
+            "id": "4923-ea32-5c54-f0ea",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Frame",
+            "id": "8cf8-8d26-0205-7671",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
             "name": "Gladiator Reaper",
             "id": "020f-1878-9b7b-a436",
             "primary": false,
             "targetId": "27ed-10b6-ac43-755f"
           },
           {
-            "name": "Faction: Adeptus Astartes",
-            "id": "d3ec-0392-56b3-1f4a",
-            "primary": false,
-            "targetId": "6e7-40c-58d9-e402"
-          },
-          {
             "name": "Faction: Black Templars",
             "id": "ca3f-23a9-3c07-4d13",
             "primary": false,
             "targetId": "9249-acae-2882-d95"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "d3ec-0392-56b3-1f4a",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
           }
         ],
         "costs": [
@@ -5882,18 +5882,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "60df-74a8-9e98-3234",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Smoke",
-            "id": "4307-008f-a591-6f3f",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
             "name": "Imperium",
             "id": "0fe4-9097-af48-4508",
             "primary": false,
@@ -5904,6 +5892,18 @@
             "id": "84dd-27c2-844f-6067",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Vehicle",
+            "id": "60df-74a8-9e98-3234",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Smoke",
+            "id": "4307-008f-a591-6f3f",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Gladiator Valiant",
@@ -6400,28 +6400,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Imperium",
-            "id": "b9d9-7fdd-dc22-4367",
+            "name": "Explosives",
+            "id": "c22d-9898-f75a-c011",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Chapter Master",
-            "id": "03b6-2ec7-cc69-d79c",
-            "primary": false,
-            "targetId": "ed75-e778-81ba-d601"
-          },
-          {
-            "name": "Character",
-            "id": "5699-4984-7471-15d7",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Infantry",
-            "id": "fe2c-2d71-4f11-17e8",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Tacticus",
@@ -6430,10 +6412,28 @@
             "targetId": "1bd7-bcc4-11b0-6c25"
           },
           {
-            "name": "Explosives",
-            "id": "c22d-9898-f75a-c011",
+            "name": "Imperium",
+            "id": "b9d9-7fdd-dc22-4367",
             "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Character",
+            "id": "5699-4984-7471-15d7",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Chapter Master",
+            "id": "03b6-2ec7-cc69-d79c",
+            "primary": false,
+            "targetId": "ed75-e778-81ba-d601"
+          },
+          {
+            "name": "Infantry",
+            "id": "fe2c-2d71-4f11-17e8",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "High Marshal Helbrecht",
@@ -6458,7 +6458,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 125
           },
           {
             "name": "Crusade Points",
@@ -6738,8 +6738,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "2330-185f-b05e-a449",
-                    "childName": "Assault Intercessor Squad",
+                    "childId": "740d-8351-e46e-4fff",
+                    "childName": "Company Heroes",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -6747,8 +6747,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "740d-8351-e46e-4fff",
-                    "childName": "Company Heroes",
+                    "childId": "89bb-c868-b6f8-ea64",
+                    "childName": "Intercessor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -6765,8 +6765,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "1731-0276-469f-5d06",
-                    "childName": "Crusader Squad",
+                    "childId": "2330-185f-b05e-a449",
+                    "childName": "Assault Intercessor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -6774,8 +6774,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "89bb-c868-b6f8-ea64",
-                    "childName": "Intercessor Squad",
+                    "childId": "1731-0276-469f-5d06",
+                    "childName": "Crusader Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -6851,12 +6851,6 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Vehicle",
-            "id": "ec37-4246-8f8c-f57a",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Frame",
             "id": "2e12-8461-8473-2750",
             "primary": false,
@@ -6873,6 +6867,12 @@
             "id": "aedc-bf21-f835-0ce8",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Vehicle",
+            "id": "ec37-4246-8f8c-f57a",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Impulsor",
@@ -6897,7 +6897,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -7930,22 +7930,22 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Tacticus",
-            "id": "4a6b-2f22-8783-1f08",
-            "primary": false,
-            "targetId": "1bd7-bcc4-11b0-6c25"
-          },
-          {
             "name": "Imperium",
             "id": "bbbf-9dad-9492-c2e4",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Explosives",
-            "id": "d530-7e4b-f769-bbfe",
+            "name": "Tacticus",
+            "id": "4a6b-2f22-8783-1f08",
             "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
+            "targetId": "1bd7-bcc4-11b0-6c25"
+          },
+          {
+            "name": "Infantry",
+            "id": "a601-b9cd-c1ac-d35a",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Captain",
@@ -7954,10 +7954,10 @@
             "targetId": "2d7f-1892-2fd0-e29c"
           },
           {
-            "name": "Infantry",
-            "id": "a601-b9cd-c1ac-d35a",
+            "name": "Explosives",
+            "id": "d530-7e4b-f769-bbfe",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Marshal",
@@ -8165,26 +8165,17 @@
                 "type": "or",
                 "conditions": [
                   {
+                    "childId": "a83f-3dd5-d9ec-6f28",
+                    "childName": "Sternguard Veteran Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "2330-185f-b05e-a449",
                     "childName": "Assault Intercessor Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "1731-0276-469f-5d06",
-                    "childName": "Crusader Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "5c41-6cec-1e5a-6a05",
-                    "childName": "Infernus Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -8201,8 +8192,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "a83f-3dd5-d9ec-6f28",
-                    "childName": "Sternguard Veteran Squad",
+                    "childId": "1731-0276-469f-5d06",
+                    "childName": "Crusader Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -8221,6 +8212,15 @@
                   {
                     "childId": "4427-6867-ddbc-84db",
                     "childName": "Sword Brethren Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "5c41-6cec-1e5a-6a05",
+                    "childName": "Infernus Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -8677,22 +8677,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "746b-2add-63d9-e395",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Smoke",
-            "id": "4c44-4409-a297-eb7e",
+            "name": "Transport",
+            "id": "32c4-f043-7aa0-4d82",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Imperium",
-            "id": "382c-4bb3-a897-f128",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Frame",
@@ -8701,10 +8689,22 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Transport",
-            "id": "32c4-f043-7aa0-4d82",
+            "name": "Imperium",
+            "id": "382c-4bb3-a897-f128",
             "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Smoke",
+            "id": "4c44-4409-a297-eb7e",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Vehicle",
+            "id": "746b-2add-63d9-e395",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Repulsor",
@@ -8729,7 +8729,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 200
+            "value": 190
           },
           {
             "name": "Crusade Points",
@@ -9645,22 +9645,16 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Imperium",
+            "id": "5a6f-211a-f0ba-9000",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Smoke",
             "id": "8fd6-2fde-822d-65c1",
             "primary": false,
             "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "dd1d-e043-c465-2e5a",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Transport",
-            "id": "4c69-8954-2deb-9cfa",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Frame",
@@ -9669,10 +9663,16 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Imperium",
-            "id": "5a6f-211a-f0ba-9000",
+            "name": "Transport",
+            "id": "4c69-8954-2deb-9cfa",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Vehicle",
+            "id": "dd1d-e043-c465-2e5a",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Repulsor Executioner",
@@ -9697,7 +9697,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 270
+            "value": 265
           },
           {
             "name": "Crusade Points",
@@ -10405,10 +10405,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Imperium",
-            "id": "ce00-21c1-df3f-876f",
+            "name": "Explosives",
+            "id": "7614-c210-6634-d206",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Tacticus",
@@ -10417,10 +10417,10 @@
             "targetId": "1bd7-bcc4-11b0-6c25"
           },
           {
-            "name": "Explosives",
-            "id": "7614-c210-6634-d206",
+            "name": "Imperium",
+            "id": "ce00-21c1-df3f-876f",
             "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Infantry",
@@ -10451,7 +10451,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 115
           },
           {
             "name": "Crusade Points",
@@ -10867,7 +10867,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 130
+                    "value": 135
                   },
                   {
                     "name": "Crusade Points",
@@ -10916,7 +10916,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 155
+                    "value": 160
                   },
                   {
                     "name": "Crusade Points",

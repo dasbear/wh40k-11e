@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 26,
+    "revision": 27,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -723,8 +723,8 @@
         "description": "While a friendly Scintillating Legions unit is within 6\" of this model, each time a model in that unit makes a ranged attack, add 1 to the Strength characteristic of that attack."
       },
       {
-        "name": "Destroyer of Futures (Once per phase, per unit)",
-        "id": "72a3-abae-78ed-a755",
+        "name": "Destroyer of Futures",
+        "id": "7147-d14d-008e-4aec",
         "hidden": false,
         "description": "When you use the Fire Overwatch/Counteroffensive stratagem, if you target this unit with that stratagem, that use is -1 CP."
       },
@@ -766,9 +766,9 @@
       },
       {
         "name": "Glamour of Tzeentch (Aura, Psychic)",
-        "id": "1705-387f-9dd6-62fc",
+        "id": "1c51-ca62-1b7c-19ed",
         "hidden": false,
-        "description": "While a friendly THOUSAND SONS INFANTRY unit is within 6\" of this unit, that unit is shrouded: When an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that enemy unit has shot."
+        "description": "While a friendly THOUSAND SONS INFANTRY unit is within 6\" of this unit, that unit is shrouded:\n\n- When an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that enemy unit has shot."
       },
       {
         "name": "Glimpse of Eternity (Psychic)",
@@ -963,6 +963,12 @@
         "description": "Each time a BLUE HORROR model in this unit is destroyed, after the attacking unit has finished making its attacks, if this unit is not destroyed, roll one D6 for that model. On a 4+, add one BRIMSTONE HORROR model to this unit."
       },
       {
+        "name": "Strategic Commander",
+        "id": "f62a-9b22-7cfa-abb0",
+        "hidden": false,
+        "description": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+      },
+      {
         "name": "Sullen Malevolence (Aura)",
         "id": "35b6-a5a0-34e7-0473",
         "hidden": false,
@@ -1111,30 +1117,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Tzeentch",
-            "id": "685c-b66c-2fcb-8760",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
-            "name": "Mounted",
-            "id": "43fe-9ad7-0d97-2d6b",
-            "primary": false,
-            "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
-            "name": "Infantry",
-            "id": "d88b-080e-2e94-f19c",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Ahriman",
-            "id": "2738-0d6f-2637-6a6c",
-            "primary": false,
-            "targetId": "ae27-ddb6-fc0b-c2e8"
-          },
-          {
             "name": "Fly",
             "id": "602b-b681-dc06-c2b7",
             "primary": false,
@@ -1147,16 +1129,40 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
+            "name": "Chaos",
+            "id": "0d18-1ede-f3c9-ef69",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Tzeentch",
+            "id": "685c-b66c-2fcb-8760",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
+            "name": "Ahriman",
+            "id": "2738-0d6f-2637-6a6c",
+            "primary": false,
+            "targetId": "ae27-ddb6-fc0b-c2e8"
+          },
+          {
+            "name": "Infantry",
+            "id": "d88b-080e-2e94-f19c",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Character",
             "id": "538e-f66b-bde7-f475",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Chaos",
-            "id": "0d18-1ede-f3c9-ef69",
+            "name": "Mounted",
+            "id": "43fe-9ad7-0d97-2d6b",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -1487,15 +1493,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "31fa-1f6b-368b-4d8c",
+            "hidden": false,
+            "targetId": "f62a-9b22-7cfa-abb0",
+            "type": "rule"
+          },
+          {
             "name": "Scryer of Fates (Psychic)",
-            "id": "8901-c8f4-77e0-ad69",
+            "id": "d970-8455-5a7e-08d8",
             "hidden": false,
             "targetId": "a88d-4188-d59f-beac",
             "type": "rule"
           },
           {
             "name": "Arch-Sorcerer of Tzeentch (Psychic)",
-            "id": "7774-3eab-d8c6-3134",
+            "id": "5a8d-9620-09d4-76a7",
             "hidden": false,
             "targetId": "2ebf-a76a-0860-16cb",
             "type": "rule"
@@ -1512,7 +1525,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Ahriman - EPIC HERO\nLoadout: This model is equipped with: inferno bolt pistol; Transmogrifying Blast; Black Staff of Ahriman.\nCosts: 1 model = 105 pts"
+        "comment": "Composition: 1 Ahriman - EPIC HERO\nLoadout: This model is equipped with: inferno bolt pistol; Transmogrifying Blast; Black Staff of Ahriman.\nCosts: 1 model = 95 pts"
       },
       {
         "name": "Blue Horrors",
@@ -1528,16 +1541,16 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Daemon",
-            "id": "29d5-a9e6-6bc4-4b34",
+            "name": "Brimstone",
+            "id": "58c5-a893-1c02-0ed0",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
+            "targetId": "7986-66a8-ad16-5b9a"
           },
           {
-            "name": "Chaos",
-            "id": "7e12-c544-9d59-56c5",
+            "name": "Horrors",
+            "id": "f7c0-0443-2dce-f087",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "d20c-53a6-2059-9e26"
           },
           {
             "name": "Infantry",
@@ -1546,10 +1559,22 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Horrors",
-            "id": "f7c0-0443-2dce-f087",
+            "name": "Chaos",
+            "id": "7e12-c544-9d59-56c5",
             "primary": false,
-            "targetId": "d20c-53a6-2059-9e26"
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Daemon",
+            "id": "29d5-a9e6-6bc4-4b34",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Tzeentch",
+            "id": "9c36-24d2-6f20-34e8",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
           },
           {
             "name": "Summoned",
@@ -1562,18 +1587,6 @@
             "id": "e0c1-4184-f0af-eb0b",
             "primary": false,
             "targetId": "7d89-45b5-d997-de75"
-          },
-          {
-            "name": "Brimstone",
-            "id": "58c5-a893-1c02-0ed0",
-            "primary": false,
-            "targetId": "7986-66a8-ad16-5b9a"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "9c36-24d2-6f20-34e8",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
           },
           {
             "name": "Blue Horrors",
@@ -1966,10 +1979,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Chaos",
-            "id": "8bf5-473d-4a6d-b429",
+            "name": "Land Raider",
+            "id": "265e-8cd6-dbc5-9ba5",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "de0c-3cdd-f607-0370"
           },
           {
             "name": "Frame",
@@ -1978,16 +1991,16 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Transport",
-            "id": "c53a-5331-d6fe-9df3",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
             "name": "Vehicle",
             "id": "9b16-ac0b-751c-a599",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Transport",
+            "id": "c53a-5331-d6fe-9df3",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Smoke",
@@ -1996,16 +2009,16 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
+            "name": "Chaos",
+            "id": "8bf5-473d-4a6d-b429",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
             "name": "Tzeentch",
             "id": "1ee7-f174-ee78-89e7",
             "primary": false,
             "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
-            "name": "Land Raider",
-            "id": "265e-8cd6-dbc5-9ba5",
-            "primary": false,
-            "targetId": "de0c-3cdd-f607-0370"
           },
           {
             "name": "Chaos Land Raider",
@@ -2709,18 +2722,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Chaos",
-            "id": "d71b-9c31-7269-c2d9",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "fe4f-6d15-137b-27a3",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
             "name": "Fly",
             "id": "8a66-0f85-1b82-a451",
             "primary": false,
@@ -2733,6 +2734,24 @@
             "targetId": "eefc-98c7-44ff-af10"
           },
           {
+            "name": "Disc of Tzeentch",
+            "id": "263b-384b-8a51-d785",
+            "primary": false,
+            "targetId": "3490-6d81-6b92-070d"
+          },
+          {
+            "name": "Tzeentch",
+            "id": "fe4f-6d15-137b-27a3",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
+            "name": "Chaos",
+            "id": "d71b-9c31-7269-c2d9",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
             "name": "Infantry",
             "id": "377c-94e2-6ec7-0eb2",
             "primary": false,
@@ -2743,12 +2762,6 @@
             "id": "3d87-4073-c0a5-b3ce",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Disc of Tzeentch",
-            "id": "263b-384b-8a51-d785",
-            "primary": false,
-            "targetId": "3490-6d81-6b92-070d"
           },
           {
             "name": "Chaos Lord On Disc Of Tzeentch",
@@ -2876,7 +2889,7 @@
           },
           {
             "name": "Close combat weapon",
-            "id": "ae30-e3b0-29f0-1248",
+            "id": "930f-216c-6a13-2867",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -3088,7 +3101,7 @@
                     "profiles": [
                       {
                         "name": "Bolt pistol",
-                        "id": "6a2f-7393-858a-b599",
+                        "id": "aa6e-931d-6e61-6e2d",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -3183,7 +3196,7 @@
                     "profiles": [
                       {
                         "name": "Plasma pistol - supercharge",
-                        "id": "cb35-cca9-f5b4-1690",
+                        "id": "b74b-ea71-279f-a406",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -3322,7 +3335,7 @@
                     "profiles": [
                       {
                         "name": "Combi-bolter",
-                        "id": "deeb-2f05-0e52-1e44",
+                        "id": "8c66-bf7d-200c-bf6d",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -3417,7 +3430,7 @@
                     "profiles": [
                       {
                         "name": "Combi-weapon",
-                        "id": "5614-c63d-af5b-85cb",
+                        "id": "7f2f-c2c1-60f7-0458",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -3512,7 +3525,7 @@
                     "profiles": [
                       {
                         "name": "Accursed weapon",
-                        "id": "decd-cab8-e1a4-0320",
+                        "id": "7867-98d6-bcb1-ad25",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -3607,7 +3620,7 @@
                     "profiles": [
                       {
                         "name": "Power fist",
-                        "id": "2ab0-4244-cb9a-00c9",
+                        "id": "f55d-facc-47ff-cf58",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -3729,7 +3742,7 @@
                     "profiles": [
                       {
                         "name": "Astartes chainsword",
-                        "id": "179a-a009-1f61-8c5a",
+                        "id": "6385-6e9d-2fec-72a9",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -3824,7 +3837,7 @@
                     "profiles": [
                       {
                         "name": "Bolt pistol",
-                        "id": "8d4a-d632-af21-d21f",
+                        "id": "66b9-eb6a-a6f3-764e",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -3919,7 +3932,7 @@
                     "profiles": [
                       {
                         "name": "Plasma pistol - supercharge",
-                        "id": "d38f-60ab-baa9-1cd3",
+                        "id": "bc41-2825-258d-2ce7",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -4058,7 +4071,7 @@
                     "profiles": [
                       {
                         "name": "Accursed weapon",
-                        "id": "dfc5-14ac-2751-a0b0",
+                        "id": "8646-7873-1ba9-886c",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -4153,7 +4166,7 @@
                     "profiles": [
                       {
                         "name": "Power fist",
-                        "id": "12b0-555f-6f45-fbfb",
+                        "id": "09d3-c58e-b6d0-784e",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -4275,7 +4288,7 @@
                     "profiles": [
                       {
                         "name": "Bolt pistol",
-                        "id": "29dd-1d85-d8d3-0731",
+                        "id": "c569-4536-e18b-d059",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -4319,7 +4332,7 @@
                       },
                       {
                         "name": "Astartes chainsword",
-                        "id": "e396-0c1d-82e5-aea0",
+                        "id": "5662-ace1-e036-2605",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -4414,7 +4427,7 @@
                     "profiles": [
                       {
                         "name": "Paired accursed weapons",
-                        "id": "3885-59b0-b2f0-134b",
+                        "id": "e5a8-7c3b-c0ad-51c8",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -4473,28 +4486,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Predator Annihilator",
-            "id": "ccd1-ff79-2bf8-544d",
-            "primary": false,
-            "targetId": "8d7f-c978-7671-b694"
-          },
-          {
-            "name": "Chaos",
-            "id": "8a04-34f6-af4f-3a4a",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Smoke",
             "id": "4560-2c21-c6d7-1c4e",
             "primary": false,
             "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Frame",
-            "id": "a7b0-6dfd-fbd9-a6c8",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Vehicle",
@@ -4503,10 +4498,28 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
+            "name": "Frame",
+            "id": "a7b0-6dfd-fbd9-a6c8",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Predator Annihilator",
+            "id": "ccd1-ff79-2bf8-544d",
+            "primary": false,
+            "targetId": "8d7f-c978-7671-b694"
+          },
+          {
             "name": "Tzeentch",
             "id": "ec2a-0484-b961-291c",
             "primary": false,
             "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
+            "name": "Chaos",
+            "id": "8a04-34f6-af4f-3a4a",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Chaos Predator Annihilator",
@@ -5354,22 +5367,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Chaos",
-            "id": "873b-222d-8fc8-752b",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "24d9-d291-9ed8-2f14",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
-            "name": "Predator Destructor",
-            "id": "a44a-edff-9020-ed8a",
-            "primary": false,
-            "targetId": "8c19-9a81-e696-b53c"
+            "name": "Vehicle",
+            "id": "b2a4-85a8-b657-451d",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Frame",
@@ -5384,10 +5385,22 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Vehicle",
-            "id": "b2a4-85a8-b657-451d",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Chaos",
+            "id": "873b-222d-8fc8-752b",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Predator Destructor",
+            "id": "a44a-edff-9020-ed8a",
+            "primary": false,
+            "targetId": "8c19-9a81-e696-b53c"
+          },
+          {
+            "name": "Tzeentch",
+            "id": "24d9-d291-9ed8-2f14",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
           },
           {
             "name": "Chaos Predator Destructor",
@@ -6241,28 +6254,10 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Transport",
-            "id": "8d31-d632-b196-05db",
+            "name": "Rhino",
+            "id": "cc76-6fcd-b856-cdeb",
             "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
-            "name": "Vehicle",
-            "id": "bc07-10b2-0deb-c75e",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Chaos",
-            "id": "dc14-76ad-f50b-c9e8",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Smoke",
-            "id": "0737-9b47-cdce-32df",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "50a2-5557-84bb-ca4d"
           },
           {
             "name": "Frame",
@@ -6277,10 +6272,28 @@
             "targetId": "b188-114f-6ba5-79a1"
           },
           {
-            "name": "Rhino",
-            "id": "cc76-6fcd-b856-cdeb",
+            "name": "Chaos",
+            "id": "dc14-76ad-f50b-c9e8",
             "primary": false,
-            "targetId": "50a2-5557-84bb-ca4d"
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Smoke",
+            "id": "0737-9b47-cdce-32df",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Transport",
+            "id": "8d31-d632-b196-05db",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Vehicle",
+            "id": "bc07-10b2-0deb-c75e",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Chaos Rhino",
@@ -6879,16 +6892,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Beast",
-            "id": "51ba-763d-175a-2e6a",
-            "primary": true,
-            "targetId": "4c3e-9310-a516-3590"
-          },
-          {
-            "name": "Chaos Spawn",
-            "id": "1274-73d2-39f9-bde1",
+            "name": "Chaos",
+            "id": "999d-8cd0-a814-6f0f",
             "primary": false,
-            "targetId": "f28d-3ef1-80d4-7e62"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Mutant",
@@ -6897,16 +6904,22 @@
             "targetId": "cac5-a148-ae91-7869"
           },
           {
+            "name": "Beast",
+            "id": "51ba-763d-175a-2e6a",
+            "primary": true,
+            "targetId": "4c3e-9310-a516-3590"
+          },
+          {
             "name": "Tzeentch",
             "id": "0563-e369-7f2f-fb1a",
             "primary": false,
             "targetId": "b188-114f-6ba5-79a1"
           },
           {
-            "name": "Chaos",
-            "id": "999d-8cd0-a814-6f0f",
+            "name": "Chaos Spawn",
+            "id": "1274-73d2-39f9-bde1",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "f28d-3ef1-80d4-7e62"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -7127,6 +7140,24 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Thunderhawk",
+            "id": "56d1-b385-5398-14a8",
+            "primary": false,
+            "targetId": "1323-b6e4-7c85-1cd5"
+          },
+          {
+            "name": "Chaos",
+            "id": "3e1f-4678-803b-4b55",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Transport",
+            "id": "367c-8564-0cd0-6ba0",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
             "name": "Aircraft",
             "id": "ebd7-a87d-9316-d969",
             "primary": false,
@@ -7149,24 +7180,6 @@
             "id": "0132-387c-ec59-ee66",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Thunderhawk",
-            "id": "56d1-b385-5398-14a8",
-            "primary": false,
-            "targetId": "1323-b6e4-7c85-1cd5"
-          },
-          {
-            "name": "Chaos",
-            "id": "3e1f-4678-803b-4b55",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Transport",
-            "id": "367c-8564-0cd0-6ba0",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Allied Stub",
@@ -7327,52 +7340,8 @@
             ]
           },
           {
-            "name": "Lascannon",
-            "id": "aa2f-adf6-5355-eca3",
-            "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "48\"",
-                "typeId": "9896-9419-16a1-92fc"
-              },
-              {
-                "name": "A",
-                "$text": "1",
-                "typeId": "3bb-c35f-f54-fb08"
-              },
-              {
-                "name": "BS",
-                "$text": "3+",
-                "typeId": "94d-8a98-cf90-183e"
-              },
-              {
-                "name": "S",
-                "$text": "12",
-                "typeId": "2229-f494-25db-c5d3"
-              },
-              {
-                "name": "AP",
-                "$text": "-3",
-                "typeId": "9ead-8a10-520-de15"
-              },
-              {
-                "name": "D",
-                "$text": "D6+1",
-                "typeId": "a354-c1c8-a745-f9e3"
-              },
-              {
-                "name": "Keywords",
-                "$text": "-",
-                "typeId": "7f1b-8591-2fcf-d01c"
-              }
-            ]
-          },
-          {
             "name": "Twin heavy bolter",
-            "id": "40ab-6429-4c9e-61ef",
+            "id": "f74b-4bcf-3d2a-5a29",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -7410,6 +7379,50 @@
               {
                 "name": "Keywords",
                 "$text": "sustained hits 1, twin-linked",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Lascannon",
+            "id": "55ec-647a-28f4-2d6b",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "48\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "1",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "3+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "12",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "-3",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "D6+1",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "-",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -7601,7 +7614,7 @@
                     "profiles": [
                       {
                         "name": "Thunderhawk heavy cannon",
-                        "id": "12d8-3af1-37a6-55e5",
+                        "id": "b3fe-3a1b-c7fa-df83",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -7696,7 +7709,7 @@
                     "profiles": [
                       {
                         "name": "Turbo-laser destructor",
-                        "id": "2472-556a-7f31-371b",
+                        "id": "946c-6341-9daf-a811",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -7867,7 +7880,7 @@
                     "profiles": [
                       {
                         "name": "Hellstrike missile battery",
-                        "id": "0341-afaf-9fc5-6953",
+                        "id": "9ce7-20aa-13fd-5cd1",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -7926,28 +7939,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vindicator",
-            "id": "b8af-0f4f-433c-6706",
+            "name": "Tzeentch",
+            "id": "a3dc-2f31-7ad5-9413",
             "primary": false,
-            "targetId": "cff1-b5ef-d992-744c"
-          },
-          {
-            "name": "Vehicle",
-            "id": "d0ea-5830-d15b-29cc",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Frame",
-            "id": "a978-e3e2-4f8c-fc6e",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Smoke",
-            "id": "48a1-2ed8-beb2-3406",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "b188-114f-6ba5-79a1"
           },
           {
             "name": "Chaos",
@@ -7956,10 +7951,28 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Tzeentch",
-            "id": "a3dc-2f31-7ad5-9413",
+            "name": "Smoke",
+            "id": "48a1-2ed8-beb2-3406",
             "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Frame",
+            "id": "a978-e3e2-4f8c-fc6e",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Vehicle",
+            "id": "d0ea-5830-d15b-29cc",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Vindicator",
+            "id": "b8af-0f4f-433c-6706",
+            "primary": false,
+            "targetId": "cff1-b5ef-d992-744c"
           },
           {
             "name": "Chaos Vindicator",
@@ -8589,7 +8602,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Chaos Vindicator\nLoadout: This model is equipped with: demolisher cannon; armoured tracks.\nCosts: 1 model = 185 pts; 1 model = 195 pts"
+        "comment": "Composition: 1 Chaos Vindicator\nLoadout: This model is equipped with: demolisher cannon; armoured tracks.\nCosts: 1 model = 175 pts; 1 model = 185 pts"
       },
       {
         "name": "Daemon Prince of Tzeentch",
@@ -8605,22 +8618,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Daemon Prince",
-            "id": "a8c3-4a05-280b-2c34",
-            "primary": false,
-            "targetId": "4f09-0141-6c70-6c5a"
-          },
-          {
-            "name": "Monster",
-            "id": "f175-9231-cc4e-7790",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
             "name": "Daemon",
             "id": "b74e-b4ba-dd49-e5e3",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Daemon Prince",
+            "id": "a8c3-4a05-280b-2c34",
+            "primary": false,
+            "targetId": "4f09-0141-6c70-6c5a"
           },
           {
             "name": "Psyker",
@@ -8639,6 +8646,12 @@
             "id": "9c65-01a3-d2ad-d54e",
             "primary": false,
             "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
+            "name": "Monster",
+            "id": "f175-9231-cc4e-7790",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Daemon Prince of Tzeentch",
@@ -8976,24 +8989,31 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "d354-bf9d-6673-a1ae",
+            "hidden": false,
+            "targetId": "f62a-9b22-7cfa-abb0",
+            "type": "rule"
+          },
+          {
             "name": "Servile Pawns",
-            "id": "959e-85d8-bc97-1d10",
+            "id": "5863-2f41-96bf-e7de",
             "hidden": false,
             "targetId": "f3dd-1682-1d8a-8c94",
             "type": "rule"
           },
           {
             "name": "Spirit Snare",
-            "id": "de98-79d1-65e0-62d9",
+            "id": "e243-ef26-0833-5cc4",
             "hidden": false,
             "targetId": "ae07-813e-9643-37c5",
             "type": "rule"
           },
           {
             "name": "Glamour of Tzeentch (Aura, Psychic)",
-            "id": "ec10-124d-f63d-07a9",
+            "id": "d320-ac3a-bfb0-8d3e",
             "hidden": false,
-            "targetId": "1705-387f-9dd6-62fc",
+            "targetId": "1c51-ca62-1b7c-19ed",
             "type": "rule"
           }
         ],
@@ -9017,7 +9037,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Daemon Prince of Tzeentch\nLoadout: This model is equipped with: Dark Blessing; infernal cannon; hellforged weapons.\nCosts: 1 model = 170 pts\nELIGIBLE_ENH:247f-ddb5-72b1-faae,bd33-7cbe-a718-f5ca,156c-f0b6-3e10-9e94,51ed-41bd-6522-38a8,951e-4de5-6633-9e2c,a4e9-0d8c-ea32-4cd8,9278-6a2a-2cab-f4bb,2785-8f2d-b880-6cee,9c6b-806a-c8d2-7b30,e089-c6cb-27f9-cdaa,cf99-ea61-4e9f-0d9b,132a-7e1c-d210-25c0,fe73-e512-71b9-86c4,176e-3aea-8d28-d577,e102-0e6e-f463-3105"
+        "comment": "Composition: 1 Daemon Prince of Tzeentch\nLoadout: This model is equipped with: Dark Blessing; infernal cannon; hellforged weapons.\nCosts: 1 model = 185 pts\nELIGIBLE_ENH:247f-ddb5-72b1-faae,bd33-7cbe-a718-f5ca,156c-f0b6-3e10-9e94,51ed-41bd-6522-38a8,951e-4de5-6633-9e2c,a4e9-0d8c-ea32-4cd8,9278-6a2a-2cab-f4bb,2785-8f2d-b880-6cee,9c6b-806a-c8d2-7b30,e089-c6cb-27f9-cdaa,cf99-ea61-4e9f-0d9b,132a-7e1c-d210-25c0,fe73-e512-71b9-86c4,176e-3aea-8d28-d577,e102-0e6e-f463-3105"
       },
       {
         "name": "Daemon Prince of Tzeentch with Wings",
@@ -9033,28 +9053,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Daemon Prince",
-            "id": "4c26-8b30-21d3-e75f",
+            "name": "Monster",
+            "id": "b94e-4a1a-dbcb-e5fd",
             "primary": false,
-            "targetId": "4f09-0141-6c70-6c5a"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "4fce-bf8b-73c3-cf2d",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
-            "name": "Chaos",
-            "id": "e060-65cb-0743-798a",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Psyker",
-            "id": "34f7-08c0-04aa-39ae",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Fly",
@@ -9063,16 +9065,34 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Monster",
-            "id": "b94e-4a1a-dbcb-e5fd",
+            "name": "Psyker",
+            "id": "34f7-08c0-04aa-39ae",
             "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
+            "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
+            "name": "Chaos",
+            "id": "e060-65cb-0743-798a",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Tzeentch",
+            "id": "4fce-bf8b-73c3-cf2d",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
           },
           {
             "name": "Daemon",
             "id": "d3ee-8bbb-6440-80d5",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Daemon Prince",
+            "id": "4c26-8b30-21d3-e75f",
+            "primary": false,
+            "targetId": "4f09-0141-6c70-6c5a"
           },
           {
             "name": "Daemon Prince of Tzeentch with Wings",
@@ -9396,46 +9416,6 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 0,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 1,
-                    "conditions": [
-                      {
-                        "childId": "any",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "before",
-                        "value": 1
-                      },
-                      {
-                        "childId": "8c02-0e78-6102-7eed",
-                        "childName": "Daemon Prince of Tzeentch with Wings",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
             "value": 20,
             "conditionGroups": [
               {
@@ -9497,15 +9477,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "674c-8ea7-3c9d-63ad",
+            "hidden": false,
+            "targetId": "f62a-9b22-7cfa-abb0",
+            "type": "rule"
+          },
+          {
             "name": "Hunter of Souls",
-            "id": "8e63-2220-b586-a04a",
+            "id": "05e9-07d1-9edd-1d85",
             "hidden": false,
             "targetId": "6599-9ddd-6e11-74c4",
             "type": "rule"
           },
           {
             "name": "Aetherstride (Psychic)",
-            "id": "53f1-ae37-d075-77c3",
+            "id": "11da-852b-06c0-4d5c",
             "hidden": false,
             "targetId": "6a99-7d08-4842-5108",
             "type": "rule"
@@ -9531,7 +9518,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Daemon Prince of Tzeentch with Wings\nLoadout: This model is equipped with: Dark Blessing; infernal cannon; hellforged weapons.\nCosts: 1 model = 170 pts; 1 model = 180 pts\nELIGIBLE_ENH:8e97-1841-2512-a8fb,fb51-23d8-7b50-53a2,247f-ddb5-72b1-faae,bd33-7cbe-a718-f5ca,156c-f0b6-3e10-9e94,51ed-41bd-6522-38a8,951e-4de5-6633-9e2c,a4e9-0d8c-ea32-4cd8,9278-6a2a-2cab-f4bb,2785-8f2d-b880-6cee,9c6b-806a-c8d2-7b30,e089-c6cb-27f9-cdaa,cf99-ea61-4e9f-0d9b,132a-7e1c-d210-25c0,fe73-e512-71b9-86c4,176e-3aea-8d28-d577,e102-0e6e-f463-3105"
+        "comment": "Composition: 1 Daemon Prince of Tzeentch with Wings\nLoadout: This model is equipped with: Dark Blessing; infernal cannon; hellforged weapons.\nCosts: 1 model = 160 pts; 1 model = 180 pts\nELIGIBLE_ENH:8e97-1841-2512-a8fb,fb51-23d8-7b50-53a2,247f-ddb5-72b1-faae,bd33-7cbe-a718-f5ca,156c-f0b6-3e10-9e94,51ed-41bd-6522-38a8,951e-4de5-6633-9e2c,a4e9-0d8c-ea32-4cd8,9278-6a2a-2cab-f4bb,2785-8f2d-b880-6cee,9c6b-806a-c8d2-7b30,e089-c6cb-27f9-cdaa,cf99-ea61-4e9f-0d9b,132a-7e1c-d210-25c0,fe73-e512-71b9-86c4,176e-3aea-8d28-d577,e102-0e6e-f463-3105"
       },
       {
         "name": "Defiler",
@@ -9547,22 +9534,10 @@
             "targetId": "35c0-8428-6266-5fac"
           },
           {
-            "name": "Daemon",
-            "id": "0d33-b384-8dbf-4a38",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "b853-ec5b-ed75-aebb",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
-            "name": "Chaos",
-            "id": "6052-5e92-140b-4f19",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "name": "Vehicle",
+            "id": "c941-6546-ddcc-a4aa",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Walker",
@@ -9571,10 +9546,22 @@
             "targetId": "6dda-e157-334d-e93a"
           },
           {
-            "name": "Vehicle",
-            "id": "c941-6546-ddcc-a4aa",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Chaos",
+            "id": "6052-5e92-140b-4f19",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Tzeentch",
+            "id": "b853-ec5b-ed75-aebb",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
+            "name": "Daemon",
+            "id": "0d33-b384-8dbf-4a38",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -9872,10 +9859,10 @@
             "type": "rule"
           },
           {
-            "name": "Destroyer of Futures (Once per phase, per unit)",
-            "id": "9f66-1da6-a446-c4af",
+            "name": "Destroyer of Futures",
+            "id": "2d87-efbc-0cc8-5dbd",
             "hidden": false,
-            "targetId": "72a3-abae-78ed-a755",
+            "targetId": "7147-d14d-008e-4aec",
             "type": "rule"
           }
         ],
@@ -11181,7 +11168,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Defiler\nLoadout: This model is equipped with: 1 Hades battle cannon; 2 excruciator cannons; 1 heavy missile launcher; 1 heavy baleflamer; 1 shearing claws\nCosts: 1 model = 300 pts; 1 model = 350 pts; per Heavy reaper autocannon = 15 pts; per Hades lascannon = 15 pts"
+        "comment": "Composition: 1 Defiler\nLoadout: This model is equipped with: 1 Hades battle cannon; 2 excruciator cannons; 1 heavy missile launcher; 1 heavy baleflamer; 1 shearing claws\nCosts: 1 model = 300 pts; 1 model = 350 pts; per Heavy reaper autocannon = 15 pts; per Hades lascannon = 10 pts"
       },
       {
         "name": "Exalted Sorcerer",
@@ -11197,12 +11184,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "ed32-930c-dbac-e1c1",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Grenades",
             "id": "c327-3a37-c7f7-6538",
             "primary": false,
@@ -11215,10 +11196,10 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
-            "name": "Chaos",
-            "id": "d8ea-1367-fa54-0605",
+            "name": "Exalted Sorcerer",
+            "id": "ef4f-bfa4-d361-53d0",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "fcfc-95f7-096f-2cd8"
           },
           {
             "name": "Tzeentch",
@@ -11227,10 +11208,16 @@
             "targetId": "b188-114f-6ba5-79a1"
           },
           {
-            "name": "Exalted Sorcerer",
-            "id": "ef4f-bfa4-d361-53d0",
+            "name": "Chaos",
+            "id": "d8ea-1367-fa54-0605",
             "primary": false,
-            "targetId": "fcfc-95f7-096f-2cd8"
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Infantry",
+            "id": "ed32-930c-dbac-e1c1",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -11562,15 +11549,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "c5cf-3bf9-1ca5-35bc",
+            "hidden": false,
+            "targetId": "f62a-9b22-7cfa-abb0",
+            "type": "rule"
+          },
+          {
             "name": "Arcane Shield (Psychic)",
-            "id": "2489-a0a5-36be-e1c9",
+            "id": "5abd-c05f-aee1-00ed",
             "hidden": false,
             "targetId": "be21-d0df-8995-e94b",
             "type": "rule"
           },
           {
             "name": "Rebind Rubricae (Psychic)",
-            "id": "813c-c478-44c2-a9e7",
+            "id": "8cd7-6cff-8cc2-42e8",
             "hidden": false,
             "targetId": "dc5d-545f-a8d9-f1e8",
             "type": "rule"
@@ -11734,6 +11728,12 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
+            "name": "Psyker",
+            "id": "797b-ca4f-f49c-2efc",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
             "name": "Exalted Sorcerer",
             "id": "3b06-c8ae-07ff-9981",
             "primary": false,
@@ -11746,22 +11746,10 @@
             "targetId": "b188-114f-6ba5-79a1"
           },
           {
-            "name": "Mounted",
-            "id": "39dc-8501-d5d9-9604",
-            "primary": false,
-            "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
             "name": "Chaos",
             "id": "987f-80a9-b734-fb87",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Psyker",
-            "id": "797b-ca4f-f49c-2efc",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Grenades",
@@ -11774,6 +11762,12 @@
             "id": "3b6c-5be4-7e17-8159",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Mounted",
+            "id": "39dc-8501-d5d9-9604",
+            "primary": false,
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Exalted Sorcerer on Disc of Tzeentch",
@@ -12129,15 +12123,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "f0b0-935a-4a6b-5d66",
+            "hidden": false,
+            "targetId": "f62a-9b22-7cfa-abb0",
+            "type": "rule"
+          },
+          {
             "name": "Illusions of Tzeentch (Psychic)",
-            "id": "349b-9cf4-3f19-6e17",
+            "id": "7cd1-b0f8-5783-ec51",
             "hidden": false,
             "targetId": "43b9-1546-bbde-ab35",
             "type": "rule"
           },
           {
             "name": "Binding Tendrils (Psychic)",
-            "id": "764e-f189-b12c-70bb",
+            "id": "6951-49bc-584a-54dc",
             "hidden": false,
             "targetId": "df30-33a9-f128-6a01",
             "type": "rule"
@@ -12279,7 +12280,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Exalted Sorcerer\nLoadout: This model is equipped with: Arcane Fire; inferno bolt pistol; force weapon.\nCosts: 1 model = 95 pts\nELIGIBLE_ENH:a581-0b24-94d5-06e3,dab8-1aa9-9779-633b,8e97-1841-2512-a8fb,fb51-23d8-7b50-53a2,247f-ddb5-72b1-faae,bd33-7cbe-a718-f5ca,156c-f0b6-3e10-9e94,51ed-41bd-6522-38a8,951e-4de5-6633-9e2c,397a-eac5-a342-98a3,a4e9-0d8c-ea32-4cd8,9278-6a2a-2cab-f4bb,2785-8f2d-b880-6cee,fc37-3f07-a374-f926,9c6b-806a-c8d2-7b30,6339-334b-665b-3c6f,e089-c6cb-27f9-cdaa,cf99-ea61-4e9f-0d9b,132a-7e1c-d210-25c0,5ef5-6223-457e-194d,fe73-e512-71b9-86c4,85e1-2b4a-37ff-f24e,176e-3aea-8d28-d577,e102-0e6e-f463-3105,fee4-d12e-d01c-eb81,50e1-2f09-b823-cd8d,27c2-5192-0301-8c68,15d8-b58f-e288-4076"
+        "comment": "Composition: 1 Exalted Sorcerer\nLoadout: This model is equipped with: Arcane Fire; inferno bolt pistol; force weapon.\nCosts: 1 model = 85 pts\nELIGIBLE_ENH:a581-0b24-94d5-06e3,dab8-1aa9-9779-633b,8e97-1841-2512-a8fb,fb51-23d8-7b50-53a2,247f-ddb5-72b1-faae,bd33-7cbe-a718-f5ca,156c-f0b6-3e10-9e94,51ed-41bd-6522-38a8,951e-4de5-6633-9e2c,397a-eac5-a342-98a3,a4e9-0d8c-ea32-4cd8,9278-6a2a-2cab-f4bb,2785-8f2d-b880-6cee,fc37-3f07-a374-f926,9c6b-806a-c8d2-7b30,6339-334b-665b-3c6f,e089-c6cb-27f9-cdaa,cf99-ea61-4e9f-0d9b,132a-7e1c-d210-25c0,5ef5-6223-457e-194d,fe73-e512-71b9-86c4,85e1-2b4a-37ff-f24e,176e-3aea-8d28-d577,e102-0e6e-f463-3105,fee4-d12e-d01c-eb81,50e1-2f09-b823-cd8d,27c2-5192-0301-8c68,15d8-b58f-e288-4076"
       },
       {
         "name": "Flamers",
@@ -12289,16 +12290,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Chaos",
-            "id": "d2df-3a45-1268-9aff",
+            "name": "Flamers",
+            "id": "504f-239d-601f-2515",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Fly",
-            "id": "999f-2e4d-a36e-d574",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "938a-47fc-4ae4-2444"
           },
           {
             "name": "Infantry",
@@ -12307,16 +12302,22 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Flamers",
-            "id": "504f-239d-601f-2515",
+            "name": "Fly",
+            "id": "999f-2e4d-a36e-d574",
             "primary": false,
-            "targetId": "938a-47fc-4ae4-2444"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Summoned",
-            "id": "2a52-3661-3010-dbc4",
+            "name": "Chaos",
+            "id": "d2df-3a45-1268-9aff",
             "primary": false,
-            "targetId": "5458-ae62-1db3-debd"
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Daemon",
+            "id": "1e34-5984-459a-67fe",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Tzeentch",
@@ -12325,10 +12326,10 @@
             "targetId": "b188-114f-6ba5-79a1"
           },
           {
-            "name": "Daemon",
-            "id": "1e34-5984-459a-67fe",
+            "name": "Summoned",
+            "id": "2a52-3661-3010-dbc4",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
+            "targetId": "5458-ae62-1db3-debd"
           },
           {
             "name": "Faction: Scintillating Legions",
@@ -12733,16 +12734,16 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Daemon",
+            "id": "32d1-46c7-f51e-c5f2",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
             "name": "Forgefiend",
             "id": "02a3-0d5a-e645-5d63",
             "primary": false,
             "targetId": "b43f-8a11-cc74-a831"
-          },
-          {
-            "name": "Walker",
-            "id": "a46a-03fc-f8de-9bc6",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Tzeentch",
@@ -12751,22 +12752,22 @@
             "targetId": "b188-114f-6ba5-79a1"
           },
           {
-            "name": "Daemon",
-            "id": "32d1-46c7-f51e-c5f2",
+            "name": "Chaos",
+            "id": "3ef0-d690-629a-cbc5",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Walker",
+            "id": "a46a-03fc-f8de-9bc6",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Vehicle",
             "id": "d19b-83e2-9e07-4a31",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Chaos",
-            "id": "3ef0-d690-629a-cbc5",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -13474,28 +13475,28 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Chaos",
-            "id": "11b4-262d-1430-23b7",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Helbrute",
             "id": "2fc1-deac-7ba7-2b10",
             "primary": false,
             "targetId": "8b98-240a-2602-6793"
           },
           {
-            "name": "Walker",
-            "id": "0ab0-fa01-e379-4564",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
             "name": "Tzeentch",
             "id": "9296-dbc7-8395-d8da",
             "primary": false,
             "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
+            "name": "Chaos",
+            "id": "11b4-262d-1430-23b7",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Walker",
+            "id": "0ab0-fa01-e379-4564",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Vehicle",
@@ -14974,7 +14975,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Helbrute\nLoadout: This model is equipped with: missile launcher; multi-melta; close combat weapon.\nCosts: 1 model = 110 pts"
+        "comment": "Composition: 1 Helbrute\nLoadout: This model is equipped with: missile launcher; multi-melta; close combat weapon.\nCosts: 1 model = 100 pts"
       },
       {
         "name": "Heldrake",
@@ -14984,28 +14985,28 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Tzeentch",
-            "id": "eac9-5189-2386-739b",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
             "name": "Heldrake",
             "id": "9228-3fcc-46a5-3600",
             "primary": false,
             "targetId": "7693-6747-488d-5f4d"
           },
           {
-            "name": "Daemon",
-            "id": "56dd-3a56-01a9-9d14",
+            "name": "Tzeentch",
+            "id": "eac9-5189-2386-739b",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
+            "targetId": "b188-114f-6ba5-79a1"
           },
           {
             "name": "Chaos",
             "id": "1b0f-45a3-62b3-08a5",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Daemon",
+            "id": "56dd-3a56-01a9-9d14",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Fly",
@@ -15465,7 +15466,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Heldrake\nLoadout: This model is equipped with: Hades autocannon; Heldrake claws.\nCosts: 1 model = 175 pts"
+        "comment": "Composition: 1 Heldrake\nLoadout: This model is equipped with: Hades autocannon; Heldrake claws.\nCosts: 1 model = 160 pts"
       },
       {
         "name": "Hell Blade [Legends]",
@@ -15474,12 +15475,6 @@
         "import": true,
         "type": "model",
         "categoryLinks": [
-          {
-            "name": "Vehicle",
-            "id": "b896-fc4a-366e-68aa",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
           {
             "name": "Chaos",
             "id": "6607-c22e-a3e3-4fce",
@@ -15509,6 +15504,12 @@
             "id": "3347-8538-db26-5249",
             "primary": false,
             "targetId": "d31c-7a49-687c-7cc8"
+          },
+          {
+            "name": "Vehicle",
+            "id": "b896-fc4a-366e-68aa",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -15630,7 +15631,7 @@
           },
           {
             "name": "Armoured hull",
-            "id": "d1a7-94fe-52c4-4650",
+            "id": "b955-f56e-05f8-a6e0",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -15808,7 +15809,7 @@
                     "profiles": [
                       {
                         "name": "Twin autocannon",
-                        "id": "f70a-d61b-5b97-38ef",
+                        "id": "53b4-b6d9-78e9-bf4e",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -16499,6 +16500,24 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Chaos",
+            "id": "6b43-5125-dde3-90c7",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Infernal Master",
+            "id": "d56e-bea4-6273-1726",
+            "primary": false,
+            "targetId": "017a-c546-31dd-a2b1"
+          },
+          {
+            "name": "Tzeentch",
+            "id": "0b43-c6ba-9ccd-e008",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
             "name": "Infantry",
             "id": "6d97-1aeb-467d-071f",
             "primary": false,
@@ -16515,24 +16534,6 @@
             "id": "b406-0136-8c66-b5d1",
             "primary": false,
             "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
-            "name": "Chaos",
-            "id": "6b43-5125-dde3-90c7",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "0b43-c6ba-9ccd-e008",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
-            "name": "Infernal Master",
-            "id": "d56e-bea4-6273-1726",
-            "primary": false,
-            "targetId": "017a-c546-31dd-a2b1"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -16942,7 +16943,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Infernal Master\nLoadout: This model is equipped with: inferno bolt pistol; Fires of the Abyss; force weapon.\nCosts: 1 model = 105 pts\nELIGIBLE_ENH:a581-0b24-94d5-06e3,dab8-1aa9-9779-633b,8e97-1841-2512-a8fb,fb51-23d8-7b50-53a2,61ab-7393-9051-d0d5,db45-9ef6-d7df-c5e9,247f-ddb5-72b1-faae,bd33-7cbe-a718-f5ca,156c-f0b6-3e10-9e94,51ed-41bd-6522-38a8,951e-4de5-6633-9e2c,a4e9-0d8c-ea32-4cd8,9278-6a2a-2cab-f4bb,2785-8f2d-b880-6cee,fc37-3f07-a374-f926,9c6b-806a-c8d2-7b30,6339-334b-665b-3c6f,f7b3-4f32-e86f-0a34,e089-c6cb-27f9-cdaa,cf99-ea61-4e9f-0d9b,132a-7e1c-d210-25c0,5ef5-6223-457e-194d,fe73-e512-71b9-86c4,85e1-2b4a-37ff-f24e,176e-3aea-8d28-d577,e102-0e6e-f463-3105,fee4-d12e-d01c-eb81,50e1-2f09-b823-cd8d"
+        "comment": "Composition: 1 Infernal Master\nLoadout: This model is equipped with: inferno bolt pistol; Fires of the Abyss; force weapon.\nCosts: 1 model = 100 pts\nELIGIBLE_ENH:a581-0b24-94d5-06e3,dab8-1aa9-9779-633b,8e97-1841-2512-a8fb,fb51-23d8-7b50-53a2,61ab-7393-9051-d0d5,db45-9ef6-d7df-c5e9,247f-ddb5-72b1-faae,bd33-7cbe-a718-f5ca,156c-f0b6-3e10-9e94,51ed-41bd-6522-38a8,951e-4de5-6633-9e2c,a4e9-0d8c-ea32-4cd8,9278-6a2a-2cab-f4bb,2785-8f2d-b880-6cee,fc37-3f07-a374-f926,9c6b-806a-c8d2-7b30,6339-334b-665b-3c6f,f7b3-4f32-e86f-0a34,e089-c6cb-27f9-cdaa,cf99-ea61-4e9f-0d9b,132a-7e1c-d210-25c0,5ef5-6223-457e-194d,fe73-e512-71b9-86c4,85e1-2b4a-37ff-f24e,176e-3aea-8d28-d577,e102-0e6e-f463-3105,fee4-d12e-d01c-eb81,50e1-2f09-b823-cd8d"
       },
       {
         "name": "Kairos Fateweaver",
@@ -16958,10 +16959,28 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Kairos Fateweaver",
+            "id": "ffbd-6ca5-78ec-8c02",
+            "primary": false,
+            "targetId": "e6c8-ccd1-52cb-4454"
+          },
+          {
+            "name": "Character",
+            "id": "6f57-93d4-d2c3-781c",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Summoned",
             "id": "e233-beb3-e6ce-12df",
             "primary": false,
             "targetId": "5458-ae62-1db3-debd"
+          },
+          {
+            "name": "Tzeentch",
+            "id": "fb14-05ae-1e07-745d",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
           },
           {
             "name": "Monster",
@@ -16992,24 +17011,6 @@
             "id": "aa52-d640-8430-c16a",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "fb14-05ae-1e07-745d",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
-            "name": "Kairos Fateweaver",
-            "id": "ffbd-6ca5-78ec-8c02",
-            "primary": false,
-            "targetId": "e6c8-ccd1-52cb-4454"
-          },
-          {
-            "name": "Character",
-            "id": "6f57-93d4-d2c3-781c",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Faction: Scintillating Legions",
@@ -17332,7 +17333,7 @@
             "type": "rule"
           }
         ],
-        "comment": "Composition: 1 Kairos Fateweaver - EPIC HERO\nLoadout: This model is equipped with: Infernal Gateway; Staff of Tomorrow.\nCosts: 1 model = 305 pts"
+        "comment": "Composition: 1 Kairos Fateweaver - EPIC HERO\nLoadout: This model is equipped with: Infernal Gateway; Staff of Tomorrow.\nCosts: 1 model = 285 pts"
       },
       {
         "name": "Lord of Change",
@@ -17346,12 +17347,6 @@
             "id": "c2e4-2790-80e7-55f0",
             "primary": true,
             "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Psyker",
-            "id": "56a2-1a00-cc58-96ea",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Chaos",
@@ -17376,6 +17371,12 @@
             "id": "aa8a-365c-be92-3ee8",
             "primary": false,
             "targetId": "5458-ae62-1db3-debd"
+          },
+          {
+            "name": "Psyker",
+            "id": "56a2-1a00-cc58-96ea",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Lord of Change",
@@ -18002,7 +18003,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Lord of Change\nLoadout: This model is equipped with: Bolt of Change; staff of Tzeentch.\nCosts: 1 model = 320 pts; 1 model = 340 pts\nELIGIBLE_ENH:8e97-1841-2512-a8fb,fb51-23d8-7b50-53a2,2785-8f2d-b880-6cee,9c6b-806a-c8d2-7b30"
+        "comment": "Composition: 1 Lord of Change\nLoadout: This model is equipped with: Bolt of Change; staff of Tzeentch.\nCosts: 1 model = 310 pts; 1 model = 330 pts\nELIGIBLE_ENH:8e97-1841-2512-a8fb,fb51-23d8-7b50-53a2,2785-8f2d-b880-6cee,9c6b-806a-c8d2-7b30"
       },
       {
         "name": "Magnus The Red",
@@ -18016,42 +18017,6 @@
             "id": "f62f-6b50-0656-e722",
             "primary": true,
             "targetId": "4f3a-f0f7-6647-348d"
-          },
-          {
-            "name": "Fly",
-            "id": "0e18-e20e-3020-17bd",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Character",
-            "id": "82ca-0ffe-eade-7bfe",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Monster",
-            "id": "3017-9cab-f43d-ed52",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
-            "name": "Magnus the Red",
-            "id": "c4e7-0ddb-17b2-4201",
-            "primary": false,
-            "targetId": "a9ab-7caa-df42-f56f"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "c377-b01b-e676-1556",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
-            "name": "Chaos",
-            "id": "6c88-d65d-4d63-e3f7",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Psyker",
@@ -18070,6 +18035,42 @@
             "id": "35bf-0413-6a7e-7598",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Monster",
+            "id": "3017-9cab-f43d-ed52",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
+            "name": "Character",
+            "id": "82ca-0ffe-eade-7bfe",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Magnus the Red",
+            "id": "c4e7-0ddb-17b2-4201",
+            "primary": false,
+            "targetId": "a9ab-7caa-df42-f56f"
+          },
+          {
+            "name": "Tzeentch",
+            "id": "c377-b01b-e676-1556",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
+            "name": "Fly",
+            "id": "0e18-e20e-3020-17bd",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Chaos",
+            "id": "6c88-d65d-4d63-e3f7",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -18205,7 +18206,7 @@
           },
           {
             "name": "Impossible Form (Psychic)",
-            "id": "03a4-1054-99eb-7324",
+            "id": "d3c5-5f61-ec23-0c8d",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -18219,7 +18220,7 @@
           },
           {
             "name": "Treason of Tzeentch (Psychic)",
-            "id": "a66e-0aab-e0d8-fb1a",
+            "id": "b73f-3fc1-116b-481d",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -18233,7 +18234,7 @@
           },
           {
             "name": "Time Flux (Aura, Psychic)",
-            "id": "f671-54da-22bb-6944",
+            "id": "ee59-fa2d-2a37-08a0",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -18247,7 +18248,7 @@
           },
           {
             "name": "SUPREME COMMANDER",
-            "id": "e0ae-167e-7ab0-a61e",
+            "id": "ae7e-b838-8a6b-f01f",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -18459,15 +18460,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "3502-ff1c-df60-b7cb",
+            "hidden": false,
+            "targetId": "f62a-9b22-7cfa-abb0",
+            "type": "rule"
+          },
+          {
             "name": "Unearthly Power",
-            "id": "7178-d1b4-1ea3-6ad1",
+            "id": "3ce9-2c52-6b9f-5b4c",
             "hidden": false,
             "targetId": "3b51-f0c3-5ddb-beeb",
             "type": "rule"
           },
           {
             "name": "Lord of the Planet of the Sorcerers (Psychic)",
-            "id": "9dc9-9cc9-35d4-d384",
+            "id": "ef7d-b7ef-202e-c551",
             "hidden": false,
             "targetId": "976d-6ebb-1ccd-9ed4",
             "type": "rule"
@@ -18484,7 +18492,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Magnus the Red - EPIC HERO\nLoadout: This model is equipped with: Gaze of Magnus; Tzeentch's Firestorm; blade of Magnus.\nCosts: 1 model = 455 pts"
+        "comment": "Composition: 1 Magnus the Red - EPIC HERO\nLoadout: This model is equipped with: Gaze of Magnus; Tzeentch's Firestorm; blade of Magnus.\nCosts: 1 model = 440 pts"
       },
       {
         "name": "Maulerfiend",
@@ -18493,6 +18501,12 @@
         "import": true,
         "type": "model",
         "categoryLinks": [
+          {
+            "name": "Walker",
+            "id": "aeed-0ae4-419b-a4d6",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
           {
             "name": "Vehicle",
             "id": "2720-cd3a-6a4f-321a",
@@ -18506,10 +18520,10 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Maulerfiend",
-            "id": "f98f-9a4c-9185-d723",
+            "name": "Chaos",
+            "id": "6dc1-fa02-3a7c-23e7",
             "primary": false,
-            "targetId": "a39f-f2dd-bc26-2a8b"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Tzeentch",
@@ -18518,16 +18532,10 @@
             "targetId": "b188-114f-6ba5-79a1"
           },
           {
-            "name": "Chaos",
-            "id": "6dc1-fa02-3a7c-23e7",
+            "name": "Maulerfiend",
+            "id": "f98f-9a4c-9185-d723",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Walker",
-            "id": "aeed-0ae4-419b-a4d6",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "targetId": "a39f-f2dd-bc26-2a8b"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -19018,18 +19026,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Mutant",
-            "id": "8685-fa7f-b83c-57f6",
-            "primary": false,
-            "targetId": "cac5-a148-ae91-7869"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "9161-869a-3b6c-84b8",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
             "name": "Monster",
             "id": "a88c-61c1-3d70-7138",
             "primary": true,
@@ -19040,6 +19036,18 @@
             "id": "cd25-99d2-40c3-574a",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Tzeentch",
+            "id": "9161-869a-3b6c-84b8",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
+            "name": "Mutant",
+            "id": "8685-fa7f-b83c-57f6",
+            "primary": false,
+            "targetId": "cac5-a148-ae91-7869"
           },
           {
             "name": "Mutalith Vortex Beast",
@@ -19505,40 +19513,22 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Summoned",
-            "id": "047c-694d-84ab-3f14",
-            "primary": false,
-            "targetId": "5458-ae62-1db3-debd"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "0b8d-4ab1-a518-280b",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
-            "name": "Brimstone",
-            "id": "35b8-6b6f-302b-56ec",
-            "primary": false,
-            "targetId": "7986-66a8-ad16-5b9a"
-          },
-          {
             "name": "Infantry",
             "id": "81f0-c586-e14e-ae18",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Chaos",
-            "id": "13e1-ab7a-9e8b-2176",
+            "name": "Horrors",
+            "id": "dafc-1e8d-a1d3-26c2",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "d20c-53a6-2059-9e26"
           },
           {
-            "name": "Daemon",
-            "id": "997e-a24e-f3b8-ffd9",
+            "name": "Summoned",
+            "id": "047c-694d-84ab-3f14",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
+            "targetId": "5458-ae62-1db3-debd"
           },
           {
             "name": "Blue",
@@ -19553,10 +19543,28 @@
             "targetId": "cc72-1be6-73d8-3ba1"
           },
           {
-            "name": "Horrors",
-            "id": "dafc-1e8d-a1d3-26c2",
+            "name": "Brimstone",
+            "id": "35b8-6b6f-302b-56ec",
             "primary": false,
-            "targetId": "d20c-53a6-2059-9e26"
+            "targetId": "7986-66a8-ad16-5b9a"
+          },
+          {
+            "name": "Tzeentch",
+            "id": "0b8d-4ab1-a518-280b",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
+            "name": "Daemon",
+            "id": "997e-a24e-f3b8-ffd9",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Chaos",
+            "id": "13e1-ab7a-9e8b-2176",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Pink Horrors",
@@ -20222,7 +20230,7 @@
             ]
           }
         ],
-        "comment": "Composition: 10 Pink Horrors\nLoadout: Every Pink Horror is equipped with: coruscating pink flames; pink claws. Every Blue Horror added to this unit using the Split ability is equipped with: coruscating blue flames; blue claws. Every Brimstone Horror added to this unit using the Split ability is equipped with: coruscating yellow flames; yellow claws.\nCosts: 10 models = 115 pts"
+        "comment": "Composition: 10 Pink Horrors\nLoadout: Every Pink Horror is equipped with: coruscating pink flames; pink claws. Every Blue Horror added to this unit using the Split ability is equipped with: coruscating blue flames; blue claws. Every Brimstone Horror added to this unit using the Split ability is equipped with: coruscating yellow flames; yellow claws.\nCosts: 10 models = 105 pts"
       },
       {
         "name": "Rubric Marines",
@@ -20244,6 +20252,24 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
+            "name": "Chaos",
+            "id": "e5d1-fbec-a776-0d9d",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Tzeentch",
+            "id": "abfa-bf5b-19b0-a0bd",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
+            "name": "Rubricae",
+            "id": "82df-0172-e1e9-6e78",
+            "primary": false,
+            "targetId": "0cf5-324f-4149-52b7"
+          },
+          {
             "name": "Rubric Marines",
             "id": "ec87-8fbc-d013-b0d6",
             "primary": false,
@@ -20254,24 +20280,6 @@
             "id": "053b-7bdf-ba18-ccdc",
             "primary": false,
             "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
-            "name": "Rubricae",
-            "id": "82df-0172-e1e9-6e78",
-            "primary": false,
-            "targetId": "0cf5-324f-4149-52b7"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "abfa-bf5b-19b0-a0bd",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
-            "name": "Chaos",
-            "id": "e5d1-fbec-a776-0d9d",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -21317,7 +21325,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Aspiring Sorcerer; 4-9 Rubric Marines\nLoadout: The Aspiring Sorcerer is equipped with: inferno bolt pistol; Malefic Curse; force weapon. Every Rubric Marine is equipped with: inferno boltgun; close combat weapon.\nCosts: 5 models = 115 pts; 10 models = 210 pts; 5 models = 125 pts; 10 models = 220 pts"
+        "comment": "Composition: 1 Aspiring Sorcerer; 4-9 Rubric Marines\nLoadout: The Aspiring Sorcerer is equipped with: inferno bolt pistol; Malefic Curse; force weapon. Every Rubric Marine is equipped with: inferno boltgun; close combat weapon.\nCosts: 5 models = 105 pts; 10 models = 190 pts; 5 models = 115 pts; 10 models = 200 pts"
       },
       {
         "name": "Scarab Occult Terminators",
@@ -21327,16 +21335,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Tzeentch",
-            "id": "c91e-dab1-1489-f309",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
-          },
-          {
-            "name": "Chaos",
-            "id": "d895-9346-ddd5-ef82",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "name": "Infantry",
+            "id": "ed67-4cde-6d13-c8d8",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Terminator",
@@ -21345,10 +21347,16 @@
             "targetId": "740a-892c-8958-defa"
           },
           {
-            "name": "Infantry",
-            "id": "ed67-4cde-6d13-c8d8",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Chaos",
+            "id": "d895-9346-ddd5-ef82",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Tzeentch",
+            "id": "c91e-dab1-1489-f309",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
           },
           {
             "name": "Rubricae",
@@ -22365,7 +22373,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Scarab Occult Sorcerer; 4-9 Scarab Occult Terminators\nLoadout: The Scarab Occult Sorcerer is equipped with: inferno combi-bolter; Malefic Curse; force weapon. Every Scarab Occult Terminator is equipped with: inferno combi-bolter; Prosperine khopesh.\nCosts: 5 models = 200 pts; 10 models = 425 pts; 5 models = 240 pts; 10 models = 465 pts"
+        "comment": "Composition: 1 Scarab Occult Sorcerer; 4-9 Scarab Occult Terminators\nLoadout: The Scarab Occult Sorcerer is equipped with: inferno combi-bolter; Malefic Curse; force weapon. Every Scarab Occult Terminator is equipped with: inferno combi-bolter; Prosperine khopesh.\nCosts: 5 models = 190 pts; 10 models = 425 pts; 5 models = 230 pts; 10 models = 465 pts"
       },
       {
         "name": "Screamers",
@@ -22374,18 +22382,6 @@
         "import": true,
         "type": "unit",
         "categoryLinks": [
-          {
-            "name": "Beast",
-            "id": "db58-aae8-7e0f-c02e",
-            "primary": true,
-            "targetId": "4c3e-9310-a516-3590"
-          },
-          {
-            "name": "Chaos",
-            "id": "822b-5a9a-8ab4-b68f",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
           {
             "name": "Daemon",
             "id": "367c-cfa0-71b4-92e6",
@@ -22399,10 +22395,22 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Tzeentch",
-            "id": "6196-f63d-d7b8-67c6",
+            "name": "Beast",
+            "id": "db58-aae8-7e0f-c02e",
+            "primary": true,
+            "targetId": "4c3e-9310-a516-3590"
+          },
+          {
+            "name": "Chaos",
+            "id": "822b-5a9a-8ab4-b68f",
             "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Screamers",
+            "id": "813f-8c0b-c0e7-5247",
+            "primary": false,
+            "targetId": "d0d7-a7da-0c60-ca9a"
           },
           {
             "name": "Summoned",
@@ -22411,10 +22419,10 @@
             "targetId": "5458-ae62-1db3-debd"
           },
           {
-            "name": "Screamers",
-            "id": "813f-8c0b-c0e7-5247",
+            "name": "Tzeentch",
+            "id": "6196-f63d-d7b8-67c6",
             "primary": false,
-            "targetId": "d0d7-a7da-0c60-ca9a"
+            "targetId": "b188-114f-6ba5-79a1"
           },
           {
             "name": "Faction: Scintillating Legions",
@@ -22775,6 +22783,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Vehicle",
+            "id": "e294-dff1-fb9f-9efa",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Sekhetar Robots",
             "id": "e8cf-5672-57f8-99d1",
             "primary": false,
@@ -22797,12 +22811,6 @@
             "id": "92e9-81bb-4054-f5d9",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "e294-dff1-fb9f-9efa",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -23472,10 +23480,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Chaos",
-            "id": "dbdf-01ce-33e9-49c7",
+            "name": "Infantry",
+            "id": "edc7-0e36-55d1-fcf4",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Psyker",
@@ -23490,22 +23498,22 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Sorcerer",
-            "id": "6ea5-f99c-d647-431b",
+            "name": "Chaos",
+            "id": "dbdf-01ce-33e9-49c7",
             "primary": false,
-            "targetId": "b9ab-8171-74d0-9ec0"
-          },
-          {
-            "name": "Infantry",
-            "id": "edc7-0e36-55d1-fcf4",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Tzeentch",
             "id": "28a9-4164-745f-3cd3",
             "primary": false,
             "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
+            "name": "Sorcerer",
+            "id": "6ea5-f99c-d647-431b",
+            "primary": false,
+            "targetId": "b9ab-8171-74d0-9ec0"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -24027,7 +24035,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Sorcerer\nLoadout: This model is equipped with: inferno bolt pistol; Pandaemonic Delusion; force weapon.\nCosts: 1 model = 100 pts; 1 model = 110 pts\nELIGIBLE_ENH:a581-0b24-94d5-06e3,dab8-1aa9-9779-633b,8e97-1841-2512-a8fb,fb51-23d8-7b50-53a2,247f-ddb5-72b1-faae,bd33-7cbe-a718-f5ca,156c-f0b6-3e10-9e94,51ed-41bd-6522-38a8,951e-4de5-6633-9e2c,a4e9-0d8c-ea32-4cd8,9278-6a2a-2cab-f4bb,2785-8f2d-b880-6cee,fc37-3f07-a374-f926,9c6b-806a-c8d2-7b30,6339-334b-665b-3c6f,f7b3-4f32-e86f-0a34,e089-c6cb-27f9-cdaa,cf99-ea61-4e9f-0d9b,132a-7e1c-d210-25c0,5ef5-6223-457e-194d,fe73-e512-71b9-86c4,85e1-2b4a-37ff-f24e,176e-3aea-8d28-d577,e102-0e6e-f463-3105,fee4-d12e-d01c-eb81,50e1-2f09-b823-cd8d,27c2-5192-0301-8c68,15d8-b58f-e288-4076"
+        "comment": "Composition: 1 Sorcerer\nLoadout: This model is equipped with: inferno bolt pistol; Pandaemonic Delusion; force weapon.\nCosts: 1 model = 95 pts; 1 model = 105 pts\nELIGIBLE_ENH:a581-0b24-94d5-06e3,dab8-1aa9-9779-633b,8e97-1841-2512-a8fb,fb51-23d8-7b50-53a2,247f-ddb5-72b1-faae,bd33-7cbe-a718-f5ca,156c-f0b6-3e10-9e94,51ed-41bd-6522-38a8,951e-4de5-6633-9e2c,a4e9-0d8c-ea32-4cd8,9278-6a2a-2cab-f4bb,2785-8f2d-b880-6cee,fc37-3f07-a374-f926,9c6b-806a-c8d2-7b30,6339-334b-665b-3c6f,f7b3-4f32-e86f-0a34,e089-c6cb-27f9-cdaa,cf99-ea61-4e9f-0d9b,132a-7e1c-d210-25c0,5ef5-6223-457e-194d,fe73-e512-71b9-86c4,85e1-2b4a-37ff-f24e,176e-3aea-8d28-d577,e102-0e6e-f463-3105,fee4-d12e-d01c-eb81,50e1-2f09-b823-cd8d,27c2-5192-0301-8c68,15d8-b58f-e288-4076"
       },
       {
         "name": "Sorcerer In Terminator Armour",
@@ -24043,16 +24051,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Tzeentch",
+            "id": "f64d-909f-e80e-5202",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
             "name": "Infantry",
             "id": "f454-91ac-bc0a-a59b",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Chaos",
-            "id": "5130-1d3a-46f3-a71d",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Psyker",
@@ -24061,22 +24069,22 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
-            "name": "Tzeentch",
-            "id": "f64d-909f-e80e-5202",
+            "name": "Terminator",
+            "id": "f1a6-c63d-e251-1f15",
             "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
+            "targetId": "740a-892c-8958-defa"
+          },
+          {
+            "name": "Chaos",
+            "id": "5130-1d3a-46f3-a71d",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Sorcerer",
             "id": "cb14-5c22-c982-c581",
             "primary": false,
             "targetId": "b9ab-8171-74d0-9ec0"
-          },
-          {
-            "name": "Terminator",
-            "id": "f1a6-c63d-e251-1f15",
-            "primary": false,
-            "targetId": "740a-892c-8958-defa"
           },
           {
             "name": "Sorcerer In Terminator Armour",
@@ -24688,28 +24696,16 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Mounted",
+            "id": "2a97-ecb7-79b3-2beb",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
             "name": "Fly",
             "id": "774a-419b-b3d1-274a",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Tzaangor Enlightened",
-            "id": "99b9-c643-d166-e7c5",
-            "primary": false,
-            "targetId": "dcea-f4d9-7c71-2817"
-          },
-          {
-            "name": "Mutant",
-            "id": "70b8-8086-5c41-12f6",
-            "primary": false,
-            "targetId": "cac5-a148-ae91-7869"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "17e2-a8b7-3acb-39a6",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
           },
           {
             "name": "Chaos",
@@ -24718,10 +24714,22 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Mounted",
-            "id": "2a97-ecb7-79b3-2beb",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
+            "name": "Mutant",
+            "id": "70b8-8086-5c41-12f6",
+            "primary": false,
+            "targetId": "cac5-a148-ae91-7869"
+          },
+          {
+            "name": "Tzaangor Enlightened",
+            "id": "99b9-c643-d166-e7c5",
+            "primary": false,
+            "targetId": "dcea-f4d9-7c71-2817"
+          },
+          {
+            "name": "Tzeentch",
+            "id": "17e2-a8b7-3acb-39a6",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -25199,22 +25207,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Tzaangor Enlightened with Fatecaster Greatbows",
-            "id": "bbf8-fe3c-0c4b-0af4",
+            "name": "Fly",
+            "id": "54be-b0d8-5da8-ee0c",
             "primary": false,
-            "targetId": "3ddd-b600-597a-8e23"
-          },
-          {
-            "name": "Tzaangor Enlightened",
-            "id": "1346-e85c-d091-9b2e",
-            "primary": false,
-            "targetId": "dcea-f4d9-7c71-2817"
-          },
-          {
-            "name": "Mutant",
-            "id": "1da6-12dc-b01d-212f",
-            "primary": false,
-            "targetId": "cac5-a148-ae91-7869"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Chaos",
@@ -25223,22 +25219,34 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Fly",
-            "id": "54be-b0d8-5da8-ee0c",
+            "name": "Tzeentch",
+            "id": "5389-a5b6-f6c3-6647",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
+            "name": "Mutant",
+            "id": "1da6-12dc-b01d-212f",
+            "primary": false,
+            "targetId": "cac5-a148-ae91-7869"
+          },
+          {
+            "name": "Tzaangor Enlightened",
+            "id": "1346-e85c-d091-9b2e",
+            "primary": false,
+            "targetId": "dcea-f4d9-7c71-2817"
+          },
+          {
+            "name": "Tzaangor Enlightened with Fatecaster Greatbows",
+            "id": "bbf8-fe3c-0c4b-0af4",
+            "primary": false,
+            "targetId": "3ddd-b600-597a-8e23"
           },
           {
             "name": "Mounted",
             "id": "7141-0ecf-c396-677c",
             "primary": true,
             "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "5389-a5b6-f6c3-6647",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -25618,6 +25626,24 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Tzeentch",
+            "id": "e833-b3fc-8734-d4aa",
+            "primary": false,
+            "targetId": "b188-114f-6ba5-79a1"
+          },
+          {
+            "name": "Mutant",
+            "id": "6c1d-3b86-ff27-20df",
+            "primary": false,
+            "targetId": "cac5-a148-ae91-7869"
+          },
+          {
+            "name": "Tzaangor Shaman",
+            "id": "35cc-e660-bf2d-4316",
+            "primary": false,
+            "targetId": "80b6-c52c-687e-6ea7"
+          },
+          {
             "name": "Mounted",
             "id": "0606-3db7-a98a-f66c",
             "primary": false,
@@ -25630,28 +25656,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Tzaangor Shaman",
-            "id": "35cc-e660-bf2d-4316",
+            "name": "Fly",
+            "id": "f367-b487-c4bc-9550",
             "primary": false,
-            "targetId": "80b6-c52c-687e-6ea7"
-          },
-          {
-            "name": "Chaos",
-            "id": "c2f2-59ce-d6ff-d24c",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Mutant",
-            "id": "6c1d-3b86-ff27-20df",
-            "primary": false,
-            "targetId": "cac5-a148-ae91-7869"
-          },
-          {
-            "name": "Tzeentch",
-            "id": "e833-b3fc-8734-d4aa",
-            "primary": false,
-            "targetId": "b188-114f-6ba5-79a1"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Psyker",
@@ -25660,10 +25668,10 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
-            "name": "Fly",
-            "id": "f367-b487-c4bc-9550",
+            "name": "Chaos",
+            "id": "c2f2-59ce-d6ff-d24c",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -26019,16 +26027,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Tzaangors",
-            "id": "5e97-3272-b0ea-dbdb",
+            "name": "Chaos",
+            "id": "3e50-16fe-eff6-f49e",
             "primary": false,
-            "targetId": "69ed-53dc-9ffd-61db"
-          },
-          {
-            "name": "Mutant",
-            "id": "837a-ed08-777f-e45a",
-            "primary": false,
-            "targetId": "cac5-a148-ae91-7869"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Tzeentch",
@@ -26037,10 +26039,16 @@
             "targetId": "b188-114f-6ba5-79a1"
           },
           {
-            "name": "Chaos",
-            "id": "3e50-16fe-eff6-f49e",
+            "name": "Mutant",
+            "id": "837a-ed08-777f-e45a",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "cac5-a148-ae91-7869"
+          },
+          {
+            "name": "Tzaangors",
+            "id": "5e97-3272-b0ea-dbdb",
+            "primary": false,
+            "targetId": "69ed-53dc-9ffd-61db"
           },
           {
             "name": "Faction: Thousand Sons",
@@ -26964,11 +26972,11 @@
                 "targetId": "0936-9767-1cc7-52ae"
               },
               {
-                "name": "Disruption",
-                "id": "d1d0-e283-e572-c50d",
+                "name": "Purge the Foe",
+                "id": "4846-e76c-bafd-9518",
                 "hidden": false,
                 "primary": false,
-                "targetId": "ecf8-cf72-7d5b-1b5b"
+                "targetId": "6fe0-3dbe-f7e0-10bb"
               },
               {
                 "name": "3DP Detachment",
@@ -27130,7 +27138,7 @@
               {
                 "name": "Detachment Points",
                 "typeId": "82ae-1066-5107-6ae0",
-                "value": 3
+                "value": 2
               },
               {
                 "name": "Enhancements",
@@ -27145,20 +27153,6 @@
                 "hidden": false,
                 "primary": false,
                 "targetId": "1cc1-f11a-4e8f-1bcc"
-              },
-              {
-                "name": "Reconnaissance",
-                "id": "58d8-0142-7313-729c",
-                "hidden": false,
-                "primary": false,
-                "targetId": "b4a7-5083-fe94-4d24"
-              },
-              {
-                "name": "3DP Detachment",
-                "id": "67ec-438f-7b59-6b0c",
-                "hidden": false,
-                "primary": false,
-                "targetId": "7d80-2de5-816e-9d2b"
               }
             ],
             "profiles": [
@@ -27171,7 +27165,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Certain areas of the battlefield are within your army's Flow of Magic, as follows:\n\n- Your deployment zone is always within your army's Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within No Man's Land, until the end of that phase, No Man's Land is within your army's Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within your opponent's deployment zone, until the end of that phase, your opponent's deployment zone is within your army's Flow of Magic.\n\nEach time a THOUSAND SONS model from your army makes a Psychic Attack, re-roll a Wound roll of 1. If a THOUSAND SONS model (excluding VEHICLE models) is wholly within your army's Flow of Magic, each time it makes a Psychic Attack, add 1 to the Wound roll instead.",
+                    "$text": "Certain areas of the battlefield are within your army's Flow of Magic, as follows:\n\n- Your deployment zone is always within your army's Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within No Man's Land, until the end of that phase, No Man's Land is within your army's Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within your opponent's deployment zone, until the end of that phase, your opponent's deployment zone is within your army's Flow of Magic.\nEach time a THOUSAND SONS model from your army makes a Psychic Attack, re-roll a Wound roll of 1. If a THOUSAND SONS model(excluding Vehicle models) is wholly within your army's Flow of Magic, each time it makes a Psychic Attack, add 1 to the Wound roll instead.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -27323,11 +27317,11 @@
             ],
             "categoryLinks": [
               {
-                "name": "Take and Hold",
-                "id": "b1bf-944c-3806-4d61",
+                "name": "Priority Assets",
+                "id": "c7cb-6974-b980-dc78",
                 "hidden": false,
                 "primary": false,
-                "targetId": "1cc1-f11a-4e8f-1bcc"
+                "targetId": "0936-9767-1cc7-52ae"
               }
             ],
             "profiles": [
@@ -27440,7 +27434,7 @@
               {
                 "name": "Detachment Points",
                 "typeId": "82ae-1066-5107-6ae0",
-                "value": 3
+                "value": 2
               },
               {
                 "name": "Enhancements",
@@ -27450,25 +27444,11 @@
             ],
             "categoryLinks": [
               {
-                "name": "Priority Assets",
-                "id": "7a6c-7db3-d718-4902",
-                "hidden": false,
-                "primary": false,
-                "targetId": "0936-9767-1cc7-52ae"
-              },
-              {
                 "name": "Take and Hold",
                 "id": "b185-f210-dc45-7c80",
                 "hidden": false,
                 "primary": false,
                 "targetId": "1cc1-f11a-4e8f-1bcc"
-              },
-              {
-                "name": "3DP Detachment",
-                "id": "363f-45bc-3107-44cc",
-                "hidden": false,
-                "primary": false,
-                "targetId": "7d80-2de5-816e-9d2b"
               }
             ],
             "profiles": [

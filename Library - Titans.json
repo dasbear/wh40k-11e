@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": true,
-    "revision": 3,
+    "revision": 4,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -109,22 +109,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Frame",
-            "id": "036d-7efb-df37-5cf4",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Imperium",
             "id": "d104-ff8e-9218-d23a",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Reaver Titan",
-            "id": "7b5f-b4bf-281d-40b5",
-            "primary": false,
-            "targetId": "b27f-c89b-b196-9f03"
           },
           {
             "name": "Walker",
@@ -143,6 +131,18 @@
             "id": "ce1c-bcb0-cc37-fe4c",
             "primary": false,
             "targetId": "d666-e2c9-b6cc-5716"
+          },
+          {
+            "name": "Frame",
+            "id": "036d-7efb-df37-5cf4",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Reaver Titan",
+            "id": "7b5f-b4bf-281d-40b5",
+            "primary": false,
+            "targetId": "b27f-c89b-b196-9f03"
           },
           {
             "name": "Titanic",
@@ -1407,22 +1407,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Titanic",
-            "id": "1c2f-74ef-c0ea-1f23",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Walker",
-            "id": "724f-4de5-9c7f-cd91",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
             "name": "Vehicle",
             "id": "0d9d-2529-5974-abe2",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Titanic",
+            "id": "1c2f-74ef-c0ea-1f23",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Towering",
@@ -1431,10 +1425,10 @@
             "targetId": "d666-e2c9-b6cc-5716"
           },
           {
-            "name": "Warbringer Nemesis Titan",
-            "id": "5b41-454e-f6cd-33db",
+            "name": "Frame",
+            "id": "96f2-72ae-31d3-cdaa",
             "primary": false,
-            "targetId": "d3ab-cf79-bfbd-b804"
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Imperium",
@@ -1443,10 +1437,16 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Frame",
-            "id": "96f2-72ae-31d3-cdaa",
+            "name": "Warbringer Nemesis Titan",
+            "id": "5b41-454e-f6cd-33db",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "d3ab-cf79-bfbd-b804"
+          },
+          {
+            "name": "Walker",
+            "id": "724f-4de5-9c7f-cd91",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Faction: Adeptus Titanicus",
@@ -2827,6 +2827,30 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Vehicle",
+            "id": "0dc3-7483-1bc3-5975",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Titanic",
+            "id": "74b1-af3d-f64b-2c1d",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Towering",
+            "id": "1f48-9603-36a9-c445",
+            "primary": false,
+            "targetId": "d666-e2c9-b6cc-5716"
+          },
+          {
+            "name": "Frame",
+            "id": "3516-9298-b031-2768",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
             "name": "Imperium",
             "id": "3b47-1dd2-448d-0cb9",
             "primary": false,
@@ -2839,34 +2863,10 @@
             "targetId": "0066-c7bc-d0fd-05a2"
           },
           {
-            "name": "Frame",
-            "id": "3516-9298-b031-2768",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Towering",
-            "id": "1f48-9603-36a9-c445",
-            "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
-          },
-          {
-            "name": "Titanic",
-            "id": "74b1-af3d-f64b-2c1d",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
             "name": "Walker",
             "id": "22ef-598f-b6b6-0eb1",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "0dc3-7483-1bc3-5975",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Adeptus Titanicus",
@@ -4030,22 +4030,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "db4b-a07e-ca2d-97d2",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Walker",
-            "id": "b484-c1c0-38cd-4944",
+            "name": "Imperium",
+            "id": "9c8c-f564-ef31-f88d",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Titanic",
-            "id": "0e17-f663-d004-6529",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Towering",
@@ -4054,16 +4042,28 @@
             "targetId": "d666-e2c9-b6cc-5716"
           },
           {
+            "name": "Vehicle",
+            "id": "db4b-a07e-ca2d-97d2",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Titanic",
+            "id": "0e17-f663-d004-6529",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
             "name": "Frame",
             "id": "c264-bcc2-39a5-fbb4",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Imperium",
-            "id": "9c8c-f564-ef31-f88d",
+            "name": "Walker",
+            "id": "b484-c1c0-38cd-4944",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Warlord Titan",

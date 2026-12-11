@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 12,
+    "revision": 13,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -484,7 +484,7 @@
         "name": "Grim Efficiency",
         "id": "6bae-5cd9-5a52-52e9",
         "hidden": false,
-        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP."
+        "description": "Once per battle round, when a friendly Leagues of Votann unit within 12\" of this model is targeted with a Stratagem, this model can use this ability. If it does, reduce the CP cost of that use of that Stratagem by 1CP."
       },
       {
         "name": "Grimnyr's Regard",
@@ -1148,16 +1148,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Berehk Stornbröw",
-            "id": "c787-6de8-65dc-42f0",
+            "name": "Infantry",
+            "id": "485d-c47f-c25a-bfa4",
             "primary": false,
-            "targetId": "9962-129c-8759-283c"
-          },
-          {
-            "name": "Cthonian",
-            "id": "a8c0-964e-bb45-6c08",
-            "primary": false,
-            "targetId": "6029-9a33-fd92-6e8d"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Character",
@@ -1166,10 +1160,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "485d-c47f-c25a-bfa4",
+            "name": "Cthonian",
+            "id": "a8c0-964e-bb45-6c08",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "6029-9a33-fd92-6e8d"
+          },
+          {
+            "name": "Berehk Stornbröw",
+            "id": "c787-6de8-65dc-42f0",
+            "primary": false,
+            "targetId": "9962-129c-8759-283c"
           },
           {
             "name": "Faction: Leagues of Votann",
@@ -1530,10 +1530,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Iron-master",
-            "id": "0711-55f2-495f-7e15",
+            "name": "Infantry",
+            "id": "eab1-884a-eb41-845a",
             "primary": false,
-            "targetId": "fdf8-990a-bbd3-9207"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Brôkhyr",
@@ -1542,10 +1542,10 @@
             "targetId": "5d46-a08d-72f6-7a1b"
           },
           {
-            "name": "Infantry",
-            "id": "eab1-884a-eb41-845a",
+            "name": "Iron-master",
+            "id": "0711-55f2-495f-7e15",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "fdf8-990a-bbd3-9207"
           },
           {
             "name": "Brôkhyr Iron-master",
@@ -3201,10 +3201,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Cthonian",
-            "id": "9233-55bb-6655-5e0f",
+            "name": "Beserks",
+            "id": "7b9d-2e12-b814-4871",
             "primary": false,
-            "targetId": "6029-9a33-fd92-6e8d"
+            "targetId": "e8ac-dd8a-a5d1-4b49"
           },
           {
             "name": "Infantry",
@@ -3213,10 +3213,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Beserks",
-            "id": "7b9d-2e12-b814-4871",
+            "name": "Cthonian",
+            "id": "9233-55bb-6655-5e0f",
             "primary": false,
-            "targetId": "e8ac-dd8a-a5d1-4b49"
+            "targetId": "6029-9a33-fd92-6e8d"
           },
           {
             "name": "Cthonian Beserks",
@@ -3903,6 +3903,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Cthonian",
+            "id": "ce5a-4c35-9f8d-89f0",
+            "primary": false,
+            "targetId": "6029-9a33-fd92-6e8d"
+          },
+          {
             "name": "Earthshakers",
             "id": "01a7-0402-8e0b-5ba6",
             "primary": false,
@@ -3919,12 +3925,6 @@
             "id": "dbd0-0e64-6fdb-ccd7",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Cthonian",
-            "id": "ce5a-4c35-9f8d-89f0",
-            "primary": false,
-            "targetId": "6029-9a33-fd92-6e8d"
           },
           {
             "name": "Cthonian Earthshakers",
@@ -4347,12 +4347,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "efa5-ca0c-62b6-7ca1",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Exoarmour",
             "id": "2da5-fa10-5833-e94b",
             "primary": false,
@@ -4363,6 +4357,12 @@
             "id": "92cb-4941-9cd4-cf77",
             "primary": false,
             "targetId": "8447-9e9a-c998-4dc8"
+          },
+          {
+            "name": "Infantry",
+            "id": "efa5-ca0c-62b6-7ca1",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Leagues of Votann",
@@ -5030,12 +5030,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "a4e3-cb66-4d20-a355",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Einhyr Hearthguard",
             "id": "1e49-2b74-25f0-9d24",
             "primary": false,
@@ -5046,6 +5040,12 @@
             "id": "e26d-3bb0-3158-e274",
             "primary": false,
             "targetId": "6257-e3d7-c8df-02fe"
+          },
+          {
+            "name": "Infantry",
+            "id": "a4e3-cb66-4d20-a355",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Leagues of Votann",
@@ -6042,16 +6042,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Psyker",
-            "id": "3f9d-d053-f341-6117",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
             "name": "Infantry",
             "id": "70d7-069b-2cba-8e2c",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Psyker",
+            "id": "3f9d-d053-f341-6117",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Grimnyr",
@@ -6571,16 +6571,16 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Infantry",
-            "id": "0e8f-970c-334a-883f",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Grenades",
             "id": "8f29-0d5f-ae9a-e4f2",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Infantry",
+            "id": "0e8f-970c-334a-883f",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Hearthkyn Warriors",
@@ -8027,10 +8027,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Transport",
-            "id": "f5cb-cd68-1cd0-59fd",
+            "name": "Hekaton Land Fortress",
+            "id": "9677-a169-bd08-f604",
             "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
+            "targetId": "143e-1b05-a3d0-7647"
           },
           {
             "name": "Frame",
@@ -8039,16 +8039,16 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
+            "name": "Transport",
+            "id": "f5cb-cd68-1cd0-59fd",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
             "name": "Vehicle",
             "id": "7520-3a40-2e4b-83b4",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Hekaton Land Fortress",
-            "id": "9677-a169-bd08-f604",
-            "primary": false,
-            "targetId": "143e-1b05-a3d0-7647"
           },
           {
             "name": "Faction: Leagues of Votann",
@@ -9268,12 +9268,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Pioneers",
-            "id": "a7b3-c65b-9af5-f232",
-            "primary": false,
-            "targetId": "cbd4-4a5e-4f95-2fa7"
-          },
-          {
             "name": "Mounted",
             "id": "2ef2-6f1d-fc41-7b2b",
             "primary": true,
@@ -9296,6 +9290,12 @@
             "id": "b293-fa5f-0a12-f736",
             "primary": false,
             "targetId": "8343-861a-bd06-9f8a"
+          },
+          {
+            "name": "Pioneers",
+            "id": "a7b3-c65b-9af5-f232",
+            "primary": false,
+            "targetId": "cbd4-4a5e-4f95-2fa7"
           },
           {
             "name": "Hernkyn Pioneers",
@@ -10288,12 +10288,6 @@
             "targetId": "8343-861a-bd06-9f8a"
           },
           {
-            "name": "Grenades",
-            "id": "f004-d817-4d4b-5c35",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Yaegirs",
             "id": "5174-6d8f-b5ce-b5f5",
             "primary": false,
@@ -10304,6 +10298,12 @@
             "id": "db30-4cd9-ea10-f909",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Grenades",
+            "id": "f004-d817-4d4b-5c35",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Hernkyn Yaegirs",
@@ -10943,6 +10943,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Ironkin Steeljacks",
+            "id": "82b6-6ead-c51e-d27c",
+            "primary": false,
+            "targetId": "8d23-7f8e-486e-1503"
+          },
+          {
             "name": "Infantry",
             "id": "8c6b-2889-b379-bafc",
             "primary": true,
@@ -10953,12 +10959,6 @@
             "id": "ccad-a4bd-723b-d0d9",
             "primary": false,
             "targetId": "0183-1291-4c49-06f3"
-          },
-          {
-            "name": "Ironkin Steeljacks",
-            "id": "82b6-6ead-c51e-d27c",
-            "primary": false,
-            "targetId": "8d23-7f8e-486e-1503"
           },
           {
             "name": "Faction: Leagues of Votann",
@@ -11618,16 +11618,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Ironkin Steeljacks",
-            "id": "71bc-db17-d837-639e",
-            "primary": false,
-            "targetId": "8d23-7f8e-486e-1503"
-          },
-          {
             "name": "Ironkin Steeljacks with Melee Weapons",
             "id": "4f79-5fa0-24c3-e0db",
             "primary": false,
             "targetId": "0821-e7d3-8898-cde8"
+          },
+          {
+            "name": "Ironkin Steeljacks",
+            "id": "71bc-db17-d837-639e",
+            "primary": false,
+            "targetId": "8d23-7f8e-486e-1503"
           },
           {
             "name": "Infantry",
@@ -12184,22 +12184,10 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Carrier",
-            "id": "a7c0-c628-9c3b-bc04",
+            "name": "Fly",
+            "id": "57d4-6a8a-6211-b058",
             "primary": false,
-            "targetId": "7998-c741-6a19-5ce5"
-          },
-          {
-            "name": "Kapricus",
-            "id": "567b-1e0e-2fb6-f5db",
-            "primary": false,
-            "targetId": "31f7-15a9-1288-8638"
-          },
-          {
-            "name": "Hernkyn",
-            "id": "96a1-3d86-b5f0-e751",
-            "primary": false,
-            "targetId": "8343-861a-bd06-9f8a"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Transport",
@@ -12208,10 +12196,22 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Fly",
-            "id": "57d4-6a8a-6211-b058",
+            "name": "Hernkyn",
+            "id": "96a1-3d86-b5f0-e751",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "8343-861a-bd06-9f8a"
+          },
+          {
+            "name": "Kapricus",
+            "id": "567b-1e0e-2fb6-f5db",
+            "primary": false,
+            "targetId": "31f7-15a9-1288-8638"
+          },
+          {
+            "name": "Carrier",
+            "id": "a7c0-c628-9c3b-bc04",
+            "primary": false,
+            "targetId": "7998-c741-6a19-5ce5"
           },
           {
             "name": "Kapricus Carrier",
@@ -12674,6 +12674,24 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Kapricus",
+            "id": "feb0-948e-9e2f-e40b",
+            "primary": false,
+            "targetId": "31f7-15a9-1288-8638"
+          },
+          {
+            "name": "Defenders",
+            "id": "f401-b172-f011-d502",
+            "primary": false,
+            "targetId": "46e3-e807-4275-4e45"
+          },
+          {
+            "name": "Vehicle",
+            "id": "2d6b-fcb5-958c-295a",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Fly",
             "id": "b5b9-a27c-61e5-43fe",
             "primary": false,
@@ -12684,24 +12702,6 @@
             "id": "6cf5-96db-16d1-8995",
             "primary": false,
             "targetId": "8343-861a-bd06-9f8a"
-          },
-          {
-            "name": "Kapricus",
-            "id": "feb0-948e-9e2f-e40b",
-            "primary": false,
-            "targetId": "31f7-15a9-1288-8638"
-          },
-          {
-            "name": "Vehicle",
-            "id": "2d6b-fcb5-958c-295a",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Defenders",
-            "id": "f401-b172-f011-d502",
-            "primary": false,
-            "targetId": "46e3-e807-4275-4e45"
           },
           {
             "name": "Kapricus Defenders",
@@ -13360,16 +13360,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "4fc4-7e7e-7ce0-b209",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Kâhl",
             "id": "a7a4-47e6-bfa7-0fad",
             "primary": false,
             "targetId": "2cfe-f060-8089-346e"
+          },
+          {
+            "name": "Infantry",
+            "id": "4fc4-7e7e-7ce0-b209",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Leagues of Votann",
@@ -13382,7 +13382,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -14223,16 +14223,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "bb5b-6e99-30b4-af2c",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Memnyr Strategist",
             "id": "a7f1-0fb9-cfd0-51ce",
             "primary": false,
             "targetId": "3e12-a6cc-2893-0407"
+          },
+          {
+            "name": "Infantry",
+            "id": "bb5b-6e99-30b4-af2c",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Leagues of Votann",
@@ -14579,28 +14579,28 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Frame",
-            "id": "22e6-fc0b-d620-ad55",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Transport",
             "id": "c380-76ba-7304-3956",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Sagitaur",
-            "id": "560e-4bd7-bfe4-3ab4",
+            "name": "Frame",
+            "id": "22e6-fc0b-d620-ad55",
             "primary": false,
-            "targetId": "f36b-7025-d932-9c89"
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Vehicle",
             "id": "5a31-2361-2e0a-c19b",
             "primary": false,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Sagitaur",
+            "id": "560e-4bd7-bfe4-3ab4",
+            "primary": false,
+            "targetId": "f36b-7025-d932-9c89"
           },
           {
             "name": "Faction: Leagues of Votann",
@@ -15348,16 +15348,16 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Character",
-            "id": "a665-434b-4b6a-afd4",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
             "name": "Kâhl",
             "id": "5d80-7359-fe1c-73d6",
             "primary": false,
             "targetId": "2cfe-f060-8089-346e"
+          },
+          {
+            "name": "Character",
+            "id": "a665-434b-4b6a-afd4",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Ûthar the Destined",
@@ -15376,7 +15376,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -16596,7 +16596,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the end of your Command phase, you gain 1YP for each objective marker you control that is not within your deployment zone.\n\nFriendly BRÔKHYR/IRONKIN STEELJACKS/ARKANYST EVALUATOR units' attacks can re-roll hit rolls of 1.\n\nIn your Shooting phase, when a friendly LEAGUES OF VOTANN unit is selected to shoot, you can spend 1YP. If you do, that unit's attacks can re-roll hit rolls of 1.",
+                    "$text": "At the end of your Command phase, you gain 1YP for each objective marker you control that is not within your deployment zone and has one or more Iron-master and/or Memnyr Strategist models from your army within range of it (to a maximum of 2YP gained from this Detachment rule per turn).\n\nIn your Shooting phase, each time a Brôkhyr, Ironkin Steeljacks or Arkanyst Evaluator unit from your army is selected to shoot, you can spend 1YP. If you do, until the end of the phase, each time a model in that unit makes an attack, re-roll a Hit roll of 1.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -16624,7 +16624,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "WHEN: Your Shooting phase, when a friendly BRÔKHYR/IRONKIN STEELJACKS unit is selected to shoot.\n\nTARGET: That BRÔKHYR/IRONKIN STEELJACKS unit.\n\nEFFECT: Your unit's attacks can ignore modifiers to:\nBS.\nHit rolls.\nIf you spend 1YP, wound rolls.",
+                    "$text": "[Hearthfyre Arsenal - Battle Tactic Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One Brôkhyr Thunderkyn unit from your army that has not been selected to shoot this phase.\n\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack's Ballistic Skill characteristic; the Hit roll; the Wound roll; that attack's Armour Penetration characteristic.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -16652,7 +16652,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "WHEN: Your Shooting phase, when a friendly BRÔKHYR/IRONKIN STEELJACKS unit has shot.\n\nTARGET: That BRÔKHYR/IRONKIN STEELJACKS unit.\n\nEFFECT: If your unit is unengaged, your unit can make a normal move of up to 5\", and must end that move within range of an objective. Your unit is not eligible to declare a charge or embark within a TRANSPORT until the end of the turn.",
+                    "$text": "[Hearthfyre Arsenal - Strategic Ploy Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase, just after a Brôkhyr, Ironkin Steeljacks or Arkanyst Evaluator unit from your army has shot.\n\nTARGET: That BRÔKHYR, IRONKIN STEELJACKS or ARKANYST EVALUATOR unit.\n\nEFFECT: If your unit Remained Stationary in your Movement phase this turn, it can make a Normal move.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -17230,7 +17230,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Friendly HERNKYN units have the following ability:\nGuerrilla Adepts: In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That enemy unit is assailed: Friendly LEAGUES OF VOTANN units' ranged attacks that target an assailed enemy unit have [IGNORES COVER].",
+                    "$text": "Leagues of Votann units from your army have the following ability:\n\nGuerrilla Adepts: In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding MONSTERS and VEHICLES). Until the end of the phase, attacks made by models in this unit can only target that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements and Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -17286,7 +17286,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "WHEN: Your Shooting phase, when a friendly LEAGUES OF VOTANN unit has shot.\n\nTARGET: That LEAGUES OF VOTANN unit.\n\nEFFECT: Those attacks do not prevent your unit from being eligible to start an action.",
+                    "$text": "[Persecution Prospect - Strategic Ploy Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has selected its targets.\n\nTARGET: One Leagues of Votann Infantry or Leagues of Votann Mounted unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, your unit has the Stealth ability and each time a ranged attack targets your unit, models in your unit have the Benefit of Cover against that attack.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -19068,7 +19068,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 10
+                    "value": 5
                   },
                   {
                     "name": "Crusade Points",
@@ -19116,7 +19116,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "LEAGUES OF VOTANN model only. In any phase, when this unit has attacked, you can select one enemy unit hit by those attacks. That enemy unit is suppressed until the start of your next Command phase: While a unit is suppressed, that unit has -1 to hit rolls.",
+                        "$text": "Iron-master model only. In your Shooting phase, after the bearer has shot, and in the Fight phase, after the bearer has fought, select one enemy MONSTER or VEHICLE unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -19145,7 +19145,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 15
+                    "value": 10
                   },
                   {
                     "name": "Crusade Points",
@@ -19193,7 +19193,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "IRON-MASTER/MEMNYR STRATEGIST model only. This unit's ranged attacks have [IGNORES COVER].",
+                        "$text": "Memnyr Strategist model only. Each time the bearer's unit is selected to shoot, if you spend YP using the Optimal Application Detachment rule when doing so, you can roll one D6: on a 2+, you gain 1YP.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -20406,7 +20406,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "LEAGUES OF VOTANN model only. In your Shooting phase, after the bearer's unit has shot, select one enemy unit hit by those attacks. That enemy unit is assailed.",
+                        "$text": "LEAGUES OF VOTANN model only. In your Shooting phase, after the bearer's unit has shot, select one MONSTER or VEHICLE unit hit by one or more of those attacks; until the start of your next Shooting phase, that unit is pinned.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -20435,7 +20435,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 10
                   },
                   {
                     "name": "Crusade Points",
@@ -20483,7 +20483,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "LEAGUES OF VOTANN model only. While your army is in Hostile Acquisition, this unit's ranged attacks have [ASSAULT].",
+                        "$text": "LEAGUES OF VOTANN model only. In your Shooting phase, after the bearer's unit has shot, you gain 1YP for each assailed enemy unit hit by one or more of those attacks (to a maximum of 3YP).",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]

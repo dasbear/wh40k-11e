@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 22,
+    "revision": 23,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -893,12 +893,6 @@
         "description": "While an enemy unit is within 6\" of this model, each time that unit takes a Battle-shock test, subtract 1 from that test."
       },
       {
-        "name": "Fevered Strategist",
-        "id": "eb47-a852-a143-105a",
-        "hidden": false,
-        "description": "Once per battle round, one model from your army with this ability can use it when a friendly Death Guard unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that Stratagem by 1CP."
-      },
-      {
         "name": "Fire Support",
         "id": "0734-63e7-34be-987a",
         "hidden": false,
@@ -1139,6 +1133,18 @@
         "description": "In your Shooting phase, each time you select a target for this model's Plagueburst mortar, roll one D6 for the target unit and every other enemy unit within 3\" of the target unit, adding 1 to that roll if the unit being rolled for is Afflicted. On a 6+, the unit being rolled for is struck by spores; after resolving all of this model's attacks against the target unit, each unit struck by spores suffers D3 mortal wounds."
       },
       {
+        "name": "Strategic Commander",
+        "id": "48f3-a06f-530e-d600",
+        "hidden": false,
+        "description": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+      },
+      {
+        "name": "Tactical Leader (Once per battle round, per army)",
+        "id": "7be6-5522-27bd-3dcb",
+        "hidden": false,
+        "description": "When you target this unit with a core stratagem, that use is -1 CP."
+      },
+      {
         "name": "Tainted Narthecium",
         "id": "35d1-2d46-9f81-498f",
         "hidden": false,
@@ -1169,10 +1175,10 @@
         "description": "While this model is leading a unit, add 1 to the Objective Control characteristic of models in that unit."
       },
       {
-        "name": "Unholy Resilience",
-        "id": "c97c-09b3-d6ba-2414",
+        "name": "Unholy Resilience (Once per battle, per unit)",
+        "id": "372a-03e6-07d7-11a9",
         "hidden": false,
-        "description": "The first time a model with this ability is destroyed in a battle round, roll one D6 at the end of the phase. On a 2+, set that model back up on the battlefield, as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with 3 wounds remaining. Each model can only be set up in this way once per battle."
+        "description": "When a friendly model with this ability is destroyed, roll one D6 at the end of the phase. On a 2+, set that model back up on the battlefield, as close as possible to where it was destroyed, unengaged, with 3 wounds remaining."
       },
       {
         "name": "Vector of Disease",
@@ -1311,22 +1317,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Daemon",
-            "id": "3369-6e44-6da9-82e7",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
             "name": "Nurgle",
             "id": "9416-1f4b-6e2d-0d94",
             "primary": false,
             "targetId": "ed0d-8e2a-225c-2340"
           },
           {
-            "name": "Summoned",
-            "id": "d65e-5be6-963f-f727",
-            "primary": false,
-            "targetId": "16e5-5cb9-5096-0841"
+            "name": "Beast",
+            "id": "a5e6-2e3c-7023-b443",
+            "primary": true,
+            "targetId": "4c3e-9310-a516-3590"
           },
           {
             "name": "Beasts of Nurgle",
@@ -1335,10 +1335,16 @@
             "targetId": "a029-0f07-28f8-6a9a"
           },
           {
-            "name": "Beast",
-            "id": "a5e6-2e3c-7023-b443",
-            "primary": true,
-            "targetId": "4c3e-9310-a516-3590"
+            "name": "Summoned",
+            "id": "d65e-5be6-963f-f727",
+            "primary": false,
+            "targetId": "16e5-5cb9-5096-0841"
+          },
+          {
+            "name": "Daemon",
+            "id": "3369-6e44-6da9-82e7",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Chaos",
@@ -1725,24 +1731,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Nurgle",
-            "id": "39a1-51cb-2a81-c900",
-            "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
-          },
-          {
-            "name": "Biologus Putrifier",
-            "id": "5db5-53a9-214f-15f7",
-            "primary": false,
-            "targetId": "4d78-7ec3-b054-1d21"
-          },
-          {
-            "name": "Chaos",
-            "id": "5662-85c5-72e1-2d77",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Infantry",
             "id": "00ac-ed13-8345-6e90",
             "primary": false,
@@ -1753,6 +1741,24 @@
             "id": "f83e-b17c-d77b-029e",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Chaos",
+            "id": "5662-85c5-72e1-2d77",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Nurgle",
+            "id": "39a1-51cb-2a81-c900",
+            "primary": false,
+            "targetId": "ed0d-8e2a-225c-2340"
+          },
+          {
+            "name": "Biologus Putrifier",
+            "id": "5db5-53a9-214f-15f7",
+            "primary": false,
+            "targetId": "4d78-7ec3-b054-1d21"
           },
           {
             "name": "Faction: Death Guard",
@@ -2135,16 +2141,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Blightlord Terminators",
-            "id": "bd5a-fcc8-37ec-ec3a",
-            "primary": false,
-            "targetId": "218d-85fc-ec24-4931"
-          },
-          {
             "name": "Terminator",
             "id": "a4c0-e13a-fc30-32f6",
             "primary": false,
             "targetId": "740a-892c-8958-defa"
+          },
+          {
+            "name": "Infantry",
+            "id": "2d4b-6011-0c0c-ec4a",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Chaos",
@@ -2159,10 +2165,10 @@
             "targetId": "ed0d-8e2a-225c-2340"
           },
           {
-            "name": "Infantry",
-            "id": "2d4b-6011-0c0c-ec4a",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Blightlord Terminators",
+            "id": "bd5a-fcc8-37ec-ec3a",
+            "primary": false,
+            "targetId": "218d-85fc-ec24-4931"
           },
           {
             "name": "Faction: Death Guard",
@@ -3376,7 +3382,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Blightlord Champion; 2-9 Blightlord Terminators\nLoadout: Every model is equipped with: combi-bolter; bubotic blade.\nCosts: 3 models = 115 pts; 5 models = 185 pts; 10 models = 370 pts; 3 models = 145 pts; 5 models = 215 pts; 10 models = 400 pts"
+        "comment": "Composition: 1 Blightlord Champion; 2-9 Blightlord Terminators\nLoadout: Every model is equipped with: combi-bolter; bubotic blade.\nCosts: 3 models = 115 pts; 5 models = 185 pts; 10 models = 390 pts; 3 models = 145 pts; 5 models = 215 pts; 10 models = 420 pts"
       },
       {
         "name": "Chaos Land Raider",
@@ -3386,16 +3392,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Chaos",
-            "id": "d4ce-f46b-72a4-450d",
+            "name": "Frame",
+            "id": "3923-8e15-0b69-0ae5",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Land Raider",
-            "id": "9308-f37f-c96e-29f7",
-            "primary": false,
-            "targetId": "a785-758f-ad68-53a0"
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Smoke",
@@ -3404,22 +3404,28 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
+            "name": "Chaos",
+            "id": "d4ce-f46b-72a4-450d",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
             "name": "Nurgle",
             "id": "b170-a224-f57b-66d2",
             "primary": false,
             "targetId": "ed0d-8e2a-225c-2340"
           },
           {
-            "name": "Frame",
-            "id": "3923-8e15-0b69-0ae5",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Vehicle",
             "id": "cf3e-9106-cb1a-8a90",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Land Raider",
+            "id": "9308-f37f-c96e-29f7",
+            "primary": false,
+            "targetId": "a785-758f-ad68-53a0"
           },
           {
             "name": "Transport",
@@ -4136,16 +4142,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Grenades",
-            "id": "5e02-6da8-3030-db59",
+            "name": "Palanquin of Nurgle",
+            "id": "683e-e92d-8a4d-c860",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Chaos",
-            "id": "2e88-fc05-555e-f2a9",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "4796-24c2-a8cd-6809"
           },
           {
             "name": "Chaos Lord",
@@ -4154,16 +4154,22 @@
             "targetId": "e690-2dc9-6333-3c9e"
           },
           {
-            "name": "Palanquin of Nurgle",
-            "id": "683e-e92d-8a4d-c860",
-            "primary": false,
-            "targetId": "4796-24c2-a8cd-6809"
-          },
-          {
             "name": "Nurgle",
             "id": "fe55-6e6e-57c1-89b4",
             "primary": false,
             "targetId": "ed0d-8e2a-225c-2340"
+          },
+          {
+            "name": "Chaos",
+            "id": "2e88-fc05-555e-f2a9",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Grenades",
+            "id": "5e02-6da8-3030-db59",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Infantry",
@@ -4296,50 +4302,6 @@
             ]
           },
           {
-            "name": "Close combat weapon",
-            "id": "e5c6-fa2f-17b6-eb54",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "6",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "2+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "4",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "0",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "1",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "-",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
             "name": "Nurgling's claws and teeth",
             "id": "6ef6-a71e-92d3-3f2e",
             "hidden": false,
@@ -4379,6 +4341,50 @@
               {
                 "name": "Keywords",
                 "$text": "extra attacks, lethal hits",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          },
+          {
+            "name": "Close combat weapon",
+            "id": "d8a9-27bd-947d-608d",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "6",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "2+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "4",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "0",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "-",
                 "typeId": "893f-9000-ccf7-648e"
               }
             ]
@@ -4553,7 +4559,7 @@
                     "profiles": [
                       {
                         "name": "Bolt pistol",
-                        "id": "2f96-9a52-92e5-364b",
+                        "id": "62db-8a56-4499-b60f",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -4648,7 +4654,7 @@
                     "profiles": [
                       {
                         "name": "Plasma pistol - supercharge",
-                        "id": "f564-aae0-93ef-643b",
+                        "id": "790f-116f-499c-2ce1",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -4692,7 +4698,7 @@
                       },
                       {
                         "name": "Plasma pistol - standard",
-                        "id": "2091-37b3-edca-e58b",
+                        "id": "0444-8666-8515-5830",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -4787,7 +4793,7 @@
                     "profiles": [
                       {
                         "name": "Combi-bolter",
-                        "id": "cf19-aaf2-c0b2-e84e",
+                        "id": "a989-3b17-abd8-17d4",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -4882,7 +4888,7 @@
                     "profiles": [
                       {
                         "name": "Combi-weapon",
-                        "id": "88d7-f188-bcf7-ebcc",
+                        "id": "0a85-ff8b-43af-073a",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -4977,7 +4983,7 @@
                     "profiles": [
                       {
                         "name": "Accursed weapon",
-                        "id": "e0b0-0698-801e-927b",
+                        "id": "1133-56af-3b66-86f8",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -5072,7 +5078,7 @@
                     "profiles": [
                       {
                         "name": "Power fist",
-                        "id": "8c0f-cd7b-fb37-1ae9",
+                        "id": "940a-e6d0-9525-1800",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -5194,7 +5200,7 @@
                     "profiles": [
                       {
                         "name": "Astartes chainsword",
-                        "id": "762f-f703-15e4-17c0",
+                        "id": "c7a2-4bd6-fd57-d6c8",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -5289,7 +5295,7 @@
                     "profiles": [
                       {
                         "name": "Bolt pistol",
-                        "id": "e297-8221-db5e-9af5",
+                        "id": "c581-cde2-1fdf-b62e",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -5384,7 +5390,7 @@
                     "profiles": [
                       {
                         "name": "Plasma pistol - supercharge",
-                        "id": "37a0-4d5d-cef7-ebd0",
+                        "id": "4d56-85c9-1417-b2b1",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -5428,7 +5434,7 @@
                       },
                       {
                         "name": "Plasma pistol - standard",
-                        "id": "4890-afe7-0f3b-4fd9",
+                        "id": "81b4-fef5-ad7b-245e",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -5523,7 +5529,7 @@
                     "profiles": [
                       {
                         "name": "Accursed weapon",
-                        "id": "80c9-901c-1e86-f971",
+                        "id": "6ea3-cce6-010d-f625",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -5618,7 +5624,7 @@
                     "profiles": [
                       {
                         "name": "Power fist",
-                        "id": "6143-773b-88ec-c534",
+                        "id": "4ced-86bb-7924-3008",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -5740,7 +5746,7 @@
                     "profiles": [
                       {
                         "name": "Bolt pistol",
-                        "id": "3815-f405-dafc-3119",
+                        "id": "b893-ac43-8a6f-4c09",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -5784,7 +5790,7 @@
                       },
                       {
                         "name": "Astartes chainsword",
-                        "id": "e69e-ec88-b5a3-b8ef",
+                        "id": "3184-9c42-cd40-1b9b",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -5879,7 +5885,7 @@
                     "profiles": [
                       {
                         "name": "Paired accursed weapons",
-                        "id": "c8b2-4aae-a99c-e68a",
+                        "id": "c628-722d-cbcc-f5a7",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -5938,6 +5944,12 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Vehicle",
+            "id": "6aa9-cae9-c14a-e344",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Nurgle",
             "id": "9b8d-b4bb-4170-3c87",
             "primary": false,
@@ -5950,6 +5962,12 @@
             "targetId": "9f83-18f9-1698-46db"
           },
           {
+            "name": "Chaos",
+            "id": "0efc-6fd2-720e-aba9",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
             "name": "Smoke",
             "id": "ea11-619e-9f7d-7185",
             "primary": false,
@@ -5960,18 +5978,6 @@
             "id": "52cc-9b2d-28d0-9df2",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Vehicle",
-            "id": "6aa9-cae9-c14a-e344",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Chaos",
-            "id": "0efc-6fd2-720e-aba9",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Chaos Predator Annihilator",
@@ -6826,6 +6832,18 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Chaos",
+            "id": "47c6-628e-4b9b-df4b",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Vehicle",
+            "id": "0c1e-c1d6-836b-5eac",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Frame",
             "id": "0d78-b7ec-bec2-82c9",
             "primary": false,
@@ -6838,12 +6856,6 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Chaos",
-            "id": "47c6-628e-4b9b-df4b",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Nurgle",
             "id": "6e46-29fe-3eb3-804a",
             "primary": false,
@@ -6854,12 +6866,6 @@
             "id": "2502-8d64-af77-643f",
             "primary": false,
             "targetId": "c523-cdee-35c5-1b8e"
-          },
-          {
-            "name": "Vehicle",
-            "id": "0c1e-c1d6-836b-5eac",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Chaos Predator Destructor",
@@ -7720,16 +7726,28 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Frame",
-            "id": "c851-5efa-5c56-cec6",
+            "name": "Vehicle",
+            "id": "f4a1-20d3-3fea-b086",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Nurgle",
+            "id": "a39b-e72d-3581-777d",
+            "primary": false,
+            "targetId": "ed0d-8e2a-225c-2340"
           },
           {
             "name": "Smoke",
             "id": "a106-85b8-84ce-cdf6",
             "primary": false,
             "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Rhino",
+            "id": "2ffa-f513-e6cb-d178",
+            "primary": false,
+            "targetId": "50a2-5557-84bb-ca4d"
           },
           {
             "name": "Chaos",
@@ -7744,22 +7762,10 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Nurgle",
-            "id": "a39b-e72d-3581-777d",
+            "name": "Frame",
+            "id": "c851-5efa-5c56-cec6",
             "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
-          },
-          {
-            "name": "Vehicle",
-            "id": "f4a1-20d3-3fea-b086",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Rhino",
-            "id": "2ffa-f513-e6cb-d178",
-            "primary": false,
-            "targetId": "50a2-5557-84bb-ca4d"
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Chaos Rhino",
@@ -8355,7 +8361,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Chaos Rhino\nLoadout: This model is equipped with: combi-bolter; armoured tracks.\nCosts: 1 model = 75 pts; 1 model = 85 pts"
+        "comment": "Composition: 1 Chaos Rhino\nLoadout: This model is equipped with: combi-bolter; armoured tracks.\nCosts: 1 model = 85 pts; 1 model = 95 pts"
       },
       {
         "name": "Chaos Spawn",
@@ -8364,18 +8370,6 @@
         "import": true,
         "type": "unit",
         "categoryLinks": [
-          {
-            "name": "Beast",
-            "id": "cd80-ef2b-05f8-793c",
-            "primary": true,
-            "targetId": "4c3e-9310-a516-3590"
-          },
-          {
-            "name": "Chaos",
-            "id": "5213-b45e-50b8-bdbb",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
           {
             "name": "Nurgle",
             "id": "006a-95c3-f8e5-63ec",
@@ -8387,6 +8381,18 @@
             "id": "4af0-2b6e-0182-b6e8",
             "primary": false,
             "targetId": "55dc-a88d-bc14-a86f"
+          },
+          {
+            "name": "Beast",
+            "id": "cd80-ef2b-05f8-793c",
+            "primary": true,
+            "targetId": "4c3e-9310-a516-3590"
+          },
+          {
+            "name": "Chaos",
+            "id": "5213-b45e-50b8-bdbb",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Chaos Spawn",
@@ -8623,22 +8629,22 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "c35e-104e-61eb-2b8b",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Titanic",
-            "id": "e960-b19f-2197-0286",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
             "name": "Fly",
             "id": "abe3-ab68-4e1c-c93e",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Chaos",
+            "id": "38a9-2de7-65da-c46c",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Thunderhawk",
+            "id": "e7dc-6536-1dac-111f",
+            "primary": false,
+            "targetId": "f2f9-8cc7-2e6c-7e2d"
           },
           {
             "name": "Aircraft",
@@ -8653,16 +8659,16 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Chaos",
-            "id": "38a9-2de7-65da-c46c",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "name": "Vehicle",
+            "id": "c35e-104e-61eb-2b8b",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Thunderhawk",
-            "id": "e7dc-6536-1dac-111f",
+            "name": "Titanic",
+            "id": "e960-b19f-2197-0286",
             "primary": false,
-            "targetId": "f2f9-8cc7-2e6c-7e2d"
+            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Allied Stub",
@@ -9435,12 +9441,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Daemon Prince",
-            "id": "2622-3969-997b-5409",
-            "primary": false,
-            "targetId": "4f09-0141-6c70-6c5a"
-          },
-          {
             "name": "Monster",
             "id": "71fb-0826-39d3-7987",
             "primary": false,
@@ -9463,6 +9463,12 @@
             "id": "dd98-ed75-3399-3bbf",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Daemon Prince",
+            "id": "2622-3969-997b-5409",
+            "primary": false,
+            "targetId": "4f09-0141-6c70-6c5a"
           },
           {
             "name": "Daemon Prince of Nurgle",
@@ -9756,22 +9762,29 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "4220-b28d-1c42-c98e",
+            "hidden": false,
+            "targetId": "48f3-a06f-530e-d600",
+            "type": "rule"
+          },
+          {
             "name": "Death Guard Defenders",
-            "id": "d476-7fab-0dd6-d797",
+            "id": "f540-e6ac-89f9-0319",
             "hidden": false,
             "targetId": "2199-0b6c-fadf-8333",
             "type": "rule"
           },
           {
-            "name": "Fevered Strategist",
-            "id": "17f3-374c-801a-a132",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "1245-d7f1-2390-6d0b",
             "hidden": false,
-            "targetId": "eb47-a852-a143-105a",
+            "targetId": "7be6-5522-27bd-3dcb",
             "type": "rule"
           },
           {
             "name": "Miasma of Pestilence (Aura)",
-            "id": "bbdc-dc68-4901-7e15",
+            "id": "44af-32bf-43b1-5df0",
             "hidden": false,
             "targetId": "c3ae-c88a-66a3-f47a",
             "type": "rule"
@@ -9797,7 +9810,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Death Guard Daemon Prince\nLoadout: This model is equipped with: infernal cannon; hellforged weapons.\nCosts: 1 model = 185 pts\nELIGIBLE_ENH:8eef-7b22-c45f-9d4a,2eb6-b5a5-86bd-069d,b1ed-b466-552b-cb06,e4c7-9996-7480-5a45,8fb4-4ec9-c9d8-0c49,265b-e56e-7fa3-dc7d,543d-2353-635b-7d1a,c124-5823-f8df-2b72,ae71-be54-a3cf-0395,ca46-9fc3-f59b-17de"
+        "comment": "Composition: 1 Death Guard Daemon Prince\nLoadout: This model is equipped with: infernal cannon; hellforged weapons.\nCosts: 1 model = 170 pts\nELIGIBLE_ENH:8eef-7b22-c45f-9d4a,2eb6-b5a5-86bd-069d,b1ed-b466-552b-cb06,e4c7-9996-7480-5a45,8fb4-4ec9-c9d8-0c49,265b-e56e-7fa3-dc7d,543d-2353-635b-7d1a,c124-5823-f8df-2b72,ae71-be54-a3cf-0395,ca46-9fc3-f59b-17de"
       },
       {
         "name": "Daemon Prince of Nurgle with Wings",
@@ -9813,22 +9826,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Fly",
-            "id": "1df3-eaad-0ffa-2434",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
             "name": "Nurgle",
             "id": "d9db-1a1b-7c38-d321",
             "primary": false,
             "targetId": "ed0d-8e2a-225c-2340"
-          },
-          {
-            "name": "Daemon",
-            "id": "d836-9f11-f761-5629",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Daemon Prince with Wings",
@@ -9847,6 +9848,18 @@
             "id": "d854-e47b-901a-695f",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Fly",
+            "id": "1df3-eaad-0ffa-2434",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Daemon",
+            "id": "d836-9f11-f761-5629",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Daemon Prince of Nurgle with Wings",
@@ -10147,15 +10160,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "75bf-6e3c-4877-f95f",
+            "hidden": false,
+            "targetId": "48f3-a06f-530e-d600",
+            "type": "rule"
+          },
+          {
             "name": "Horrifying Visage",
-            "id": "31e0-9f8e-483c-14b2",
+            "id": "eb83-36bc-3382-d72d",
             "hidden": false,
             "targetId": "ca88-e44e-bda7-58d5",
             "type": "rule"
           },
           {
             "name": "Enfeebling Miasma (Aura)",
-            "id": "72a1-eeac-1200-3cd9",
+            "id": "70e0-27e7-dd6c-5cf5",
             "hidden": false,
             "targetId": "838b-bb21-ae12-7e6a",
             "type": "rule"
@@ -10203,16 +10223,10 @@
             "targetId": "e690-2dc9-6333-3c9e"
           },
           {
-            "name": "Infantry",
-            "id": "980d-6e2b-fc1c-dbaf",
+            "name": "Grenades",
+            "id": "6a78-da03-e601-4999",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Chaos",
-            "id": "9cfa-dabb-52a9-ca4f",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Nurgle",
@@ -10221,10 +10235,16 @@
             "targetId": "ed0d-8e2a-225c-2340"
           },
           {
-            "name": "Grenades",
-            "id": "6a78-da03-e601-4999",
+            "name": "Chaos",
+            "id": "9cfa-dabb-52a9-ca4f",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Infantry",
+            "id": "980d-6e2b-fc1c-dbaf",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Death Guard Chaos Lord",
@@ -11725,12 +11745,6 @@
             "targetId": "ed0d-8e2a-225c-2340"
           },
           {
-            "name": "Chaos",
-            "id": "8c7c-d9f9-7775-19c2",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Terminator",
             "id": "78f2-1148-30d8-2c72",
             "primary": false,
@@ -11747,6 +11761,12 @@
             "id": "7f88-f7c1-a81c-2b1f",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Chaos",
+            "id": "8c7c-d9f9-7775-19c2",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Death Guard Chaos Lord In Terminator Armour",
@@ -12922,12 +12942,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Nurgle",
-            "id": "2b88-db2f-b290-b8b6",
-            "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
-          },
-          {
             "name": "Infantry",
             "id": "5722-a8c3-0c9b-f98f",
             "primary": true,
@@ -12938,6 +12952,12 @@
             "id": "5aab-f4cd-cb51-0119",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Nurgle",
+            "id": "2b88-db2f-b290-b8b6",
+            "primary": false,
+            "targetId": "ed0d-8e2a-225c-2340"
           },
           {
             "name": "Cultists",
@@ -14006,28 +14026,28 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Possessed",
-            "id": "a899-1328-74eb-6001",
-            "primary": false,
-            "targetId": "3d1c-7f16-1489-fac3"
-          },
-          {
             "name": "Infantry",
             "id": "2511-dad3-4f38-d868",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Chaos",
-            "id": "6117-420c-67aa-acb3",
+            "name": "Possessed",
+            "id": "a899-1328-74eb-6001",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "3d1c-7f16-1489-fac3"
           },
           {
             "name": "Daemon",
             "id": "375e-8d5e-a1fd-d42f",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Chaos",
+            "id": "6117-420c-67aa-acb3",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Death Guard Possessed",
@@ -14489,12 +14509,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Nurgle",
-            "id": "c2b6-5a82-bfcb-7ad7",
-            "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
-          },
-          {
             "name": "Chaos",
             "id": "ef72-8a53-d3ae-b909",
             "primary": false,
@@ -14523,6 +14537,12 @@
             "id": "d440-269e-6132-ffca",
             "primary": false,
             "targetId": "740a-892c-8958-defa"
+          },
+          {
+            "name": "Nurgle",
+            "id": "c2b6-5a82-bfcb-7ad7",
+            "primary": false,
+            "targetId": "ed0d-8e2a-225c-2340"
           },
           {
             "name": "Death Guard Sorcerer In Terminator Armour",
@@ -15881,16 +15901,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Nurgle",
-            "id": "8b52-f4ec-a6cb-2203",
+            "name": "Deathshroud Terminators",
+            "id": "a1c5-2c90-e397-8168",
             "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
-          },
-          {
-            "name": "Chaos",
-            "id": "0130-f869-be9a-4ed9",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "f0b5-eb9c-cf4c-79fa"
           },
           {
             "name": "Infantry",
@@ -15899,10 +15913,16 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Deathshroud Terminators",
-            "id": "a1c5-2c90-e397-8168",
+            "name": "Chaos",
+            "id": "0130-f869-be9a-4ed9",
             "primary": false,
-            "targetId": "f0b5-eb9c-cf4c-79fa"
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Nurgle",
+            "id": "8b52-f4ec-a6cb-2203",
+            "primary": false,
+            "targetId": "ed0d-8e2a-225c-2340"
           },
           {
             "name": "Terminator",
@@ -16529,10 +16549,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Nurgle",
-            "id": "375a-9852-1e6d-b254",
+            "name": "Defiler",
+            "id": "9876-5f3e-766e-3546",
             "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
+            "targetId": "81c3-7ffc-f465-2279"
           },
           {
             "name": "Daemon",
@@ -16541,10 +16561,10 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Defiler",
-            "id": "9876-5f3e-766e-3546",
+            "name": "Nurgle",
+            "id": "375a-9852-1e6d-b254",
             "primary": false,
-            "targetId": "81c3-7ffc-f465-2279"
+            "targetId": "ed0d-8e2a-225c-2340"
           },
           {
             "name": "Vehicle",
@@ -18176,7 +18196,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Defiler\nLoadout: This model is equipped with: 1 Hades battle cannon; 2 excruciator cannons; 1 heavy missile launcher; 1 heavy baleflamer; 1 shearing claws\nCosts: 1 model = 300 pts; 1 model = 350 pts; per Hades lascannon = 15 pts; per Heavy reaper autocannon = 15 pts"
+        "comment": "Composition: 1 Defiler\nLoadout: This model is equipped with: 1 Hades battle cannon; 2 excruciator cannons; 1 heavy missile launcher; 1 heavy baleflamer; 1 shearing claws\nCosts: 1 model = 300 pts; 1 model = 350 pts; per Hades lascannon = 10 pts; per Heavy reaper autocannon = 15 pts"
       },
       {
         "name": "Foetid Bloat-drone",
@@ -18185,24 +18205,6 @@
         "import": true,
         "type": "model",
         "categoryLinks": [
-          {
-            "name": "Daemon",
-            "id": "c625-08bc-6d5c-c3f1",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Nurgle",
-            "id": "41eb-9165-ab34-b157",
-            "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
-          },
-          {
-            "name": "Chaos",
-            "id": "d3f4-1925-507c-005d",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
           {
             "name": "Fly",
             "id": "ee4b-8d8f-ac18-3382",
@@ -18216,10 +18218,28 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
+            "name": "Daemon",
+            "id": "c625-08bc-6d5c-c3f1",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
             "name": "Foetid Bloat-drone",
             "id": "5ebf-ae10-8cc5-86bf",
             "primary": false,
             "targetId": "eda2-47bb-a979-72c5"
+          },
+          {
+            "name": "Nurgle",
+            "id": "41eb-9165-ab34-b157",
+            "primary": false,
+            "targetId": "ed0d-8e2a-225c-2340"
+          },
+          {
+            "name": "Chaos",
+            "id": "d3f4-1925-507c-005d",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Death Guard",
@@ -18714,6 +18734,18 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Chaos",
+            "id": "deb6-031b-7dc7-3336",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Daemon",
+            "id": "0ad3-6958-ca8b-5977",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
             "name": "Vehicle",
             "id": "b43f-6e5f-5fe0-0906",
             "primary": true,
@@ -18726,28 +18758,16 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Chaos",
-            "id": "deb6-031b-7dc7-3336",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Nurgle",
-            "id": "3ce1-d2bb-31e6-a8f4",
-            "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
-          },
-          {
             "name": "Foetid Bloat-drone with Heavy Blight Launcher",
             "id": "2417-145e-135f-a8f4",
             "primary": false,
             "targetId": "4f52-d297-2d33-b140"
           },
           {
-            "name": "Daemon",
-            "id": "0ad3-6958-ca8b-5977",
+            "name": "Nurgle",
+            "id": "3ce1-d2bb-31e6-a8f4",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
+            "targetId": "ed0d-8e2a-225c-2340"
           },
           {
             "name": "Faction: Death Guard",
@@ -19065,12 +19085,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Grenades",
-            "id": "9a86-352c-8af2-9136",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Chaos",
             "id": "4b25-a344-6402-bce0",
             "primary": false,
@@ -19083,16 +19097,22 @@
             "targetId": "ed0d-8e2a-225c-2340"
           },
           {
+            "name": "Foul Blightspawn",
+            "id": "32dc-f9cb-f44d-a7b7",
+            "primary": false,
+            "targetId": "6e26-eff3-fc74-2eb8"
+          },
+          {
             "name": "Infantry",
             "id": "ef4f-f368-b910-57a4",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Foul Blightspawn",
-            "id": "32dc-f9cb-f44d-a7b7",
+            "name": "Grenades",
+            "id": "9a86-352c-8af2-9136",
             "primary": false,
-            "targetId": "6e26-eff3-fc74-2eb8"
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: Death Guard",
@@ -19430,6 +19450,18 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
+            "name": "Infantry",
+            "id": "a8d4-2942-bed0-c2c3",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Damned",
+            "id": "2f5e-c7cb-7e02-1cc3",
+            "primary": false,
+            "targetId": "d0d0-17be-1dbf-bb69"
+          },
+          {
             "name": "Gellerpox Infected",
             "id": "49cd-2c62-edfb-3b68",
             "primary": false,
@@ -19440,18 +19472,6 @@
             "id": "c545-a526-ba05-3dd8",
             "primary": false,
             "targetId": "ed0d-8e2a-225c-2340"
-          },
-          {
-            "name": "Damned",
-            "id": "2f5e-c7cb-7e02-1cc3",
-            "primary": false,
-            "targetId": "d0d0-17be-1dbf-bb69"
-          },
-          {
-            "name": "Infantry",
-            "id": "a8d4-2942-bed0-c2c3",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Death Guard",
@@ -19616,8 +19636,52 @@
             ]
           },
           {
+            "name": "Belly-flamer",
+            "id": "5051-e16a-94fe-a17a",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "12\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "D6",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "-",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "5",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "0",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "ignores cover, torrent",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
             "name": "Hideous mutations",
-            "id": "d62b-3d07-74f8-1b3f",
+            "id": "f506-e432-456b-ca9f",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -19661,7 +19725,7 @@
           },
           {
             "name": "Brutal weapons",
-            "id": "17e1-8dec-c257-9ec3",
+            "id": "4cd1-b3cc-0848-87f6",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -19700,50 +19764,6 @@
                 "name": "Keywords",
                 "$text": "-",
                 "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
-            "name": "Belly-flamer",
-            "id": "619a-eb69-cd35-822e",
-            "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "12\"",
-                "typeId": "9896-9419-16a1-92fc"
-              },
-              {
-                "name": "A",
-                "$text": "D6",
-                "typeId": "3bb-c35f-f54-fb08"
-              },
-              {
-                "name": "BS",
-                "$text": "-",
-                "typeId": "94d-8a98-cf90-183e"
-              },
-              {
-                "name": "S",
-                "$text": "5",
-                "typeId": "2229-f494-25db-c5d3"
-              },
-              {
-                "name": "AP",
-                "$text": "0",
-                "typeId": "9ead-8a10-520-de15"
-              },
-              {
-                "name": "D",
-                "$text": "1",
-                "typeId": "a354-c1c8-a745-f9e3"
-              },
-              {
-                "name": "Keywords",
-                "$text": "ignores cover, torrent",
-                "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
           }
@@ -19829,18 +19849,6 @@
             "targetId": "9693-cf84-fe69-37a9"
           },
           {
-            "name": "Great Unclean One",
-            "id": "e574-04d6-a16d-6ba3",
-            "primary": false,
-            "targetId": "de8d-119f-d788-5c5a"
-          },
-          {
-            "name": "Daemon",
-            "id": "eb77-96e1-11aa-6b8d",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
             "name": "Psyker",
             "id": "711e-83ac-e7a6-2122",
             "primary": false,
@@ -19853,16 +19861,28 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
+            "name": "Nurgle",
+            "id": "0a3f-093d-a6f8-3d7f",
+            "primary": false,
+            "targetId": "ed0d-8e2a-225c-2340"
+          },
+          {
+            "name": "Daemon",
+            "id": "eb77-96e1-11aa-6b8d",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
             "name": "Summoned",
             "id": "1895-b93c-184f-bff9",
             "primary": false,
             "targetId": "16e5-5cb9-5096-0841"
           },
           {
-            "name": "Nurgle",
-            "id": "0a3f-093d-a6f8-3d7f",
+            "name": "Great Unclean One",
+            "id": "e574-04d6-a16d-6ba3",
             "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
+            "targetId": "de8d-119f-d788-5c5a"
           },
           {
             "name": "Faction: Plague Legions",
@@ -20674,7 +20694,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Great Unclean One\nLoadout: This model is equipped with: plague flail; putrid vomit; bilesword.\nCosts: 1 model = 265 pts; 1 model = 280 pts\nELIGIBLE_ENH:e203-9303-71b3-c836"
+        "comment": "Composition: 1 Great Unclean One\nLoadout: This model is equipped with: plague flail; putrid vomit; bilesword.\nCosts: 1 model = 255 pts; 1 model = 270 pts\nELIGIBLE_ENH:e203-9303-71b3-c836"
       },
       {
         "name": "Greater Blight Drone [Legends]",
@@ -20684,28 +20704,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Nurgle",
-            "id": "dbb9-f848-4f13-3761",
-            "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
-          },
-          {
-            "name": "Greater Blight Drone",
-            "id": "fbb7-3b1c-681d-edf3",
-            "primary": false,
-            "targetId": "26cf-6d04-a20f-6f5b"
-          },
-          {
             "name": "Daemon",
             "id": "fe8b-5152-afbe-333c",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Vehicle",
-            "id": "b41f-90fb-7bdc-58b1",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Chaos",
@@ -20714,10 +20716,28 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
+            "name": "Nurgle",
+            "id": "dbb9-f848-4f13-3761",
+            "primary": false,
+            "targetId": "ed0d-8e2a-225c-2340"
+          },
+          {
             "name": "Fly",
             "id": "c572-29db-62f7-251b",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Vehicle",
+            "id": "b41f-90fb-7bdc-58b1",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Greater Blight Drone",
+            "id": "fbb7-3b1c-681d-edf3",
+            "primary": false,
+            "targetId": "26cf-6d04-a20f-6f5b"
           },
           {
             "name": "Allied Stub",
@@ -20844,20 +20864,20 @@
             ]
           },
           {
-            "name": "Blightreaper cannon",
-            "id": "047a-92ef-07c9-102f",
+            "name": "Bile maw",
+            "id": "4b20-efba-3014-c6d9",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "characteristics": [
               {
                 "name": "Range",
-                "$text": "36\"",
+                "$text": "12\"",
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
                 "name": "A",
-                "$text": "6",
+                "$text": "3",
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
@@ -20867,17 +20887,17 @@
               },
               {
                 "name": "S",
-                "$text": "8",
+                "$text": "5",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "-2",
+                "$text": "0",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
                 "name": "D",
-                "$text": "2",
+                "$text": "1",
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
@@ -20932,20 +20952,20 @@
             ]
           },
           {
-            "name": "Bile maw",
-            "id": "527b-0554-ecb6-52bb",
+            "name": "Blightreaper cannon",
+            "id": "6cc7-e97a-aadf-cbdf",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
             "characteristics": [
               {
                 "name": "Range",
-                "$text": "12\"",
+                "$text": "36\"",
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
                 "name": "A",
-                "$text": "3",
+                "$text": "6",
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
@@ -20955,17 +20975,17 @@
               },
               {
                 "name": "S",
-                "$text": "5",
+                "$text": "8",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "0",
+                "$text": "-2",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
                 "name": "D",
-                "$text": "1",
+                "$text": "2",
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
@@ -21052,22 +21072,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "b9cc-e0fd-c593-09b7",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Helbrute",
-            "id": "db01-f14a-1d5f-1294",
+            "name": "Walker",
+            "id": "b5cb-a0cf-f8bc-0ea8",
             "primary": false,
-            "targetId": "92e6-4625-b7b6-5802"
-          },
-          {
-            "name": "Nurgle",
-            "id": "dc1d-3665-212c-7218",
-            "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Chaos",
@@ -21076,10 +21084,22 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Walker",
-            "id": "b5cb-a0cf-f8bc-0ea8",
+            "name": "Nurgle",
+            "id": "dc1d-3665-212c-7218",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "targetId": "ed0d-8e2a-225c-2340"
+          },
+          {
+            "name": "Helbrute",
+            "id": "db01-f14a-1d5f-1294",
+            "primary": false,
+            "targetId": "92e6-4625-b7b6-5802"
+          },
+          {
+            "name": "Vehicle",
+            "id": "b9cc-e0fd-c593-09b7",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Death Guard",
@@ -22491,22 +22511,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Hell Blade",
-            "id": "ac2c-e636-bf13-150d",
-            "primary": false,
-            "targetId": "745e-1f53-8afe-7cc0"
-          },
-          {
-            "name": "Vehicle",
-            "id": "eb80-8c53-f233-8754",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Chaos",
             "id": "e48d-7bdc-987f-a39d",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Fly",
+            "id": "53ff-6fab-fc90-23ca",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Aircraft",
@@ -22515,10 +22529,16 @@
             "targetId": "63f1-e6e8-f6f6-a4f0"
           },
           {
-            "name": "Fly",
-            "id": "53ff-6fab-fc90-23ca",
+            "name": "Vehicle",
+            "id": "eb80-8c53-f233-8754",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Hell Blade",
+            "id": "ac2c-e636-bf13-150d",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "745e-1f53-8afe-7cc0"
           },
           {
             "name": "Nurgle",
@@ -22646,7 +22666,7 @@
           },
           {
             "name": "Armoured hull",
-            "id": "1d45-5fb3-f757-4fc4",
+            "id": "36be-6a1c-80a8-24b0",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -22831,7 +22851,7 @@
                     "profiles": [
                       {
                         "name": "Twin autocannon",
-                        "id": "1f94-77f1-6550-8e39",
+                        "id": "20bc-15a8-6094-e09a",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -22926,7 +22946,7 @@
                     "profiles": [
                       {
                         "name": "Twin lascannon",
-                        "id": "fb97-3102-630a-006d",
+                        "id": "04f1-76a6-b0b8-978d",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -22985,24 +23005,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Chaos",
-            "id": "7eac-e367-5181-dab0",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Fly",
-            "id": "ce80-b221-cc6f-3c10",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Nurgle",
-            "id": "9f82-c3c0-847b-0409",
-            "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
-          },
-          {
             "name": "Hell Talon",
             "id": "2139-64e4-b2b3-66ee",
             "primary": false,
@@ -23015,10 +23017,28 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
+            "name": "Chaos",
+            "id": "7eac-e367-5181-dab0",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
             "name": "Aircraft",
             "id": "8377-e81e-787a-cc46",
             "primary": false,
             "targetId": "63f1-e6e8-f6f6-a4f0"
+          },
+          {
+            "name": "Fly",
+            "id": "ce80-b221-cc6f-3c10",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Nurgle",
+            "id": "9f82-c3c0-847b-0409",
+            "primary": false,
+            "targetId": "ed0d-8e2a-225c-2340"
           },
           {
             "name": "Faction: Death Guard",
@@ -23541,12 +23561,6 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Chaos",
-            "id": "c30d-97b4-09c3-85d6",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Icon Bearer",
             "id": "26fe-b42d-032a-628c",
             "primary": false,
@@ -23557,6 +23571,12 @@
             "id": "e3f6-592a-ba51-ee40",
             "primary": false,
             "targetId": "ed0d-8e2a-225c-2340"
+          },
+          {
+            "name": "Chaos",
+            "id": "c30d-97b4-09c3-85d6",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Death Guard",
@@ -23894,12 +23914,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Terminator",
-            "id": "e3ff-a21b-64d8-f211",
-            "primary": false,
-            "targetId": "740a-892c-8958-defa"
-          },
-          {
             "name": "Infantry",
             "id": "afde-3184-16ad-6297",
             "primary": false,
@@ -23912,10 +23926,16 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Chaos",
-            "id": "db8f-9773-1752-9091",
+            "name": "Lord of Contagion",
+            "id": "8e21-7573-943b-93d5",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "3f3a-798a-1fc1-bdc4"
+          },
+          {
+            "name": "Terminator",
+            "id": "e3ff-a21b-64d8-f211",
+            "primary": false,
+            "targetId": "740a-892c-8958-defa"
           },
           {
             "name": "Nurgle",
@@ -23924,10 +23944,10 @@
             "targetId": "ed0d-8e2a-225c-2340"
           },
           {
-            "name": "Lord of Contagion",
-            "id": "8e21-7573-943b-93d5",
+            "name": "Chaos",
+            "id": "db8f-9773-1752-9091",
             "primary": false,
-            "targetId": "3f3a-798a-1fc1-bdc4"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Death Guard",
@@ -24231,17 +24251,24 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "2fd4-7cd7-8890-8dee",
+            "hidden": false,
+            "targetId": "48f3-a06f-530e-d600",
+            "type": "rule"
+          },
+          {
             "name": "Vector of Disease",
-            "id": "5c51-2f57-59fd-2e34",
+            "id": "bcb4-2c08-0b58-8fa4",
             "hidden": false,
             "targetId": "efac-156f-a879-e44e",
             "type": "rule"
           },
           {
-            "name": "Unholy Resilience",
-            "id": "f03b-ab10-5260-4936",
+            "name": "Unholy Resilience (Once per battle, per unit)",
+            "id": "bcc8-6971-3e31-f71e",
             "hidden": false,
-            "targetId": "c97c-09b3-d6ba-2414",
+            "targetId": "372a-03e6-07d7-11a9",
             "type": "rule"
           }
         ],
@@ -24287,16 +24314,16 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Lord of Poxes",
-            "id": "087d-6f44-6cb0-9ba8",
-            "primary": false,
-            "targetId": "673b-bd4c-2aa3-316e"
-          },
-          {
             "name": "Nurgle",
             "id": "ce9a-d8d6-8db6-4990",
             "primary": false,
             "targetId": "ed0d-8e2a-225c-2340"
+          },
+          {
+            "name": "Lord of Poxes",
+            "id": "087d-6f44-6cb0-9ba8",
+            "primary": false,
+            "targetId": "673b-bd4c-2aa3-316e"
           },
           {
             "name": "Chaos",
@@ -24640,15 +24667,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "9fc7-f9b7-7dad-6e6b",
+            "hidden": false,
+            "targetId": "48f3-a06f-530e-d600",
+            "type": "rule"
+          },
+          {
             "name": "Gift of Poxes",
-            "id": "5e26-3baa-8580-b2d0",
+            "id": "0b9b-af32-ccfd-27eb",
             "hidden": false,
             "targetId": "f3ce-5f05-ab68-4a67",
             "type": "rule"
           },
           {
             "name": "Shroud of Disease",
-            "id": "663b-2e5d-9f9d-e88b",
+            "id": "f092-6368-5c58-84f8",
             "hidden": false,
             "targetId": "683a-0a75-0021-4f72",
             "type": "rule"
@@ -24708,16 +24742,16 @@
             "targetId": "740a-892c-8958-defa"
           },
           {
-            "name": "Lord of Virulence",
-            "id": "9201-9b17-c5a1-4a60",
-            "primary": false,
-            "targetId": "e58d-fd2a-b496-a0ac"
-          },
-          {
             "name": "Nurgle",
             "id": "4ea8-5cdf-dd34-2799",
             "primary": false,
             "targetId": "ed0d-8e2a-225c-2340"
+          },
+          {
+            "name": "Lord of Virulence",
+            "id": "9201-9b17-c5a1-4a60",
+            "primary": false,
+            "targetId": "e58d-fd2a-b496-a0ac"
           },
           {
             "name": "Faction: Death Guard",
@@ -25021,15 +25055,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "73df-7eca-2a1a-56d8",
+            "hidden": false,
+            "targetId": "48f3-a06f-530e-d600",
+            "type": "rule"
+          },
+          {
             "name": "Virulent Aura",
-            "id": "37e0-800f-e7e8-6b64",
+            "id": "e87b-d432-9258-d469",
             "hidden": false,
             "targetId": "a585-b1ac-cefa-c45d",
             "type": "rule"
           },
           {
             "name": "Blight Bombardment",
-            "id": "4ec5-171d-83ef-c3d1",
+            "id": "e29f-fa1d-bed4-4ac0",
             "hidden": false,
             "targetId": "3359-46c9-afa3-fb9b",
             "type": "rule"
@@ -25077,10 +25118,10 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
-            "name": "Infantry",
-            "id": "1bc9-14d1-d6aa-383a",
+            "name": "Nurgle",
+            "id": "4d34-04a6-2695-3230",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "ed0d-8e2a-225c-2340"
           },
           {
             "name": "Malignant Plaguecaster",
@@ -25089,10 +25130,10 @@
             "targetId": "7005-e477-a03f-88f7"
           },
           {
-            "name": "Nurgle",
-            "id": "4d34-04a6-2695-3230",
+            "name": "Infantry",
+            "id": "1bc9-14d1-d6aa-383a",
             "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Chaos",
@@ -25465,6 +25506,46 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "3d1c-806a-5a5f-34ae",
+                        "childName": "Malignant Plaguecaster",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -25517,7 +25598,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Malignant Plaguecaster\nLoadout: This model is equipped with: bolt pistol; Plague Wind; corrupted staff.\nCosts: 1 model = 60 pts\nELIGIBLE_ENH:a230-a877-b503-1ab4,95fb-baee-72d7-442e,e4a2-53d8-e340-0775,2c63-ea78-987c-6ea9,8eef-7b22-c45f-9d4a,2eb6-b5a5-86bd-069d,b1ed-b466-552b-cb06,e4c7-9996-7480-5a45,8fb4-4ec9-c9d8-0c49,107e-8a65-cfa0-f593,265b-e56e-7fa3-dc7d,dd2c-aaca-5593-2815,543d-2353-635b-7d1a,c124-5823-f8df-2b72,323d-2022-7cfc-1c6a,ae71-be54-a3cf-0395,7186-daf4-764d-e962,ca46-9fc3-f59b-17de,63ff-d64e-6f60-9170,04dd-ec9c-1c25-7b19"
+        "comment": "Composition: 1 Malignant Plaguecaster\nLoadout: This model is equipped with: bolt pistol; Plague Wind; corrupted staff.\nCosts: 1 model = 75 pts; 1 model = 85 pts\nELIGIBLE_ENH:a230-a877-b503-1ab4,95fb-baee-72d7-442e,e4a2-53d8-e340-0775,2c63-ea78-987c-6ea9,8eef-7b22-c45f-9d4a,2eb6-b5a5-86bd-069d,b1ed-b466-552b-cb06,e4c7-9996-7480-5a45,8fb4-4ec9-c9d8-0c49,107e-8a65-cfa0-f593,265b-e56e-7fa3-dc7d,dd2c-aaca-5593-2815,543d-2353-635b-7d1a,c124-5823-f8df-2b72,323d-2022-7cfc-1c6a,ae71-be54-a3cf-0395,7186-daf4-764d-e962,ca46-9fc3-f59b-17de,63ff-d64e-6f60-9170,04dd-ec9c-1c25-7b19"
       },
       {
         "name": "Miasmic Malignifier",
@@ -25533,18 +25614,6 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
-            "name": "Frame",
-            "id": "a953-10b4-7af6-7193",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Chaos",
-            "id": "a17d-eb4f-f8f8-1910",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Nurgle",
             "id": "0cb5-1f76-2d24-1efe",
             "primary": false,
@@ -25555,6 +25624,18 @@
             "id": "9007-b91d-f178-b7ab",
             "primary": false,
             "targetId": "13c5-4ad4-54fc-05d5"
+          },
+          {
+            "name": "Frame",
+            "id": "a953-10b4-7af6-7193",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Chaos",
+            "id": "a17d-eb4f-f8f8-1910",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Death Guard",
@@ -25811,28 +25892,22 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
-            "name": "Character",
-            "id": "0e56-5fa5-0efc-4468",
+            "name": "Fly",
+            "id": "4b38-8361-a5c5-7f3e",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Monster",
-            "id": "4cb6-6b28-9061-9ab3",
+            "name": "Daemon",
+            "id": "8801-8872-7d13-04bb",
             "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Mortarion",
             "id": "7b6a-c2d5-c0ea-cfba",
             "primary": false,
             "targetId": "1608-e438-4dea-d055"
-          },
-          {
-            "name": "Fly",
-            "id": "4b38-8361-a5c5-7f3e",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Grenades",
@@ -25853,16 +25928,22 @@
             "targetId": "ed0d-8e2a-225c-2340"
           },
           {
-            "name": "Daemon",
-            "id": "8801-8872-7d13-04bb",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
             "name": "Primarch",
             "id": "f0a1-e353-e110-2721",
             "primary": false,
             "targetId": "6474-0ce3-6b5a-120c"
+          },
+          {
+            "name": "Monster",
+            "id": "4cb6-6b28-9061-9ab3",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
+            "name": "Character",
+            "id": "0e56-5fa5-0efc-4468",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Faction: Death Guard",
@@ -25998,7 +26079,7 @@
           },
           {
             "name": "Diseased Influence",
-            "id": "2c3b-90c3-529c-63ae",
+            "id": "c0c5-5580-bd64-c8b4",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -26012,7 +26093,7 @@
           },
           {
             "name": "Boon of Death",
-            "id": "1b1d-ee61-e17e-7272",
+            "id": "3808-9d41-d55f-5ba1",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -26026,7 +26107,7 @@
           },
           {
             "name": "Inflamed Reprisal",
-            "id": "483a-f47a-3c49-bc62",
+            "id": "a5e1-e99a-daf3-93f5",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -26040,7 +26121,7 @@
           },
           {
             "name": "SUPREME COMMANDER",
-            "id": "599a-c48e-9e17-8dab",
+            "id": "cb1e-60a6-2a0f-69f2",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -26259,15 +26340,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "29a7-460f-650b-7cb7",
+            "hidden": false,
+            "targetId": "48f3-a06f-530e-d600",
+            "type": "rule"
+          },
+          {
             "name": "Lord of the Death Guard",
-            "id": "5a20-df77-c7ba-363c",
+            "id": "0f71-ee46-2755-dd62",
             "hidden": false,
             "targetId": "1d9f-2aa6-bbfd-52b9",
             "type": "rule"
           },
           {
             "name": "Host of Plagues",
-            "id": "63d4-c14d-854f-31a8",
+            "id": "86b0-0d26-34c8-ea44",
             "hidden": false,
             "targetId": "03df-1572-d443-91fc",
             "type": "rule"
@@ -26284,7 +26372,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Mortarion - EPIC HERO\nLoadout: This model is equipped with: Lantern; Rotwind; Silence.\nCosts: 1 model = 375 pts"
+        "comment": "Composition: 1 Mortarion - EPIC HERO\nLoadout: This model is equipped with: Lantern; Rotwind; Silence.\nCosts: 1 model = 390 pts"
       },
       {
         "name": "Mutoid Vermin [Legends]",
@@ -26306,10 +26394,10 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Damned",
-            "id": "d75f-e719-45b5-8e72",
+            "name": "Mutoid Vermin",
+            "id": "e70c-fccc-94c2-67cc",
             "primary": false,
-            "targetId": "d0d0-17be-1dbf-bb69"
+            "targetId": "515e-3eef-6080-cb53"
           },
           {
             "name": "Nurgle",
@@ -26318,10 +26406,10 @@
             "targetId": "ed0d-8e2a-225c-2340"
           },
           {
-            "name": "Mutoid Vermin",
-            "id": "e70c-fccc-94c2-67cc",
+            "name": "Damned",
+            "id": "d75f-e719-45b5-8e72",
             "primary": false,
-            "targetId": "515e-3eef-6080-cb53"
+            "targetId": "d0d0-17be-1dbf-bb69"
           },
           {
             "name": "Faction: Death Guard",
@@ -26555,6 +26643,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Nurgle",
+            "id": "e0f7-4156-f34c-ea49",
+            "primary": false,
+            "targetId": "ed0d-8e2a-225c-2340"
+          },
+          {
             "name": "Myphitic Blight-hauler",
             "id": "7195-0798-7cb4-0634",
             "primary": false,
@@ -26567,16 +26661,10 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Nurgle",
-            "id": "e0f7-4156-f34c-ea49",
-            "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
-          },
-          {
-            "name": "Chaos",
-            "id": "0aa8-5578-dca5-3b70",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "name": "Vehicle",
+            "id": "9f1b-d365-4497-d9ee",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Smoke",
@@ -26585,10 +26673,10 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Vehicle",
-            "id": "9f1b-d365-4497-d9ee",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Chaos",
+            "id": "0aa8-5578-dca5-3b70",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Death Guard",
@@ -26946,6 +27034,46 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "df60-dd63-b3b7-3091",
+                        "childName": "Myphitic Blight-hauler",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -27109,7 +27237,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1-2 Myphitic Blight-hulers\nLoadout: Every model is equipped with: bile spurt; missile launcher; multi-melta; gnashing maw.\nCosts: 1 model = 95 pts; 2 models = 190 pts\nELIGIBLE_ENH:c180-d8c9-4288-1807,a15c-2c23-4af5-12ce"
+        "comment": "Composition: 1-2 Myphitic Blight-hulers\nLoadout: Every model is equipped with: bile spurt; missile launcher; multi-melta; gnashing maw.\nCosts: 1 model = 105 pts; 2 models = 190 pts; 1 model = 115 pts; 2 models = 200 pts\nELIGIBLE_ENH:c180-d8c9-4288-1807,a15c-2c23-4af5-12ce"
       },
       {
         "name": "Noxious Blightbringer",
@@ -27125,16 +27253,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Noxious Blightbringer",
-            "id": "f7dd-6d65-4198-28f4",
+            "name": "Nurgle",
+            "id": "95f2-1bc8-4fd4-0a0c",
             "primary": false,
-            "targetId": "7b58-1898-803b-e9cb"
-          },
-          {
-            "name": "Chaos",
-            "id": "8b80-c7a8-b9f1-604d",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "ed0d-8e2a-225c-2340"
           },
           {
             "name": "Infantry",
@@ -27143,10 +27265,16 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Nurgle",
-            "id": "95f2-1bc8-4fd4-0a0c",
+            "name": "Chaos",
+            "id": "8b80-c7a8-b9f1-604d",
             "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Noxious Blightbringer",
+            "id": "f7dd-6d65-4198-28f4",
+            "primary": false,
+            "targetId": "7b58-1898-803b-e9cb"
           },
           {
             "name": "Faction: Death Guard",
@@ -27430,8 +27558,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "8843-15b8-1e53-6bc3",
-                    "childName": "Poxwalkers",
+                    "childId": "cfe3-a3b3-4158-2aff",
+                    "childName": "Plague Marines",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -27439,8 +27567,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "cfe3-a3b3-4158-2aff",
-                    "childName": "Plague Marines",
+                    "childId": "8843-15b8-1e53-6bc3",
+                    "childName": "Poxwalkers",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -27549,16 +27677,16 @@
             "targetId": "b00b-5bae-444f-964e"
           },
           {
-            "name": "Nurglings",
-            "id": "7a69-776e-e934-b882",
-            "primary": false,
-            "targetId": "727f-a77f-314c-c6c0"
-          },
-          {
             "name": "Daemon",
             "id": "d799-f94e-283c-8e0c",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Nurglings",
+            "id": "7a69-776e-e934-b882",
+            "primary": false,
+            "targetId": "727f-a77f-314c-c6c0"
           },
           {
             "name": "Summoned",
@@ -27922,7 +28050,7 @@
             ]
           }
         ],
-        "comment": "Composition: 3-6 Nurgling Swarms\nLoadout: Every model is equipped with: diseased claws and teeth.\nCosts: 3 models = 45 pts; 6 models = 90 pts"
+        "comment": "Composition: 3-6 Nurgling Swarms\nLoadout: Every model is equipped with: diseased claws and teeth.\nCosts: 3 models = 40 pts; 6 models = 90 pts"
       },
       {
         "name": "Plague Drones",
@@ -27932,34 +28060,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Daemon",
-            "id": "a05d-8652-3c53-79e0",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Mounted",
-            "id": "5c6d-d5bd-0e53-bfa4",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
-            "name": "Fly",
-            "id": "3894-1a9c-3f64-6528",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Chaos",
-            "id": "c5d6-0c81-7574-c98e",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Nurgle",
             "id": "f875-d056-84eb-b223",
             "primary": false,
             "targetId": "ed0d-8e2a-225c-2340"
+          },
+          {
+            "name": "Plague Drones",
+            "id": "d453-4b36-6316-c02f",
+            "primary": false,
+            "targetId": "f6fa-9191-f19c-1c41"
           },
           {
             "name": "Summoned",
@@ -27968,10 +28078,28 @@
             "targetId": "16e5-5cb9-5096-0841"
           },
           {
-            "name": "Plague Drones",
-            "id": "d453-4b36-6316-c02f",
+            "name": "Daemon",
+            "id": "a05d-8652-3c53-79e0",
             "primary": false,
-            "targetId": "f6fa-9191-f19c-1c41"
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Chaos",
+            "id": "c5d6-0c81-7574-c98e",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Fly",
+            "id": "3894-1a9c-3f64-6528",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Mounted",
+            "id": "5c6d-d5bd-0e53-bfa4",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Faction: Plague Legions",
@@ -28566,7 +28694,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Plaguebringer; 2-5 Plague Drones\nLoadout: Every model is equipped with: death's heads; foul mouthparts; plaguesword.\nCosts: 3 models = 110 pts; 6 models = 220 pts"
+        "comment": "Composition: 1 Plaguebringer; 2-5 Plague Drones\nLoadout: Every model is equipped with: death's heads; foul mouthparts; plaguesword.\nCosts: 3 models = 100 pts; 6 models = 200 pts"
       },
       {
         "name": "Plague Marines",
@@ -28582,22 +28710,10 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Infantry",
-            "id": "980e-2b7c-70f6-d939",
+            "name": "Plague Marines",
+            "id": "fe24-f026-45ef-9011",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Grenades",
-            "id": "6129-3e92-968c-ffa3",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Chaos",
-            "id": "5347-8652-bf5c-6c16",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "cfe3-a3b3-4158-2aff"
           },
           {
             "name": "Nurgle",
@@ -28606,10 +28722,22 @@
             "targetId": "ed0d-8e2a-225c-2340"
           },
           {
-            "name": "Plague Marines",
-            "id": "fe24-f026-45ef-9011",
+            "name": "Chaos",
+            "id": "5347-8652-bf5c-6c16",
             "primary": false,
-            "targetId": "cfe3-a3b3-4158-2aff"
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Grenades",
+            "id": "6129-3e92-968c-ffa3",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Infantry",
+            "id": "980e-2b7c-70f6-d939",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Death Guard",
@@ -30584,7 +30712,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Plague Champion; 4-9 Plague Marines\nLoadout: Every model is equipped with: boltgun; plague knives.\nCosts: 5 models = 90 pts; 7 models = 125 pts; 10 models = 175 pts\nELIGIBLE_ENH:1417-d703-1036-1e9b,ad2c-0d90-eacb-bbe1"
+        "comment": "Composition: 1 Plague Champion; 4-9 Plague Marines\nLoadout: Every model is equipped with: boltgun; plague knives.\nCosts: 5 models = 100 pts; 7 models = 125 pts; 10 models = 190 pts\nELIGIBLE_ENH:1417-d703-1036-1e9b,ad2c-0d90-eacb-bbe1"
       },
       {
         "name": "Plague Surgeon",
@@ -30612,16 +30740,16 @@
             "targetId": "ed0d-8e2a-225c-2340"
           },
           {
-            "name": "Chaos",
-            "id": "9945-0d9a-cc2d-6034",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Infantry",
             "id": "3aaa-1094-b42c-a9a2",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Chaos",
+            "id": "9945-0d9a-cc2d-6034",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Death Guard",
@@ -30959,28 +31087,16 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Infantry",
-            "id": "bd5f-e787-fe5c-de4a",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Nurgle",
-            "id": "3a79-cf9e-7a91-fbc0",
-            "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
-          },
-          {
             "name": "Plaguebearers",
             "id": "3515-1b47-8490-ca5b",
             "primary": false,
             "targetId": "b892-fa1f-9521-e6a6"
           },
           {
-            "name": "Chaos",
-            "id": "6058-2ba6-add3-f1d9",
+            "name": "Summoned",
+            "id": "7212-58e9-2b6e-a106",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "16e5-5cb9-5096-0841"
           },
           {
             "name": "Daemon",
@@ -30989,10 +31105,22 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Summoned",
-            "id": "7212-58e9-2b6e-a106",
+            "name": "Nurgle",
+            "id": "3a79-cf9e-7a91-fbc0",
             "primary": false,
-            "targetId": "16e5-5cb9-5096-0841"
+            "targetId": "ed0d-8e2a-225c-2340"
+          },
+          {
+            "name": "Chaos",
+            "id": "6058-2ba6-add3-f1d9",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Infantry",
+            "id": "bd5f-e787-fe5c-de4a",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Plague Legions",
@@ -31374,7 +31502,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Plagueridden; 9 Plaguebearers\nLoadout: Every model is equipped with: plaguesword.\nCosts: 10 models = 115 pts"
+        "comment": "Composition: 1 Plagueridden; 9 Plaguebearers\nLoadout: Every model is equipped with: plaguesword.\nCosts: 10 models = 105 pts"
       },
       {
         "name": "Plagueburst Crawler",
@@ -31384,22 +31512,22 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Frame",
-            "id": "75d4-524c-be13-54be",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Plagueburst Crawler",
-            "id": "169c-07ec-0eca-bd95",
-            "primary": false,
-            "targetId": "2799-2c12-e5a4-aaa9"
+            "name": "Vehicle",
+            "id": "f682-4fb9-4b3b-a462",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Daemon",
             "id": "22a1-3827-4868-01bf",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Plagueburst Crawler",
+            "id": "169c-07ec-0eca-bd95",
+            "primary": false,
+            "targetId": "2799-2c12-e5a4-aaa9"
           },
           {
             "name": "Nurgle",
@@ -31414,10 +31542,10 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Vehicle",
-            "id": "f682-4fb9-4b3b-a462",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Frame",
+            "id": "75d4-524c-be13-54be",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Faction: Death Guard",
@@ -32176,6 +32304,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Poxwalkers",
+            "id": "4290-3ffb-c26b-c5b5",
+            "primary": false,
+            "targetId": "8843-15b8-1e53-6bc3"
+          },
+          {
             "name": "Infantry",
             "id": "3377-9314-1d7c-43a0",
             "primary": true,
@@ -32186,12 +32320,6 @@
             "id": "7167-9fc7-b775-4999",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Poxwalkers",
-            "id": "4290-3ffb-c26b-c5b5",
-            "primary": false,
-            "targetId": "8843-15b8-1e53-6bc3"
           },
           {
             "name": "Nurgle",
@@ -32538,7 +32666,7 @@
             ]
           }
         ],
-        "comment": "Composition: 10-20 Poxwalkers\nLoadout: Every model is equipped with: improvised weapon.\nCosts: 10 models = 65 pts; 20 models = 130 pts"
+        "comment": "Composition: 10-20 Poxwalkers\nLoadout: Every model is equipped with: improvised weapon.\nCosts: 10 models = 65 pts; 20 models = 140 pts"
       },
       {
         "name": "Rotigus",
@@ -32552,6 +32680,24 @@
             "id": "8643-4fe9-b083-93ae",
             "primary": true,
             "targetId": "4f3a-f0f7-6647-348d"
+          },
+          {
+            "name": "Character",
+            "id": "fe02-2b08-f316-bf40",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Rotigus",
+            "id": "7f4d-927a-6292-1a36",
+            "primary": false,
+            "targetId": "64c8-ba7b-1a20-6050"
+          },
+          {
+            "name": "Summoned",
+            "id": "fb0e-eeb1-be18-7bca",
+            "primary": false,
+            "targetId": "16e5-5cb9-5096-0841"
           },
           {
             "name": "Daemon",
@@ -32578,28 +32724,10 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
-            "name": "Character",
-            "id": "fe02-2b08-f316-bf40",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
             "name": "Monster",
             "id": "2100-5446-95d5-0cab",
             "primary": false,
             "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
-            "name": "Rotigus",
-            "id": "7f4d-927a-6292-1a36",
-            "primary": false,
-            "targetId": "64c8-ba7b-1a20-6050"
-          },
-          {
-            "name": "Summoned",
-            "id": "fb0e-eeb1-be18-7bca",
-            "primary": false,
-            "targetId": "16e5-5cb9-5096-0841"
           },
           {
             "name": "Faction: Plague Legions",
@@ -32929,7 +33057,7 @@
             "type": "rule"
           }
         ],
-        "comment": "Composition: 1 Rotigus - EPIC HERO\nLoadout: This model is equipped with: streams of brackish filth; gnarlrod.\nCosts: 1 model = 280 pts"
+        "comment": "Composition: 1 Rotigus - EPIC HERO\nLoadout: This model is equipped with: streams of brackish filth; gnarlrod.\nCosts: 1 model = 270 pts"
       },
       {
         "name": "Sorcerer On Palanquin Of Nurgle [Legends]",
@@ -32943,6 +33071,18 @@
             "id": "63a7-d07a-214d-2380",
             "primary": true,
             "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Grenades",
+            "id": "3a7f-26fb-8d69-3e55",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Chaos",
+            "id": "490f-2bec-d861-ca32",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Infantry",
@@ -32963,28 +33103,16 @@
             "targetId": "ed0d-8e2a-225c-2340"
           },
           {
-            "name": "Palanquin of Nurgle",
-            "id": "db29-9df5-69f2-5666",
-            "primary": false,
-            "targetId": "4796-24c2-a8cd-6809"
-          },
-          {
             "name": "Sorcerer",
             "id": "fbc4-77a9-2612-13d6",
             "primary": false,
             "targetId": "2d3b-d625-d7c2-d337"
           },
           {
-            "name": "Chaos",
-            "id": "490f-2bec-d861-ca32",
+            "name": "Palanquin of Nurgle",
+            "id": "db29-9df5-69f2-5666",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Grenades",
-            "id": "3a7f-26fb-8d69-3e55",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "4796-24c2-a8cd-6809"
           },
           {
             "name": "Sorcerer On Palanquin Of Nurgle",
@@ -33111,8 +33239,52 @@
             ]
           },
           {
+            "name": "Nurgling's claws and teeth",
+            "id": "c545-e4b5-78f4-b3bd",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "4",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "5+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "2",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "0",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "extra attacks, lethal hits",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          },
+          {
             "name": "Force weapon",
-            "id": "ed26-bdc8-1c7c-bd11",
+            "id": "67cd-af60-30cc-1256",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -33156,7 +33328,7 @@
           },
           {
             "name": "Infernal Gaze - witchfire",
-            "id": "e455-d6b9-e64f-e959",
+            "id": "5272-564f-bac6-f3c2",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -33195,50 +33367,6 @@
                 "name": "Keywords",
                 "$text": "psychic",
                 "typeId": "7f1b-8591-2fcf-d01c"
-              }
-            ]
-          },
-          {
-            "name": "Nurgling's claws and teeth",
-            "id": "c436-53ed-db39-1880",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "4",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "5+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "2",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "0",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "1",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "extra attacks, lethal hits",
-                "typeId": "893f-9000-ccf7-648e"
               }
             ]
           },
@@ -33456,7 +33584,7 @@
                     "profiles": [
                       {
                         "name": "Bolt pistol",
-                        "id": "971c-a5e1-35a5-27f8",
+                        "id": "2baf-6243-2494-4620",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -33550,52 +33678,8 @@
                     ],
                     "profiles": [
                       {
-                        "name": "Plasma pistol - supercharge",
-                        "id": "f28e-0850-1756-50f3",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {
-                            "name": "Range",
-                            "$text": "12\"",
-                            "typeId": "9896-9419-16a1-92fc"
-                          },
-                          {
-                            "name": "A",
-                            "$text": "1",
-                            "typeId": "3bb-c35f-f54-fb08"
-                          },
-                          {
-                            "name": "BS",
-                            "$text": "2+",
-                            "typeId": "94d-8a98-cf90-183e"
-                          },
-                          {
-                            "name": "S",
-                            "$text": "8",
-                            "typeId": "2229-f494-25db-c5d3"
-                          },
-                          {
-                            "name": "AP",
-                            "$text": "-3",
-                            "typeId": "9ead-8a10-520-de15"
-                          },
-                          {
-                            "name": "D",
-                            "$text": "2",
-                            "typeId": "a354-c1c8-a745-f9e3"
-                          },
-                          {
-                            "name": "Keywords",
-                            "$text": "hazardous, pistol",
-                            "typeId": "7f1b-8591-2fcf-d01c"
-                          }
-                        ]
-                      },
-                      {
                         "name": "Plasma pistol - standard",
-                        "id": "8a5a-f62d-73cf-05c5",
+                        "id": "4eda-6b5c-8839-8f73",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -33633,6 +33717,50 @@
                           {
                             "name": "Keywords",
                             "$text": "pistol",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Plasma pistol - supercharge",
+                        "id": "18f1-a194-c8f1-16db",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "12\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "1",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "2+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "8",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-3",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "2",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "hazardous, pistol",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -33690,7 +33818,7 @@
                     "profiles": [
                       {
                         "name": "Combi-bolter",
-                        "id": "7c76-2610-a34d-5255",
+                        "id": "df85-9bd3-e9f0-f92d",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -33785,7 +33913,7 @@
                     "profiles": [
                       {
                         "name": "Combi-weapon",
-                        "id": "5316-7c55-4153-d25a",
+                        "id": "6ad0-ece0-925c-22b4",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -33880,7 +34008,7 @@
                     "profiles": [
                       {
                         "name": "Accursed weapon",
-                        "id": "36d6-05af-b18b-8674",
+                        "id": "a1da-0ec8-7c78-c030",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -33975,7 +34103,7 @@
                     "profiles": [
                       {
                         "name": "Astartes chainsword",
-                        "id": "01be-4052-7ef5-178f",
+                        "id": "1632-3f9a-9152-817b",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -34070,7 +34198,7 @@
                     "profiles": [
                       {
                         "name": "Power fist",
-                        "id": "d3db-c618-d576-5bf0",
+                        "id": "6ccc-f875-ff3f-99a0",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -34135,18 +34263,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Tallyman",
-            "id": "cc4f-cec5-991e-7c5b",
-            "primary": false,
-            "targetId": "d40f-f726-b285-fa5b"
-          },
-          {
-            "name": "Nurgle",
-            "id": "c02a-98eb-c4c2-aed0",
-            "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
-          },
-          {
             "name": "Infantry",
             "id": "a110-1b78-472d-1f05",
             "primary": false,
@@ -34157,6 +34273,18 @@
             "id": "d34e-cdba-6743-5ea7",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Nurgle",
+            "id": "c02a-98eb-c4c2-aed0",
+            "primary": false,
+            "targetId": "ed0d-8e2a-225c-2340"
+          },
+          {
+            "name": "Tallyman",
+            "id": "cc4f-cec5-991e-7c5b",
+            "primary": false,
+            "targetId": "d40f-f726-b285-fa5b"
           },
           {
             "name": "Faction: Death Guard",
@@ -34538,6 +34666,12 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Psyker",
+            "id": "e17e-0b74-b266-8825",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
             "name": "Infantry",
             "id": "e84d-b65c-e030-d8fb",
             "primary": false,
@@ -34550,22 +34684,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Psyker",
-            "id": "e17e-0b74-b266-8825",
+            "name": "Typhus",
+            "id": "e63b-1911-1ff4-962a",
             "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
-            "name": "Chaos",
-            "id": "9f59-a781-9bde-3035",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Nurgle",
-            "id": "10c9-707b-b0bb-68c8",
-            "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
+            "targetId": "014f-2741-e09b-b02a"
           },
           {
             "name": "Terminator",
@@ -34574,10 +34696,16 @@
             "targetId": "740a-892c-8958-defa"
           },
           {
-            "name": "Typhus",
-            "id": "e63b-1911-1ff4-962a",
+            "name": "Nurgle",
+            "id": "10c9-707b-b0bb-68c8",
             "primary": false,
-            "targetId": "014f-2741-e09b-b02a"
+            "targetId": "ed0d-8e2a-225c-2340"
+          },
+          {
+            "name": "Chaos",
+            "id": "9f59-a781-9bde-3035",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Death Guard",
@@ -34817,8 +34945,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "8843-15b8-1e53-6bc3",
-                    "childName": "Poxwalkers",
+                    "childId": "f0b5-eb9c-cf4c-79fa",
+                    "childName": "Deathshroud Terminators",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -34826,8 +34954,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "f0b5-eb9c-cf4c-79fa",
-                    "childName": "Deathshroud Terminators",
+                    "childId": "8843-15b8-1e53-6bc3",
+                    "childName": "Poxwalkers",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -34871,15 +34999,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "8097-a7f3-2906-e201",
+            "hidden": false,
+            "targetId": "48f3-a06f-530e-d600",
+            "type": "rule"
+          },
+          {
             "name": "The Destroyer Hive",
-            "id": "36fd-d0a4-c0a2-4587",
+            "id": "10df-1d2c-dc36-fd5f",
             "hidden": false,
             "targetId": "bb4f-5f89-9740-799a",
             "type": "rule"
           },
           {
             "name": "Eater Plague (Psychic)",
-            "id": "1f35-47bd-db60-e116",
+            "id": "36e1-9ee3-3dd4-1bd9",
             "hidden": false,
             "targetId": "0155-a53a-4c4e-5f5e",
             "type": "rule"
@@ -34896,7 +35031,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Typhus - EPIC HERO\nLoadout: This model is equipped with: Lakrimae.\nCosts: 1 model = 90 pts"
+        "comment": "Composition: 1 Typhus - EPIC HERO\nLoadout: This model is equipped with: Lakrimae.\nCosts: 1 model = 105 pts"
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -35967,7 +36102,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Shamblerot Vectorium - Strategic Ploy Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has selected its targets.\n\nTARGET: One Death Guard unit from your army that was selected as the target of one or more of the attacking unit's attacks, and one friendly Poxwalkers unit within 3\" of your unit and visible to both your unit and the attacking unit.\n\nEFFECT: Until the end of the phase, each time you would allocate an attack to a model in your DEATH GUARD unit, if your POXWALKERS unit is visible to the attacking model and is an eligible target for that attack, no saving throw is made for that attack; instead a number of POXWALKERS from your POXWALKERS unit equal to the Damage characteristic of that attack are destroyed.",
+                    "$text": "[Shamblerot Vectorium - Strategic Ploy Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has selected its targets.\n\nTARGET: One Death Guard unit from your army that was selected as the target of one or more of the attacking unit's attacks, and one friendly Poxwalkers unit within 3\" of your unit and visible to both your unit and the attacking unit.\n\nEFFECT: When an enemy unit is making attacks, at the end of the Wound Rolls step, if those attacks target that DEATH GUARD unit and if your POXWALKERS unit is visible to the attacking unit, your opponent does the following:\n\n- Select one wound.\n- End the attack sequence for that wound.\n- A number of models in your POXWALKERS unit equal to that attack's D are destroyed.\nYour opponent repeats these steps until there are no wounds to resolve, or until your POXWALKERS unit is destroyed (whichever happens first). When your POXWALKERS unit is destroyed, the attack sequence continues for any remaining attacks.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -36247,18 +36382,18 @@
             ],
             "categoryLinks": [
               {
-                "name": "Purge the Foe",
-                "id": "01fa-ee6e-d7da-4d2b",
-                "hidden": false,
-                "primary": false,
-                "targetId": "6fe0-3dbe-f7e0-10bb"
-              },
-              {
                 "name": "Take and Hold",
                 "id": "dcef-14b8-438b-393f",
                 "hidden": false,
                 "primary": false,
                 "targetId": "1cc1-f11a-4e8f-1bcc"
+              },
+              {
+                "name": "Purge the Foe",
+                "id": "01fa-ee6e-d7da-4d2b",
+                "hidden": false,
+                "primary": false,
+                "targetId": "6fe0-3dbe-f7e0-10bb"
               },
               {
                 "name": "3DP Detachment",

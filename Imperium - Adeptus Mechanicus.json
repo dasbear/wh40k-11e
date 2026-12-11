@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 24,
+    "revision": 25,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -971,6 +971,12 @@
         "description": "Each time this model makes a ranged attack that targets an enemy unit (excluding units that can FLY), add 1 to the Hit roll."
       },
       {
+        "name": "Strategic Commander",
+        "id": "06a9-cd12-6f9d-c81c",
+        "hidden": false,
+        "description": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+      },
+      {
         "name": "Tactica Obliqua",
         "id": "d0b1-1ac0-499f-eab0",
         "hidden": false,
@@ -1119,6 +1125,30 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Vehicle",
+            "id": "9b79-18e7-184c-72f6",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Imperium",
+            "id": "13c8-e8e2-f122-2ba0",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Skitarii",
+            "id": "68d2-e206-27de-938f",
+            "primary": false,
+            "targetId": "e751-c870-99e5-ba1f"
+          },
+          {
+            "name": "Archaeopter Fusilave",
+            "id": "52a5-ee92-5c24-9dbf",
+            "primary": false,
+            "targetId": "ef9e-e125-75a5-1cfb"
+          },
+          {
             "name": "Fly",
             "id": "6307-7619-a0ea-aa6d",
             "primary": false,
@@ -1129,30 +1159,6 @@
             "id": "3a25-df35-270a-e51d",
             "primary": false,
             "targetId": "63f1-e6e8-f6f6-a4f0"
-          },
-          {
-            "name": "Vehicle",
-            "id": "9b79-18e7-184c-72f6",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Archaeopter Fusilave",
-            "id": "52a5-ee92-5c24-9dbf",
-            "primary": false,
-            "targetId": "ef9e-e125-75a5-1cfb"
-          },
-          {
-            "name": "Skitarii",
-            "id": "68d2-e206-27de-938f",
-            "primary": false,
-            "targetId": "e751-c870-99e5-ba1f"
-          },
-          {
-            "name": "Imperium",
-            "id": "13c8-e8e2-f122-2ba0",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -1576,22 +1582,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Imperium",
-            "id": "5735-a293-1078-bb42",
+            "name": "Archaeopter Stratoraptor",
+            "id": "2801-51db-6fff-4fd9",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Aircraft",
-            "id": "1ec2-323f-b365-4e0d",
-            "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
-          },
-          {
-            "name": "Fly",
-            "id": "2bf3-2d1d-ca51-e686",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "1692-c966-f0a3-92c3"
           },
           {
             "name": "Skitarii",
@@ -1600,10 +1594,22 @@
             "targetId": "e751-c870-99e5-ba1f"
           },
           {
-            "name": "Archaeopter Stratoraptor",
-            "id": "2801-51db-6fff-4fd9",
+            "name": "Imperium",
+            "id": "5735-a293-1078-bb42",
             "primary": false,
-            "targetId": "1692-c966-f0a3-92c3"
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Fly",
+            "id": "2bf3-2d1d-ca51-e686",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Aircraft",
+            "id": "1ec2-323f-b365-4e0d",
+            "primary": false,
+            "targetId": "63f1-e6e8-f6f6-a4f0"
           },
           {
             "name": "Vehicle",
@@ -2121,16 +2127,28 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Fly",
-            "id": "9cdc-fbf4-a6d4-d26e",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "name": "Vehicle",
+            "id": "5f42-f608-d028-00f5",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Transport",
             "id": "8df9-8084-a3df-2654",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Fly",
+            "id": "9cdc-fbf4-a6d4-d26e",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Imperium",
+            "id": "a182-8242-bb14-ba9d",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Skitarii",
@@ -2143,18 +2161,6 @@
             "id": "7c5b-f666-3c4f-ccef",
             "primary": false,
             "targetId": "3ad9-0aae-b09d-dfc9"
-          },
-          {
-            "name": "Imperium",
-            "id": "a182-8242-bb14-ba9d",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Vehicle",
-            "id": "5f42-f608-d028-00f5",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -2612,16 +2618,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Imperium",
-            "id": "3687-fd44-96fd-a296",
+            "name": "Belisarius Cawl",
+            "id": "02e8-5ca4-2e9f-076b",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Tech-Priest",
-            "id": "3b24-8513-cf88-c5ba",
-            "primary": false,
-            "targetId": "59a9-b5cc-7c11-aaad"
+            "targetId": "c549-beb3-adbe-49c7"
           },
           {
             "name": "Cult Mechanicus",
@@ -2630,16 +2630,22 @@
             "targetId": "d8eb-6600-c72c-9c45"
           },
           {
-            "name": "Belisarius Cawl",
-            "id": "02e8-5ca4-2e9f-076b",
+            "name": "Tech-Priest",
+            "id": "3b24-8513-cf88-c5ba",
             "primary": false,
-            "targetId": "c549-beb3-adbe-49c7"
+            "targetId": "59a9-b5cc-7c11-aaad"
           },
           {
-            "name": "Monster",
-            "id": "4cba-14be-d87d-b1c7",
+            "name": "Imperium",
+            "id": "3687-fd44-96fd-a296",
             "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Mobile",
+            "id": "8fd5-7d22-13fa-90a1",
+            "primary": false,
+            "targetId": "355c-0ee6-3cde-6c71"
           },
           {
             "name": "Character",
@@ -2648,10 +2654,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Mobile",
-            "id": "8fd5-7d22-13fa-90a1",
+            "name": "Monster",
+            "id": "4cba-14be-d87d-b1c7",
             "primary": false,
-            "targetId": "355c-0ee6-3cde-6c71"
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -2773,7 +2779,7 @@
           },
           {
             "name": "SUPREME COMMANDER",
-            "id": "dd4d-bf50-857f-8d8d",
+            "id": "c5ad-8ba4-7521-6ed2",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -2787,7 +2793,7 @@
           },
           {
             "name": "Invocation of Machine Vengeance",
-            "id": "ed74-7421-1eb2-1de3",
+            "id": "3608-6244-2439-ba6f",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -2801,7 +2807,7 @@
           },
           {
             "name": "Mantra of Discipline",
-            "id": "4370-d898-fbb3-aa19",
+            "id": "f0ee-d0d0-c608-4005",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -2815,7 +2821,7 @@
           },
           {
             "name": "Shroudpsalm (Aura)",
-            "id": "dd19-dd4b-7f87-652e",
+            "id": "8c72-c1da-b4b5-1908",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -3013,22 +3019,29 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "abaf-4d60-4225-f587",
+            "hidden": false,
+            "targetId": "06a9-cd12-6f9d-c81c",
+            "type": "rule"
+          },
+          {
             "name": "Canticles of the Omnissiah",
-            "id": "62ae-bfd0-f72e-6fb8",
+            "id": "9804-2b40-1fe1-1de4",
             "hidden": false,
             "targetId": "4905-1ab6-5fca-db28",
             "type": "rule"
           },
           {
             "name": "Mechanicus Bodyguard",
-            "id": "91d8-d946-31f7-176b",
+            "id": "68df-f080-e0fc-5b6d",
             "hidden": false,
             "targetId": "a07d-4810-a2a6-a30f",
             "type": "rule"
           },
           {
             "name": "Self-repair Mechanisms",
-            "id": "7030-98e7-8380-ea13",
+            "id": "ebdd-4341-ef39-ec37",
             "hidden": false,
             "targetId": "a587-aa88-4402-5b85",
             "type": "rule"
@@ -3045,7 +3058,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Belisarius Cawl - EPIC HERO\nLoadout: This model is equipped with: solar atomiser; arc scourge; Cawl's Omnissian axe; mechadendrite hive.\nCosts: 1 model = 220 pts"
+        "comment": "Composition: 1 Belisarius Cawl - EPIC HERO\nLoadout: This model is equipped with: solar atomiser; arc scourge; Cawl's Omnissian axe; mechadendrite hive.\nCosts: 1 model = 245 pts"
       },
       {
         "name": "Corpuscarii Electro-priests",
@@ -3055,22 +3068,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Electro-Priests",
-            "id": "b278-85f3-0e06-4089",
-            "primary": false,
-            "targetId": "b335-7ccd-8fd5-1e82"
-          },
-          {
-            "name": "Corpuscarii",
-            "id": "18da-78ed-abcb-3f8f",
-            "primary": false,
-            "targetId": "199c-c327-9ca9-8882"
-          },
-          {
-            "name": "Cult Mechanicus",
-            "id": "0573-5178-a645-f5ad",
-            "primary": false,
-            "targetId": "d8eb-6600-c72c-9c45"
+            "name": "Infantry",
+            "id": "eb2f-ad4f-9fad-d1db",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Imperium",
@@ -3079,10 +3080,22 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Infantry",
-            "id": "eb2f-ad4f-9fad-d1db",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Cult Mechanicus",
+            "id": "0573-5178-a645-f5ad",
+            "primary": false,
+            "targetId": "d8eb-6600-c72c-9c45"
+          },
+          {
+            "name": "Corpuscarii",
+            "id": "18da-78ed-abcb-3f8f",
+            "primary": false,
+            "targetId": "199c-c327-9ca9-8882"
+          },
+          {
+            "name": "Electro-Priests",
+            "id": "b278-85f3-0e06-4089",
+            "primary": false,
+            "targetId": "b335-7ccd-8fd5-1e82"
           },
           {
             "name": "Corpuscarii Electro-priests",
@@ -3466,7 +3479,7 @@
             ]
           }
         ],
-        "comment": "Composition: 5-10 Corpuscarii Electro-Priests\nLoadout: Every model is equipped with: electrostatic gauntlets.\nCosts: 5 models = 60 pts; 10 models = 120 pts"
+        "comment": "Composition: 5-10 Corpuscarii Electro-Priests\nLoadout: Every model is equipped with: electrostatic gauntlets.\nCosts: 5 models = 50 pts; 10 models = 100 pts"
       },
       {
         "name": "Cybernetica Datasmith",
@@ -3482,12 +3495,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Cybernetica Datasmith",
-            "id": "9a3b-da27-42ae-127e",
-            "primary": false,
-            "targetId": "d0d8-4a56-2897-37e1"
-          },
-          {
             "name": "Legio Cybernetica",
             "id": "e1e8-0c68-a13f-727e",
             "primary": false,
@@ -3498,6 +3505,12 @@
             "id": "e486-a6b5-2af9-8c74",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Cybernetica Datasmith",
+            "id": "9a3b-da27-42ae-127e",
+            "primary": false,
+            "targetId": "d0d8-4a56-2897-37e1"
           },
           {
             "name": "Tech-Priest",
@@ -3847,12 +3860,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Electro-Priests",
-            "id": "a1b8-5ae6-da63-ad9f",
-            "primary": false,
-            "targetId": "b335-7ccd-8fd5-1e82"
-          },
-          {
             "name": "Infantry",
             "id": "5fa5-e325-83ce-5b39",
             "primary": true,
@@ -3869,6 +3876,12 @@
             "id": "5ae1-d9fa-0775-de54",
             "primary": false,
             "targetId": "d8eb-6600-c72c-9c45"
+          },
+          {
+            "name": "Electro-Priests",
+            "id": "a1b8-5ae6-da63-ad9f",
+            "primary": false,
+            "targetId": "b335-7ccd-8fd5-1e82"
           },
           {
             "name": "Fulgurite",
@@ -4214,7 +4227,7 @@
             ]
           }
         ],
-        "comment": "Composition: 5-10 Fulgurite Electro-Priests\nLoadout: Every model is equipped with: electroleech stave.\nCosts: 5 models = 65 pts; 10 models = 130 pts"
+        "comment": "Composition: 5-10 Fulgurite Electro-Priests\nLoadout: Every model is equipped with: electroleech stave.\nCosts: 5 models = 55 pts; 10 models = 110 pts"
       },
       {
         "name": "Hastarii Exterminators",
@@ -4223,6 +4236,18 @@
         "import": true,
         "type": "unit",
         "categoryLinks": [
+          {
+            "name": "Imperium",
+            "id": "8d6f-67c8-9045-2d6a",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Infantry",
+            "id": "7073-7767-bd26-127e",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
           {
             "name": "Exterminators",
             "id": "9e27-7ca4-8927-c85d",
@@ -4240,18 +4265,6 @@
             "id": "4f16-bed9-ec0e-ce28",
             "primary": false,
             "targetId": "e751-c870-99e5-ba1f"
-          },
-          {
-            "name": "Imperium",
-            "id": "8d6f-67c8-9045-2d6a",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Infantry",
-            "id": "7073-7767-bd26-127e",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Hastarii Exterminators",
@@ -4687,7 +4700,7 @@
             "type": "rule"
           }
         ],
-        "comment": "Composition: 1 Hastarii Exterminator Alpha; 4 Hastarii Exterminators\nLoadout: The Hastarii Exterminator Alpha is equipped with: Hastarii arc blaster; eradication caster; power weapon. Every Hastarii Exterminator is equipped with: Hastarii arc blaster; eradication caster; close combat weapon.\nCosts: 5 models = 100 pts; 5 models = 115 pts"
+        "comment": "Composition: 1 Hastarii Exterminator Alpha; 4 Hastarii Exterminators\nLoadout: The Hastarii Exterminator Alpha is equipped with: Hastarii arc blaster; eradication caster; power weapon. Every Hastarii Exterminator is equipped with: Hastarii arc blaster; eradication caster; close combat weapon.\nCosts: 5 models = 90 pts; 5 models = 105 pts"
       },
       {
         "name": "Hastarii Fusiliers",
@@ -4697,22 +4710,22 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Fusiliers",
-            "id": "d252-536d-6402-de48",
-            "primary": false,
-            "targetId": "bf58-04b7-0ed4-b3ad"
-          },
-          {
             "name": "Hastarii",
             "id": "2842-87c7-faf7-d9b0",
             "primary": false,
             "targetId": "5b11-fc31-389f-e674"
           },
           {
-            "name": "Skitarii",
-            "id": "2563-50d1-eb0e-a586",
+            "name": "Fusiliers",
+            "id": "d252-536d-6402-de48",
             "primary": false,
-            "targetId": "e751-c870-99e5-ba1f"
+            "targetId": "bf58-04b7-0ed4-b3ad"
+          },
+          {
+            "name": "Infantry",
+            "id": "7bb6-d15a-af04-cfbe",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Imperium",
@@ -4721,10 +4734,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Infantry",
-            "id": "7bb6-d15a-af04-cfbe",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Skitarii",
+            "id": "2563-50d1-eb0e-a586",
+            "primary": false,
+            "targetId": "e751-c870-99e5-ba1f"
           },
           {
             "name": "Hastarii Fusiliers",
@@ -5126,28 +5139,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Ironstrider Ballistarii",
-            "id": "11dd-8c41-b7e0-1c77",
+            "name": "Skitarii",
+            "id": "cfd7-e30d-10e1-f7a3",
             "primary": false,
-            "targetId": "f51c-7689-8ecb-dee1"
-          },
-          {
-            "name": "Vehicle",
-            "id": "915c-bbb1-a329-7661",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Walker",
-            "id": "7be8-5f3c-8b39-c438",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Smoke",
-            "id": "b20b-184f-f7be-339b",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "e751-c870-99e5-ba1f"
           },
           {
             "name": "Imperium",
@@ -5156,10 +5151,28 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Skitarii",
-            "id": "cfd7-e30d-10e1-f7a3",
+            "name": "Smoke",
+            "id": "b20b-184f-f7be-339b",
             "primary": false,
-            "targetId": "e751-c870-99e5-ba1f"
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Walker",
+            "id": "7be8-5f3c-8b39-c438",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Vehicle",
+            "id": "915c-bbb1-a329-7661",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Ironstrider Ballistarii",
+            "id": "11dd-8c41-b7e0-1c77",
+            "primary": false,
+            "targetId": "f51c-7689-8ecb-dee1"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -5737,7 +5750,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1-3 Ironstrider Ballistarii\nLoadout: Every model is equipped with: twin cognis autocannon; Ironstrider feet.\nCosts: 1 model = 80 pts; 2 models = 160 pts; 3 models = 250 pts; 1 model = 95 pts; 2 models = 175 pts; 3 models = 265 pts; per Twin cognis lascannon = 10 pts"
+        "comment": "Composition: 1-3 Ironstrider Ballistarii\nLoadout: Every model is equipped with: twin cognis autocannon; Ironstrider feet.\nCosts: 1 model = 85 pts; 2 models = 170 pts; 3 models = 265 pts; 1 model = 100 pts; 2 models = 185 pts; 3 models = 280 pts; per Twin cognis lascannon = 5 pts"
       },
       {
         "name": "Kastelan Robots",
@@ -5747,16 +5760,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Kastelan Robots",
-            "id": "b7ac-f7fa-2846-10d2",
-            "primary": false,
-            "targetId": "5c1c-b5ec-dc7a-3afa"
-          },
-          {
-            "name": "Legio Cybernetica",
-            "id": "d063-faae-f5e0-26d8",
-            "primary": false,
-            "targetId": "5818-5900-f411-c9c0"
+            "name": "Vehicle",
+            "id": "493d-ff34-fa9f-76c2",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Walker",
@@ -5765,16 +5772,22 @@
             "targetId": "6dda-e157-334d-e93a"
           },
           {
-            "name": "Vehicle",
-            "id": "493d-ff34-fa9f-76c2",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Imperium",
             "id": "e162-0e32-1ae8-7b40",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Legio Cybernetica",
+            "id": "d063-faae-f5e0-26d8",
+            "primary": false,
+            "targetId": "5818-5900-f411-c9c0"
+          },
+          {
+            "name": "Kastelan Robots",
+            "id": "b7ac-f7fa-2846-10d2",
+            "primary": false,
+            "targetId": "5c1c-b5ec-dc7a-3afa"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -6591,7 +6604,7 @@
             ]
           }
         ],
-        "comment": "Composition: 2-4 Kastelan Robots\nLoadout: Every model is equipped with: incendine combustor; twin Kastelan fist.\nCosts: 2 models = 150 pts; 4 models = 300 pts; 2 models = 180 pts; 4 models = 330 pts"
+        "comment": "Composition: 2-4 Kastelan Robots\nLoadout: Every model is equipped with: incendine combustor; twin Kastelan fist.\nCosts: 2 models = 150 pts; 4 models = 320 pts; 2 models = 180 pts; 4 models = 350 pts"
       },
       {
         "name": "Kataphron Breachers",
@@ -6607,10 +6620,10 @@
             "targetId": "8d45-5af9-30e1-9115"
           },
           {
-            "name": "Infantry",
-            "id": "b177-36b1-6944-d27c",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Cult Mechanicus",
+            "id": "5afe-7cb4-9a84-2edb",
+            "primary": false,
+            "targetId": "d8eb-6600-c72c-9c45"
           },
           {
             "name": "Imperium",
@@ -6619,16 +6632,16 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Cult Mechanicus",
-            "id": "5afe-7cb4-9a84-2edb",
-            "primary": false,
-            "targetId": "d8eb-6600-c72c-9c45"
-          },
-          {
             "name": "Kataphron",
             "id": "1046-5a8a-47d6-52e7",
             "primary": false,
             "targetId": "299e-7eb5-e4f8-c2da"
+          },
+          {
+            "name": "Infantry",
+            "id": "b177-36b1-6944-d27c",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Kataphron Breachers",
@@ -7205,7 +7218,7 @@
             ]
           }
         ],
-        "comment": "Composition: 3-6 Kataphron Breachers\nLoadout: Every model is equipped with: heavy arc rifle; arc claw.\nCosts: 3 models = 140 pts; 6 models = 290 pts"
+        "comment": "Composition: 3-6 Kataphron Breachers\nLoadout: Every model is equipped with: heavy arc rifle; arc claw.\nCosts: 3 models = 130 pts; 6 models = 260 pts"
       },
       {
         "name": "Kataphron Destroyers",
@@ -7215,22 +7228,22 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "abe4-c038-dca3-5bfa",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Destroyers",
             "id": "9ca4-99ef-ce9b-7676",
             "primary": false,
             "targetId": "dfc9-b40e-030b-f8fc"
           },
           {
-            "name": "Kataphron",
-            "id": "7613-c2ed-bee7-5747",
+            "name": "Infantry",
+            "id": "abe4-c038-dca3-5bfa",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Imperium",
+            "id": "c32d-a420-a42a-97fb",
             "primary": false,
-            "targetId": "299e-7eb5-e4f8-c2da"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Cult Mechanicus",
@@ -7239,10 +7252,10 @@
             "targetId": "d8eb-6600-c72c-9c45"
           },
           {
-            "name": "Imperium",
-            "id": "c32d-a420-a42a-97fb",
+            "name": "Kataphron",
+            "id": "7613-c2ed-bee7-5747",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "299e-7eb5-e4f8-c2da"
           },
           {
             "name": "Kataphron Destroyers",
@@ -7917,16 +7930,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Skitarii",
-            "id": "4804-860a-9f9a-bca7",
+            "name": "Onager Dunecrawler",
+            "id": "30ed-e4db-dcc5-4499",
             "primary": false,
-            "targetId": "e751-c870-99e5-ba1f"
-          },
-          {
-            "name": "Vehicle",
-            "id": "7399-cf22-f03b-6b0b",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "a859-7296-241a-728c"
           },
           {
             "name": "Smoke",
@@ -7935,10 +7942,10 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Onager Dunecrawler",
-            "id": "30ed-e4db-dcc5-4499",
+            "name": "Skitarii",
+            "id": "4804-860a-9f9a-bca7",
             "primary": false,
-            "targetId": "a859-7296-241a-728c"
+            "targetId": "e751-c870-99e5-ba1f"
           },
           {
             "name": "Imperium",
@@ -7951,6 +7958,12 @@
             "id": "85b4-5acd-37e8-3b28",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Vehicle",
+            "id": "7399-cf22-f03b-6b0b",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -8863,7 +8876,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Onager Dunecrawler\nLoadout: This model is equipped with: eradication beamer; Dunecrawler legs.\nCosts: 1 model = 150 pts"
+        "comment": "Composition: 1 Onager Dunecrawler\nLoadout: This model is equipped with: eradication beamer; Dunecrawler legs.\nCosts: 1 model = 160 pts"
       },
       {
         "name": "Pteraxii Skystalkers",
@@ -8873,10 +8886,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Fly",
-            "id": "1667-40e6-314d-1538",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "name": "Infantry",
+            "id": "7459-005a-0f41-ab43",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Jump Pack",
@@ -8897,6 +8910,12 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
+            "name": "Fly",
+            "id": "1667-40e6-314d-1538",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
             "name": "Skitarii",
             "id": "f46c-2156-8871-5a65",
             "primary": false,
@@ -8913,12 +8932,6 @@
             "id": "f2a9-ca38-1991-0e65",
             "primary": false,
             "targetId": "b8cc-14ec-d445-0dc8"
-          },
-          {
-            "name": "Infantry",
-            "id": "7459-005a-0f41-ab43",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Pteraxii Skystalkers",
@@ -9440,6 +9453,18 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Infantry",
+            "id": "9ac3-36c4-d454-af72",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Fly",
+            "id": "8913-5c37-c583-c624",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
             "name": "Jump Pack",
             "id": "d3d3-a531-3568-e688",
             "primary": false,
@@ -9458,28 +9483,16 @@
             "targetId": "e751-c870-99e5-ba1f"
           },
           {
-            "name": "Sterylizors",
-            "id": "4677-f75a-5d57-1ce2",
-            "primary": false,
-            "targetId": "e226-a309-9a67-094e"
-          },
-          {
-            "name": "Infantry",
-            "id": "9ac3-36c4-d454-af72",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Pteraxii",
             "id": "8a33-ff60-0f09-64db",
             "primary": false,
             "targetId": "38b4-4aa3-43cf-efa0"
           },
           {
-            "name": "Fly",
-            "id": "8913-5c37-c583-c624",
+            "name": "Sterylizors",
+            "id": "4677-f75a-5d57-1ce2",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "e226-a309-9a67-094e"
           },
           {
             "name": "Pteraxii Sterylizors",
@@ -10001,16 +10014,16 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Infantry",
+            "id": "e04c-5d11-3045-e710",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Imperium",
             "id": "61cf-79d5-7a23-b51f",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Secutarii Hoplites",
-            "id": "5063-2d7c-d86d-2b39",
-            "primary": false,
-            "targetId": "0084-5efb-7a2d-9924"
           },
           {
             "name": "Skitarii",
@@ -10019,10 +10032,10 @@
             "targetId": "e751-c870-99e5-ba1f"
           },
           {
-            "name": "Infantry",
-            "id": "e04c-5d11-3045-e710",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Secutarii Hoplites",
+            "id": "5063-2d7c-d86d-2b39",
+            "primary": false,
+            "targetId": "0084-5efb-7a2d-9924"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -10867,16 +10880,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Imperium",
-            "id": "a31f-93d8-16fb-fedb",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Infantry",
             "id": "f7d0-f4a9-1fe4-6c1a",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Skitarii",
+            "id": "bfa5-ed9c-5510-f451",
+            "primary": false,
+            "targetId": "e751-c870-99e5-ba1f"
           },
           {
             "name": "Secutarii Peltasts",
@@ -10885,10 +10898,10 @@
             "targetId": "47e0-c295-0d75-f947"
           },
           {
-            "name": "Skitarii",
-            "id": "bfa5-ed9c-5510-f451",
+            "name": "Imperium",
+            "id": "a31f-93d8-16fb-fedb",
             "primary": false,
-            "targetId": "e751-c870-99e5-ba1f"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -11775,10 +11788,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Serberys Raiders",
-            "id": "4590-049f-eb46-29b0",
-            "primary": false,
-            "targetId": "d5f8-fe0a-ac7e-f504"
+            "name": "Mounted",
+            "id": "1824-20b7-2e0f-dbb9",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Imperium",
@@ -11787,16 +11800,16 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
+            "name": "Serberys Raiders",
+            "id": "4590-049f-eb46-29b0",
+            "primary": false,
+            "targetId": "d5f8-fe0a-ac7e-f504"
+          },
+          {
             "name": "Skitarii",
             "id": "a47a-6bdf-1424-94a6",
             "primary": false,
             "targetId": "e751-c870-99e5-ba1f"
-          },
-          {
-            "name": "Mounted",
-            "id": "1824-20b7-2e0f-dbb9",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -12321,10 +12334,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Mounted",
-            "id": "5400-1c23-172e-fab1",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
+            "name": "Skitarii",
+            "id": "e132-a677-8772-72c1",
+            "primary": false,
+            "targetId": "e751-c870-99e5-ba1f"
           },
           {
             "name": "Imperium",
@@ -12333,10 +12346,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Skitarii",
-            "id": "e132-a677-8772-72c1",
-            "primary": false,
-            "targetId": "e751-c870-99e5-ba1f"
+            "name": "Mounted",
+            "id": "5400-1c23-172e-fab1",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Serberys Sulphurhounds",
@@ -12969,18 +12982,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Tech-Priest",
-            "id": "808c-8288-d699-864e",
-            "primary": false,
-            "targetId": "59a9-b5cc-7c11-aaad"
-          },
-          {
-            "name": "Servitor Battleclade",
-            "id": "fd0b-cd47-2427-1214",
-            "primary": false,
-            "targetId": "adbe-40b1-1ad6-d0c4"
-          },
-          {
             "name": "Cult Mechanicus",
             "id": "f5cb-7dc6-ca87-71e7",
             "primary": false,
@@ -12997,6 +12998,18 @@
             "id": "cd4c-7998-38a1-c9b9",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Servitor Battleclade",
+            "id": "fd0b-cd47-2427-1214",
+            "primary": false,
+            "targetId": "adbe-40b1-1ad6-d0c4"
+          },
+          {
+            "name": "Tech-Priest",
+            "id": "808c-8288-d699-864e",
+            "primary": false,
+            "targetId": "59a9-b5cc-7c11-aaad"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -13746,6 +13759,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Skitarii",
+            "id": "9c6a-b574-92ab-f69c",
+            "primary": false,
+            "targetId": "e751-c870-99e5-ba1f"
+          },
+          {
             "name": "Infantry",
             "id": "f91d-1a8b-a08c-93e1",
             "primary": true,
@@ -13758,22 +13777,16 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Skitarii",
-            "id": "9c6a-b574-92ab-f69c",
+            "name": "Sicarian",
+            "id": "f187-fc5c-0bd0-c02c",
             "primary": false,
-            "targetId": "e751-c870-99e5-ba1f"
+            "targetId": "6185-9895-1ced-67b7"
           },
           {
             "name": "Infiltrators",
             "id": "44b0-c0c4-9dfb-d618",
             "primary": false,
             "targetId": "b9b1-18c6-37cf-04da"
-          },
-          {
-            "name": "Sicarian",
-            "id": "f187-fc5c-0bd0-c02c",
-            "primary": false,
-            "targetId": "6185-9895-1ced-67b7"
           },
           {
             "name": "Sicarian Infiltrators",
@@ -14369,12 +14382,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Imperium",
-            "id": "e738-7fbe-54db-b60a",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Ruststalkers",
             "id": "578b-358a-e74a-0b8c",
             "primary": false,
@@ -14391,6 +14398,12 @@
             "id": "5728-ff35-bc87-698e",
             "primary": false,
             "targetId": "e751-c870-99e5-ba1f"
+          },
+          {
+            "name": "Imperium",
+            "id": "e738-7fbe-54db-b60a",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Infantry",
@@ -15446,7 +15459,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Skitarii Marshal\nLoadout: This model is equipped with: Mechanicus pistol; control stave.\nCosts: 1 model = 35 pts\nELIGIBLE_ENH:2339-7865-28bc-631f,da49-3caa-abec-f20d,57da-74af-3a0c-7c8f,ed8e-13f0-2ab8-e3e2,b465-176d-1b44-8bea,c87d-a102-1c7d-293b,99ac-fda7-219d-2866,6313-f49a-0888-3bf9,9fa6-bedc-d54d-365e,8dce-be60-965f-2d44,f3dc-31cc-05a8-a6db,b558-27cb-9745-05f6,bfe5-3d89-cc4f-a3f1,5e86-af4d-4150-f4ab,dc61-6e95-f3bf-7644,f932-bd20-beb5-d788,a4fc-ab15-6134-59be,322d-506a-9a3c-60a4"
+        "comment": "Composition: 1 Skitarii Marshal\nLoadout: This model is equipped with: Mechanicus pistol; control stave.\nCosts: 1 model = 30 pts\nELIGIBLE_ENH:2339-7865-28bc-631f,da49-3caa-abec-f20d,57da-74af-3a0c-7c8f,ed8e-13f0-2ab8-e3e2,b465-176d-1b44-8bea,c87d-a102-1c7d-293b,99ac-fda7-219d-2866,6313-f49a-0888-3bf9,9fa6-bedc-d54d-365e,8dce-be60-965f-2d44,f3dc-31cc-05a8-a6db,b558-27cb-9745-05f6,bfe5-3d89-cc4f-a3f1,5e86-af4d-4150-f4ab,dc61-6e95-f3bf-7644,f932-bd20-beb5-d788,a4fc-ab15-6134-59be,322d-506a-9a3c-60a4"
       },
       {
         "name": "Skitarii Rangers",
@@ -15462,28 +15475,28 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Skitarii",
-            "id": "851b-7725-46e5-47d6",
-            "primary": false,
-            "targetId": "e751-c870-99e5-ba1f"
-          },
-          {
             "name": "Infantry",
             "id": "a1fe-3aaf-4e48-a1a7",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Rangers",
-            "id": "a57a-e60d-60ac-3d9c",
-            "primary": false,
-            "targetId": "fffa-9163-e683-c2b0"
-          },
-          {
             "name": "Imperium",
             "id": "19da-97aa-7d93-2e13",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Skitarii",
+            "id": "851b-7725-46e5-47d6",
+            "primary": false,
+            "targetId": "e751-c870-99e5-ba1f"
+          },
+          {
+            "name": "Rangers",
+            "id": "a57a-e60d-60ac-3d9c",
+            "primary": false,
+            "targetId": "fffa-9163-e683-c2b0"
           },
           {
             "name": "Skitarii Rangers",
@@ -16567,10 +16580,10 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Skitarii",
-            "id": "95a6-7c7b-f306-f5c8",
+            "name": "Infantry",
+            "id": "3475-85d1-dd7d-d957",
             "primary": false,
-            "targetId": "e751-c870-99e5-ba1f"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Imperium",
@@ -16579,16 +16592,16 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
+            "name": "Skitarii",
+            "id": "95a6-7c7b-f306-f5c8",
+            "primary": false,
+            "targetId": "e751-c870-99e5-ba1f"
+          },
+          {
             "name": "Vanguard",
             "id": "e797-0a31-fb79-6f1e",
             "primary": false,
             "targetId": "bf1c-8e61-6660-3572"
-          },
-          {
-            "name": "Infantry",
-            "id": "3475-85d1-dd7d-d957",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Skitarii Vanguard",
@@ -17649,7 +17662,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Skitarii Vanguard Alpha; 9 Skitarii Vanguard\nLoadout: Every model is equipped with: radium carbine; close combat weapon.\nCosts: 10 models = 85 pts"
+        "comment": "Composition: 1 Skitarii Vanguard Alpha; 9 Skitarii Vanguard\nLoadout: Every model is equipped with: radium carbine; close combat weapon.\nCosts: 10 models = 80 pts"
       },
       {
         "name": "Skorpius Disintegrator",
@@ -17659,10 +17672,22 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Smoke",
+            "id": "8a37-655a-33ad-5f09",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
             "name": "Skorpius Disintegrator",
             "id": "d05e-daf3-9aea-a347",
             "primary": false,
             "targetId": "0047-1c60-454e-c5b2"
+          },
+          {
+            "name": "Vehicle",
+            "id": "de03-a856-9378-a348",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Imperium",
@@ -17681,18 +17706,6 @@
             "id": "397a-8edd-cbdb-b57b",
             "primary": false,
             "targetId": "e751-c870-99e5-ba1f"
-          },
-          {
-            "name": "Smoke",
-            "id": "8a37-655a-33ad-5f09",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "de03-a856-9378-a348",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -18235,7 +18248,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Skorpius Disintegrator\nLoadout: This model is equipped with: belleros energy cannon; 3 cognis heavy stubbers; disruptor missile launcher; armoured hull.\nCosts: 1 model = 160 pts; per Ferrumite cannon = 10 pts"
+        "comment": "Composition: 1 Skorpius Disintegrator\nLoadout: This model is equipped with: belleros energy cannon; 3 cognis heavy stubbers; disruptor missile launcher; armoured hull.\nCosts: 1 model = 170 pts; per Ferrumite cannon = 10 pts"
       },
       {
         "name": "Skorpius Dunerider",
@@ -18249,12 +18262,6 @@
             "id": "8a17-9969-58c5-90ab",
             "primary": true,
             "targetId": "ba07-411c-2832-1f79"
-          },
-          {
-            "name": "Skitarii",
-            "id": "323c-80a2-78c5-3487",
-            "primary": false,
-            "targetId": "e751-c870-99e5-ba1f"
           },
           {
             "name": "Smoke",
@@ -18275,22 +18282,28 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
+            "name": "Skitarii",
+            "id": "323c-80a2-78c5-3487",
+            "primary": false,
+            "targetId": "e751-c870-99e5-ba1f"
+          },
+          {
             "name": "Imperium",
             "id": "3ec0-3675-cfb5-1e9e",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Vehicle",
-            "id": "e516-f82d-7e9b-19a9",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Frame",
             "id": "1fc7-4012-b6d5-d764",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Vehicle",
+            "id": "e516-f82d-7e9b-19a9",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -18619,34 +18632,22 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Skitarii",
-            "id": "45be-3ea5-6d42-5a47",
-            "primary": false,
-            "targetId": "e751-c870-99e5-ba1f"
-          },
-          {
             "name": "Sydonian",
             "id": "90a8-0b88-d4e1-0c5d",
             "primary": false,
             "targetId": "be1e-d9de-f5d7-35a2"
           },
           {
-            "name": "Vehicle",
-            "id": "ca7e-0a46-6501-7c2b",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Dragoons With Radium Jezzails",
+            "id": "3f4a-0632-c2e1-cf2a",
+            "primary": false,
+            "targetId": "4247-69e6-ae3d-448a"
           },
           {
-            "name": "Walker",
-            "id": "aeb6-0985-9ee6-88b9",
+            "name": "Skitarii",
+            "id": "45be-3ea5-6d42-5a47",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Smoke",
-            "id": "371d-334f-ca32-4027",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "e751-c870-99e5-ba1f"
           },
           {
             "name": "Imperium",
@@ -18655,10 +18656,22 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Dragoons With Radium Jezzails",
-            "id": "3f4a-0632-c2e1-cf2a",
+            "name": "Smoke",
+            "id": "371d-334f-ca32-4027",
             "primary": false,
-            "targetId": "4247-69e6-ae3d-448a"
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Walker",
+            "id": "aeb6-0985-9ee6-88b9",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Vehicle",
+            "id": "ca7e-0a46-6501-7c2b",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Sydonian Dragoons With Radium Jezzails",
@@ -19149,7 +19162,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1-3 Sydonian Dragoons\nLoadout: Every model is equipped with: phosphor serpenta; radium jezzail; Ironstrider feet.\nCosts: 1 model = 55 pts; 2 models = 95 pts; 3 models = 140 pts"
+        "comment": "Composition: 1-3 Sydonian Dragoons\nLoadout: Every model is equipped with: phosphor serpenta; radium jezzail; Ironstrider feet.\nCosts: 1 model = 50 pts; 2 models = 90 pts; 3 models = 130 pts"
       },
       {
         "name": "Sydonian Dragoons With Taser Lances",
@@ -19159,28 +19172,16 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Dragoons With Taser Lances",
+            "id": "d248-b799-4d76-9c0a",
+            "primary": false,
+            "targetId": "61ca-ee4d-748b-f3d8"
+          },
+          {
             "name": "Vehicle",
             "id": "a0de-340a-acb9-acee",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Walker",
-            "id": "420e-21b2-312e-fb46",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Skitarii",
-            "id": "fe33-e2eb-0689-fb64",
-            "primary": false,
-            "targetId": "e751-c870-99e5-ba1f"
-          },
-          {
-            "name": "Smoke",
-            "id": "76c3-1f0a-209c-cee5",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Imperium",
@@ -19189,16 +19190,28 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
+            "name": "Skitarii",
+            "id": "fe33-e2eb-0689-fb64",
+            "primary": false,
+            "targetId": "e751-c870-99e5-ba1f"
+          },
+          {
             "name": "Sydonian",
             "id": "1c7f-fdc6-8b8a-e5aa",
             "primary": false,
             "targetId": "be1e-d9de-f5d7-35a2"
           },
           {
-            "name": "Dragoons With Taser Lances",
-            "id": "d248-b799-4d76-9c0a",
+            "name": "Walker",
+            "id": "420e-21b2-312e-fb46",
             "primary": false,
-            "targetId": "61ca-ee4d-748b-f3d8"
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Smoke",
+            "id": "76c3-1f0a-209c-cee5",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Sydonian Dragoons With Taser Lances",
@@ -19661,12 +19674,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Imperium",
-            "id": "d1f1-3b53-f69b-fb45",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Skatros",
             "id": "16da-5b36-dd59-3722",
             "primary": false,
@@ -19683,6 +19690,12 @@
             "id": "2e64-7d35-2c1c-4400",
             "primary": false,
             "targetId": "e751-c870-99e5-ba1f"
+          },
+          {
+            "name": "Imperium",
+            "id": "d1f1-3b53-f69b-fb45",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Infantry",
@@ -20227,22 +20240,22 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Cult Mechanicus",
-            "id": "69ec-d5b3-785d-cd40",
-            "primary": false,
-            "targetId": "d8eb-6600-c72c-9c45"
-          },
-          {
             "name": "Dominus",
             "id": "dd54-77cb-72b7-afea",
             "primary": false,
             "targetId": "af4c-b971-a31c-669c"
           },
           {
-            "name": "Imperium",
-            "id": "d702-e04d-8237-a4c5",
+            "name": "Tech-Priest",
+            "id": "b877-203a-59de-0441",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "59a9-b5cc-7c11-aaad"
+          },
+          {
+            "name": "Cult Mechanicus",
+            "id": "69ec-d5b3-785d-cd40",
+            "primary": false,
+            "targetId": "d8eb-6600-c72c-9c45"
           },
           {
             "name": "Infantry",
@@ -20251,10 +20264,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Tech-Priest",
-            "id": "b877-203a-59de-0441",
+            "name": "Imperium",
+            "id": "d702-e04d-8237-a4c5",
             "primary": false,
-            "targetId": "59a9-b5cc-7c11-aaad"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Tech-priest Dominus",
@@ -20456,15 +20469,6 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "a8da-e63c-c008-5cf3",
-                    "childName": "Skitarii Vanguard",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "390d-e16c-945e-bc8c",
                     "childName": "Corpuscarii Electro-priests",
                     "field": "selections",
@@ -20474,8 +20478,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "7713-fb72-e86c-b050",
-                    "childName": "Kataphron Breachers",
+                    "childId": "94c1-8715-2676-e7e8",
+                    "childName": "Skitarii Rangers",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -20485,6 +20489,15 @@
                   {
                     "childId": "75ea-81f9-6134-16fc",
                     "childName": "Fulgurite Electro-priests",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "adbe-40b1-1ad6-d0c4",
+                    "childName": "Servitor Battleclade",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -20519,8 +20532,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "adbe-40b1-1ad6-d0c4",
-                    "childName": "Servitor Battleclade",
+                    "childId": "7713-fb72-e86c-b050",
+                    "childName": "Kataphron Breachers",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -20528,8 +20541,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "94c1-8715-2676-e7e8",
-                    "childName": "Skitarii Rangers",
+                    "childId": "a8da-e63c-c008-5cf3",
+                    "childName": "Skitarii Vanguard",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -20587,22 +20600,29 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "3c6e-bb9b-c070-4305",
+            "hidden": false,
+            "targetId": "06a9-cd12-6f9d-c81c",
+            "type": "rule"
+          },
+          {
             "name": "Leader",
-            "id": "bb88-5690-3a18-794b",
+            "id": "9131-9647-6a88-038b",
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
           },
           {
             "name": "Lord of the Machine Cult",
-            "id": "9200-787f-60bf-8bdc",
+            "id": "5d6e-e249-79e5-62f6",
             "hidden": false,
             "targetId": "76b9-32f5-9b05-30c8",
             "type": "rule"
           },
           {
             "name": "Data-spike",
-            "id": "6e5a-1080-591c-0e80",
+            "id": "1409-7217-ace9-6368",
             "hidden": false,
             "targetId": "2ff6-c455-af48-73ef",
             "type": "rule"
@@ -21132,24 +21152,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Tech-Priest",
-            "id": "2aaa-fba1-7ab0-05bd",
-            "primary": false,
-            "targetId": "59a9-b5cc-7c11-aaad"
-          },
-          {
-            "name": "Cult Mechanicus",
-            "id": "d385-f6dd-6a72-751e",
-            "primary": false,
-            "targetId": "d8eb-6600-c72c-9c45"
-          },
-          {
-            "name": "Imperium",
-            "id": "9016-48e8-5704-366f",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Enginseer",
             "id": "6332-d1ff-7875-5b20",
             "primary": false,
@@ -21160,6 +21162,24 @@
             "id": "bc94-8f0f-45d1-48cd",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Imperium",
+            "id": "9016-48e8-5704-366f",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Cult Mechanicus",
+            "id": "d385-f6dd-6a72-751e",
+            "primary": false,
+            "targetId": "d8eb-6600-c72c-9c45"
+          },
+          {
+            "name": "Tech-Priest",
+            "id": "2aaa-fba1-7ab0-05bd",
+            "primary": false,
+            "targetId": "59a9-b5cc-7c11-aaad"
           },
           {
             "name": "Tech-priest Enginseer",
@@ -21449,8 +21469,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "adbe-40b1-1ad6-d0c4",
-                    "childName": "Servitor Battleclade",
+                    "childId": "7111-2dd2-5b20-3739",
+                    "childName": "Hastarii Exterminators",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -21458,8 +21478,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "390d-e16c-945e-bc8c",
-                    "childName": "Corpuscarii Electro-priests",
+                    "childId": "a8da-e63c-c008-5cf3",
+                    "childName": "Skitarii Vanguard",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -21476,8 +21496,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "94c1-8715-2676-e7e8",
-                    "childName": "Skitarii Rangers",
+                    "childId": "adbe-40b1-1ad6-d0c4",
+                    "childName": "Servitor Battleclade",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -21485,8 +21505,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "f77a-17e7-545d-82fa",
-                    "childName": "Kataphron Destroyers",
+                    "childId": "c60a-8626-9edc-df89",
+                    "childName": "Hastarii Fusiliers",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -21494,8 +21514,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "a8da-e63c-c008-5cf3",
-                    "childName": "Skitarii Vanguard",
+                    "childId": "390d-e16c-945e-bc8c",
+                    "childName": "Corpuscarii Electro-priests",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -21521,6 +21541,15 @@
                     "value": 1
                   },
                   {
+                    "childId": "f77a-17e7-545d-82fa",
+                    "childName": "Kataphron Destroyers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "47e0-c295-0d75-f947",
                     "childName": "Secutarii Peltasts",
                     "field": "selections",
@@ -21530,17 +21559,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "7111-2dd2-5b20-3739",
-                    "childName": "Hastarii Exterminators",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "c60a-8626-9edc-df89",
-                    "childName": "Hastarii Fusiliers",
+                    "childId": "94c1-8715-2676-e7e8",
+                    "childName": "Skitarii Rangers",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -21628,7 +21648,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Tech-Priest Enginseer\nLoadout: This model is equipped with: Mechanicus pistol; Omnissian axe; servo-arm.\nCosts: 1 model = 55 pts\nELIGIBLE_ENH:2339-7865-28bc-631f,da49-3caa-abec-f20d,57da-74af-3a0c-7c8f,ed8e-13f0-2ab8-e3e2,f1a3-02bf-1377-a3f9,cd82-18ee-0e72-edd6,c67c-3fae-7a5e-216a,967a-e43b-94e5-0e0c,a1eb-6ef6-c7b8-a157,ef58-e0a9-231a-f9d8,51b6-ab9d-178b-5a78,07bf-98a5-1efd-57d9,e666-422f-3269-d0fe,ba9b-1296-6e27-59a5,e635-8910-f539-08a9,36e2-29c7-659b-5d63,9fa6-bedc-d54d-365e,8dce-be60-965f-2d44,111b-7f86-e05d-539e,6e83-cc87-51d8-aaf3,bfe5-3d89-cc4f-a3f1,5e86-af4d-4150-f4ab,b414-cf10-dd55-d771,f932-bd20-beb5-d788,43fd-f75d-cab6-08a8,98b0-942f-cdbe-73e2,b122-f7aa-620d-56fa"
+        "comment": "Composition: 1 Tech-Priest Enginseer\nLoadout: This model is equipped with: Mechanicus pistol; Omnissian axe; servo-arm.\nCosts: 1 model = 65 pts\nELIGIBLE_ENH:2339-7865-28bc-631f,da49-3caa-abec-f20d,57da-74af-3a0c-7c8f,ed8e-13f0-2ab8-e3e2,f1a3-02bf-1377-a3f9,cd82-18ee-0e72-edd6,c67c-3fae-7a5e-216a,967a-e43b-94e5-0e0c,a1eb-6ef6-c7b8-a157,ef58-e0a9-231a-f9d8,51b6-ab9d-178b-5a78,07bf-98a5-1efd-57d9,e666-422f-3269-d0fe,ba9b-1296-6e27-59a5,e635-8910-f539-08a9,36e2-29c7-659b-5d63,9fa6-bedc-d54d-365e,8dce-be60-965f-2d44,111b-7f86-e05d-539e,6e83-cc87-51d8-aaf3,bfe5-3d89-cc4f-a3f1,5e86-af4d-4150-f4ab,b414-cf10-dd55-d771,f932-bd20-beb5-d788,43fd-f75d-cab6-08a8,98b0-942f-cdbe-73e2,b122-f7aa-620d-56fa"
       },
       {
         "name": "Tech-priest Manipulus",
@@ -21644,12 +21664,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Tech-Priest",
-            "id": "4275-a9df-e7e7-2fb7",
-            "primary": false,
-            "targetId": "59a9-b5cc-7c11-aaad"
-          },
-          {
             "name": "Infantry",
             "id": "1132-2154-0704-8367",
             "primary": false,
@@ -21662,16 +21676,22 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Cult Mechanicus",
-            "id": "72a3-dd02-33a5-97dd",
-            "primary": false,
-            "targetId": "d8eb-6600-c72c-9c45"
-          },
-          {
             "name": "Manipulus",
             "id": "bd9e-194f-0943-ba7e",
             "primary": false,
             "targetId": "4509-0985-6cdb-ff0c"
+          },
+          {
+            "name": "Tech-Priest",
+            "id": "4275-a9df-e7e7-2fb7",
+            "primary": false,
+            "targetId": "59a9-b5cc-7c11-aaad"
+          },
+          {
+            "name": "Cult Mechanicus",
+            "id": "72a3-dd02-33a5-97dd",
+            "primary": false,
+            "targetId": "d8eb-6600-c72c-9c45"
           },
           {
             "name": "Tech-priest Manipulus",
@@ -21891,44 +21911,17 @@
                     "value": 1
                   },
                   {
+                    "childId": "7713-fb72-e86c-b050",
+                    "childName": "Kataphron Breachers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "f77a-17e7-545d-82fa",
                     "childName": "Kataphron Destroyers",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "75ea-81f9-6134-16fc",
-                    "childName": "Fulgurite Electro-priests",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "a8da-e63c-c008-5cf3",
-                    "childName": "Skitarii Vanguard",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "94c1-8715-2676-e7e8",
-                    "childName": "Skitarii Rangers",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "47e0-c295-0d75-f947",
-                    "childName": "Secutarii Peltasts",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -21954,6 +21947,33 @@
                     "value": 1
                   },
                   {
+                    "childId": "47e0-c295-0d75-f947",
+                    "childName": "Secutarii Peltasts",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a8da-e63c-c008-5cf3",
+                    "childName": "Skitarii Vanguard",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "94c1-8715-2676-e7e8",
+                    "childName": "Skitarii Rangers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "adbe-40b1-1ad6-d0c4",
                     "childName": "Servitor Battleclade",
                     "field": "selections",
@@ -21963,8 +21983,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "7713-fb72-e86c-b050",
-                    "childName": "Kataphron Breachers",
+                    "childId": "75ea-81f9-6134-16fc",
+                    "childName": "Fulgurite Electro-priests",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -22004,22 +22024,29 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "3981-55bc-74f3-111d",
+            "hidden": false,
+            "targetId": "06a9-cd12-6f9d-c81c",
+            "type": "rule"
+          },
+          {
             "name": "Leader",
-            "id": "f949-bc5b-01d1-1965",
+            "id": "813a-1654-20a6-b1a6",
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
           },
           {
             "name": "Galvanic Field",
-            "id": "fa99-15b8-865a-f062",
+            "id": "b136-9091-861f-6aa6",
             "hidden": false,
             "targetId": "b219-8d58-c700-0b8d",
             "type": "rule"
           },
           {
             "name": "Defend the Divine Work",
-            "id": "23fe-86a5-4572-83f9",
+            "id": "307a-282c-f534-9032",
             "hidden": false,
             "targetId": "1d27-f0e2-3376-9562",
             "type": "rule"
@@ -22288,10 +22315,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Technoarcheologist",
-            "id": "f950-1791-e082-f694",
+            "name": "Imperium",
+            "id": "f470-b2a4-d787-1519",
             "primary": false,
-            "targetId": "31f7-da1a-5a56-1568"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Tech-Priest",
@@ -22300,10 +22327,10 @@
             "targetId": "59a9-b5cc-7c11-aaad"
           },
           {
-            "name": "Imperium",
-            "id": "f470-b2a4-d787-1519",
+            "name": "Infantry",
+            "id": "4e80-e914-ae19-ab88",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Cult Mechanicus",
@@ -22312,10 +22339,10 @@
             "targetId": "d8eb-6600-c72c-9c45"
           },
           {
-            "name": "Infantry",
-            "id": "4e80-e914-ae19-ab88",
+            "name": "Technoarcheologist",
+            "id": "f950-1791-e082-f694",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "31f7-da1a-5a56-1568"
           },
           {
             "name": "Support",
@@ -22561,44 +22588,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "7111-2dd2-5b20-3739",
-                    "childName": "Hastarii Exterminators",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "0084-5efb-7a2d-9924",
                     "childName": "Secutarii Hoplites",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "c60a-8626-9edc-df89",
-                    "childName": "Hastarii Fusiliers",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "f77a-17e7-545d-82fa",
-                    "childName": "Kataphron Destroyers",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "47e0-c295-0d75-f947",
-                    "childName": "Secutarii Peltasts",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -22615,8 +22606,62 @@
                     "value": 1
                   },
                   {
+                    "childId": "47e0-c295-0d75-f947",
+                    "childName": "Secutarii Peltasts",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "adbe-40b1-1ad6-d0c4",
+                    "childName": "Servitor Battleclade",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "75ea-81f9-6134-16fc",
                     "childName": "Fulgurite Electro-priests",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "c60a-8626-9edc-df89",
+                    "childName": "Hastarii Fusiliers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7111-2dd2-5b20-3739",
+                    "childName": "Hastarii Exterminators",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "390d-e16c-945e-bc8c",
+                    "childName": "Corpuscarii Electro-priests",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f77a-17e7-545d-82fa",
+                    "childName": "Kataphron Destroyers",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -22635,24 +22680,6 @@
                   {
                     "childId": "7713-fb72-e86c-b050",
                     "childName": "Kataphron Breachers",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "390d-e16c-945e-bc8c",
-                    "childName": "Corpuscarii Electro-priests",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "adbe-40b1-1ad6-d0c4",
-                    "childName": "Servitor Battleclade",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -22755,18 +22782,6 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Terrax-pattern Termite",
-            "id": "aef0-9c0b-35bc-3733",
-            "primary": false,
-            "targetId": "7248-941b-b903-35e2"
-          },
-          {
-            "name": "Vehicle",
-            "id": "fa3a-18c3-b469-e706",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Frame",
             "id": "db63-e32e-8ccf-6968",
             "primary": false,
@@ -22777,6 +22792,18 @@
             "id": "62e1-cfeb-ecba-0d7e",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Vehicle",
+            "id": "fa3a-18c3-b469-e706",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Terrax-pattern Termite",
+            "id": "aef0-9c0b-35bc-3733",
+            "primary": false,
+            "targetId": "7248-941b-b903-35e2"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -23417,22 +23444,22 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Cult Mechanicus",
-            "id": "be17-2012-ef07-ff1a",
+            "name": "Thulia Ghuld",
+            "id": "563d-7412-225d-8e54",
             "primary": false,
-            "targetId": "d8eb-6600-c72c-9c45"
-          },
-          {
-            "name": "Imperium",
-            "id": "a902-ff70-e76f-5ba6",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "8b58-fba5-02c2-af94"
           },
           {
             "name": "Tech-Priest",
             "id": "2b64-6a77-7881-2c3d",
             "primary": false,
             "targetId": "59a9-b5cc-7c11-aaad"
+          },
+          {
+            "name": "Imperium",
+            "id": "a902-ff70-e76f-5ba6",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Mobile",
@@ -23447,16 +23474,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Thulia Ghuld",
-            "id": "563d-7412-225d-8e54",
-            "primary": false,
-            "targetId": "8b58-fba5-02c2-af94"
-          },
-          {
             "name": "Monster",
             "id": "8efc-c7bc-c40b-4417",
             "primary": false,
             "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
+            "name": "Cult Mechanicus",
+            "id": "be17-2012-ef07-ff1a",
+            "primary": false,
+            "targetId": "d8eb-6600-c72c-9c45"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -23578,7 +23605,7 @@
           },
           {
             "name": "SUPREME COMMANDER",
-            "id": "c473-c4f8-20b9-97b0",
+            "id": "f37f-0fdd-6560-0e42",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -23592,7 +23619,7 @@
           },
           {
             "name": "Fanatical Devotion",
-            "id": "9b18-d394-a321-be97",
+            "id": "1096-9c72-ffc0-6d94",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -23606,7 +23633,7 @@
           },
           {
             "name": "Adaptive Tactics",
-            "id": "c62e-9124-38ad-b817",
+            "id": "9df5-9876-cace-cdb0",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -23620,7 +23647,7 @@
           },
           {
             "name": "The Fires of Mars",
-            "id": "f2be-d807-0595-867d",
+            "id": "e323-731f-f045-4057",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -23818,22 +23845,29 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "3d1e-9813-4716-df21",
+            "hidden": false,
+            "targetId": "06a9-cd12-6f9d-c81c",
+            "type": "rule"
+          },
+          {
             "name": "Rod of the War Forge",
-            "id": "677e-fad8-eef1-30e3",
+            "id": "79c1-3edb-d5e7-b1d9",
             "hidden": false,
             "targetId": "fb2e-1099-d063-119a",
             "type": "rule"
           },
           {
             "name": "Mechanicus Bodyguard",
-            "id": "4860-af45-56ee-df7e",
+            "id": "0aca-a5c4-1952-3299",
             "hidden": false,
             "targetId": "a07d-4810-a2a6-a30f",
             "type": "rule"
           },
           {
             "name": "Secutor of Olympus",
-            "id": "2bf8-b529-f448-f0f9",
+            "id": "e940-22f8-dc0e-5245",
             "hidden": false,
             "targetId": "e77c-05b6-cd34-b9e2",
             "type": "rule"
@@ -23850,7 +23884,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Archmagos Terminus Thulia Ghuld - EPIC HERO\nLoadout: This model is equipped with: Jericho-class conversion resonator; Rod of the War Forge.\nCosts: 1 model = 180 pts"
+        "comment": "Composition: 1 Archmagos Terminus Thulia Ghuld - EPIC HERO\nLoadout: This model is equipped with: Jericho-class conversion resonator; Rod of the War Forge.\nCosts: 1 model = 205 pts"
       },
       {
         "name": "X-101 [Legends]",
@@ -23866,6 +23900,24 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "X-101",
+            "id": "5d28-d871-eb7d-a24f",
+            "primary": false,
+            "targetId": "3cd5-246b-9c32-1ad2"
+          },
+          {
+            "name": "Cult Mechanicus",
+            "id": "4c8a-9c4e-f8ba-752f",
+            "primary": false,
+            "targetId": "d8eb-6600-c72c-9c45"
+          },
+          {
+            "name": "Character",
+            "id": "62c5-ca72-e785-a288",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Imperium",
             "id": "5872-a559-9e61-c052",
             "primary": false,
@@ -23876,24 +23928,6 @@
             "id": "ba48-214d-cd9f-5a12",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Character",
-            "id": "62c5-ca72-e785-a288",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Cult Mechanicus",
-            "id": "4c8a-9c4e-f8ba-752f",
-            "primary": false,
-            "targetId": "d8eb-6600-c72c-9c45"
-          },
-          {
-            "name": "X-101",
-            "id": "5d28-d871-eb7d-a24f",
-            "primary": false,
-            "targetId": "3cd5-246b-9c32-1ad2"
           },
           {
             "name": "Faction: Adeptus Mechanicus",
@@ -25288,20 +25322,6 @@
                 ]
               },
               {
-                "name": "Stratagem: SCRIPTURAL PROGNOSIS (1CP)",
-                "id": "cebc-f9dc-8672-8888",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Lords of the Forge Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: In your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly TECH-PRIEST unit that is within range of an objective.\n\nTARGET: That TECH-PRIEST unit.\n\nEFFECT: Attacks that target your unit have -1 AP until that enemy unit has attacked.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: OVERLOADED SAFEGUARDS (1CP)",
                 "id": "c502-4349-3e52-5233",
                 "hidden": false,
@@ -25325,6 +25345,20 @@
                   {
                     "name": "Description",
                     "$text": "[Lords of the Forge Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase, when a friendly TECH-PRIEST unit starts an action.\n\nTARGET: That TECH-PRIEST unit.\n\nEFFECT: That action does not prevent your unit from being eligible to shoot.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: SCRIPTURAL PROGNOSIS (1CP)",
+                "id": "cebc-f9dc-8672-8888",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Lords of the Forge Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: In your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly TECH-PRIEST unit that is within range of an objective.\n\nTARGET: That TECH-PRIEST unit.\n\nEFFECT: Attacks that target your unit have -1 AP until that enemy unit has attacked.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -25570,20 +25604,6 @@
                 ]
               },
               {
-                "name": "Stratagem: PRE-CALIBRATED PURGE SOLUTION (1CP)",
-                "id": "5786-ffc0-4b09-c99f",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Rad-Zone Corps - Battle Tactic Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One ADEPTUS MECHANICUS unit from your army that has not been selected to shoot this phase. If that unit is BATTLELINE, you can also target one friendly SKITARII unit (excluding BATTLELINE units) within 6\" of it.\n\nEFFECT: Until the end of the phase, each time a model in one of those units makes a ranged attack, if the target of that attack is within your opponent's deployment zone, you can re-roll the Hit roll.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: BULWARK IMPERATIVE (2CP)",
                 "id": "e807-8d3b-cf6d-61f9",
                 "hidden": false,
@@ -25593,6 +25613,20 @@
                   {
                     "name": "Description",
                     "$text": "[Rad-Zone Corps - Battle Tactic Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has selected its targets.\n\nTARGET: One SKITARII unit from your army that was selected as the target of one or more of the attacking unit's attacks. If that unit is BATTLELINE, you can also target one friendly SKITARII unit (excluding BATTLELINE units) within 6\" of it.\n\nEFFECT: Until the end of the phase, models in those units from your army have a 4+ invulnerable save.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: PRE-CALIBRATED PURGE SOLUTION (1CP)",
+                "id": "5786-ffc0-4b09-c99f",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Rad-Zone Corps - Battle Tactic Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One ADEPTUS MECHANICUS unit from your army that has not been selected to shoot this phase. If that unit is BATTLELINE, you can also target one friendly SKITARII unit (excluding BATTLELINE units) within 6\" of it.\n\nEFFECT: Until the end of the phase, each time a model in one of those units makes a ranged attack, if the target of that attack is within your opponent's deployment zone, you can re-roll the Hit roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -25725,15 +25759,15 @@
                 ]
               },
               {
-                "name": "Stratagem: SHROUD PROTOCOLS (1CP)",
-                "id": "9470-f11f-75b6-e2f3",
+                "name": "Stratagem: ISOLATE AND DESTROY (1CP)",
+                "id": "a20a-d115-2e66-902e",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Skitarii Hunter Cohort - Strategic Ploy Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has selected its targets.\n\nTARGET: One SKITARII INFANTRY unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\".",
+                    "$text": "[Skitarii Hunter Cohort - Strategic Ploy Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One SICARIAN, PTERAXII, SYDONIAN,\nIRONSTRIDER BALLISTARII or SKITARII MOUNTED unit from your army that has not been selected to shoot this phase.\n\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, if there are no other enemy units within 6\" of the unit targeted by that attack, add 1 to the Wound roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -25767,15 +25801,15 @@
                 ]
               },
               {
-                "name": "Stratagem: ISOLATE AND DESTROY (1CP)",
-                "id": "a20a-d115-2e66-902e",
+                "name": "Stratagem: SHROUD PROTOCOLS (1CP)",
+                "id": "9470-f11f-75b6-e2f3",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Skitarii Hunter Cohort - Strategic Ploy Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One SICARIAN, PTERAXII, SYDONIAN,\nIRONSTRIDER BALLISTARII or SKITARII MOUNTED unit from your army that has not been selected to shoot this phase.\n\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, if there are no other enemy units within 6\" of the unit targeted by that attack, add 1 to the Wound roll.",
+                    "$text": "[Skitarii Hunter Cohort - Strategic Ploy Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has selected its targets.\n\nTARGET: One SKITARII INFANTRY unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\".",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

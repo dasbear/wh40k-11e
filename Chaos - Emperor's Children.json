@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 18,
+    "revision": 19,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -705,6 +705,12 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Smoke",
+            "id": "cfa0-8d07-e8ee-aaf3",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
             "name": "Frame",
             "id": "3f5e-2cd3-d000-069e",
             "primary": false,
@@ -717,10 +723,16 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Smoke",
-            "id": "cfa0-8d07-e8ee-aaf3",
+            "name": "Vehicle",
+            "id": "dde2-6550-d428-d1ae",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Chaos",
+            "id": "61b5-0bd7-758b-f128",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Slaanesh",
@@ -733,18 +745,6 @@
             "id": "fa5e-76c0-cd32-fde2",
             "primary": false,
             "targetId": "1cfb-fc68-2947-76da"
-          },
-          {
-            "name": "Vehicle",
-            "id": "dde2-6550-d428-d1ae",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Chaos",
-            "id": "61b5-0bd7-758b-f128",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Chaos Land Raider",
@@ -1455,22 +1455,10 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Rhino",
-            "id": "a200-4a35-237c-af93",
+            "name": "Vehicle",
+            "id": "ef1d-6bf9-bf06-d7ca",
             "primary": false,
-            "targetId": "50a2-5557-84bb-ca4d"
-          },
-          {
-            "name": "Smoke",
-            "id": "fdaf-6777-7234-47be",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Frame",
-            "id": "2ecf-0807-2330-3a74",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Transport",
@@ -1479,22 +1467,34 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Vehicle",
-            "id": "ef1d-6bf9-bf06-d7ca",
+            "name": "Frame",
+            "id": "2ecf-0807-2330-3a74",
             "primary": false,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Slaanesh",
-            "id": "176a-b62c-3e20-cee1",
+            "name": "Smoke",
+            "id": "fdaf-6777-7234-47be",
             "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Chaos",
             "id": "30d3-eccd-470b-4c53",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Rhino",
+            "id": "a200-4a35-237c-af93",
+            "primary": false,
+            "targetId": "50a2-5557-84bb-ca4d"
+          },
+          {
+            "name": "Slaanesh",
+            "id": "176a-b62c-3e20-cee1",
+            "primary": false,
+            "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
             "name": "Chaos Rhino",
@@ -1513,7 +1513,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -2102,18 +2102,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Beast",
-            "id": "45ec-70c2-4aab-e25f",
-            "primary": true,
-            "targetId": "4c3e-9310-a516-3590"
-          },
-          {
-            "name": "Chaos",
-            "id": "9fc1-becd-a8bc-0dbb",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Slaanesh",
             "id": "856f-1aa9-7d92-338c",
             "primary": false,
@@ -2124,6 +2112,18 @@
             "id": "71a4-5163-bb16-cd58",
             "primary": false,
             "targetId": "8418-7637-659e-4589"
+          },
+          {
+            "name": "Chaos",
+            "id": "9fc1-becd-a8bc-0dbb",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Beast",
+            "id": "45ec-70c2-4aab-e25f",
+            "primary": true,
+            "targetId": "4c3e-9310-a516-3590"
           },
           {
             "name": "Faction: Emperor's Children",
@@ -2340,10 +2340,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Terminator",
-            "id": "cfde-8090-2f90-cfdd",
+            "name": "Slaanesh",
+            "id": "5595-a90b-dbb1-aed2",
             "primary": false,
-            "targetId": "740a-892c-8958-defa"
+            "targetId": "b2a9-ede5-7a83-4da8"
+          },
+          {
+            "name": "Infantry",
+            "id": "d9f0-0d79-3940-1d00",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Chaos",
@@ -2358,16 +2364,10 @@
             "targetId": "9b34-c9e5-b54d-4e28"
           },
           {
-            "name": "Slaanesh",
-            "id": "5595-a90b-dbb1-aed2",
+            "name": "Terminator",
+            "id": "cfde-8090-2f90-cfdd",
             "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
-          },
-          {
-            "name": "Infantry",
-            "id": "d9f0-0d79-3940-1d00",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "740a-892c-8958-defa"
           },
           {
             "name": "Chaos Terminators",
@@ -3275,6 +3275,18 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Daemon Prince",
+            "id": "caca-c8b8-a116-bc33",
+            "primary": false,
+            "targetId": "4f09-0141-6c70-6c5a"
+          },
+          {
+            "name": "Daemon",
+            "id": "7558-548e-b3f1-b497",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
             "name": "Chaos",
             "id": "480e-fa2b-58b0-4bc0",
             "primary": false,
@@ -3287,22 +3299,10 @@
             "targetId": "9693-cf84-fe69-37a9"
           },
           {
-            "name": "Daemon Prince",
-            "id": "caca-c8b8-a116-bc33",
-            "primary": false,
-            "targetId": "4f09-0141-6c70-6c5a"
-          },
-          {
             "name": "Slaanesh",
             "id": "737e-5c8e-b57d-f70d",
             "primary": false,
             "targetId": "b2a9-ede5-7a83-4da8"
-          },
-          {
-            "name": "Daemon",
-            "id": "7558-548e-b3f1-b497",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Daemon Prince of Slaanesh",
@@ -3699,10 +3699,10 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Slaanesh",
-            "id": "792c-328a-3e33-84a0",
+            "name": "Chaos",
+            "id": "d22c-ae53-6c0c-d3e3",
             "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Fly",
@@ -3717,16 +3717,16 @@
             "targetId": "9693-cf84-fe69-37a9"
           },
           {
-            "name": "Chaos",
-            "id": "d22c-ae53-6c0c-d3e3",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Daemon Prince with Wings",
             "id": "7028-b199-091e-c624",
             "primary": false,
             "targetId": "5916-e9d8-6e68-7f42"
+          },
+          {
+            "name": "Slaanesh",
+            "id": "792c-328a-3e33-84a0",
+            "primary": false,
+            "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
             "name": "Daemon Prince of Slaanesh with Wings",
@@ -3745,7 +3745,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 190
+            "value": 205
           },
           {
             "name": "Crusade Points",
@@ -4117,22 +4117,10 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Daemon",
-            "id": "a8b2-d715-3ce7-838b",
+            "name": "Infantry",
+            "id": "bca6-0d12-3c86-eb8a",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Chaos",
-            "id": "e11b-5074-b4d5-b31c",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Summoned",
-            "id": "1daa-deec-0db8-5c3e",
-            "primary": false,
-            "targetId": "0146-d226-bb4f-acc7"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Daemonettes",
@@ -4141,16 +4129,28 @@
             "targetId": "ac7c-47fe-6e12-9e76"
           },
           {
+            "name": "Summoned",
+            "id": "1daa-deec-0db8-5c3e",
+            "primary": false,
+            "targetId": "0146-d226-bb4f-acc7"
+          },
+          {
+            "name": "Chaos",
+            "id": "e11b-5074-b4d5-b31c",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
             "name": "Slaanesh",
             "id": "4d53-e872-9d3e-0ce1",
             "primary": false,
             "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
-            "name": "Infantry",
-            "id": "bca6-0d12-3c86-eb8a",
+            "name": "Daemon",
+            "id": "a8b2-d715-3ce7-838b",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Faction: Legions of Excess",
@@ -4163,7 +4163,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -4549,16 +4549,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Slaanesh",
-            "id": "3fcf-488f-fd04-c7d5",
-            "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
-          },
-          {
-            "name": "Chaos",
-            "id": "f12e-ac63-08f3-4507",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "name": "Vehicle",
+            "id": "bdf0-cb44-f299-1523",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Walker",
@@ -4567,10 +4561,16 @@
             "targetId": "6dda-e157-334d-e93a"
           },
           {
-            "name": "Defiler",
-            "id": "d2be-b4c2-7521-3b0c",
+            "name": "Chaos",
+            "id": "f12e-ac63-08f3-4507",
             "primary": false,
-            "targetId": "18e4-cf83-881a-1b78"
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Slaanesh",
+            "id": "3fcf-488f-fd04-c7d5",
+            "primary": false,
+            "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
             "name": "Daemon",
@@ -4579,10 +4579,10 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Vehicle",
-            "id": "bdf0-cb44-f299-1523",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Defiler",
+            "id": "d2be-b4c2-7521-3b0c",
+            "primary": false,
+            "targetId": "18e4-cf83-881a-1b78"
           },
           {
             "name": "Faction: Emperor's Children",
@@ -5465,7 +5465,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 10
+                        "value": 15
                       },
                       {
                         "name": "Crusade Points",
@@ -5916,7 +5916,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 10
+                        "value": 15
                       },
                       {
                         "name": "Crusade Points",
@@ -6206,12 +6206,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Beast",
-            "id": "a1b5-81b3-0e32-4649",
-            "primary": true,
-            "targetId": "4c3e-9310-a516-3590"
-          },
-          {
             "name": "Slaanesh",
             "id": "3878-44b0-81d7-e640",
             "primary": false,
@@ -6240,6 +6234,12 @@
             "id": "86cd-7754-4735-a553",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Beast",
+            "id": "a1b5-81b3-0e32-4649",
+            "primary": true,
+            "targetId": "4c3e-9310-a516-3590"
           },
           {
             "name": "Faction: Legions of Excess",
@@ -6548,7 +6548,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 90
+                    "value": 100
                   },
                   {
                     "name": "Crusade Points",
@@ -6600,22 +6600,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "3278-dd38-9e16-1653",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Grenades",
-            "id": "2c0f-5c0e-433b-0409",
+            "name": "Flawless Blades",
+            "id": "1bdd-a686-dfa5-29e3",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Chaos",
-            "id": "6405-87bb-28d9-b215",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "3777-0952-3457-06ab"
           },
           {
             "name": "Slaanesh",
@@ -6624,10 +6612,22 @@
             "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
-            "name": "Flawless Blades",
-            "id": "1bdd-a686-dfa5-29e3",
+            "name": "Chaos",
+            "id": "6405-87bb-28d9-b215",
             "primary": false,
-            "targetId": "3777-0952-3457-06ab"
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Grenades",
+            "id": "2c0f-5c0e-433b-0409",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Infantry",
+            "id": "3278-dd38-9e16-1653",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Emperor's Children",
@@ -7025,40 +7025,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Monster",
-            "id": "47b3-b9fb-75bd-866c",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
-            "name": "Slaanesh",
-            "id": "e85d-9b0f-af1c-fe35",
-            "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
-          },
-          {
-            "name": "Fulgrim",
-            "id": "44b3-30a4-7b8f-7082",
-            "primary": false,
-            "targetId": "8a5c-f18f-ec6f-400d"
-          },
-          {
-            "name": "Primarch",
-            "id": "d04f-7521-3374-9c3a",
-            "primary": false,
-            "targetId": "6474-0ce3-6b5a-120c"
-          },
-          {
-            "name": "Chaos",
-            "id": "f6e2-f5cb-5c96-6b41",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Daemon",
             "id": "035c-1376-77b1-cdb8",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Fly",
+            "id": "e60b-991b-990d-6601",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Character",
@@ -7067,10 +7043,34 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Fly",
-            "id": "e60b-991b-990d-6601",
+            "name": "Chaos",
+            "id": "f6e2-f5cb-5c96-6b41",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Slaanesh",
+            "id": "e85d-9b0f-af1c-fe35",
+            "primary": false,
+            "targetId": "b2a9-ede5-7a83-4da8"
+          },
+          {
+            "name": "Primarch",
+            "id": "d04f-7521-3374-9c3a",
+            "primary": false,
+            "targetId": "6474-0ce3-6b5a-120c"
+          },
+          {
+            "name": "Fulgrim",
+            "id": "44b3-30a4-7b8f-7082",
+            "primary": false,
+            "targetId": "8a5c-f18f-ec6f-400d"
+          },
+          {
+            "name": "Monster",
+            "id": "47b3-b9fb-75bd-866c",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Mobile",
@@ -7089,7 +7089,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 315
+            "value": 340
           },
           {
             "name": "Crusade Points",
@@ -7501,16 +7501,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Daemon",
-            "id": "9dd5-51ef-8b3e-6f79",
+            "name": "Heldrake",
+            "id": "24c6-33d4-5a5a-5ac0",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Fly",
-            "id": "d576-262d-550a-2c47",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "b4c8-99a8-4a63-d44e"
           },
           {
             "name": "Vehicle",
@@ -7525,16 +7519,22 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Heldrake",
-            "id": "24c6-33d4-5a5a-5ac0",
+            "name": "Daemon",
+            "id": "9dd5-51ef-8b3e-6f79",
             "primary": false,
-            "targetId": "b4c8-99a8-4a63-d44e"
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Slaanesh",
             "id": "3bb7-ac15-f1d1-bed9",
             "primary": false,
             "targetId": "b2a9-ede5-7a83-4da8"
+          },
+          {
+            "name": "Fly",
+            "id": "d576-262d-550a-2c47",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Faction: Emperor's Children",
@@ -7547,7 +7547,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 155
+            "value": 175
           },
           {
             "name": "Crusade Points",
@@ -8005,18 +8005,6 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Chaos",
-            "id": "95d5-e9b0-969d-261c",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Slaanesh",
-            "id": "b827-8e3e-f6fb-4d12",
-            "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
-          },
-          {
             "name": "Infractors",
             "id": "0d3e-a6b0-c89a-d1b4",
             "primary": false,
@@ -8035,6 +8023,18 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
+            "name": "Chaos",
+            "id": "95d5-e9b0-969d-261c",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Slaanesh",
+            "id": "b827-8e3e-f6fb-4d12",
+            "primary": false,
+            "targetId": "b2a9-ede5-7a83-4da8"
+          },
+          {
             "name": "Faction: Emperor's Children",
             "id": "4251-fded-3f32-4742",
             "primary": false,
@@ -8045,7 +8045,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 95
           },
           {
             "name": "Crusade Points",
@@ -8338,7 +8338,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 85
+                    "value": 80
                   },
                   {
                     "name": "Crusade Points",
@@ -8944,6 +8944,30 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Keeper of Secrets",
+            "id": "d48b-5037-6bc9-27c2",
+            "primary": false,
+            "targetId": "8d25-93f4-c5a8-29dc"
+          },
+          {
+            "name": "Monster",
+            "id": "ebe9-effe-4be7-e7e7",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
+            "name": "Slaanesh",
+            "id": "ffcc-de26-9be3-1cd9",
+            "primary": false,
+            "targetId": "b2a9-ede5-7a83-4da8"
+          },
+          {
+            "name": "Summoned",
+            "id": "6d26-6bd3-b59c-d9d2",
+            "primary": false,
+            "targetId": "0146-d226-bb4f-acc7"
+          },
+          {
             "name": "Daemon",
             "id": "fccd-832d-96fb-62ed",
             "primary": false,
@@ -8960,30 +8984,6 @@
             "id": "692a-f608-e3f3-4f57",
             "primary": false,
             "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
-            "name": "Monster",
-            "id": "ebe9-effe-4be7-e7e7",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
-            "name": "Keeper of Secrets",
-            "id": "d48b-5037-6bc9-27c2",
-            "primary": false,
-            "targetId": "8d25-93f4-c5a8-29dc"
-          },
-          {
-            "name": "Summoned",
-            "id": "6d26-6bd3-b59c-d9d2",
-            "primary": false,
-            "targetId": "0146-d226-bb4f-acc7"
-          },
-          {
-            "name": "Slaanesh",
-            "id": "ffcc-de26-9be3-1cd9",
-            "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
             "name": "Faction: Legions of Excess",
@@ -9715,24 +9715,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "43b6-cfda-5c17-3c96",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Grenades",
-            "id": "957b-d346-bd8c-7b7b",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Chaos",
-            "id": "20a9-1b5a-7043-a7d5",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Slaanesh",
             "id": "4bbb-7f16-212c-4f4f",
             "primary": false,
@@ -9743,6 +9725,24 @@
             "id": "22d5-a401-921b-ab42",
             "primary": false,
             "targetId": "3c7d-f56b-6578-f6e8"
+          },
+          {
+            "name": "Grenades",
+            "id": "957b-d346-bd8c-7b7b",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Infantry",
+            "id": "43b6-cfda-5c17-3c96",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Chaos",
+            "id": "20a9-1b5a-7043-a7d5",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Emperor's Children",
@@ -11378,6 +11378,18 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Character",
+            "id": "f16f-a502-c51a-3581",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Infantry",
+            "id": "cf43-87e0-f558-79e3",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Lucius the Eternal",
             "id": "6778-1293-b744-17d0",
             "primary": false,
@@ -11394,18 +11406,6 @@
             "id": "ced5-ed9d-0e3a-bd9c",
             "primary": false,
             "targetId": "b2a9-ede5-7a83-4da8"
-          },
-          {
-            "name": "Character",
-            "id": "f16f-a502-c51a-3581",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Infantry",
-            "id": "cf43-87e0-f558-79e3",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Emperor's Children",
@@ -11729,10 +11729,10 @@
             "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
-            "name": "Chaos",
-            "id": "4d76-aeaa-66df-2174",
+            "name": "Maulerfiend",
+            "id": "5ce5-acab-f7da-a181",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "06c3-1a31-63d9-60b2"
           },
           {
             "name": "Daemon",
@@ -11741,10 +11741,10 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Maulerfiend",
-            "id": "5ce5-acab-f7da-a181",
-            "primary": false,
-            "targetId": "06c3-1a31-63d9-60b2"
+            "name": "Vehicle",
+            "id": "8452-051b-9cb8-c036",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Walker",
@@ -11753,10 +11753,10 @@
             "targetId": "6dda-e157-334d-e93a"
           },
           {
-            "name": "Vehicle",
-            "id": "8452-051b-9cb8-c036",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Chaos",
+            "id": "4d76-aeaa-66df-2174",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Emperor's Children",
@@ -12254,28 +12254,28 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Chaos",
-            "id": "c32e-3c80-cc3b-72b4",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Slaanesh",
             "id": "6693-af6b-bd9f-40fa",
             "primary": false,
             "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
-            "name": "Noise Marines",
-            "id": "696e-615c-02e7-5d4b",
+            "name": "Chaos",
+            "id": "c32e-3c80-cc3b-72b4",
             "primary": false,
-            "targetId": "4a37-87b7-c62d-2f98"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Infantry",
             "id": "7c6b-ac38-59a6-c064",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Noise Marines",
+            "id": "696e-615c-02e7-5d4b",
+            "primary": false,
+            "targetId": "4a37-87b7-c62d-2f98"
           },
           {
             "name": "Faction: Emperor's Children",
@@ -12288,7 +12288,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 150
+            "value": 160
           },
           {
             "name": "Crusade Points",
@@ -12898,28 +12898,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Summoned",
-            "id": "5298-e881-5aba-cb6d",
+            "name": "Seekers",
+            "id": "ca13-8d2f-e0d4-8075",
             "primary": false,
-            "targetId": "0146-d226-bb4f-acc7"
-          },
-          {
-            "name": "Mounted",
-            "id": "1f9e-2927-aace-d666",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
-            "name": "Chaos",
-            "id": "0960-195e-f97e-3378",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Daemon",
-            "id": "ea9d-168a-e0dc-f6e2",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
+            "targetId": "4ab9-c84a-1d23-ff15"
           },
           {
             "name": "Slaanesh",
@@ -12928,10 +12910,28 @@
             "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
-            "name": "Seekers",
-            "id": "ca13-8d2f-e0d4-8075",
+            "name": "Summoned",
+            "id": "5298-e881-5aba-cb6d",
             "primary": false,
-            "targetId": "4ab9-c84a-1d23-ff15"
+            "targetId": "0146-d226-bb4f-acc7"
+          },
+          {
+            "name": "Daemon",
+            "id": "ea9d-168a-e0dc-f6e2",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Chaos",
+            "id": "0960-195e-f97e-3378",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Mounted",
+            "id": "1f9e-2927-aace-d666",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Faction: Legions of Excess",
@@ -13505,34 +13505,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Shalaxi Helbane",
-            "id": "629e-c264-a53e-ed12",
+            "name": "Chaos",
+            "id": "fd06-4f61-1d08-bcde",
             "primary": false,
-            "targetId": "5cac-d2bb-7fc8-59e9"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Slaanesh",
             "id": "60ef-3e00-4e50-45f8",
             "primary": false,
             "targetId": "b2a9-ede5-7a83-4da8"
-          },
-          {
-            "name": "Summoned",
-            "id": "8ae7-adf7-7fa1-353e",
-            "primary": false,
-            "targetId": "0146-d226-bb4f-acc7"
-          },
-          {
-            "name": "Daemon",
-            "id": "2afd-1d36-b710-96af",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Chaos",
-            "id": "fd06-4f61-1d08-bcde",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Psyker",
@@ -13551,6 +13533,24 @@
             "id": "bd83-e907-c05b-2c8a",
             "primary": false,
             "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
+            "name": "Shalaxi Helbane",
+            "id": "629e-c264-a53e-ed12",
+            "primary": false,
+            "targetId": "5cac-d2bb-7fc8-59e9"
+          },
+          {
+            "name": "Daemon",
+            "id": "2afd-1d36-b710-96af",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Summoned",
+            "id": "8ae7-adf7-7fa1-353e",
+            "primary": false,
+            "targetId": "0146-d226-bb4f-acc7"
           },
           {
             "name": "Faction: Legions of Excess",
@@ -13977,16 +13977,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Grenades",
-            "id": "45fb-3733-715a-efa8",
+            "name": "Slaanesh",
+            "id": "2c41-1931-2c17-2f44",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Psyker",
-            "id": "e352-37a8-8b0d-d0c4",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
+            "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
             "name": "Sorcerer",
@@ -13995,22 +13989,28 @@
             "targetId": "b2e7-f9bc-7b2a-48d7"
           },
           {
-            "name": "Slaanesh",
-            "id": "2c41-1931-2c17-2f44",
+            "name": "Infantry",
+            "id": "410a-db11-453c-b76d",
             "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Psyker",
+            "id": "e352-37a8-8b0d-d0c4",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
+            "name": "Grenades",
+            "id": "45fb-3733-715a-efa8",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Chaos",
             "id": "e9e7-664a-b38c-294f",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Infantry",
-            "id": "410a-db11-453c-b76d",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Emperor's Children",
@@ -14454,16 +14454,22 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Grenades",
-            "id": "afec-3aed-9847-67b4",
+            "name": "Tormentors",
+            "id": "4f20-6555-15c7-3b41",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "e665-8e83-2f15-45b7"
           },
           {
             "name": "Infantry",
             "id": "fa22-00cd-c0ce-ca9e",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Grenades",
+            "id": "afec-3aed-9847-67b4",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Chaos",
@@ -14476,12 +14482,6 @@
             "id": "ec99-5d6e-9b35-182c",
             "primary": false,
             "targetId": "b2a9-ede5-7a83-4da8"
-          },
-          {
-            "name": "Tormentors",
-            "id": "4f20-6555-15c7-3b41",
-            "primary": false,
-            "targetId": "e665-8e83-2f15-45b7"
           },
           {
             "name": "Faction: Emperor's Children",

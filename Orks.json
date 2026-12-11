@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 15,
+    "revision": 16,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1749,7 +1749,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 25
+            "value": 30
           },
           {
             "name": "Crusade Points",
@@ -2070,6 +2070,18 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Frame",
+            "id": "fbbc-4f59-a445-a631",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Vehicle",
+            "id": "1842-6146-d727-4f09",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Wagon",
             "id": "3f71-ed33-68dd-cd40",
             "primary": false,
@@ -2080,18 +2092,6 @@
             "id": "4f50-0df2-6bdb-0e01",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
-            "name": "Vehicle",
-            "id": "1842-6146-d727-4f09",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Frame",
-            "id": "fbbc-4f59-a445-a631",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Battlewagon",
@@ -2110,7 +2110,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 160
           },
           {
             "name": "Crusade Points",
@@ -3798,16 +3798,16 @@
             "targetId": "e177-961e-bfdf-5045"
           },
           {
-            "name": "Beast Snagga",
-            "id": "d5e1-eefb-bd89-ba50",
-            "primary": false,
-            "targetId": "1a1f-986a-3f3f-d11a"
-          },
-          {
             "name": "Monster",
             "id": "02a2-1725-a347-f533",
             "primary": false,
             "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
+            "name": "Beast Snagga",
+            "id": "d5e1-eefb-bd89-ba50",
+            "primary": false,
+            "targetId": "1a1f-986a-3f3f-d11a"
           },
           {
             "name": "Beastboss on Squigosaur",
@@ -5165,16 +5165,16 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Big Mek",
-            "id": "604b-1dfb-8138-d492",
-            "primary": false,
-            "targetId": "1a01-6bfa-7fe4-0046"
-          },
-          {
             "name": "Walker",
             "id": "5e8d-3570-1ed6-351a",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Big Mek",
+            "id": "604b-1dfb-8138-d492",
+            "primary": false,
+            "targetId": "1a01-6bfa-7fe4-0046"
           },
           {
             "name": "Big Mek Dakkarig",
@@ -5193,7 +5193,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 160
           },
           {
             "name": "Crusade Points",
@@ -5454,7 +5454,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 25,
+            "value": 20,
             "conditionGroups": [
               {
                 "type": "and",
@@ -5558,18 +5558,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Mega Armour",
-            "id": "c35a-2345-b123-40fe",
-            "primary": false,
-            "targetId": "56cc-5b79-3e65-af98"
-          },
-          {
-            "name": "Explosives",
-            "id": "9ffa-dfca-16c0-db5e",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
             "name": "Infantry",
             "id": "80a0-e590-96ca-1bff",
             "primary": false,
@@ -5580,6 +5568,18 @@
             "id": "9919-80aa-f3dc-a899",
             "primary": false,
             "targetId": "1a01-6bfa-7fe4-0046"
+          },
+          {
+            "name": "Explosives",
+            "id": "9ffa-dfca-16c0-db5e",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Mega Armour",
+            "id": "c35a-2345-b123-40fe",
+            "primary": false,
+            "targetId": "56cc-5b79-3e65-af98"
           },
           {
             "name": "Big Mek In Mega Armour",
@@ -6613,12 +6613,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "eb0e-83cd-624a-2d80",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Explosives",
             "id": "9807-a8ed-12c7-9bd9",
             "primary": false,
@@ -6629,6 +6623,12 @@
             "id": "5ec6-ab43-c9ad-60d0",
             "primary": false,
             "targetId": "1a01-6bfa-7fe4-0046"
+          },
+          {
+            "name": "Infantry",
+            "id": "eb0e-83cd-624a-2d80",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Big Mek With Shokk Attack Gun",
@@ -7039,16 +7039,16 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Frame",
-            "id": "46d1-6617-28db-97b0",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Transport",
             "id": "ca46-cfb7-8054-c06e",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Frame",
+            "id": "46d1-6617-28db-97b0",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Big Trakk",
@@ -7672,10 +7672,10 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
-            "name": "Transport",
-            "id": "8817-cabd-c6ee-0ed9",
+            "name": "Frame",
+            "id": "5574-9607-6d49-ceee",
             "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Vehicle",
@@ -7684,10 +7684,10 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Frame",
-            "id": "5574-9607-6d49-ceee",
+            "name": "Transport",
+            "id": "8817-cabd-c6ee-0ed9",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Big'ed Bossbunka",
@@ -8467,16 +8467,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Fly",
-            "id": "350f-68d0-bea0-a0ff",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
             "name": "Speed Freeks",
             "id": "2d47-6e27-8803-93e9",
             "primary": false,
             "targetId": "39b8-ef96-d094-87ba"
+          },
+          {
+            "name": "Fly",
+            "id": "350f-68d0-bea0-a0ff",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Aircraft",
@@ -8829,10 +8829,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Character",
-            "id": "7895-486a-22a5-caa5",
+            "name": "Explosives",
+            "id": "a2bb-2e71-1f81-51c2",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Smoke",
@@ -8841,10 +8841,10 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Explosives",
-            "id": "a2bb-2e71-1f81-51c2",
+            "name": "Character",
+            "id": "7895-486a-22a5-caa5",
             "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Boss Snikrot",
@@ -9181,16 +9181,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Jump Pack",
-            "id": "8cfb-ee8b-10c2-97bb",
+            "name": "Character",
+            "id": "30f0-2f4e-55e8-a7de",
             "primary": false,
-            "targetId": "dda2-bb0a-215e-ad9c"
-          },
-          {
-            "name": "Infantry",
-            "id": "dece-f80a-cc05-831d",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Fly",
@@ -9199,10 +9193,16 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Character",
-            "id": "30f0-2f4e-55e8-a7de",
+            "name": "Infantry",
+            "id": "dece-f80a-cc05-831d",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Jump Pack",
+            "id": "8cfb-ee8b-10c2-97bb",
+            "primary": false,
+            "targetId": "dda2-bb0a-215e-ad9c"
           },
           {
             "name": "Boss Zagstruk",
@@ -9551,10 +9551,10 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Infantry",
-            "id": "a379-ebee-bd0e-dc9b",
+            "name": "Mob",
+            "id": "4908-7783-3adc-3d92",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "4c75-714a-0900-cdca"
           },
           {
             "name": "Explosives",
@@ -9563,10 +9563,10 @@
             "targetId": "e33d-891d-33aa-e9bf"
           },
           {
-            "name": "Mob",
-            "id": "4908-7783-3adc-3d92",
+            "name": "Infantry",
+            "id": "a379-ebee-bd0e-dc9b",
             "primary": false,
-            "targetId": "4c75-714a-0900-cdca"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Boyz",
@@ -11072,7 +11072,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 120
           },
           {
             "name": "Crusade Points",
@@ -13100,28 +13100,28 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Fly",
-            "id": "d1bd-a218-f7b6-64c3",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
             "name": "Speed Freeks",
             "id": "8645-be9c-9992-f2d3",
             "primary": false,
             "targetId": "39b8-ef96-d094-87ba"
           },
           {
-            "name": "Aircraft",
-            "id": "94ed-1a49-7a83-ab85",
+            "name": "Fly",
+            "id": "d1bd-a218-f7b6-64c3",
             "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Vehicle",
             "id": "adcf-fe08-b732-c8e3",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Aircraft",
+            "id": "94ed-1a49-7a83-ab85",
+            "primary": false,
+            "targetId": "63f1-e6e8-f6f6-a4f0"
           },
           {
             "name": "Dakkajet",
@@ -13478,16 +13478,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "2ead-b6b7-62af-a35f",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Walker",
             "id": "cd41-96c7-a579-69b8",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Vehicle",
+            "id": "2ead-b6b7-62af-a35f",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Deff Dread",
@@ -15262,16 +15262,16 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Mounted",
+            "id": "844e-1346-5e12-6415",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
             "name": "Speed Freeks",
             "id": "26f5-378e-eaec-d0ef",
             "primary": false,
             "targetId": "39b8-ef96-d094-87ba"
-          },
-          {
-            "name": "Fly",
-            "id": "6663-24ae-4051-c82d",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Explosives",
@@ -15280,10 +15280,10 @@
             "targetId": "e33d-891d-33aa-e9bf"
           },
           {
-            "name": "Mounted",
-            "id": "844e-1346-5e12-6415",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
+            "name": "Fly",
+            "id": "6663-24ae-4051-c82d",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Deffkoptas",
@@ -16572,6 +16572,12 @@
             "targetId": "9693-cf84-fe69-37a9"
           },
           {
+            "name": "Transport",
+            "id": "67aa-1785-740b-7472",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
             "name": "Titanic",
             "id": "39f4-38fb-eece-46eb",
             "primary": false,
@@ -16582,12 +16588,6 @@
             "id": "da55-f600-02d0-7d9b",
             "primary": false,
             "targetId": "d666-e2c9-b6cc-5716"
-          },
-          {
-            "name": "Transport",
-            "id": "67aa-1785-740b-7472",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Gargantuan Squiggoth",
@@ -17414,16 +17414,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "c65e-355a-25b9-dbc5",
+            "name": "Explosives",
+            "id": "e5f0-e055-06ca-6ad7",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Infantry",
-            "id": "2bec-2c73-f8f7-2987",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Warboss",
@@ -17432,10 +17426,16 @@
             "targetId": "e177-961e-bfdf-5045"
           },
           {
-            "name": "Explosives",
-            "id": "e5f0-e055-06ca-6ad7",
+            "name": "Infantry",
+            "id": "2bec-2c73-f8f7-2987",
             "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Character",
+            "id": "c65e-355a-25b9-dbc5",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Ghazghkull Thraka",
@@ -17810,22 +17810,22 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Transport",
-            "id": "cb6f-a7bf-f488-e6fb",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
             "name": "Vehicle",
             "id": "ea9d-eb44-ec80-2789",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Titanic",
-            "id": "49ba-fb68-a6e5-e15c",
+            "name": "Walker",
+            "id": "a01c-e73e-7fcd-8064",
             "primary": false,
-            "targetId": "5929-ad51-d006-e008"
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Transport",
+            "id": "cb6f-a7bf-f488-e6fb",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Towering",
@@ -17834,10 +17834,10 @@
             "targetId": "d666-e2c9-b6cc-5716"
           },
           {
-            "name": "Walker",
-            "id": "a01c-e73e-7fcd-8064",
+            "name": "Titanic",
+            "id": "49ba-fb68-a6e5-e15c",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Gorkanaut",
@@ -17856,7 +17856,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 305
+            "value": 325
           },
           {
             "name": "Crusade Points",
@@ -18399,16 +18399,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Grots",
-            "id": "5190-66f6-e4e1-91b4",
-            "primary": false,
-            "targetId": "532d-069c-4a77-a4a5"
-          },
-          {
             "name": "Infantry",
             "id": "229a-1dde-74b8-c0f1",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Grots",
+            "id": "5190-66f6-e4e1-91b4",
+            "primary": false,
+            "targetId": "532d-069c-4a77-a4a5"
           },
           {
             "name": "Gretchin",
@@ -18761,7 +18761,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 45
+                    "value": 35
                   },
                   {
                     "name": "Crusade Points",
@@ -18813,12 +18813,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Frame",
-            "id": "00a5-b003-84c8-e2a2",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Vehicle",
             "id": "3eeb-7baa-1ffe-d10e",
             "primary": true,
@@ -18829,6 +18823,12 @@
             "id": "fa5f-3d85-94d9-8e5d",
             "primary": false,
             "targetId": "532d-069c-4a77-a4a5"
+          },
+          {
+            "name": "Frame",
+            "id": "00a5-b003-84c8-e2a2",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Grot Mega-tank",
@@ -20227,16 +20227,16 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Vehicle",
-            "id": "8570-4339-de3c-baf3",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Grots",
             "id": "4479-a252-4e01-33ae",
             "primary": false,
             "targetId": "532d-069c-4a77-a4a5"
+          },
+          {
+            "name": "Vehicle",
+            "id": "8570-4339-de3c-baf3",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Grot Tanks",
@@ -21580,6 +21580,12 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Wagon",
+            "id": "d4e6-4f81-ac45-0fb5",
+            "primary": false,
+            "targetId": "a2e7-cc5d-b7d9-94d2"
+          },
+          {
             "name": "Transport",
             "id": "3d23-7b0c-e809-7a7d",
             "primary": false,
@@ -21596,12 +21602,6 @@
             "id": "883e-ef5a-d31c-e5b2",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Wagon",
-            "id": "d4e6-4f81-ac45-0fb5",
-            "primary": false,
-            "targetId": "a2e7-cc5d-b7d9-94d2"
           },
           {
             "name": "Gunwagon",
@@ -23631,6 +23631,12 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Transport",
+            "id": "41c1-4589-6671-cfe4",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
             "name": "Wagon",
             "id": "7c4c-ed63-8ad6-d0dc",
             "primary": false,
@@ -23643,22 +23649,16 @@
             "targetId": "9693-cf84-fe69-37a9"
           },
           {
-            "name": "Beast Snagga",
-            "id": "bfd3-6e88-cd25-9d96",
-            "primary": false,
-            "targetId": "1a1f-986a-3f3f-d11a"
-          },
-          {
             "name": "Psyker",
             "id": "3f99-c4ff-6099-fe6c",
             "primary": false,
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
-            "name": "Transport",
-            "id": "41c1-4589-6671-cfe4",
+            "name": "Beast Snagga",
+            "id": "bfd3-6e88-cd25-9d96",
             "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
+            "targetId": "1a1f-986a-3f3f-d11a"
           },
           {
             "name": "Kill Rig",
@@ -23677,7 +23677,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 185
+            "value": 175
           },
           {
             "name": "Crusade Points",
@@ -24215,12 +24215,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "98fb-465e-28f5-a658",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Frame",
             "id": "bcc1-5dd8-29cc-7d3c",
             "primary": false,
@@ -24237,6 +24231,12 @@
             "id": "c894-3d2d-62f3-9fc3",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Vehicle",
+            "id": "98fb-465e-28f5-a658",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Kill Tank",
@@ -25787,6 +25787,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Walker",
+            "id": "4cbc-af3b-c8f4-852e",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
             "name": "Vehicle",
             "id": "9ebc-8ef9-dcab-9830",
             "primary": true,
@@ -25797,12 +25803,6 @@
             "id": "a558-5e58-928c-ca66",
             "primary": false,
             "targetId": "532d-069c-4a77-a4a5"
-          },
-          {
-            "name": "Walker",
-            "id": "4cbc-af3b-c8f4-852e",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Killa Kans",
@@ -26272,7 +26272,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 155
+                    "value": 145
                   },
                   {
                     "name": "Crusade Points",
@@ -26324,16 +26324,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Smoke",
-            "id": "9ba5-45cc-98ac-26f6",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
             "name": "Infantry",
             "id": "4eb2-f597-c2d5-d7da",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Smoke",
+            "id": "9ba5-45cc-98ac-26f6",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Explosives",
@@ -26358,7 +26358,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 125
           },
           {
             "name": "Crusade Points",
@@ -27443,16 +27443,16 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Frame",
-            "id": "f198-ce78-f99e-59d4",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Wagon",
             "id": "b3cb-2e27-bce9-e5aa",
             "primary": false,
             "targetId": "a2e7-cc5d-b7d9-94d2"
+          },
+          {
+            "name": "Frame",
+            "id": "f198-ce78-f99e-59d4",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Lifta Wagon",
@@ -29204,10 +29204,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "05a7-aa0f-5615-c0e1",
+            "name": "Painboy",
+            "id": "c9e1-2aef-62f4-cb51",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "1a28-e965-3c73-07c8"
           },
           {
             "name": "Infantry",
@@ -29216,10 +29216,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Painboy",
-            "id": "c9e1-2aef-62f4-cb51",
+            "name": "Character",
+            "id": "05a7-aa0f-5615-c0e1",
             "primary": false,
-            "targetId": "1a28-e965-3c73-07c8"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Mad Dok Grotsnik",
@@ -29635,12 +29635,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Explosives",
-            "id": "caff-e2f8-2d0d-b993",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
             "name": "Infantry",
             "id": "b47f-cd68-ecd9-f691",
             "primary": true,
@@ -29651,6 +29645,12 @@
             "id": "26a0-35be-130b-198a",
             "primary": false,
             "targetId": "56cc-5b79-3e65-af98"
+          },
+          {
+            "name": "Explosives",
+            "id": "caff-e2f8-2d0d-b993",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Meganobz",
@@ -30661,7 +30661,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 55
           },
           {
             "name": "Crusade Points",
@@ -31016,12 +31016,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "c2a2-37dc-192f-98fe",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Grots",
             "id": "2598-23f2-6619-d466",
             "primary": false,
@@ -31032,6 +31026,12 @@
             "id": "f870-e037-5ec3-b12a",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Vehicle",
+            "id": "c2a2-37dc-192f-98fe",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Mek Gunz",
@@ -31814,16 +31814,16 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
-            "name": "Frame",
-            "id": "9132-bebf-beab-dd63",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Vehicle",
             "id": "d005-5ba4-9f73-0ac2",
             "primary": false,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Frame",
+            "id": "9132-bebf-beab-dd63",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Mekboy Workshop",
@@ -32077,22 +32077,16 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Walker",
+            "id": "e68d-de03-5437-d21c",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
             "name": "Transport",
             "id": "ae60-2447-57ed-c571",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
-            "name": "Vehicle",
-            "id": "7a39-f80d-6472-3406",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Titanic",
-            "id": "7a84-472c-43dc-0dec",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Towering",
@@ -32101,10 +32095,16 @@
             "targetId": "d666-e2c9-b6cc-5716"
           },
           {
-            "name": "Walker",
-            "id": "e68d-de03-5437-d21c",
+            "name": "Titanic",
+            "id": "7a84-472c-43dc-0dec",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Vehicle",
+            "id": "7a39-f80d-6472-3406",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Morkanaut",
@@ -32123,7 +32123,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 325
+            "value": 345
           },
           {
             "name": "Crusade Points",
@@ -33010,16 +33010,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Warboss",
-            "id": "38c3-388d-32a3-a21b",
+            "name": "Infantry",
+            "id": "aa77-d969-01a0-99c0",
             "primary": false,
-            "targetId": "e177-961e-bfdf-5045"
-          },
-          {
-            "name": "Mega Armour",
-            "id": "8a78-4775-258e-399a",
-            "primary": false,
-            "targetId": "56cc-5b79-3e65-af98"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Character",
@@ -33028,10 +33022,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "aa77-d969-01a0-99c0",
+            "name": "Mega Armour",
+            "id": "8a78-4775-258e-399a",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "56cc-5b79-3e65-af98"
+          },
+          {
+            "name": "Warboss",
+            "id": "38c3-388d-32a3-a21b",
+            "primary": false,
+            "targetId": "e177-961e-bfdf-5045"
           },
           {
             "name": "Nazdreg",
@@ -33050,7 +33050,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 165
           },
           {
             "name": "Crusade Points",
@@ -33494,16 +33494,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "5a31-638f-efa4-9bdc",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Explosives",
             "id": "c804-1d62-09a8-3bbe",
             "primary": false,
             "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Infantry",
+            "id": "5a31-638f-efa4-9bdc",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Nobz",
@@ -33522,7 +33522,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 115
           },
           {
             "name": "Crusade Points",
@@ -33753,7 +33753,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 20,
+            "value": 30,
             "conditionGroups": [
               {
                 "type": "and",
@@ -33910,7 +33910,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 110
+                    "value": 115
                   },
                   {
                     "name": "Crusade Points",
@@ -34582,16 +34582,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Beast Snagga",
-            "id": "e5a8-0fbf-5d5d-fe31",
-            "primary": false,
-            "targetId": "1a1f-986a-3f3f-d11a"
-          },
-          {
             "name": "Infantry",
             "id": "5131-3e11-6a61-296e",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Beast Snagga",
+            "id": "e5a8-0fbf-5d5d-fe31",
+            "primary": false,
+            "targetId": "1a1f-986a-3f3f-d11a"
           },
           {
             "name": "Support",
@@ -35336,6 +35336,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Speed Freeks",
+            "id": "5c72-db5f-7a3c-d46b",
+            "primary": false,
+            "targetId": "39b8-ef96-d094-87ba"
+          },
+          {
             "name": "Explosives",
             "id": "5e8c-051d-04d9-0c02",
             "primary": false,
@@ -35346,12 +35352,6 @@
             "id": "40ba-b5a5-749a-9f24",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Speed Freeks",
-            "id": "5c72-db5f-7a3c-d46b",
-            "primary": false,
-            "targetId": "39b8-ef96-d094-87ba"
           },
           {
             "name": "Rukkatrukk Squigbuggies",
@@ -36146,10 +36146,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Mobile",
-            "id": "8e20-03a4-1181-1215",
+            "name": "Explosives",
+            "id": "2842-b8fa-a4e0-e8ec",
             "primary": false,
-            "targetId": "355c-0ee6-3cde-6c71"
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Mounted",
@@ -36164,10 +36164,10 @@
             "targetId": "1a1f-986a-3f3f-d11a"
           },
           {
-            "name": "Explosives",
-            "id": "2842-b8fa-a4e0-e8ec",
+            "name": "Mobile",
+            "id": "8e20-03a4-1181-1215",
             "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
+            "targetId": "355c-0ee6-3cde-6c71"
           },
           {
             "name": "Squighog Boyz",
@@ -36186,7 +36186,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 120
+            "value": 130
           },
           {
             "name": "Crusade Points",
@@ -36769,7 +36769,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 120
+                    "value": 130
                   },
                   {
                     "name": "Crusade Points",
@@ -36821,6 +36821,18 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Walker",
+            "id": "b080-2e7f-94ff-2e8f",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Vehicle",
+            "id": "d3ad-d7e8-4efe-ac28",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Titanic",
             "id": "dab2-7488-6bc9-9907",
             "primary": false,
@@ -36837,18 +36849,6 @@
             "id": "fded-201b-736e-ec2b",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
-            "name": "Walker",
-            "id": "b080-2e7f-94ff-2e8f",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "d3ad-d7e8-4efe-ac28",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Frame",
@@ -37372,18 +37372,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "0df3-f90e-3710-c8d1",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Explosives",
-            "id": "bfe6-d114-55de-dcce",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
             "name": "Fly",
             "id": "255f-6f50-fe34-8a29",
             "primary": false,
@@ -37394,6 +37382,18 @@
             "id": "5705-feea-ef56-daa4",
             "primary": false,
             "targetId": "dda2-bb0a-215e-ad9c"
+          },
+          {
+            "name": "Explosives",
+            "id": "bfe6-d114-55de-dcce",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Infantry",
+            "id": "0df3-f90e-3710-c8d1",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Stormboyz",
@@ -37412,7 +37412,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -37790,7 +37790,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 65
+                    "value": 70
                   },
                   {
                     "name": "Crusade Points",
@@ -38095,7 +38095,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 160
           },
           {
             "name": "Crusade Points",
@@ -38924,16 +38924,16 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
+            "name": "Transport",
+            "id": "8f7e-835c-8297-1a87",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
             "name": "Speed Freeks",
             "id": "de3d-10a4-0152-ed6d",
             "primary": false,
             "targetId": "39b8-ef96-d094-87ba"
-          },
-          {
-            "name": "Frame",
-            "id": "a86f-22ee-d07a-5681",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Vehicle",
@@ -38942,10 +38942,10 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Transport",
-            "id": "8f7e-835c-8297-1a87",
+            "name": "Frame",
+            "id": "a86f-22ee-d07a-5681",
             "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Trukk",
@@ -38964,7 +38964,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -40314,12 +40314,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "ca2e-7df2-f0b4-d9ab",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Warboss",
             "id": "816b-dbb8-599f-4983",
             "primary": false,
@@ -40330,6 +40324,12 @@
             "id": "1da7-6c19-4b59-1cda",
             "primary": false,
             "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Infantry",
+            "id": "ca2e-7df2-f0b4-d9ab",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Orks",
@@ -41238,6 +41238,12 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Warboss",
+            "id": "3b90-c715-3a60-b828",
+            "primary": false,
+            "targetId": "e177-961e-bfdf-5045"
+          },
+          {
             "name": "Infantry",
             "id": "b550-af8a-d260-01fb",
             "primary": false,
@@ -41248,12 +41254,6 @@
             "id": "dc40-198d-5ace-fbf8",
             "primary": false,
             "targetId": "56cc-5b79-3e65-af98"
-          },
-          {
-            "name": "Warboss",
-            "id": "3b90-c715-3a60-b828",
-            "primary": false,
-            "targetId": "e177-961e-bfdf-5045"
           },
           {
             "name": "Warboss In Mega Armour",
@@ -41644,16 +41644,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Explosives",
-            "id": "22ce-beb8-f359-869a",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
             "name": "Mounted",
             "id": "ffe1-a42e-1720-845c",
             "primary": false,
             "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
+            "name": "Explosives",
+            "id": "22ce-beb8-f359-869a",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Speed Freeks",
@@ -42299,6 +42299,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Speed Freeks",
+            "id": "4de2-2bc5-14d1-6cb2",
+            "primary": false,
+            "targetId": "39b8-ef96-d094-87ba"
+          },
+          {
             "name": "Vehicle",
             "id": "b385-dc50-22e4-4004",
             "primary": true,
@@ -42309,12 +42315,6 @@
             "id": "4b52-1336-3550-675b",
             "primary": false,
             "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
-            "name": "Speed Freeks",
-            "id": "4de2-2bc5-14d1-6cb2",
-            "primary": false,
-            "targetId": "39b8-ef96-d094-87ba"
           },
           {
             "name": "Warbuggies",
@@ -43413,10 +43413,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "bd00-3352-cfd9-f33c",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Fly",
+            "id": "b42d-9cfe-681c-0000",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Smoke",
@@ -43425,22 +43425,22 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
+            "name": "Aircraft",
+            "id": "575c-f0b6-7165-634f",
+            "primary": false,
+            "targetId": "63f1-e6e8-f6f6-a4f0"
+          },
+          {
             "name": "Speed Freeks",
             "id": "9e88-2a43-f2cc-d7e1",
             "primary": false,
             "targetId": "39b8-ef96-d094-87ba"
           },
           {
-            "name": "Fly",
-            "id": "b42d-9cfe-681c-0000",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Aircraft",
-            "id": "575c-f0b6-7165-634f",
-            "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
+            "name": "Vehicle",
+            "id": "bd00-3352-cfd9-f33c",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Wazbom Blastajet",
@@ -44180,12 +44180,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Mounted",
-            "id": "41b9-c28a-141d-bdcc",
-            "primary": false,
-            "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
             "name": "Vehicle",
             "id": "0f9d-f633-5097-0be8",
             "primary": false,
@@ -44208,6 +44202,12 @@
             "id": "ddaa-5c60-7ee7-1790",
             "primary": false,
             "targetId": "39b8-ef96-d094-87ba"
+          },
+          {
+            "name": "Mounted",
+            "id": "41b9-c28a-141d-bdcc",
+            "primary": false,
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Wazdakka Gutsmek",
@@ -44660,16 +44660,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "daeb-91c2-fab5-471a",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Psyker",
             "id": "75fd-d825-cff5-afca",
             "primary": false,
             "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
+            "name": "Infantry",
+            "id": "daeb-91c2-fab5-471a",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Support",
@@ -45069,16 +45069,16 @@
             "targetId": "11dc-7e74-de05-f668"
           },
           {
-            "name": "Character",
-            "id": "9b6f-83ee-7723-a7ec",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
             "name": "Infantry",
             "id": "f335-a9fd-d0e6-1adb",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Character",
+            "id": "9b6f-83ee-7723-a7ec",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Zodgrod Wortsnagga",
@@ -46599,7 +46599,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Runt Swarm Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, when an enemy unit targets a friendly Orks Infantry unit (excluding Gretchin units).\n\nTARGET: One friendly Gretchin unit within 3\" of that ORKS INFANTRY unit.\n\nEFFECT: When an enemy unit is making attacks, at the end of the Hit Rolls step, if those attacks target that ORKS INFANTRY unit, your opponent does the following: Select one hit. End the attack sequence for that hit. Your GRETCHIN unit suffers one mortal wound. Your opponent repeats these steps until there are no hits to resolve, or until your GRETCHIN unit is destroyed (whichever happens first). When your GRETCHIN unit is destroyed, the attack sequence continues for any remaining hits.",
+                    "$text": "[Runt Swarm Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, when an enemy unit targets a friendly Orks Infantry unit (excluding Gretchin units).\n\nTARGET: One friendly Gretchin unit within 3\" of that ORKS INFANTRY unit.\n\nEFFECT: When a hit roll for that enemy unit's ranged attacks that target that ORKS unit results in a hit, if a model in your GRETCHIN unit is on the battlefield, end the attack sequence for that attack and your GRETCHIN unit suffers 1 mortal wound.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -47177,7 +47177,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Wreckas Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase, when a friendly unengaged Breaka Boyz/Flash Gitz/Tankbustas unit has shot.\n\nTARGET: That BREAKA BOYZ/FLASH GITZ/TANKBUSTAS unit.\n\nEFFECT:\nYour unit can make a normal move of up to 6\", and must end that move within range of an objective. Your unit is not eligible to declare a charge or embark within a Transport until the end of the turn.",
+                    "$text": "[Wreckas Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase, when a friendly unengaged Breaka Boyz/Flash Gitz/Tankbustas unit has shot.\n\nTARGET: That BREAKA BOYZ/FLASH GITZ/TANKBUSTAS unit.\n\nEFFECT:\n\n- Your unit can make a normal move of up to 6\", and must end that move within range of an objective.\n- Your unit is not eligible to declare a charge until the end of the turn.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -47453,7 +47453,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 35
+                    "value": 25
                   },
                   {
                     "name": "Crusade Points",
@@ -50661,7 +50661,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 35
+                    "value": 25
                   },
                   {
                     "name": "Crusade Points",

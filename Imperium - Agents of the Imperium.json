@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 22,
+    "revision": 23,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -734,9 +734,9 @@
       },
       {
         "name": "Assigned Agents",
-        "id": "b74e-5f9c-4510-e6db",
+        "id": "bc5e-774b-bc2c-b72d",
         "hidden": false,
-        "description": "If your Army Faction is Agents of the Imperium, then in the Select Detachment Rules step, you can select one or more of the available Detachments as normal.\n\nIf your Army Faction is not AGENTS OF THE IMPERIUM, but every model in your army has the IMPERIUM keyword, you can include AGENTS OF THE IMPERIUM units in your army even if they do not have the Faction keyword you selected in the Select Army Faction step. In this case, the maximum number of AGENTS OF THE IMPERIUM units you can include in your army depends on the battle size, as shown below.\n\nBATTLE SIZERETINUE UNITSCHARACTER UNITSREQUISITIONED UNITS\nIncursion111\nStrike Force221\nOnslaught332\n\nNote that you can include AGENTS OF THE IMPERIUM DEDICATED TRANSPORT units in such an army as normal, but each unit must start the battle with one or more units embarked within it, or it cannot be deployed for that battle and will count as having been destroyed during the first battle round."
+        "description": "If your Army Faction is AGENTS OF THE IMPERIUM, then in the Select Detachment Rules step, you can select one or more of the available Detachments as normal.\n\nIf your Army Faction is not AGENTS OF THE IMPERIUM, but every model in your army has the IMPERIUM keyword, you can include AGENTS OF THE IMPERIUM units in your army even if they do not have the Faction keyword you selected in the Select Army Faction step. In this case, the maximum number of AGENTS OF THE IMPERIUM units you can include in your army depends on the battle size, as shown below.\n\nBATTLE SIZERETINUE UNITSCHARACTER UNITSREQUISITIONED UNITS\nIncursion111\nStrike Force221\nOnslaught332\n\nNote that you can include AGENTS OF THE IMPERIUM DEDICATED TRANSPORT units in such an army as normal, but each unit must start the battle with one or more units embarked within it, or it cannot be deployed for that battle and will count as having been destroyed during the first battle round."
       },
       {
         "name": "Auspex Array",
@@ -982,7 +982,7 @@
         "name": "Power of the Rosette",
         "id": "0b73-9e44-2980-a546",
         "hidden": false,
-        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP."
+        "description": "Each time you target this model's unit with a Stratagem, roll one D6: on a 3+, you gain 1CP."
       },
       {
         "name": "Proteus Doctrines",
@@ -1051,22 +1051,28 @@
         "description": "At the end of your opponent's turn, if this unit is more than 6\" away from all enemy units, you can remove this unit from the battlefield and place it into Strategic Reserves."
       },
       {
-        "name": "Spy Network",
-        "id": "9f24-b9d9-5ebf-feca",
-        "hidden": false,
-        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP."
-      },
-      {
         "name": "Strategic Acumen",
         "id": "6299-4bdf-85ab-97d7",
         "hidden": false,
         "description": "In your Command phase, you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
       },
       {
+        "name": "Strategic Commander",
+        "id": "5ac0-bcf1-06a7-91eb",
+        "hidden": false,
+        "description": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+      },
+      {
         "name": "Tactical Instinct",
         "id": "c9d8-6acf-b374-fe6f",
         "hidden": false,
         "description": "This unit's attacks have [Sustained Hits 1]."
+      },
+      {
+        "name": "Tactical Leader (Once per battle round, per army)",
+        "id": "67d5-6518-84ed-bbaf",
+        "hidden": false,
+        "description": "When you target this unit with a core stratagem, that use is -1 CP."
       },
       {
         "name": "Teleport Homer",
@@ -1289,10 +1295,10 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Kill Team",
-            "id": "f3e4-ff68-b300-ff98",
+            "name": "Ordo Xenos",
+            "id": "b327-c521-1ec9-046e",
             "primary": false,
-            "targetId": "81b0-a893-4fb7-c298"
+            "targetId": "b84a-7d32-6ba0-ac94"
           },
           {
             "name": "Tacticus",
@@ -1301,28 +1307,10 @@
             "targetId": "1613-7f13-306d-290b"
           },
           {
-            "name": "Gravis",
-            "id": "2808-6843-975a-9f31",
-            "primary": false,
-            "targetId": "7948-79f7-8d81-46aa"
-          },
-          {
             "name": "Retinue",
             "id": "4a3c-c9db-a8ef-30d0",
             "primary": false,
             "targetId": "cc77-a53-fca8-f48e"
-          },
-          {
-            "name": "Infantry",
-            "id": "f954-bc79-2829-c429",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Explosives",
-            "id": "3d92-50a4-e820-3b2a",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Imperium",
@@ -1331,10 +1319,28 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Ordo Xenos",
-            "id": "b327-c521-1ec9-046e",
+            "name": "Explosives",
+            "id": "3d92-50a4-e820-3b2a",
             "primary": false,
-            "targetId": "b84a-7d32-6ba0-ac94"
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Infantry",
+            "id": "f954-bc79-2829-c429",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Gravis",
+            "id": "2808-6843-975a-9f31",
+            "primary": false,
+            "targetId": "7948-79f7-8d81-46aa"
+          },
+          {
+            "name": "Kill Team",
+            "id": "f3e4-ff68-b300-ff98",
+            "primary": false,
+            "targetId": "81b0-a893-4fb7-c298"
           },
           {
             "name": "Aquila Kill Team",
@@ -2747,16 +2753,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "ae79-297d-86b2-6143",
+            "name": "Callidus Assassin",
+            "id": "e3ce-e06f-3bf8-e27a",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Imperium",
-            "id": "38a7-53e7-45c3-9733",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "0f62-cbc1-1bc4-8717"
           },
           {
             "name": "Officio Assassinorum",
@@ -2765,10 +2765,16 @@
             "targetId": "b350-e1c1-edc0-4a93"
           },
           {
-            "name": "Callidus Assassin",
-            "id": "e3ce-e06f-3bf8-e27a",
+            "name": "Imperium",
+            "id": "38a7-53e7-45c3-9733",
             "primary": false,
-            "targetId": "0f62-cbc1-1bc4-8717"
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Character",
+            "id": "ae79-297d-86b2-6143",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Infantry",
@@ -3028,9 +3034,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "26e8-b6bd-5921-26a3",
+            "id": "ea2e-1e92-d209-66b5",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -3059,7 +3065,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Callidus Assassin - EPIC HERO\nLoadout: This model is equipped with: neural shredder; phase sword and poison blades.\nCosts: 1 model = 100 pts"
+        "comment": "Composition: 1 Callidus Assassin - EPIC HERO\nLoadout: This model is equipped with: neural shredder; phase sword and poison blades.\nCosts: 1 model = 90 pts; 1 model = 100 pts"
       },
       {
         "name": "Corvus Blackstar",
@@ -3068,24 +3074,6 @@
         "import": true,
         "type": "model",
         "categoryLinks": [
-          {
-            "name": "Fly",
-            "id": "2faa-1957-9aa3-a033",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Imperium",
-            "id": "864d-78a5-e09f-ef16",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Ordo Xenos",
-            "id": "da54-a849-8cfc-318e",
-            "primary": false,
-            "targetId": "b84a-7d32-6ba0-ac94"
-          },
           {
             "name": "Smoke",
             "id": "c616-db3e-179d-42cc",
@@ -3103,6 +3091,24 @@
             "id": "2ec5-b543-2375-cb21",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Fly",
+            "id": "2faa-1957-9aa3-a033",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Imperium",
+            "id": "864d-78a5-e09f-ef16",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Ordo Xenos",
+            "id": "da54-a849-8cfc-318e",
+            "primary": false,
+            "targetId": "b84a-7d32-6ba0-ac94"
           },
           {
             "name": "Retinue",
@@ -3924,10 +3930,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "c477-94a2-5805-c331",
+            "name": "Culexus Assassin",
+            "id": "a275-8ee1-1aaf-cb57",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "28ba-632c-accc-f8d8"
+          },
+          {
+            "name": "Officio Assassinorum",
+            "id": "1b32-73d8-2915-aa2a",
+            "primary": false,
+            "targetId": "b350-e1c1-edc0-4a93"
           },
           {
             "name": "Grenades",
@@ -3942,22 +3954,16 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
+            "name": "Character",
+            "id": "c477-94a2-5805-c331",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Imperium",
             "id": "a0d5-35c1-2f7e-dd58",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Officio Assassinorum",
-            "id": "1b32-73d8-2915-aa2a",
-            "primary": false,
-            "targetId": "b350-e1c1-edc0-4a93"
-          },
-          {
-            "name": "Culexus Assassin",
-            "id": "a275-8ee1-1aaf-cb57",
-            "primary": false,
-            "targetId": "28ba-632c-accc-f8d8"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -4218,9 +4224,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "a897-334d-58d8-f500",
+            "id": "6069-b5f9-0a45-6e64",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -4256,7 +4262,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Culexus Assassin - EPIC HERO\nLoadout: This model is equipped with: animus speculum; life-draining touch.\nCosts: 1 model = 85 pts"
+        "comment": "Composition: 1 Culexus Assassin - EPIC HERO\nLoadout: This model is equipped with: animus speculum; life-draining touch.\nCosts: 1 model = 75 pts; 1 model = 85 pts"
       },
       {
         "name": "Daemonhost [Legends]",
@@ -4582,9 +4588,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "9e5f-d396-f9d4-96d5",
+            "id": "c0e9-86ea-d7e2-212d",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -4732,6 +4738,18 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Damned Legionnaires",
+            "id": "d650-a85b-7115-b0cb",
+            "primary": false,
+            "targetId": "31c9-fe14-09de-34f3"
+          },
+          {
+            "name": "Infantry",
+            "id": "9eb3-9fcf-ff97-1a74",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Imperium",
             "id": "1dbe-c031-4b81-7d71",
             "primary": false,
@@ -4744,22 +4762,10 @@
             "targetId": "cc77-a53-fca8-f48e"
           },
           {
-            "name": "Damned Legionnaires",
-            "id": "d650-a85b-7115-b0cb",
-            "primary": false,
-            "targetId": "31c9-fe14-09de-34f3"
-          },
-          {
             "name": "Grenades",
             "id": "b31f-9743-018b-d55f",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Infantry",
-            "id": "9eb3-9fcf-ff97-1a74",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -4970,9 +4976,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "d5e8-9900-9b03-c41d",
+            "id": "1e34-4557-b0ef-c33e",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -6663,16 +6669,10 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Infantry",
-            "id": "1f31-a2c4-bb9d-8db6",
+            "name": "Kill Team",
+            "id": "339c-0021-15d3-18fd",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Imperium",
-            "id": "4d97-e171-0710-fbb7",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "81b0-a893-4fb7-c298"
           },
           {
             "name": "Explosives",
@@ -6681,22 +6681,28 @@
             "targetId": "e33d-891d-33aa-e9bf"
           },
           {
-            "name": "Ordo Xenos",
-            "id": "05fe-8328-b628-b05b",
+            "name": "Imperium",
+            "id": "4d97-e171-0710-fbb7",
             "primary": false,
-            "targetId": "b84a-7d32-6ba0-ac94"
-          },
-          {
-            "name": "Kill Team",
-            "id": "339c-0021-15d3-18fd",
-            "primary": false,
-            "targetId": "81b0-a893-4fb7-c298"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Retinue",
             "id": "6a66-9a7c-b743-73ca",
             "primary": false,
             "targetId": "cc77-a53-fca8-f48e"
+          },
+          {
+            "name": "Ordo Xenos",
+            "id": "05fe-8328-b628-b05b",
+            "primary": false,
+            "targetId": "b84a-7d32-6ba0-ac94"
+          },
+          {
+            "name": "Infantry",
+            "id": "1f31-a2c4-bb9d-8db6",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Deathwatch Kill Team",
@@ -8436,24 +8442,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Imperium",
-            "id": "ad95-ba43-b08d-ac03",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Terminator",
-            "id": "9ac0-fe06-9a47-7856",
-            "primary": false,
-            "targetId": "740a-892c-8958-defa"
-          },
-          {
-            "name": "Ordo Xenos",
-            "id": "70d1-f87a-8533-7b0f",
-            "primary": false,
-            "targetId": "b84a-7d32-6ba0-ac94"
-          },
-          {
             "name": "Retinue",
             "id": "acb2-d0f7-76a2-223e",
             "primary": false,
@@ -8472,10 +8460,28 @@
             "targetId": "63f8-24bc-bc5c-0d57"
           },
           {
+            "name": "Imperium",
+            "id": "ad95-ba43-b08d-ac03",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Terminator",
+            "id": "9ac0-fe06-9a47-7856",
+            "primary": false,
+            "targetId": "740a-892c-8958-defa"
+          },
+          {
             "name": "Infantry",
             "id": "b0c0-ffd8-2e7c-7c86",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Ordo Xenos",
+            "id": "70d1-f87a-8533-7b0f",
+            "primary": false,
+            "targetId": "b84a-7d32-6ba0-ac94"
           },
           {
             "name": "Deathwatch Terminator Squad",
@@ -8720,9 +8726,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "03fd-2f01-6d3d-47b5",
+            "id": "3777-3b41-9308-5fb6",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -9887,6 +9893,24 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Grenades",
+            "id": "81e9-e2af-61ef-10c4",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Character",
+            "id": "baf2-90f3-84b7-163e",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Infantry",
+            "id": "c162-b6eb-02ce-9631",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Eversor Assassin",
             "id": "b1fa-ebfc-1511-7d44",
             "primary": false,
@@ -9899,28 +9923,10 @@
             "targetId": "b350-e1c1-edc0-4a93"
           },
           {
-            "name": "Infantry",
-            "id": "c162-b6eb-02ce-9631",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Character",
-            "id": "baf2-90f3-84b7-163e",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
             "name": "Imperium",
             "id": "ffcc-ce8f-51f5-15b1",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Grenades",
-            "id": "81e9-e2af-61ef-10c4",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -10167,9 +10173,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "2394-330c-4d4f-e639",
+            "id": "28da-3ca5-3877-347e",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -10198,7 +10204,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Eversor Assassin - EPIC HERO\nLoadout: This model is equipped with: executioner pistol; power sword and neuro gauntlet.\nCosts: 1 model = 100 pts; 1 model = 110 pts"
+        "comment": "Composition: 1 Eversor Assassin - EPIC HERO\nLoadout: This model is equipped with: executioner pistol; power sword and neuro gauntlet.\nCosts: 1 model = 90 pts; 1 model = 110 pts"
       },
       {
         "name": "Exaction Squad",
@@ -10208,28 +10214,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Exaction Squad",
-            "id": "acba-275b-1db8-c7b6",
-            "primary": false,
-            "targetId": "879d-115b-2e0c-d9fa"
-          },
-          {
-            "name": "Adeptus Arbites",
-            "id": "6ee6-10d1-52a2-0141",
-            "primary": false,
-            "targetId": "74ae-50c2-f856-7113"
-          },
-          {
-            "name": "Retinue",
-            "id": "6a34-8c0d-8df6-948a",
-            "primary": false,
-            "targetId": "cc77-a53-fca8-f48e"
-          },
-          {
-            "name": "Imperium",
-            "id": "ca6b-e1bd-9603-b7ae",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "name": "Infantry",
+            "id": "ddf4-cd90-6151-5f93",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Grenades",
@@ -10238,10 +10226,28 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Infantry",
-            "id": "ddf4-cd90-6151-5f93",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Imperium",
+            "id": "ca6b-e1bd-9603-b7ae",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Retinue",
+            "id": "6a34-8c0d-8df6-948a",
+            "primary": false,
+            "targetId": "cc77-a53-fca8-f48e"
+          },
+          {
+            "name": "Adeptus Arbites",
+            "id": "6ee6-10d1-52a2-0141",
+            "primary": false,
+            "targetId": "74ae-50c2-f856-7113"
+          },
+          {
+            "name": "Exaction Squad",
+            "id": "acba-275b-1db8-c7b6",
+            "primary": false,
+            "targetId": "879d-115b-2e0c-d9fa"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -10616,9 +10622,9 @@
         "infoLinks": [
           {
             "name": "Assigned Agents",
-            "id": "fd18-4b65-534a-3acc",
+            "id": "6b45-475a-6500-6158",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -11370,7 +11376,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Proctor-Exactant; 9 Exaction Vigilants; 1 Cyber-mastiff\nLoadout: Every Proctor-Exactant and Exaction Vigilant is equipped with: Arbites combat shotgun; Arbites shotpistol; close combat weapon. The Cyber-mastiff is equipped with: mechanical bite.\nCosts: 11 models = 90 pts; 11 models = 85 pts\nELIGIBLE_ENH:8eed-48da-c7e1-ed45,8f2d-9f7f-3f6e-55b8"
+        "comment": "Composition: 1 Proctor-Exactant; 9 Exaction Vigilants; 1 Cyber-mastiff\nLoadout: Every Proctor-Exactant and Exaction Vigilant is equipped with: Arbites combat shotgun; Arbites shotpistol; close combat weapon. The Cyber-mastiff is equipped with: mechanical bite.\nCosts: 11 models = 80 pts; 11 models = 85 pts\nELIGIBLE_ENH:8eed-48da-c7e1-ed45,8f2d-9f7f-3f6e-55b8"
       },
       {
         "name": "Fortis Kill Team [Legends]",
@@ -11379,6 +11385,12 @@
         "import": true,
         "type": "unit",
         "categoryLinks": [
+          {
+            "name": "Fortis Kill Team",
+            "id": "da79-44d8-43b3-7fb2",
+            "primary": false,
+            "targetId": "a3d0-3744-2c1c-334f"
+          },
           {
             "name": "Infantry",
             "id": "7f8b-0b50-820b-6717",
@@ -11398,6 +11410,12 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
+            "name": "Imperium",
+            "id": "3a6f-cd0d-c082-e36a",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Ordo Xenos",
             "id": "7c02-5248-f662-95f9",
             "primary": false,
@@ -11414,18 +11432,6 @@
             "id": "514f-064f-67c9-8f5a",
             "primary": false,
             "targetId": "e679-2e9e-59fc-44a2"
-          },
-          {
-            "name": "Fortis Kill Team",
-            "id": "da79-44d8-43b3-7fb2",
-            "primary": false,
-            "targetId": "a3d0-3744-2c1c-334f"
-          },
-          {
-            "name": "Imperium",
-            "id": "3a6f-cd0d-c082-e36a",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -11986,9 +11992,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "1273-6c90-8a26-c78e",
+            "id": "cb2c-f148-f90c-85a9",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -12824,16 +12830,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Psyker",
-            "id": "ac81-3359-e97f-60e4",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
+            "name": "Infantry",
+            "id": "eaca-8114-e76a-a13b",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Requisitioned",
-            "id": "d180-6e71-f0ad-a16b",
+            "name": "Terminator",
+            "id": "cabf-41e0-4138-6d29",
             "primary": false,
-            "targetId": "28f9-d9b2-6252-cc26"
+            "targetId": "740a-892c-8958-defa"
           },
           {
             "name": "Grenades",
@@ -12854,22 +12860,22 @@
             "targetId": "ad70-a459-fcdd-332a"
           },
           {
+            "name": "Requisitioned",
+            "id": "d180-6e71-f0ad-a16b",
+            "primary": false,
+            "targetId": "28f9-d9b2-6252-cc26"
+          },
+          {
             "name": "Grey Knights Terminator Squad",
             "id": "c68d-899b-61a3-d5f9",
             "primary": false,
             "targetId": "6a52-9549-03ef-775a"
           },
           {
-            "name": "Infantry",
-            "id": "eaca-8114-e76a-a13b",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Terminator",
-            "id": "cabf-41e0-4138-6d29",
+            "name": "Psyker",
+            "id": "ac81-3359-e97f-60e4",
             "primary": false,
-            "targetId": "740a-892c-8958-defa"
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -13163,9 +13169,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "5e6d-7153-ea66-16c9",
+            "id": "acb1-afdf-cea6-d932",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -13617,18 +13623,6 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Imperial Navy Breachers",
-            "id": "43a0-dd6a-95fc-0044",
-            "primary": false,
-            "targetId": "510c-f19c-7887-3432"
-          },
-          {
-            "name": "Retinue",
-            "id": "afb2-197e-0a85-0d4d",
-            "primary": false,
-            "targetId": "cc77-a53-fca8-f48e"
-          },
-          {
             "name": "Grenades",
             "id": "28b5-f160-57d6-597e",
             "primary": false,
@@ -13641,16 +13635,28 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
-            "name": "Imperium",
-            "id": "ce97-da73-e1ef-2aa1",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Voidfarers",
             "id": "3848-2568-596e-3d1b",
             "primary": false,
             "targetId": "d768-6de1-3614-f571"
+          },
+          {
+            "name": "Retinue",
+            "id": "afb2-197e-0a85-0d4d",
+            "primary": false,
+            "targetId": "cc77-a53-fca8-f48e"
+          },
+          {
+            "name": "Imperial Navy Breachers",
+            "id": "43a0-dd6a-95fc-0044",
+            "primary": false,
+            "targetId": "510c-f19c-7887-3432"
+          },
+          {
+            "name": "Imperium",
+            "id": "ce97-da73-e1ef-2aa1",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Infantry",
@@ -14003,9 +14009,9 @@
         "infoLinks": [
           {
             "name": "Assigned Agents",
-            "id": "00ab-0df5-e2ab-f384",
+            "id": "b244-c02c-e629-d4ba",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -14987,7 +14993,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Navis Sergeant-at-Arms; 9 Navis Armsmen\nLoadout: The Navis Sergeant-at-Arms is equipped with: Navis shotgun; close combat weapon. One Navis Armsman is equipped with: Navis las-volley; close combat weapon. One other Navis Armsman is equipped with: Navis heavy shotgun; close combat weapon; endurant shield. Every other model is equipped with: Navis shotgun; close combat weapon.\nCosts: 10 models = 90 pts\nELIGIBLE_ENH:aa44-734b-4b08-ae06"
+        "comment": "Composition: 1 Navis Sergeant-at-Arms; 9 Navis Armsmen\nLoadout: The Navis Sergeant-at-Arms is equipped with: Navis shotgun; close combat weapon. One Navis Armsman is equipped with: Navis las-volley; close combat weapon. One other Navis Armsman is equipped with: Navis heavy shotgun; close combat weapon; endurant shield. Every other model is equipped with: Navis shotgun; close combat weapon.\nCosts: 10 models = 80 pts; 10 models = 90 pts\nELIGIBLE_ENH:aa44-734b-4b08-ae06"
       },
       {
         "name": "Imperial Rhino",
@@ -15001,6 +15007,18 @@
             "id": "8a5a-713a-b3f6-e975",
             "primary": true,
             "targetId": "ba07-411c-2832-1f79"
+          },
+          {
+            "name": "Imperium",
+            "id": "e6eb-f235-8662-c920",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Imperial Rhino",
+            "id": "c271-620d-6ce7-302c",
+            "primary": false,
+            "targetId": "0976-2b85-3a72-fbff"
           },
           {
             "name": "Vehicle",
@@ -15021,22 +15039,10 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Imperial Rhino",
-            "id": "c271-620d-6ce7-302c",
-            "primary": false,
-            "targetId": "0976-2b85-3a72-fbff"
-          },
-          {
             "name": "Smoke",
             "id": "9752-7816-55e7-f7d9",
             "primary": false,
             "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Imperium",
-            "id": "e6eb-f235-8662-c920",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -15349,9 +15355,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "8933-337f-f2ae-48d2",
+            "id": "661b-c05b-92b7-dec8",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -15488,16 +15494,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "e5da-3203-22c9-1cf6",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Kill Team",
             "id": "f4a6-c132-2009-ef28",
             "primary": false,
             "targetId": "81b0-a893-4fb7-c298"
+          },
+          {
+            "name": "Infantry",
+            "id": "e5da-3203-22c9-1cf6",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Grenades",
@@ -15506,16 +15512,16 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Imperium",
-            "id": "6b67-51ff-6dd5-c475",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Ordo Xenos",
             "id": "033e-e23e-ef5b-68a2",
             "primary": false,
             "targetId": "b84a-7d32-6ba0-ac94"
+          },
+          {
+            "name": "Imperium",
+            "id": "6b67-51ff-6dd5-c475",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Retinue",
@@ -16050,9 +16056,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "ad09-8a96-9efc-3ed5",
+            "id": "3802-0308-5a67-11a5",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -16706,10 +16712,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Imperium",
-            "id": "83be-aaec-6d97-2ee8",
+            "name": "Infantry",
+            "id": "1349-650b-d6a1-df81",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Inquisitor",
@@ -16718,10 +16724,10 @@
             "targetId": "afee-db66-8516-a017"
           },
           {
-            "name": "Infantry",
-            "id": "1349-650b-d6a1-df81",
+            "name": "Imperium",
+            "id": "83be-aaec-6d97-2ee8",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Grenades",
@@ -16849,7 +16855,7 @@
           },
           {
             "name": "Blessed Wardings",
-            "id": "6181-2765-6feb-55eb",
+            "id": "4fac-1d64-0abd-33ea",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -16863,7 +16869,7 @@
           },
           {
             "name": "Psychic Gifts",
-            "id": "4528-1e77-61cc-e80d",
+            "id": "bdd4-26ad-705c-19d5",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -16951,8 +16957,53 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6a52-9549-03ef-775a",
-                    "childName": "Grey Knights Terminator Squad",
+                    "childId": "47d4-b694-82c0-ad76",
+                    "childName": "Indomitor Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b2cd-2a82-2bce-9cfc",
+                    "childName": "Spectrus Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0e34-b921-493c-a15e",
+                    "childName": "Proteus Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4f0c-4d48-1313-cb34",
+                    "childName": "Inquisitorial Agents",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ea44-d9fd-4bc5-f37a",
+                    "childName": "Subductor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4807-6ffa-9006-1a42",
+                    "childName": "Deathwatch Kill Team",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -16978,53 +17029,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "0e34-b921-493c-a15e",
-                    "childName": "Proteus Kill Team",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "47d4-b694-82c0-ad76",
-                    "childName": "Indomitor Kill Team",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "a3d0-3744-2c1c-334f",
-                    "childName": "Fortis Kill Team",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "9d4f-4beb-107d-3175",
-                    "childName": "Sanctifiers",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "b2cd-2a82-2bce-9cfc",
-                    "childName": "Spectrus Kill Team",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "4807-6ffa-9006-1a42",
-                    "childName": "Deathwatch Kill Team",
+                    "childId": "f4a0-7eed-6397-78ce",
+                    "childName": "Vigilant Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -17041,8 +17047,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "4f0c-4d48-1313-cb34",
-                    "childName": "Inquisitorial Agents",
+                    "childId": "6a52-9549-03ef-775a",
+                    "childName": "Grey Knights Terminator Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -17050,8 +17056,17 @@
                     "value": 1
                   },
                   {
-                    "childId": "f4a0-7eed-6397-78ce",
-                    "childName": "Vigilant Squad",
+                    "childId": "879d-115b-2e0c-d9fa",
+                    "childName": "Exaction Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a3d0-3744-2c1c-334f",
+                    "childName": "Fortis Kill Team",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -17068,17 +17083,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "ea44-d9fd-4bc5-f37a",
-                    "childName": "Subductor Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "879d-115b-2e0c-d9fa",
-                    "childName": "Exaction Squad",
+                    "childId": "9d4f-4beb-107d-3175",
+                    "childName": "Sanctifiers",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -17119,23 +17125,30 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "69e2-c027-2fdd-d698",
+            "id": "099e-4fae-168d-bc61",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "97bd-9a9b-1a45-e5e6",
+            "hidden": false,
+            "targetId": "5ac0-bcf1-06a7-91eb",
             "type": "rule"
           },
           {
             "name": "Authority of the Inquisition",
-            "id": "8777-8788-dfb8-0e1b",
+            "id": "a545-e3e0-a97c-86fa",
             "hidden": false,
             "targetId": "b6b3-47f9-9429-113a",
             "type": "rule"
           },
           {
-            "name": "Power of the Rosette",
-            "id": "6aa1-f1f2-57eb-fb8e",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "d223-57d3-4dd4-bf3f",
             "hidden": false,
-            "targetId": "0b73-9e44-2980-a546",
+            "targetId": "67d5-6518-84ed-bbaf",
             "type": "rule"
           }
         ],
@@ -17681,16 +17694,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Ordo Malleus",
-            "id": "d1d1-76e2-67db-c151",
+            "name": "Character",
+            "id": "da4a-ac19-79ae-25d0",
             "primary": false,
-            "targetId": "ad70-a459-fcdd-332a"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Coteaz",
-            "id": "c781-49d2-a446-7df9",
+            "name": "Infantry",
+            "id": "5cc0-7c11-6f1e-05e3",
             "primary": false,
-            "targetId": "6314-c822-c0d8-a0eb"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Inquisitor",
@@ -17711,16 +17724,16 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
-            "name": "Character",
-            "id": "da4a-ac19-79ae-25d0",
+            "name": "Ordo Malleus",
+            "id": "d1d1-76e2-67db-c151",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "ad70-a459-fcdd-332a"
           },
           {
-            "name": "Infantry",
-            "id": "5cc0-7c11-6f1e-05e3",
+            "name": "Coteaz",
+            "id": "c781-49d2-a446-7df9",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "6314-c822-c0d8-a0eb"
           },
           {
             "name": "Inquisitor Coteaz",
@@ -17848,7 +17861,7 @@
           },
           {
             "name": "Glovodan Psyber-eagle",
-            "id": "5b28-194c-fefc-3028",
+            "id": "0b10-8330-e8ec-09ae",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -18024,8 +18037,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "ff5c-98a9-ed5d-8807",
-                    "childName": "Deathwatch Terminator Squad",
+                    "childId": "ea44-d9fd-4bc5-f37a",
+                    "childName": "Subductor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -18042,8 +18055,17 @@
                     "value": 1
                   },
                   {
-                    "childId": "6a52-9549-03ef-775a",
-                    "childName": "Grey Knights Terminator Squad",
+                    "childId": "879d-115b-2e0c-d9fa",
+                    "childName": "Exaction Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f4a0-7eed-6397-78ce",
+                    "childName": "Vigilant Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -18060,8 +18082,53 @@
                     "value": 1
                   },
                   {
+                    "childId": "4807-6ffa-9006-1a42",
+                    "childName": "Deathwatch Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b2cd-2a82-2bce-9cfc",
+                    "childName": "Spectrus Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "0e34-b921-493c-a15e",
                     "childName": "Proteus Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ff5c-98a9-ed5d-8807",
+                    "childName": "Deathwatch Terminator Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6a52-9549-03ef-775a",
+                    "childName": "Grey Knights Terminator Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "dfc3-ea9a-cb37-a68d",
+                    "childName": "Aquila Kill Team",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -18085,60 +18152,6 @@
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
-                  },
-                  {
-                    "childId": "b2cd-2a82-2bce-9cfc",
-                    "childName": "Spectrus Kill Team",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "f4a0-7eed-6397-78ce",
-                    "childName": "Vigilant Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "dfc3-ea9a-cb37-a68d",
-                    "childName": "Aquila Kill Team",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "ea44-d9fd-4bc5-f37a",
-                    "childName": "Subductor Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "879d-115b-2e0c-d9fa",
-                    "childName": "Exaction Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "4807-6ffa-9006-1a42",
-                    "childName": "Deathwatch Kill Team",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
                   }
                 ]
               }
@@ -18155,30 +18168,37 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "c3ee-9cea-9fa5-f674",
+            "id": "8a5d-7060-99c4-dec4",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "5c31-3fac-0815-61fd",
+            "hidden": false,
+            "targetId": "5ac0-bcf1-06a7-91eb",
             "type": "rule"
           },
           {
             "name": "Authority of the Inquisition",
-            "id": "6b01-bd17-9bd4-877d",
+            "id": "3a47-4412-0492-496b",
             "hidden": false,
             "targetId": "05b0-15f9-88c3-6a8e",
             "type": "rule"
           },
           {
             "name": "Malefic Wardings (Psychic)",
-            "id": "f38e-f4ab-4988-3394",
+            "id": "5fb1-45a1-9ea3-b69a",
             "hidden": false,
             "targetId": "1be3-6e04-99a0-410a",
             "type": "rule"
           },
           {
-            "name": "Spy Network",
-            "id": "c9d2-8d92-6922-23f7",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "e07e-b15e-d2f3-2151",
             "hidden": false,
-            "targetId": "9f24-b9d9-5ebf-feca",
+            "targetId": "67d5-6518-84ed-bbaf",
             "type": "rule"
           }
         ],
@@ -18209,10 +18229,22 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Psyker",
-            "id": "29c4-88a4-109e-5ac5",
+            "name": "Grenades",
+            "id": "8cdc-0eb9-5b8d-3f23",
             "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Imperium",
+            "id": "f222-142d-07e5-0909",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Ordo Xenos",
+            "id": "f655-fb57-5137-5820",
+            "primary": false,
+            "targetId": "b84a-7d32-6ba0-ac94"
           },
           {
             "name": "Inquisitor",
@@ -18227,34 +18259,22 @@
             "targetId": "594c-c134-1db0-bc46"
           },
           {
-            "name": "Ordo Xenos",
-            "id": "f655-fb57-5137-5820",
+            "name": "Psyker",
+            "id": "29c4-88a4-109e-5ac5",
             "primary": false,
-            "targetId": "b84a-7d32-6ba0-ac94"
-          },
-          {
-            "name": "Imperium",
-            "id": "f222-142d-07e5-0909",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Grenades",
-            "id": "8cdc-0eb9-5b8d-3f23",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Character",
-            "id": "05af-40cb-faa2-197e",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Infantry",
             "id": "e24b-a9f1-2d57-6ddf",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Character",
+            "id": "05af-40cb-faa2-197e",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Inquisitor Draxus",
@@ -18544,44 +18564,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "ea44-d9fd-4bc5-f37a",
-                    "childName": "Subductor Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "510c-f19c-7887-3432",
-                    "childName": "Imperial Navy Breachers",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "ff5c-98a9-ed5d-8807",
                     "childName": "Deathwatch Terminator Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "47d4-b694-82c0-ad76",
-                    "childName": "Indomitor Kill Team",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "a3d0-3744-2c1c-334f",
-                    "childName": "Fortis Kill Team",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -18598,6 +18582,15 @@
                     "value": 1
                   },
                   {
+                    "childId": "f4a0-7eed-6397-78ce",
+                    "childName": "Vigilant Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "0e34-b921-493c-a15e",
                     "childName": "Proteus Kill Team",
                     "field": "selections",
@@ -18607,8 +18600,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "dfc3-ea9a-cb37-a68d",
-                    "childName": "Aquila Kill Team",
+                    "childId": "a3d0-3744-2c1c-334f",
+                    "childName": "Fortis Kill Team",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -18625,8 +18618,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "4f0c-4d48-1313-cb34",
-                    "childName": "Inquisitorial Agents",
+                    "childId": "47d4-b694-82c0-ad76",
+                    "childName": "Indomitor Kill Team",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -18634,8 +18627,35 @@
                     "value": 1
                   },
                   {
-                    "childId": "f4a0-7eed-6397-78ce",
-                    "childName": "Vigilant Squad",
+                    "childId": "510c-f19c-7887-3432",
+                    "childName": "Imperial Navy Breachers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "dfc3-ea9a-cb37-a68d",
+                    "childName": "Aquila Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "9d4f-4beb-107d-3175",
+                    "childName": "Sanctifiers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ea44-d9fd-4bc5-f37a",
+                    "childName": "Subductor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -18652,8 +18672,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "9d4f-4beb-107d-3175",
-                    "childName": "Sanctifiers",
+                    "childId": "4f0c-4d48-1313-cb34",
+                    "childName": "Inquisitorial Agents",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -18675,28 +18695,35 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "6acc-a5e2-6b0c-3112",
+            "id": "cad8-9d47-014b-1e7b",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "70ba-a63b-b361-75cb",
+            "hidden": false,
+            "targetId": "5ac0-bcf1-06a7-91eb",
             "type": "rule"
           },
           {
             "name": "Authority of the Inquisition",
-            "id": "6854-b80b-6349-7a6c",
+            "id": "3ed6-04e8-f8a2-42d6",
             "hidden": false,
             "targetId": "05b0-15f9-88c3-6a8e",
             "type": "rule"
           },
           {
             "name": "Xenos Hunter",
-            "id": "b72f-dd38-853a-5311",
+            "id": "5255-9f27-4881-a1a4",
             "hidden": false,
             "targetId": "3de1-4b07-d2f4-1ccf",
             "type": "rule"
           },
           {
             "name": "Psychic Veil (Psychic)",
-            "id": "a619-1234-2024-2adb",
+            "id": "e1fc-db57-8afd-7839",
             "hidden": false,
             "targetId": "a197-1baa-9a0e-5dc4",
             "type": "rule"
@@ -18729,22 +18756,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Infantry",
-            "id": "aefd-f5f1-5b89-17b5",
+            "name": "Ordo Xenos",
+            "id": "dda2-160c-a0bc-855b",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Character",
-            "id": "94e7-2b29-c99b-5574",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Psyker",
-            "id": "e600-c543-745f-35be",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
+            "targetId": "b84a-7d32-6ba0-ac94"
           },
           {
             "name": "Grenades",
@@ -18753,28 +18768,40 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
+            "name": "Character",
+            "id": "94e7-2b29-c99b-5574",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Infantry",
+            "id": "aefd-f5f1-5b89-17b5",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Psyker",
+            "id": "e600-c543-745f-35be",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
             "name": "Imperium",
             "id": "5bb2-dc51-bb16-a07c",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Ordo Xenos",
-            "id": "dda2-160c-a0bc-855b",
+            "name": "Eisenhorn",
+            "id": "a2c6-8443-c416-034a",
             "primary": false,
-            "targetId": "b84a-7d32-6ba0-ac94"
+            "targetId": "c585-afaa-0505-07af"
           },
           {
             "name": "Inquisitor",
             "id": "c26a-450a-14f7-8727",
             "primary": false,
             "targetId": "afee-db66-8516-a017"
-          },
-          {
-            "name": "Eisenhorn",
-            "id": "a2c6-8443-c416-034a",
-            "primary": false,
-            "targetId": "c585-afaa-0505-07af"
           },
           {
             "name": "Inquisitor Eisenhorn",
@@ -19064,8 +19091,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "f4a0-7eed-6397-78ce",
-                    "childName": "Vigilant Squad",
+                    "childId": "b2cd-2a82-2bce-9cfc",
+                    "childName": "Spectrus Kill Team",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -19075,6 +19102,42 @@
                   {
                     "childId": "47d4-b694-82c0-ad76",
                     "childName": "Indomitor Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f4a0-7eed-6397-78ce",
+                    "childName": "Vigilant Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "879d-115b-2e0c-d9fa",
+                    "childName": "Exaction Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a3d0-3744-2c1c-334f",
+                    "childName": "Fortis Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "c819-1844-c1eb-fd42",
+                    "childName": "Daemonhost",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -19100,15 +19163,6 @@
                     "value": 1
                   },
                   {
-                    "childId": "ea44-d9fd-4bc5-f37a",
-                    "childName": "Subductor Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "4f0c-4d48-1313-cb34",
                     "childName": "Inquisitorial Agents",
                     "field": "selections",
@@ -19118,26 +19172,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "c819-1844-c1eb-fd42",
-                    "childName": "Daemonhost",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "510c-f19c-7887-3432",
-                    "childName": "Imperial Navy Breachers",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "a3d0-3744-2c1c-334f",
-                    "childName": "Fortis Kill Team",
+                    "childId": "ff5c-98a9-ed5d-8807",
+                    "childName": "Deathwatch Terminator Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -19154,8 +19190,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "879d-115b-2e0c-d9fa",
-                    "childName": "Exaction Squad",
+                    "childId": "ea44-d9fd-4bc5-f37a",
+                    "childName": "Subductor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -19163,17 +19199,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "b2cd-2a82-2bce-9cfc",
-                    "childName": "Spectrus Kill Team",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "ff5c-98a9-ed5d-8807",
-                    "childName": "Deathwatch Terminator Squad",
+                    "childId": "510c-f19c-7887-3432",
+                    "childName": "Imperial Navy Breachers",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -19221,9 +19248,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "a2b4-e8ee-6607-db33",
+            "id": "4584-d4cb-c8ea-7610",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -19275,16 +19302,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Imperium",
-            "id": "257d-439b-73e8-d70f",
+            "name": "Character",
+            "id": "422c-4893-b3ed-8246",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Greyfax",
-            "id": "8e88-be5c-901d-f580",
+            "name": "Infantry",
+            "id": "c8db-fb00-ce22-076b",
             "primary": false,
-            "targetId": "022b-7c47-cedd-9bf8"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Ordo Hereticus",
@@ -19299,28 +19326,28 @@
             "targetId": "afee-db66-8516-a017"
           },
           {
-            "name": "Infantry",
-            "id": "c8db-fb00-ce22-076b",
+            "name": "Greyfax",
+            "id": "8e88-be5c-901d-f580",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Character",
-            "id": "422c-4893-b3ed-8246",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Psyker",
-            "id": "e388-1fa9-2bbf-d773",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
+            "targetId": "022b-7c47-cedd-9bf8"
           },
           {
             "name": "Grenades",
             "id": "cbf4-9f0e-1702-5111",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Imperium",
+            "id": "257d-439b-73e8-d70f",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Psyker",
+            "id": "e388-1fa9-2bbf-d773",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Inquisitor Greyfax",
@@ -19610,53 +19637,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "f4a0-7eed-6397-78ce",
-                    "childName": "Vigilant Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "4807-6ffa-9006-1a42",
-                    "childName": "Deathwatch Kill Team",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "dfc3-ea9a-cb37-a68d",
-                    "childName": "Aquila Kill Team",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "9d4f-4beb-107d-3175",
-                    "childName": "Sanctifiers",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "510c-f19c-7887-3432",
-                    "childName": "Imperial Navy Breachers",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "4f0c-4d48-1313-cb34",
-                    "childName": "Inquisitorial Agents",
+                    "childId": "879d-115b-2e0c-d9fa",
+                    "childName": "Exaction Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -19666,42 +19648,6 @@
                   {
                     "childId": "5aff-3f7e-37b6-63d1",
                     "childName": "Sisters of Battle Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "ea44-d9fd-4bc5-f37a",
-                    "childName": "Subductor Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "ff5c-98a9-ed5d-8807",
-                    "childName": "Deathwatch Terminator Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "0e34-b921-493c-a15e",
-                    "childName": "Proteus Kill Team",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "879d-115b-2e0c-d9fa",
-                    "childName": "Exaction Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -19727,8 +19673,89 @@
                     "value": 1
                   },
                   {
+                    "childId": "ff5c-98a9-ed5d-8807",
+                    "childName": "Deathwatch Terminator Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0e34-b921-493c-a15e",
+                    "childName": "Proteus Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "510c-f19c-7887-3432",
+                    "childName": "Imperial Navy Breachers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4f0c-4d48-1313-cb34",
+                    "childName": "Inquisitorial Agents",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ea44-d9fd-4bc5-f37a",
+                    "childName": "Subductor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "a3d0-3744-2c1c-334f",
                     "childName": "Fortis Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "9d4f-4beb-107d-3175",
+                    "childName": "Sanctifiers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4807-6ffa-9006-1a42",
+                    "childName": "Deathwatch Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f4a0-7eed-6397-78ce",
+                    "childName": "Vigilant Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "dfc3-ea9a-cb37-a68d",
+                    "childName": "Aquila Kill Team",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -19750,28 +19777,35 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "d692-3c50-2dd0-0890",
+            "id": "095e-5929-58c9-e23e",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "bd18-bcb2-91d1-9d77",
+            "hidden": false,
+            "targetId": "5ac0-bcf1-06a7-91eb",
             "type": "rule"
           },
           {
             "name": "Authority of the Inquisition",
-            "id": "1b57-6bb8-fd60-e656",
+            "id": "5683-65b8-bb05-5c33",
             "hidden": false,
             "targetId": "05b0-15f9-88c3-6a8e",
             "type": "rule"
           },
           {
             "name": "Psyoculum",
-            "id": "a79e-78c9-2fd9-7e9a",
+            "id": "8286-8141-d6b1-7850",
             "hidden": false,
             "targetId": "00e6-a4f2-b73d-9e2e",
             "type": "rule"
           },
           {
             "name": "No Mercy",
-            "id": "3dbc-9ebc-35a8-1c79",
+            "id": "8dfc-d874-8684-f4b9",
             "hidden": false,
             "targetId": "a8bc-a70d-a1ee-eecd",
             "type": "rule"
@@ -19804,22 +19838,22 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Grenades",
-            "id": "764d-0e7b-bea2-365d",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Terminator",
-            "id": "c6da-e7ee-56cd-6387",
-            "primary": false,
-            "targetId": "740a-892c-8958-defa"
-          },
-          {
             "name": "Imperium",
             "id": "ab3d-f0a3-f214-5c85",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Inquisitor",
+            "id": "4425-561e-96c9-8add",
+            "primary": false,
+            "targetId": "afee-db66-8516-a017"
+          },
+          {
+            "name": "Grenades",
+            "id": "764d-0e7b-bea2-365d",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Infantry",
@@ -19828,10 +19862,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Inquisitor",
-            "id": "4425-561e-96c9-8add",
+            "name": "Terminator",
+            "id": "c6da-e7ee-56cd-6387",
             "primary": false,
-            "targetId": "afee-db66-8516-a017"
+            "targetId": "740a-892c-8958-defa"
           },
           {
             "name": "Inquisitor In Terminator Armour",
@@ -20061,17 +20095,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "47d4-b694-82c0-ad76",
-                    "childName": "Indomitor Kill Team",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "ff5c-98a9-ed5d-8807",
-                    "childName": "Deathwatch Terminator Squad",
+                    "childId": "5aff-3f7e-37b6-63d1",
+                    "childName": "Sisters of Battle Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -20088,80 +20113,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "a3d0-3744-2c1c-334f",
-                    "childName": "Fortis Kill Team",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "0e34-b921-493c-a15e",
-                    "childName": "Proteus Kill Team",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "ff5c-98a9-ed5d-8807",
-                    "childName": "Deathwatch Terminator Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "b2cd-2a82-2bce-9cfc",
-                    "childName": "Spectrus Kill Team",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "dfc3-ea9a-cb37-a68d",
-                    "childName": "Aquila Kill Team",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "f4a0-7eed-6397-78ce",
-                    "childName": "Vigilant Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "ea44-d9fd-4bc5-f37a",
-                    "childName": "Subductor Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "9d4f-4beb-107d-3175",
-                    "childName": "Sanctifiers",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "5aff-3f7e-37b6-63d1",
-                    "childName": "Sisters of Battle Squad",
+                    "childId": "510c-f19c-7887-3432",
+                    "childName": "Imperial Navy Breachers",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -20178,8 +20131,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "510c-f19c-7887-3432",
-                    "childName": "Imperial Navy Breachers",
+                    "childId": "4807-6ffa-9006-1a42",
+                    "childName": "Deathwatch Kill Team",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -20187,8 +20140,89 @@
                     "value": 1
                   },
                   {
-                    "childId": "4807-6ffa-9006-1a42",
-                    "childName": "Deathwatch Kill Team",
+                    "childId": "ff5c-98a9-ed5d-8807",
+                    "childName": "Deathwatch Terminator Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "9d4f-4beb-107d-3175",
+                    "childName": "Sanctifiers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ea44-d9fd-4bc5-f37a",
+                    "childName": "Subductor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "47d4-b694-82c0-ad76",
+                    "childName": "Indomitor Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0e34-b921-493c-a15e",
+                    "childName": "Proteus Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "dfc3-ea9a-cb37-a68d",
+                    "childName": "Aquila Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b2cd-2a82-2bce-9cfc",
+                    "childName": "Spectrus Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f4a0-7eed-6397-78ce",
+                    "childName": "Vigilant Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a3d0-3744-2c1c-334f",
+                    "childName": "Fortis Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ff5c-98a9-ed5d-8807",
+                    "childName": "Deathwatch Terminator Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -20253,9 +20287,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "027f-38c2-b98e-b2c4",
+            "id": "e9db-d723-6d2c-a013",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -20921,28 +20955,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Ordo Hereticus",
-            "id": "ec99-ca0f-73b2-da49",
+            "name": "Imperium",
+            "id": "3241-e6b9-7dd1-cfe3",
             "primary": false,
-            "targetId": "3550-53b4-3ce5-44dd"
-          },
-          {
-            "name": "Karamazov",
-            "id": "5cf2-7a20-400a-4588",
-            "primary": false,
-            "targetId": "eaaa-f43b-9e82-bbeb"
-          },
-          {
-            "name": "Vehicle",
-            "id": "9ece-fb2e-826d-f6f8",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Walker",
-            "id": "2d68-e675-8b26-d753",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Character",
@@ -20951,10 +20967,28 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Imperium",
-            "id": "3241-e6b9-7dd1-cfe3",
+            "name": "Walker",
+            "id": "2d68-e675-8b26-d753",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Vehicle",
+            "id": "9ece-fb2e-826d-f6f8",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Karamazov",
+            "id": "5cf2-7a20-400a-4588",
+            "primary": false,
+            "targetId": "eaaa-f43b-9e82-bbeb"
+          },
+          {
+            "name": "Ordo Hereticus",
+            "id": "ec99-ca0f-73b2-da49",
+            "primary": false,
+            "targetId": "3550-53b4-3ce5-44dd"
           },
           {
             "name": "Inquisitor",
@@ -21204,9 +21238,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "fb68-ad35-35f3-28ae",
+            "id": "04d9-74c4-a5c5-3377",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -21257,10 +21291,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Kroyle",
-            "id": "b56a-8bad-ce29-9f60",
+            "name": "Inquisitor",
+            "id": "e47c-10d3-c3fb-be2b",
             "primary": false,
-            "targetId": "0877-8409-1aed-0ffe"
+            "targetId": "afee-db66-8516-a017"
           },
           {
             "name": "Ordo Xenos",
@@ -21275,10 +21309,10 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Inquisitor",
-            "id": "e47c-10d3-c3fb-be2b",
+            "name": "Character",
+            "id": "01f1-16fd-e914-9d49",
             "primary": false,
-            "targetId": "afee-db66-8516-a017"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Mounted",
@@ -21287,10 +21321,10 @@
             "targetId": "14a0-40c9-2748-ae6e"
           },
           {
-            "name": "Character",
-            "id": "01f1-16fd-e914-9d49",
+            "name": "Kroyle",
+            "id": "b56a-8bad-ce29-9f60",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "0877-8409-1aed-0ffe"
           },
           {
             "name": "Inquisitor Kroyle",
@@ -21610,21 +21644,28 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "bd6a-0cb1-674f-66ad",
+            "id": "ec13-2aef-5a9e-5a18",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "eccb-2465-dd4f-b812",
+            "hidden": false,
+            "targetId": "5ac0-bcf1-06a7-91eb",
             "type": "rule"
           },
           {
             "name": "On My Signal, Fire!",
-            "id": "88d2-6e03-301a-aad1",
+            "id": "2d95-ffff-bb30-7936",
             "hidden": false,
             "targetId": "e8ef-f603-2b4f-616e",
             "type": "rule"
           },
           {
             "name": "Tox-cycler",
-            "id": "8a98-a852-739e-1a47",
+            "id": "e93c-fdf4-07da-0c4d",
             "hidden": false,
             "targetId": "bb04-17b0-6b3c-e94c",
             "type": "rule"
@@ -22040,6 +22081,33 @@
                 "type": "or",
                 "conditions": [
                   {
+                    "childId": "f4a0-7eed-6397-78ce",
+                    "childName": "Vigilant Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "510c-f19c-7887-3432",
+                    "childName": "Imperial Navy Breachers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "5aff-3f7e-37b6-63d1",
+                    "childName": "Sisters of Battle Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "4f0c-4d48-1313-cb34",
                     "childName": "Inquisitorial Agents",
                     "field": "selections",
@@ -22058,35 +22126,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "f4a0-7eed-6397-78ce",
-                    "childName": "Vigilant Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "ea44-d9fd-4bc5-f37a",
                     "childName": "Subductor Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "5aff-3f7e-37b6-63d1",
-                    "childName": "Sisters of Battle Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "510c-f19c-7887-3432",
-                    "childName": "Imperial Navy Breachers",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -22134,9 +22175,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "acf0-73e9-a907-dd3c",
+            "id": "6051-ab23-eb52-0462",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -22182,22 +22223,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Inquisitorial Agents",
-            "id": "8118-96b7-2d42-e26c",
-            "primary": false,
-            "targetId": "4f0c-4d48-1313-cb34"
-          },
-          {
-            "name": "Retinue",
-            "id": "268d-bd30-9ccc-0a7a",
-            "primary": false,
-            "targetId": "cc77-a53-fca8-f48e"
-          },
-          {
-            "name": "Imperium",
-            "id": "bde5-0d6b-124e-33ee",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "name": "Infantry",
+            "id": "1a0f-244e-77eb-34a2",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Grenades",
@@ -22206,10 +22235,22 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Infantry",
-            "id": "1a0f-244e-77eb-34a2",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Imperium",
+            "id": "bde5-0d6b-124e-33ee",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Retinue",
+            "id": "268d-bd30-9ccc-0a7a",
+            "primary": false,
+            "targetId": "cc77-a53-fca8-f48e"
+          },
+          {
+            "name": "Inquisitorial Agents",
+            "id": "8118-96b7-2d42-e26c",
+            "primary": false,
+            "targetId": "4f0c-4d48-1313-cb34"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -22498,7 +22539,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "**The some model cannot be equipped with more than one of these wargear options.",
+                "$text": "**The same model cannot be equipped with more than one of these wargear options.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -22526,9 +22567,9 @@
         "infoLinks": [
           {
             "name": "Assigned Agents",
-            "id": "2e3f-f39c-ff2f-61e4",
+            "id": "3dff-9c1f-8962-4f03",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -23405,24 +23446,6 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Frame",
-            "id": "d8ce-60dc-3bd5-0a5c",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Imperium",
-            "id": "e9d3-8bfc-9246-8a53",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Inquisitorial Chimera",
-            "id": "b2ba-e18a-7f5a-76a3",
-            "primary": false,
-            "targetId": "5a69-3cf4-f09a-ea55"
-          },
-          {
             "name": "Vehicle",
             "id": "6fda-0753-1b22-3ad0",
             "primary": false,
@@ -23439,6 +23462,24 @@
             "id": "874a-2a5b-9e8b-e55b",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Frame",
+            "id": "d8ce-60dc-3bd5-0a5c",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Imperium",
+            "id": "e9d3-8bfc-9246-8a53",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Inquisitorial Chimera",
+            "id": "b2ba-e18a-7f5a-76a3",
+            "primary": false,
+            "targetId": "5a69-3cf4-f09a-ea55"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -23765,9 +23806,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "3d6e-e6ec-4383-98f9",
+            "id": "9768-f3a1-a8cf-6578",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -24655,24 +24696,6 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Grenades",
-            "id": "2d38-8305-ddf7-b396",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Imperium",
-            "id": "8011-fc5d-8efb-a283",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Voidfarers",
-            "id": "054b-f4fd-e61f-71d5",
-            "primary": false,
-            "targetId": "d768-6de1-3614-f571"
-          },
-          {
             "name": "Janus Draik",
             "id": "6120-33f4-fad7-81b1",
             "primary": false,
@@ -24683,6 +24706,24 @@
             "id": "c323-8745-1a4f-df56",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Voidfarers",
+            "id": "054b-f4fd-e61f-71d5",
+            "primary": false,
+            "targetId": "d768-6de1-3614-f571"
+          },
+          {
+            "name": "Imperium",
+            "id": "8011-fc5d-8efb-a283",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Grenades",
+            "id": "2d38-8305-ddf7-b396",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -24980,9 +25021,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "14ac-c227-a0ea-72f4",
+            "id": "898d-11ef-9724-5799",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -25027,10 +25068,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "281b-944b-0154-02f0",
+            "name": "Jokaero Weaponsmith",
+            "id": "ef9b-ae12-1f81-76ee",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "bdbd-508e-3ed7-b08c"
           },
           {
             "name": "Imperium",
@@ -25039,10 +25080,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Jokaero Weaponsmith",
-            "id": "ef9b-ae12-1f81-76ee",
+            "name": "Infantry",
+            "id": "281b-944b-0154-02f0",
             "primary": false,
-            "targetId": "bdbd-508e-3ed7-b08c"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -25399,9 +25440,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "52d0-1cc4-d1b5-7cea",
+            "id": "3d34-a7de-f343-f026",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -25455,6 +25496,24 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Infantry",
+            "id": "51ce-6356-2169-a06d",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Kill Team",
+            "id": "c8bd-2a5b-a30c-f257",
+            "primary": false,
+            "targetId": "81b0-a893-4fb7-c298"
+          },
+          {
+            "name": "Grenades",
+            "id": "1f9f-09ba-b326-deeb",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
             "name": "Imperium",
             "id": "0521-3a1b-9da6-a639",
             "primary": false,
@@ -25483,24 +25542,6 @@
             "id": "fe07-2556-4897-8356",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Infantry",
-            "id": "51ce-6356-2169-a06d",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Kill Team",
-            "id": "c8bd-2a5b-a30c-f257",
-            "primary": false,
-            "targetId": "81b0-a893-4fb7-c298"
-          },
-          {
-            "name": "Grenades",
-            "id": "1f9f-09ba-b326-deeb",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -26438,9 +26479,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "b721-a30f-9874-b23d",
+            "id": "98bc-9c35-c888-1e0b",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -26680,8 +26721,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "9d4f-4beb-107d-3175",
-                    "childName": "Sanctifiers",
+                    "childId": "879d-115b-2e0c-d9fa",
+                    "childName": "Exaction Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -26698,15 +26739,6 @@
                     "value": 1
                   },
                   {
-                    "childId": "5aff-3f7e-37b6-63d1",
-                    "childName": "Sisters of Battle Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "4f0c-4d48-1313-cb34",
                     "childName": "Inquisitorial Agents",
                     "field": "selections",
@@ -26716,8 +26748,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "879d-115b-2e0c-d9fa",
-                    "childName": "Exaction Squad",
+                    "childId": "9d4f-4beb-107d-3175",
+                    "childName": "Sanctifiers",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -26727,6 +26759,15 @@
                   {
                     "childId": "510c-f19c-7887-3432",
                     "childName": "Imperial Navy Breachers",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "5aff-3f7e-37b6-63d1",
+                    "childName": "Sisters of Battle Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -26767,9 +26808,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "0220-9224-2905-9566",
+            "id": "8e78-27cb-8981-5ac3",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -27138,12 +27179,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Voidfarers",
-            "id": "df91-1c43-2175-706b",
-            "primary": false,
-            "targetId": "d768-6de1-3614-f571"
-          },
-          {
             "name": "Psyker",
             "id": "d393-6217-a708-9642",
             "primary": false,
@@ -27156,16 +27191,22 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Infantry",
-            "id": "f880-a6fd-e0da-bc06",
+            "name": "Voidfarers",
+            "id": "df91-1c43-2175-706b",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "d768-6de1-3614-f571"
           },
           {
             "name": "Navigator",
             "id": "d8a2-c28d-2a94-7ea8",
             "primary": false,
             "targetId": "5531-8d89-58bb-7509"
+          },
+          {
+            "name": "Infantry",
+            "id": "f880-a6fd-e0da-bc06",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -27456,9 +27497,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "11af-10a0-a457-bee4",
+            "id": "6aeb-b722-b68f-7f91",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -27512,16 +27553,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Neyam Shai Murad",
+            "id": "eb5b-dce6-9ac6-5904",
+            "primary": false,
+            "targetId": "c243-c65f-d3d8-c19c"
+          },
+          {
             "name": "Voidfarers",
             "id": "a6f4-28cc-b21b-9b2d",
             "primary": false,
             "targetId": "d768-6de1-3614-f571"
-          },
-          {
-            "name": "Grenades",
-            "id": "a962-0fd1-3e49-e6f0",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Infantry",
@@ -27530,10 +27571,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Character",
-            "id": "df84-55fb-5770-a69a",
+            "name": "Grenades",
+            "id": "a962-0fd1-3e49-e6f0",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Imperium",
@@ -27542,10 +27583,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Neyam Shai Murad",
-            "id": "eb5b-dce6-9ac6-5904",
+            "name": "Character",
+            "id": "df84-55fb-5770-a69a",
             "primary": false,
-            "targetId": "c243-c65f-d3d8-c19c"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -27843,9 +27884,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "c723-f1f9-f1eb-b9e7",
+            "id": "7773-0922-e78c-3022",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -27896,12 +27937,6 @@
             "targetId": "81b0-a893-4fb7-c298"
           },
           {
-            "name": "Grenades",
-            "id": "597e-59b9-66dd-5587",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Imperium",
             "id": "d002-3f23-27bb-9eb2",
             "primary": false,
@@ -27930,6 +27965,12 @@
             "id": "bef8-9e8d-ba1a-6eda",
             "primary": false,
             "targetId": "0e34-b921-493c-a15e"
+          },
+          {
+            "name": "Grenades",
+            "id": "597e-59b9-66dd-5587",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -28840,9 +28881,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "55d4-a574-4f21-55e9",
+            "id": "25b9-12ad-1c51-815e",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -29676,10 +29717,22 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Voidfarers",
+            "id": "c513-b3c5-225f-ae64",
+            "primary": false,
+            "targetId": "d768-6de1-3614-f571"
+          },
+          {
             "name": "Infantry",
             "id": "770c-b5ea-4da4-afe0",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Imperium",
+            "id": "6343-6fd3-d9a1-b267",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Grenades",
@@ -29688,22 +29741,10 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Voidfarers",
-            "id": "c513-b3c5-225f-ae64",
-            "primary": false,
-            "targetId": "d768-6de1-3614-f571"
-          },
-          {
             "name": "Rogue Trader Entourage",
             "id": "aa0f-df1f-7016-9323",
             "primary": false,
             "targetId": "7484-bf7d-8aa5-7d2c"
-          },
-          {
-            "name": "Imperium",
-            "id": "6343-6fd3-d9a1-b267",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -30272,9 +30313,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "c278-97ef-cab2-230b",
+            "id": "3bb5-3570-d66e-2423",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -30819,9 +30860,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "a499-b4f2-411c-2867",
+            "id": "f656-f326-017b-5646",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -31630,7 +31671,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 10,
+            "value": 25,
             "conditionGroups": [
               {
                 "type": "and",
@@ -31678,9 +31719,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "d3a0-9ab8-ac40-ba69",
+            "id": "d0c8-950e-fe2a-424c",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -32121,7 +32162,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Sisters of Battle Immolator\nLoadout: This model is equipped with: heavy bolter; immolation flamers; armoured tracks.\nCosts: 1 model = 90 pts; 1 model = 100 pts; 1 model = 105 pts; 1 model = 115 pts; per Twin multi-melta = 15 pts"
+        "comment": "Composition: 1 Sisters of Battle Immolator\nLoadout: This model is equipped with: heavy bolter; immolation flamers; armoured tracks.\nCosts: 1 model = 100 pts; 1 model = 110 pts; 1 model = 115 pts; 1 model = 125 pts; per Twin multi-melta = 15 pts"
       },
       {
         "name": "Sisters of Battle Squad",
@@ -32130,12 +32171,6 @@
         "import": true,
         "type": "unit",
         "categoryLinks": [
-          {
-            "name": "Infantry",
-            "id": "5606-c963-b159-4400",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
           {
             "name": "Grenades",
             "id": "0ce1-2543-d4e5-b084",
@@ -32165,6 +32200,12 @@
             "id": "dfda-3d34-41f2-8a4a",
             "primary": false,
             "targetId": "5aff-3f7e-37b6-63d1"
+          },
+          {
+            "name": "Infantry",
+            "id": "5606-c963-b159-4400",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -32365,9 +32406,9 @@
         "infoLinks": [
           {
             "name": "Assigned Agents",
-            "id": "9d4c-9827-d50a-7f81",
+            "id": "7b02-7459-b555-896b",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -34272,7 +34313,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Sister Superior; 9 Battle Sisters\nLoadout: Every model is equipped with: bolt pistol; boltgun; close combat weapon.\nCosts: 10 models = 100 pts; 10 models = 110 pts"
+        "comment": "Composition: 1 Sister Superior; 9 Battle Sisters\nLoadout: Every model is equipped with: bolt pistol; boltgun; close combat weapon.\nCosts: 10 models = 90 pts; 10 models = 110 pts"
       },
       {
         "name": "Spectrus Kill Team [Legends]",
@@ -34281,6 +34322,42 @@
         "import": true,
         "type": "unit",
         "categoryLinks": [
+          {
+            "name": "Infantry",
+            "id": "79d4-d335-8cb0-6591",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Kill Team",
+            "id": "28c9-e938-f549-60b3",
+            "primary": false,
+            "targetId": "81b0-a893-4fb7-c298"
+          },
+          {
+            "name": "Smoke",
+            "id": "1075-ba86-635b-6a57",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Grenades",
+            "id": "2e53-a372-45eb-968c",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Imperium",
+            "id": "3ce7-e525-9b18-77d0",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Ordo Xenos",
+            "id": "59c0-3f40-995c-0911",
+            "primary": false,
+            "targetId": "b84a-7d32-6ba0-ac94"
+          },
           {
             "name": "Retinue",
             "id": "506e-fe51-f57d-34c6",
@@ -34298,42 +34375,6 @@
             "id": "90ac-9e63-e05f-d65a",
             "primary": false,
             "targetId": "b2cd-2a82-2bce-9cfc"
-          },
-          {
-            "name": "Infantry",
-            "id": "79d4-d335-8cb0-6591",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Grenades",
-            "id": "2e53-a372-45eb-968c",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Kill Team",
-            "id": "28c9-e938-f549-60b3",
-            "primary": false,
-            "targetId": "81b0-a893-4fb7-c298"
-          },
-          {
-            "name": "Smoke",
-            "id": "1075-ba86-635b-6a57",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Imperium",
-            "id": "3ce7-e525-9b18-77d0",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Ordo Xenos",
-            "id": "59c0-3f40-995c-0911",
-            "primary": false,
-            "targetId": "b84a-7d32-6ba0-ac94"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -35082,9 +35123,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "cfb4-db86-e332-3ad5",
+            "id": "8f04-ac73-f88a-8bf8",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -35360,10 +35401,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Subductor Squad",
-            "id": "5c5e-d6d6-d99a-15cb",
+            "name": "Retinue",
+            "id": "36bc-f0b3-c2f4-e500",
             "primary": false,
-            "targetId": "ea44-d9fd-4bc5-f37a"
+            "targetId": "cc77-a53-fca8-f48e"
           },
           {
             "name": "Adeptus Arbites",
@@ -35372,28 +35413,28 @@
             "targetId": "74ae-50c2-f856-7113"
           },
           {
-            "name": "Retinue",
-            "id": "36bc-f0b3-c2f4-e500",
-            "primary": false,
-            "targetId": "cc77-a53-fca8-f48e"
-          },
-          {
             "name": "Imperium",
             "id": "ae64-3e28-e4c7-3edf",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Grenades",
-            "id": "d40d-5728-e86d-e683",
+            "name": "Subductor Squad",
+            "id": "5c5e-d6d6-d99a-15cb",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "ea44-d9fd-4bc5-f37a"
           },
           {
             "name": "Infantry",
             "id": "234a-1d76-41e6-2a16",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Grenades",
+            "id": "d40d-5728-e86d-e683",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -35696,9 +35737,9 @@
         "infoLinks": [
           {
             "name": "Assigned Agents",
-            "id": "1c36-ff8f-bbf6-8194",
+            "id": "1ad6-655b-e4b9-0327",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -35795,28 +35836,28 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "UR-025",
-            "id": "0d22-1df3-f1db-4b4a",
-            "primary": false,
-            "targetId": "994c-54b7-4f1b-aecc"
-          },
-          {
             "name": "Infantry",
             "id": "719c-49ac-09e9-0417",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Imperium",
-            "id": "2d5f-5f93-adb0-b73e",
+            "name": "UR-025",
+            "id": "0d22-1df3-f1db-4b4a",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "994c-54b7-4f1b-aecc"
           },
           {
             "name": "Character",
             "id": "ecb3-d5df-2bd2-04b8",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Imperium",
+            "id": "2d5f-5f93-adb0-b73e",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -36054,9 +36095,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "bcfa-40ce-1a31-07d6",
+            "id": "33bd-e751-ff54-09f1",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -36095,6 +36136,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Mounted",
+            "id": "2fdf-2dfd-bc0c-ad57",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
             "name": "Grenades",
             "id": "8ead-e9ce-1a5d-08ab",
             "primary": false,
@@ -36129,12 +36176,6 @@
             "id": "b862-0fb9-32a6-82a6",
             "primary": false,
             "targetId": "0d9b-ae01-43b5-4a6a"
-          },
-          {
-            "name": "Mounted",
-            "id": "2fdf-2dfd-bc0c-ad57",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -36440,9 +36481,9 @@
         "infoLinks": [
           {
             "name": "Assigned Agents",
-            "id": "1111-99bf-8b83-86b3",
+            "id": "7920-684f-af31-bbd3",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -37060,16 +37101,16 @@
             "targetId": "74ae-50c2-f856-7113"
           },
           {
-            "name": "Vigilant Squad",
-            "id": "7357-6f8e-992a-32a3",
-            "primary": false,
-            "targetId": "f4a0-7eed-6397-78ce"
-          },
-          {
             "name": "Retinue",
             "id": "b04e-9545-2af0-5d53",
             "primary": false,
             "targetId": "cc77-a53-fca8-f48e"
+          },
+          {
+            "name": "Infantry",
+            "id": "43ae-dfa2-1ffc-a191",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Imperium",
@@ -37084,10 +37125,10 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Infantry",
-            "id": "43ae-dfa2-1ffc-a191",
+            "name": "Vigilant Squad",
+            "id": "7357-6f8e-992a-32a3",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "f4a0-7eed-6397-78ce"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -37420,9 +37461,9 @@
         "infoLinks": [
           {
             "name": "Assigned Agents",
-            "id": "c94c-ee62-b88c-8e01",
+            "id": "dc48-668c-4cc6-47ee",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -37937,7 +37978,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Proctor-Vigilant; 9 Vigilants; 1 Cyber-mastiff\nLoadout: Every Proctor-Vigilant and Vigilant is equipped with: Arbites combat shotgun; Arbites shotpistol; close combat weapon. The Cyber-mastiff is equipped with: mechanical bite.\nCosts: 11 models = 85 pts"
+        "comment": "Composition: 1 Proctor-Vigilant; 9 Vigilants; 1 Cyber-mastiff\nLoadout: Every Proctor-Vigilant and Vigilant is equipped with: Arbites combat shotgun; Arbites shotpistol; close combat weapon. The Cyber-mastiff is equipped with: mechanical bite.\nCosts: 11 models = 75 pts; 11 models = 85 pts"
       },
       {
         "name": "Vindicare Assassin",
@@ -37953,28 +37994,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Infantry",
-            "id": "a827-3dfb-d72f-67e0",
+            "name": "Vindicare Assassin",
+            "id": "644c-7666-f37e-b92e",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Character",
-            "id": "6cac-53ff-5ab2-1c2f",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Smoke",
-            "id": "cf5c-c297-6d8d-374d",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Imperium",
-            "id": "21b6-1c7b-1dcf-f644",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "f1f7-e2dd-2d28-5f64"
           },
           {
             "name": "Officio Assassinorum",
@@ -37983,10 +38006,28 @@
             "targetId": "b350-e1c1-edc0-4a93"
           },
           {
-            "name": "Vindicare Assassin",
-            "id": "644c-7666-f37e-b92e",
+            "name": "Imperium",
+            "id": "21b6-1c7b-1dcf-f644",
             "primary": false,
-            "targetId": "f1f7-e2dd-2d28-5f64"
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Smoke",
+            "id": "cf5c-c297-6d8d-374d",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Character",
+            "id": "6cac-53ff-5ab2-1c2f",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Infantry",
+            "id": "a827-3dfb-d72f-67e0",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -38277,9 +38318,9 @@
           },
           {
             "name": "Assigned Agents",
-            "id": "059e-ce0c-8245-6aa7",
+            "id": "8e96-439c-03e3-5b99",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -38308,7 +38349,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Vindicare Assassin - EPIC HERO\nLoadout: This model is equipped with: exitus pistol; exitus rifle; Vindicare combat knife.\nCosts: 1 model = 110 pts; 1 model = 125 pts"
+        "comment": "Composition: 1 Vindicare Assassin - EPIC HERO\nLoadout: This model is equipped with: exitus pistol; exitus rifle; Vindicare combat knife.\nCosts: 1 model = 100 pts; 1 model = 125 pts"
       },
       {
         "name": "Voidsmen-at-arms",
@@ -38317,18 +38358,6 @@
         "import": true,
         "type": "unit",
         "categoryLinks": [
-          {
-            "name": "Infantry",
-            "id": "e5f8-70d9-e216-43b6",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Grenades",
-            "id": "e770-6a73-9171-eb96",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
           {
             "name": "Imperium",
             "id": "67f0-6023-0354-6e4a",
@@ -38352,6 +38381,18 @@
             "id": "d41f-14ac-ca33-f717",
             "primary": false,
             "targetId": "9b67-2069-6ccc-03b9"
+          },
+          {
+            "name": "Infantry",
+            "id": "e5f8-70d9-e216-43b6",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Grenades",
+            "id": "e770-6a73-9171-eb96",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: Agents of the Imperium",
@@ -38772,9 +38813,9 @@
         "infoLinks": [
           {
             "name": "Assigned Agents",
-            "id": "78c8-aad6-2b72-2d91",
+            "id": "2572-cb5c-0677-596d",
             "hidden": false,
-            "targetId": "b74e-5f9c-4510-e6db",
+            "targetId": "bc5e-774b-bc2c-b72d",
             "type": "rule"
           },
           {
@@ -38812,22 +38853,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "e7b3-ea0b-5fd8-2ea0",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
             "name": "Infantry",
             "id": "7dee-3a48-9653-54b0",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Explosives",
-            "id": "e771-148a-f6f1-1015",
+            "name": "Character",
+            "id": "e7b3-ea0b-5fd8-2ea0",
             "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Captain",
@@ -38846,6 +38881,12 @@
             "id": "e4d4-7e8a-bac8-b0f7",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Explosives",
+            "id": "e771-148a-f6f1-1015",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Watch Captain Artemis",
@@ -39091,8 +39132,26 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "4807-6ffa-9006-1a42",
-                    "childName": "Deathwatch Kill Team",
+                    "childId": "47d4-b694-82c0-ad76",
+                    "childName": "Indomitor Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b2cd-2a82-2bce-9cfc",
+                    "childName": "Spectrus Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ff5c-98a9-ed5d-8807",
+                    "childName": "Deathwatch Terminator Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -39118,35 +39177,17 @@
                     "value": 1
                   },
                   {
-                    "childId": "ff5c-98a9-ed5d-8807",
-                    "childName": "Deathwatch Terminator Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "47d4-b694-82c0-ad76",
-                    "childName": "Indomitor Kill Team",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "b2cd-2a82-2bce-9cfc",
-                    "childName": "Spectrus Kill Team",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "a3d0-3744-2c1c-334f",
                     "childName": "Fortis Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4807-6ffa-9006-1a42",
+                    "childName": "Deathwatch Kill Team",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -39174,15 +39215,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "b759-63c2-5b7c-de10",
+            "hidden": false,
+            "targetId": "5ac0-bcf1-06a7-91eb",
+            "type": "rule"
+          },
+          {
             "name": "Tactical Instinct",
-            "id": "bb70-fc13-795e-e8bc",
+            "id": "18ab-057d-8978-7f91",
             "hidden": false,
             "targetId": "c9d8-6acf-b374-fe6f",
             "type": "rule"
           },
           {
             "name": "Unstoppable Champion (Once per battle, per army)",
-            "id": "ecca-f9b8-3127-e031",
+            "id": "26f6-4458-0d3e-d31a",
             "hidden": false,
             "targetId": "c340-7c65-50c0-1ec9",
             "type": "rule"
@@ -39215,28 +39263,34 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "5817-d0f4-beaf-4b38",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Imperium",
             "id": "2f76-782c-bad0-9d9d",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Ordo Xenos",
-            "id": "3ef6-bd06-41ba-97f4",
-            "primary": false,
-            "targetId": "b84a-7d32-6ba0-ac94"
-          },
-          {
             "name": "Explosives",
             "id": "aea4-8b31-06fc-2e47",
             "primary": false,
             "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Captain",
+            "id": "a5bd-e527-896c-6f81",
+            "primary": false,
+            "targetId": "2d7f-1892-2fd0-e29c"
+          },
+          {
+            "name": "Infantry",
+            "id": "5817-d0f4-beaf-4b38",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Ordo Xenos",
+            "id": "3ef6-bd06-41ba-97f4",
+            "primary": false,
+            "targetId": "b84a-7d32-6ba0-ac94"
           },
           {
             "name": "Watch Master",
@@ -39482,17 +39536,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "4807-6ffa-9006-1a42",
-                    "childName": "Deathwatch Kill Team",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "dfc3-ea9a-cb37-a68d",
-                    "childName": "Aquila Kill Team",
+                    "childId": "a3d0-3744-2c1c-334f",
+                    "childName": "Fortis Kill Team",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -39502,24 +39547,6 @@
                   {
                     "childId": "ff5c-98a9-ed5d-8807",
                     "childName": "Deathwatch Terminator Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "0e34-b921-493c-a15e",
-                    "childName": "Proteus Kill Team",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "a3d0-3744-2c1c-334f",
-                    "childName": "Fortis Kill Team",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -39538,6 +39565,33 @@
                   {
                     "childId": "b2cd-2a82-2bce-9cfc",
                     "childName": "Spectrus Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0e34-b921-493c-a15e",
+                    "childName": "Proteus Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "dfc3-ea9a-cb37-a68d",
+                    "childName": "Aquila Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4807-6ffa-9006-1a42",
+                    "childName": "Deathwatch Kill Team",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -39577,22 +39631,29 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "216f-2455-0b2a-babb",
+            "hidden": false,
+            "targetId": "5ac0-bcf1-06a7-91eb",
+            "type": "rule"
+          },
+          {
             "name": "Watch Master",
-            "id": "77ff-e90d-4e2d-9a91",
+            "id": "aed5-3044-d924-9e93",
             "hidden": false,
             "targetId": "43eb-846f-06ef-1bcb",
             "type": "rule"
           },
           {
             "name": "Strategic Acumen",
-            "id": "27a7-95c8-e285-43d8",
+            "id": "6749-c22c-e404-eefd",
             "hidden": false,
             "targetId": "6299-4bdf-85ab-97d7",
             "type": "rule"
           },
           {
             "name": "Purgatus Quarry",
-            "id": "a553-556d-bd5b-b215",
+            "id": "49ae-50ac-650e-9085",
             "hidden": false,
             "targetId": "76cf-7b34-4fb8-4f97",
             "type": "rule"

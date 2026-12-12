@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 10,
+    "revision": 11,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -950,9 +950,9 @@
       },
       {
         "name": "Hallucinogen Grenades",
-        "id": "f217-41b3-2628-1cbb",
+        "id": "e48f-1046-6e44-cb09",
         "hidden": false,
-        "description": "At the start of your opponent's Shooting phase, this unit can use this ability. If it does, select one Aeldari Infantry unit from your army visible to and within 36\" of this unit: until the end of the phase, that unit has the Stealth ability."
+        "description": "In your Shooting phase, when this unit has shot, select up to one enemy unit (excluding MONSTER/VEHICLE units) hit by those Starfang Grenade Launcher attacks. That enemy unit is hallucinating until the start of your next turn:\n\n- While a unit is hallucinating, that unit's ranged attacks have -6\" R (to a minimum of 6\" R)."
       },
       {
         "name": "Hatred Eternal (Pain)",
@@ -1190,6 +1190,12 @@
       },
       {
         "name": "Strategic Commander",
+        "id": "49a9-425c-cef9-287a",
+        "hidden": false,
+        "description": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1 CP."
+      },
+      {
+        "name": "Strategic Commander",
         "id": "840a-01a7-4b74-d2c6",
         "hidden": false,
         "description": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
@@ -1379,6 +1385,12 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Archon",
+            "id": "b43a-f150-9a1e-69c7",
+            "primary": false,
+            "targetId": "9e19-2df3-a674-5fc4"
+          },
+          {
             "name": "Infantry",
             "id": "d288-32e2-7100-c2ad",
             "primary": false,
@@ -1395,12 +1407,6 @@
             "id": "c7f5-2a7a-fc8d-d7d9",
             "primary": false,
             "targetId": "1412-e3a1-6dee-4df5"
-          },
-          {
-            "name": "Archon",
-            "id": "b43a-f150-9a1e-69c7",
-            "primary": false,
-            "targetId": "9e19-2df3-a674-5fc4"
           },
           {
             "name": "Faction: Drukhari",
@@ -2312,6 +2318,18 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Beasts",
+            "id": "511a-cbd3-7980-b787",
+            "primary": false,
+            "targetId": "0e62-4458-0158-0417"
+          },
+          {
+            "name": "Aeldari",
+            "id": "3fa8-4087-757a-1803",
+            "primary": false,
+            "targetId": "1412-e3a1-6dee-4df5"
+          },
+          {
             "name": "Beastmaster",
             "id": "d14b-574a-0dc6-f951",
             "primary": false,
@@ -2328,18 +2346,6 @@
             "id": "0ad9-a646-744c-0f3c",
             "primary": false,
             "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
-            "name": "Aeldari",
-            "id": "3fa8-4087-757a-1803",
-            "primary": false,
-            "targetId": "1412-e3a1-6dee-4df5"
-          },
-          {
-            "name": "Beasts",
-            "id": "511a-cbd3-7980-b787",
-            "primary": false,
-            "targetId": "0e62-4458-0158-0417"
           },
           {
             "name": "Faction: Drukhari",
@@ -2908,22 +2914,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Mounted",
-            "id": "5dd8-8033-52d0-80bf",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
+            "name": "Corsair Cloud Dancer Band",
+            "id": "e4be-0884-f4e8-0aff",
+            "primary": false,
+            "targetId": "bbd2-cabd-3207-3e3b"
           },
           {
             "name": "Aeldari",
             "id": "8fac-5b65-8ddf-a00c",
             "primary": false,
             "targetId": "1412-e3a1-6dee-4df5"
-          },
-          {
-            "name": "Corsair Cloud Dancer Band",
-            "id": "e4be-0884-f4e8-0aff",
-            "primary": false,
-            "targetId": "bbd2-cabd-3207-3e3b"
           },
           {
             "name": "Anhrathe",
@@ -2938,10 +2938,10 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Faction: Asuryani",
-            "id": "e63d-87b7-2607-7ecc",
-            "primary": false,
-            "targetId": "4378-1827-4988-be4e"
+            "name": "Mounted",
+            "id": "5dd8-8033-52d0-80bf",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Faction: Ynnari",
@@ -2954,6 +2954,12 @@
             "id": "bbbe-9e59-4379-d171",
             "primary": false,
             "targetId": "1015-db48-a2fa-c7da"
+          },
+          {
+            "name": "Faction: Asuryani",
+            "id": "e63d-87b7-2607-7ecc",
+            "primary": false,
+            "targetId": "4378-1827-4988-be4e"
           }
         ],
         "costs": [
@@ -3068,52 +3074,8 @@
             ]
           },
           {
-            "name": "Brace of pistols",
-            "id": "703e-2631-17ca-b2d8",
-            "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "12\"",
-                "typeId": "9896-9419-16a1-92fc"
-              },
-              {
-                "name": "A",
-                "$text": "2",
-                "typeId": "3bb-c35f-f54-fb08"
-              },
-              {
-                "name": "BS",
-                "$text": "3+",
-                "typeId": "94d-8a98-cf90-183e"
-              },
-              {
-                "name": "S",
-                "$text": "3",
-                "typeId": "2229-f494-25db-c5d3"
-              },
-              {
-                "name": "AP",
-                "$text": "0",
-                "typeId": "9ead-8a10-520-de15"
-              },
-              {
-                "name": "D",
-                "$text": "1",
-                "typeId": "a354-c1c8-a745-f9e3"
-              },
-              {
-                "name": "Keywords",
-                "$text": "assault, pistol",
-                "typeId": "7f1b-8591-2fcf-d01c"
-              }
-            ]
-          },
-          {
             "name": "Close combat weapon",
-            "id": "e5ae-0297-1f5c-df2a",
+            "id": "16a2-4ca9-aca5-5b9e",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -3157,7 +3119,7 @@
           },
           {
             "name": "Twin shuriken catapult",
-            "id": "2d00-85f9-4cff-75d0",
+            "id": "ec4f-4c39-a4a5-bfd6",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -3195,6 +3157,50 @@
               {
                 "name": "Keywords",
                 "$text": "assault, twin-linked",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Brace of pistols",
+            "id": "a20f-0d55-17e0-248a",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "12\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "2",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "3+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "3",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "0",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "assault, pistol",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -3634,7 +3640,7 @@
                     "profiles": [
                       {
                         "name": "Dissonance cannon",
-                        "id": "1f09-967a-ba5b-a1cd",
+                        "id": "8f0d-5186-14e0-1e67",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -3824,7 +3830,7 @@
                     "profiles": [
                       {
                         "name": "Shuriken cannon",
-                        "id": "bca5-4e97-2075-3ddf",
+                        "id": "815b-b0ba-f6a3-bffa",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -3919,7 +3925,7 @@
                     "profiles": [
                       {
                         "name": "Splinter cannon",
-                        "id": "d8d7-d9ac-ae57-ce59",
+                        "id": "b611-6a88-0a06-fd44",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -4186,16 +4192,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Aeldari",
-            "id": "3ca3-aba5-2be8-5b86",
-            "primary": false,
-            "targetId": "1412-e3a1-6dee-4df5"
-          },
-          {
             "name": "Corsair Reaver Band",
             "id": "ce12-309d-3b1b-2045",
             "primary": false,
             "targetId": "c652-aee7-9024-1e8b"
+          },
+          {
+            "name": "Aeldari",
+            "id": "3ca3-aba5-2be8-5b86",
+            "primary": false,
+            "targetId": "1412-e3a1-6dee-4df5"
           },
           {
             "name": "Anhrathe",
@@ -4216,16 +4222,16 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Faction: Ynnari",
-            "id": "d8db-09fc-ec60-2a1e",
-            "primary": false,
-            "targetId": "9a21-190a-9d31-35d2"
-          },
-          {
             "name": "Faction: Asuryani",
             "id": "de94-9eda-e6cf-f053",
             "primary": false,
             "targetId": "4378-1827-4988-be4e"
+          },
+          {
+            "name": "Faction: Ynnari",
+            "id": "d8db-09fc-ec60-2a1e",
+            "primary": false,
+            "targetId": "9a21-190a-9d31-35d2"
           },
           {
             "name": "Faction: Drukhari",
@@ -4361,7 +4367,7 @@
           },
           {
             "name": "Close combat weapon",
-            "id": "27e3-0e2f-0ac4-9205",
+            "id": "f079-6a9d-a682-5bc4",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -4404,52 +4410,8 @@
             ]
           },
           {
-            "name": "Corsair firearm",
-            "id": "b0f5-be1a-f90c-962c",
-            "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "24\"",
-                "typeId": "9896-9419-16a1-92fc"
-              },
-              {
-                "name": "A",
-                "$text": "4",
-                "typeId": "3bb-c35f-f54-fb08"
-              },
-              {
-                "name": "BS",
-                "$text": "3+",
-                "typeId": "94d-8a98-cf90-183e"
-              },
-              {
-                "name": "S",
-                "$text": "4",
-                "typeId": "2229-f494-25db-c5d3"
-              },
-              {
-                "name": "AP",
-                "$text": "0",
-                "typeId": "9ead-8a10-520-de15"
-              },
-              {
-                "name": "D",
-                "$text": "1",
-                "typeId": "a354-c1c8-a745-f9e3"
-              },
-              {
-                "name": "Keywords",
-                "$text": "assault, lethal hits",
-                "typeId": "7f1b-8591-2fcf-d01c"
-              }
-            ]
-          },
-          {
             "name": "Brace of pistols",
-            "id": "f4d6-ac0a-8d08-7d16",
+            "id": "7df3-0c2f-5f46-de40",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -4487,6 +4449,50 @@
               {
                 "name": "Keywords",
                 "$text": "assault, pistol",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Corsair firearm",
+            "id": "8d88-0646-8b85-7353",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "24\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "4",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "3+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "4",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "0",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "assault, lethal hits",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -4823,52 +4829,8 @@
                     ],
                     "profiles": [
                       {
-                        "name": "Aeldari missile launcher - starshot",
-                        "id": "04c2-a337-c099-0d25",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {
-                            "name": "Range",
-                            "$text": "48\"",
-                            "typeId": "9896-9419-16a1-92fc"
-                          },
-                          {
-                            "name": "A",
-                            "$text": "1",
-                            "typeId": "3bb-c35f-f54-fb08"
-                          },
-                          {
-                            "name": "BS",
-                            "$text": "3+",
-                            "typeId": "94d-8a98-cf90-183e"
-                          },
-                          {
-                            "name": "S",
-                            "$text": "10",
-                            "typeId": "2229-f494-25db-c5d3"
-                          },
-                          {
-                            "name": "AP",
-                            "$text": "-2",
-                            "typeId": "9ead-8a10-520-de15"
-                          },
-                          {
-                            "name": "D",
-                            "$text": "D6",
-                            "typeId": "a354-c1c8-a745-f9e3"
-                          },
-                          {
-                            "name": "Keywords",
-                            "$text": "-",
-                            "typeId": "7f1b-8591-2fcf-d01c"
-                          }
-                        ]
-                      },
-                      {
                         "name": "Aeldari missile launcher - sunburst",
-                        "id": "ed31-ab1d-8e82-c724",
+                        "id": "89c0-682d-a18f-cdeb",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -4906,6 +4868,50 @@
                           {
                             "name": "Keywords",
                             "$text": "BLAST",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Aeldari missile launcher - starshot",
+                        "id": "fba2-8f73-4d11-5974",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "48\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "1",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "10",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "D6",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "-",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -4963,7 +4969,7 @@
                     "profiles": [
                       {
                         "name": "Blaster",
-                        "id": "60a3-bfd9-e831-5f26",
+                        "id": "59a7-03d8-be42-ecbc",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -5058,7 +5064,7 @@
                     "profiles": [
                       {
                         "name": "Dark lance",
-                        "id": "36d7-179c-4fd0-b2fd",
+                        "id": "be4e-7266-0a96-184a",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -5153,7 +5159,7 @@
                     "profiles": [
                       {
                         "name": "Flamer",
-                        "id": "3269-4af3-14f8-c646",
+                        "id": "785e-0f63-c588-a8e7",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -5248,7 +5254,7 @@
                     "profiles": [
                       {
                         "name": "Fusion gun",
-                        "id": "62a4-a4da-705c-10c5",
+                        "id": "53d3-289c-5feb-6eb7",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -5343,7 +5349,7 @@
                     "profiles": [
                       {
                         "name": "Shredder",
-                        "id": "6241-155b-e6e0-3dcb",
+                        "id": "4be5-e032-e280-04d1",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -5438,7 +5444,7 @@
                     "profiles": [
                       {
                         "name": "Shuriken cannon",
-                        "id": "1adf-39ae-b1ed-0a9f",
+                        "id": "a724-56e6-b135-6e26",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -5533,7 +5539,7 @@
                     "profiles": [
                       {
                         "name": "Splinter cannon",
-                        "id": "b4e9-c015-9a84-97df",
+                        "id": "8fff-51c8-2151-13d2",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -5731,7 +5737,7 @@
                     "profiles": [
                       {
                         "name": "Void sabre",
-                        "id": "0c25-6206-b36a-37b2",
+                        "id": "ef16-3b9a-935b-9afd",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -5841,7 +5847,7 @@
                 "profiles": [
                   {
                     "name": "Spar-glaive",
-                    "id": "cba5-646e-a266-6a25",
+                    "id": "31a7-9853-063d-e8ec",
                     "hidden": false,
                     "typeId": "8a40-4aaa-c780-9046",
                     "typeName": "Melee Weapons",
@@ -5898,10 +5904,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "e3c8-3aba-e476-61f6",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Jump Pack",
+            "id": "d62d-ac9d-e60e-6954",
+            "primary": false,
+            "targetId": "dda2-bb0a-215e-ad9c"
           },
           {
             "name": "Aeldari",
@@ -5910,28 +5916,28 @@
             "targetId": "1412-e3a1-6dee-4df5"
           },
           {
+            "name": "Infantry",
+            "id": "e3c8-3aba-e476-61f6",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Anhrathe",
             "id": "32f2-9e44-36e8-53cd",
             "primary": false,
             "targetId": "390a-27c4-082c-060e"
           },
           {
-            "name": "Jump Pack",
-            "id": "d62d-ac9d-e60e-6954",
+            "name": "Corsair Skyreavers",
+            "id": "91f2-d41e-d15b-4c53",
             "primary": false,
-            "targetId": "dda2-bb0a-215e-ad9c"
+            "targetId": "b191-ffd9-3563-0130"
           },
           {
             "name": "Grenades",
             "id": "760c-e005-a017-6126",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Corsair Skyreavers",
-            "id": "91f2-d41e-d15b-4c53",
-            "primary": false,
-            "targetId": "b191-ffd9-3563-0130"
           },
           {
             "name": "Fly",
@@ -5946,6 +5952,12 @@
             "targetId": "2225-11af-0dea-dcd3"
           },
           {
+            "name": "Faction: Drukhari",
+            "id": "3d20-b005-cb27-6fb6",
+            "primary": false,
+            "targetId": "1015-db48-a2fa-c7da"
+          },
+          {
             "name": "Faction: Asuryani",
             "id": "a0a6-3522-4f95-f835",
             "primary": false,
@@ -5956,19 +5968,13 @@
             "id": "f795-db9c-e2c0-b330",
             "primary": false,
             "targetId": "9a21-190a-9d31-35d2"
-          },
-          {
-            "name": "Faction: Drukhari",
-            "id": "3d20-b005-cb27-6fb6",
-            "primary": false,
-            "targetId": "1015-db48-a2fa-c7da"
           }
         ],
         "costs": [
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -6121,7 +6127,7 @@
           },
           {
             "name": "Blast pistol",
-            "id": "9617-5801-181e-4c36",
+            "id": "c374-e40e-4084-342a",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -6312,7 +6318,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 65
+                    "value": 70
                   },
                   {
                     "name": "Crusade Points",
@@ -6435,7 +6441,7 @@
                     "profiles": [
                       {
                         "name": "Shuriken pistol",
-                        "id": "d0ae-3848-82a3-a862",
+                        "id": "2673-b7c1-9811-e760",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -6479,7 +6485,7 @@
                       },
                       {
                         "name": "Corsair blade",
-                        "id": "78a8-382f-d095-c863",
+                        "id": "a61a-880d-2ef7-754f",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -6574,7 +6580,7 @@
                     "profiles": [
                       {
                         "name": "Blaster",
-                        "id": "b85f-268a-3059-b8a0",
+                        "id": "038c-7e1c-959e-c526",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -6618,7 +6624,7 @@
                       },
                       {
                         "name": "Close combat weapon",
-                        "id": "3750-aaaf-95ac-c610",
+                        "id": "2b0f-4bac-cc79-4d9f",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -6713,7 +6719,7 @@
                     "profiles": [
                       {
                         "name": "Flamer",
-                        "id": "459d-44cc-c6de-b294",
+                        "id": "0cd4-ab6a-b8ba-a31a",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -6757,7 +6763,7 @@
                       },
                       {
                         "name": "Close combat weapon",
-                        "id": "4583-ed2f-d0bd-cc88",
+                        "id": "445a-bd1e-7e15-4c57",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -6852,7 +6858,7 @@
                     "profiles": [
                       {
                         "name": "Fusion gun",
-                        "id": "c57c-e634-6979-976f",
+                        "id": "a780-4858-008c-7825",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -6896,7 +6902,7 @@
                       },
                       {
                         "name": "Close combat weapon",
-                        "id": "bc31-ebef-5822-58b1",
+                        "id": "dddc-07fa-5050-c555",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -6991,7 +6997,7 @@
                     "profiles": [
                       {
                         "name": "Shredder",
-                        "id": "a7d0-9cb1-8d38-461f",
+                        "id": "a0f4-5fad-4604-1c39",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -7035,7 +7041,7 @@
                       },
                       {
                         "name": "Close combat weapon",
-                        "id": "a47c-43f1-eb28-9cc7",
+                        "id": "0a97-d5e2-d07f-8071",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -7084,7 +7090,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Skyreaver Felarch; 4-9 Skyreavers\nLoadout: Every model is equipped with: shuriken pistol; Corsair blade.\nCosts: 5 models = 75 pts; 10 models = 140 pts"
+        "comment": "Composition: 1 Skyreaver Felarch; 4-9 Skyreavers\nLoadout: Every model is equipped with: shuriken pistol; Corsair blade.\nCosts: 5 models = 70 pts; 10 models = 140 pts"
       },
       {
         "name": "Corsair Voidreavers",
@@ -7100,22 +7106,10 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Infantry",
-            "id": "a128-c280-d490-f4c1",
+            "name": "Corsair Voidreavers",
+            "id": "613a-d918-7272-4a46",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Aeldari",
-            "id": "2f08-f5f0-c7e5-0dc5",
-            "primary": false,
-            "targetId": "1412-e3a1-6dee-4df5"
-          },
-          {
-            "name": "Grenades",
-            "id": "63db-8ddf-0d79-7c7c",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "51ca-09ca-a9ac-2dd1"
           },
           {
             "name": "Anhrathe",
@@ -7124,10 +7118,22 @@
             "targetId": "390a-27c4-082c-060e"
           },
           {
-            "name": "Corsair Voidreavers",
-            "id": "613a-d918-7272-4a46",
+            "name": "Grenades",
+            "id": "63db-8ddf-0d79-7c7c",
             "primary": false,
-            "targetId": "51ca-09ca-a9ac-2dd1"
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Aeldari",
+            "id": "2f08-f5f0-c7e5-0dc5",
+            "primary": false,
+            "targetId": "1412-e3a1-6dee-4df5"
+          },
+          {
+            "name": "Infantry",
+            "id": "a128-c280-d490-f4c1",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Allied Stub",
@@ -7142,16 +7148,16 @@
             "targetId": "4378-1827-4988-be4e"
           },
           {
-            "name": "Faction: Ynnari",
-            "id": "68e7-2199-340b-4d03",
-            "primary": false,
-            "targetId": "9a21-190a-9d31-35d2"
-          },
-          {
             "name": "Faction: Drukhari",
             "id": "546c-d770-67b2-b9cc",
             "primary": false,
             "targetId": "1015-db48-a2fa-c7da"
+          },
+          {
+            "name": "Faction: Ynnari",
+            "id": "68e7-2199-340b-4d03",
+            "primary": false,
+            "targetId": "9a21-190a-9d31-35d2"
           }
         ],
         "costs": [
@@ -7281,7 +7287,7 @@
           },
           {
             "name": "Close combat weapon",
-            "id": "c144-088e-4f79-8096",
+            "id": "fbe4-ce67-0443-67b3",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -7325,7 +7331,7 @@
           },
           {
             "name": "Power sword",
-            "id": "a6df-ca8a-ea56-9eee",
+            "id": "df5c-e980-25cc-d03f",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -7632,7 +7638,7 @@
                     "profiles": [
                       {
                         "name": "Shuriken pistol",
-                        "id": "716c-a3b5-1150-b984",
+                        "id": "d3fa-fda4-eb43-d18e",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -7727,7 +7733,7 @@
                     "profiles": [
                       {
                         "name": "Neuro disruptor",
-                        "id": "2f81-0af4-ab12-5586",
+                        "id": "72b3-44b1-9e6a-a4f0",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -7822,7 +7828,7 @@
                     "profiles": [
                       {
                         "name": "Shuriken rifle",
-                        "id": "669f-b9b6-3407-c694",
+                        "id": "41a9-3be3-354f-752e",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -7925,7 +7931,7 @@
                     "profiles": [
                       {
                         "name": "Blaster",
-                        "id": "3062-d3ac-9f25-d78a",
+                        "id": "66a8-5f69-46f9-2299",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -8020,7 +8026,7 @@
                     "profiles": [
                       {
                         "name": "Shredder",
-                        "id": "65ab-4b32-e955-7a40",
+                        "id": "ba46-3008-fff2-2b95",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -8142,7 +8148,7 @@
                     "profiles": [
                       {
                         "name": "Shuriken rifle",
-                        "id": "c951-916d-4be2-0861",
+                        "id": "7fbc-3483-22f4-46b8",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -8237,7 +8243,7 @@
                     "profiles": [
                       {
                         "name": "Shuriken cannon",
-                        "id": "a197-c4a1-f918-37d2",
+                        "id": "5022-4e76-4886-7058",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -8332,7 +8338,7 @@
                     "profiles": [
                       {
                         "name": "Wraithcannon",
-                        "id": "7cb2-7b3e-7531-280e",
+                        "id": "dac7-645b-b37a-abac",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -8432,7 +8438,7 @@
                 "profiles": [
                   {
                     "name": "Shuriken rifle",
-                    "id": "a898-aaf2-a957-32fd",
+                    "id": "f509-b3ff-8ebd-e003",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
@@ -8489,16 +8495,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Aeldari",
-            "id": "8f62-db06-319d-0472",
+            "name": "Psyker",
+            "id": "5cbe-9758-9705-e08c",
             "primary": false,
-            "targetId": "1412-e3a1-6dee-4df5"
-          },
-          {
-            "name": "Grenades",
-            "id": "6cf8-80f9-3ece-fa98",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Anhrathe",
@@ -8507,16 +8507,16 @@
             "targetId": "390a-27c4-082c-060e"
           },
           {
-            "name": "Corsair Voidscarred",
-            "id": "1416-47af-a63d-530a",
+            "name": "Grenades",
+            "id": "6cf8-80f9-3ece-fa98",
             "primary": false,
-            "targetId": "e8e6-a605-0971-29cb"
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Psyker",
-            "id": "5cbe-9758-9705-e08c",
+            "name": "Aeldari",
+            "id": "8f62-db06-319d-0472",
             "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
+            "targetId": "1412-e3a1-6dee-4df5"
           },
           {
             "name": "Infantry",
@@ -8525,16 +8525,22 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
+            "name": "Corsair Voidscarred",
+            "id": "1416-47af-a63d-530a",
+            "primary": false,
+            "targetId": "e8e6-a605-0971-29cb"
+          },
+          {
             "name": "Allied Stub",
             "id": "32ca-d50a-2942-1613",
             "primary": false,
             "targetId": "2225-11af-0dea-dcd3"
           },
           {
-            "name": "Faction: Asuryani",
-            "id": "264c-956a-d381-5f71",
+            "name": "Faction: Drukhari",
+            "id": "08ec-991c-17d8-0f61",
             "primary": false,
-            "targetId": "4378-1827-4988-be4e"
+            "targetId": "1015-db48-a2fa-c7da"
           },
           {
             "name": "Faction: Ynnari",
@@ -8543,10 +8549,10 @@
             "targetId": "9a21-190a-9d31-35d2"
           },
           {
-            "name": "Faction: Drukhari",
-            "id": "08ec-991c-17d8-0f61",
+            "name": "Faction: Asuryani",
+            "id": "264c-956a-d381-5f71",
             "primary": false,
-            "targetId": "1015-db48-a2fa-c7da"
+            "targetId": "4378-1827-4988-be4e"
           }
         ],
         "costs": [
@@ -8703,96 +8709,8 @@
             ]
           },
           {
-            "name": "Executioner",
-            "id": "f0d9-b2b4-3691-0763",
-            "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "18\"",
-                "typeId": "9896-9419-16a1-92fc"
-              },
-              {
-                "name": "A",
-                "$text": "3",
-                "typeId": "3bb-c35f-f54-fb08"
-              },
-              {
-                "name": "BS",
-                "$text": "3+",
-                "typeId": "94d-8a98-cf90-183e"
-              },
-              {
-                "name": "S",
-                "$text": "6",
-                "typeId": "2229-f494-25db-c5d3"
-              },
-              {
-                "name": "AP",
-                "$text": "-2",
-                "typeId": "9ead-8a10-520-de15"
-              },
-              {
-                "name": "D",
-                "$text": "D3",
-                "typeId": "a354-c1c8-a745-f9e3"
-              },
-              {
-                "name": "Keywords",
-                "$text": "anti-infantry 2+, psychic",
-                "typeId": "7f1b-8591-2fcf-d01c"
-              }
-            ]
-          },
-          {
-            "name": "Close combat weapon",
-            "id": "7de9-b10d-226f-fc0d",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "3",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "3+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "3",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "0",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "1",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "-",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
             "name": "Witch staff",
-            "id": "cc63-e7ce-ba44-da2d",
+            "id": "4e94-8d01-b30d-6df6",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -8835,8 +8753,96 @@
             ]
           },
           {
+            "name": "Close combat weapon",
+            "id": "f96f-1cf2-a7ed-8b65",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "3",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "3+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "3",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "0",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "-",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          },
+          {
+            "name": "Executioner",
+            "id": "84ea-de5a-b664-6a7f",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "18\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "3",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "3+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "6",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "-2",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "D3",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "anti-infantry 2+, psychic",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
             "name": "Paired Hekatarii blades",
-            "id": "e022-656f-b631-e171",
+            "id": "9332-1851-5c24-695c",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -9006,7 +9012,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 70
+                    "value": 55
                   },
                   {
                     "name": "Crusade Points",
@@ -9129,7 +9135,7 @@
                     "profiles": [
                       {
                         "name": "Shuriken pistol",
-                        "id": "eaa0-47d1-9e79-180f",
+                        "id": "e3e9-f22d-3065-2d59",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -9224,7 +9230,7 @@
                     "profiles": [
                       {
                         "name": "Neuro disruptor",
-                        "id": "0322-50db-3b09-1cfe",
+                        "id": "051a-8102-4324-7477",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -9319,7 +9325,7 @@
                     "profiles": [
                       {
                         "name": "Shuriken rifle",
-                        "id": "9ad3-ea73-8783-b988",
+                        "id": "796c-bab8-dc8e-38d4",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -9422,7 +9428,7 @@
                     "profiles": [
                       {
                         "name": "Blaster",
-                        "id": "312d-761f-4f5b-4b41",
+                        "id": "f763-bb08-a3bb-f772",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -9517,7 +9523,7 @@
                     "profiles": [
                       {
                         "name": "Shredder",
-                        "id": "a345-318e-e25b-507e",
+                        "id": "27af-54ac-3485-da76",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -9639,7 +9645,7 @@
                     "profiles": [
                       {
                         "name": "Shuriken rifle",
-                        "id": "0371-2ca1-16f1-593b",
+                        "id": "e26e-5139-bfe4-b72a",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -9734,7 +9740,7 @@
                     "profiles": [
                       {
                         "name": "Shuriken cannon",
-                        "id": "fbef-1ee5-f8e3-afdd",
+                        "id": "58c6-25bb-4b0c-1383",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -9829,7 +9835,7 @@
                     "profiles": [
                       {
                         "name": "Wraithcannon",
-                        "id": "fb0f-41f2-91b8-524b",
+                        "id": "44b8-9714-1230-7243",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -9951,7 +9957,7 @@
                     "profiles": [
                       {
                         "name": "Shuriken rifle",
-                        "id": "b14b-21c8-fec5-8af9",
+                        "id": "b5b3-85a3-8916-14d2",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -10046,7 +10052,7 @@
                     "profiles": [
                       {
                         "name": "Long rifle",
-                        "id": "95ef-abf7-779a-0ae4",
+                        "id": "14d3-1f49-c7ec-18a4",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -10168,7 +10174,7 @@
                     "profiles": [
                       {
                         "name": "Power sword",
-                        "id": "ed0b-3e59-861e-538c",
+                        "id": "bf78-c24c-e66a-2149",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -10263,7 +10269,7 @@
                     "profiles": [
                       {
                         "name": "Fusion pistol",
-                        "id": "9dae-05d5-56e6-930b",
+                        "id": "1b35-14c2-b804-d03d",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -10363,7 +10369,7 @@
                 "profiles": [
                   {
                     "name": "Shuriken rifle",
-                    "id": "91a3-31d2-69c2-6127",
+                    "id": "9499-49db-d1e6-f98b",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
@@ -10530,7 +10536,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Voidscarred Felarch; 4-9 Corsair Voidscarred; 0-1 Shade Runner; 0-1 Soul Weaver; 0-1 Way Seeker\nLoadout: Every Corsair Voidscarred and Voidscarred Felarch is equipped with: shuriken pistol; power sword; close combat weapon. A Shade Runner is equipped with: shuriken pistol; close combat weapon; paired Hekatarii blades. A Soul Weaver is equipped with: shuriken pistol; power sword; close combat weapon; channeller stones. A Way Seeker is equipped with: shuriken pistol; Executioner; close combat weapon; witch staff.\nCosts: 5 models = 70 pts; 6-10 models = 140 pts"
+        "comment": "Composition: 1 Voidscarred Felarch; 4-9 Corsair Voidscarred; 0-1 Shade Runner; 0-1 Soul Weaver; 0-1 Way Seeker\nLoadout: Every Corsair Voidscarred and Voidscarred Felarch is equipped with: shuriken pistol; power sword; close combat weapon. A Shade Runner is equipped with: shuriken pistol; close combat weapon; paired Hekatarii blades. A Soul Weaver is equipped with: shuriken pistol; power sword; close combat weapon; channeller stones. A Way Seeker is equipped with: shuriken pistol; Executioner; close combat weapon; witch staff.\nCosts: 5 models = 70 pts; 6-10 models = 125 pts"
       },
       {
         "name": "Court of the Archon [Legends]",
@@ -10539,12 +10545,6 @@
         "import": true,
         "type": "unit",
         "categoryLinks": [
-          {
-            "name": "Court of the Archon",
-            "id": "a333-f963-e26f-79ef",
-            "primary": false,
-            "targetId": "f9fb-98db-4d43-1fb5"
-          },
           {
             "name": "Aeldari",
             "id": "8fdd-157b-69d2-cfca",
@@ -10556,6 +10556,12 @@
             "id": "12e5-f41d-c1c6-74da",
             "primary": false,
             "targetId": "52f2-a87c-7a38-f40e"
+          },
+          {
+            "name": "Court of the Archon",
+            "id": "a333-f963-e26f-79ef",
+            "primary": false,
+            "targetId": "f9fb-98db-4d43-1fb5"
           },
           {
             "name": "Infantry",
@@ -11073,24 +11079,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Haemonculus Covens",
-            "id": "d8f0-42af-2bf6-225f",
-            "primary": false,
-            "targetId": "d5fe-512a-adde-9159"
-          },
-          {
-            "name": "Fly",
-            "id": "34e2-92b0-0b60-9643",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Monster",
-            "id": "acf5-8801-6021-2f50",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
             "name": "Aeldari",
             "id": "56a9-99d9-966f-b878",
             "primary": false,
@@ -11101,6 +11089,24 @@
             "id": "5e93-814b-b038-8c25",
             "primary": false,
             "targetId": "1619-b3a7-9592-d20a"
+          },
+          {
+            "name": "Fly",
+            "id": "34e2-92b0-0b60-9643",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Haemonculus Covens",
+            "id": "d8f0-42af-2bf6-225f",
+            "primary": false,
+            "targetId": "d5fe-512a-adde-9159"
+          },
+          {
+            "name": "Monster",
+            "id": "acf5-8801-6021-2f50",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Faction: Drukhari",
@@ -11663,7 +11669,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -11799,52 +11805,8 @@
             ]
           },
           {
-            "name": "Shrieker cannon",
-            "id": "b72c-e7a9-17e1-4351",
-            "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "24\"",
-                "typeId": "9896-9419-16a1-92fc"
-              },
-              {
-                "name": "A",
-                "$text": "3",
-                "typeId": "3bb-c35f-f54-fb08"
-              },
-              {
-                "name": "BS",
-                "$text": "2+",
-                "typeId": "94d-8a98-cf90-183e"
-              },
-              {
-                "name": "S",
-                "$text": "6",
-                "typeId": "2229-f494-25db-c5d3"
-              },
-              {
-                "name": "AP",
-                "$text": "-2",
-                "typeId": "9ead-8a10-520-de15"
-              },
-              {
-                "name": "D",
-                "$text": "2",
-                "typeId": "a354-c1c8-a745-f9e3"
-              },
-              {
-                "name": "Keywords",
-                "$text": "-",
-                "typeId": "7f1b-8591-2fcf-d01c"
-              }
-            ]
-          },
-          {
             "name": "Jester's blade",
-            "id": "cfcd-ab78-3fb0-7304",
+            "id": "b2b0-19a7-8dd6-1ac0",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -11883,6 +11845,50 @@
                 "name": "Keywords",
                 "$text": "-",
                 "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          },
+          {
+            "name": "Shrieker cannon",
+            "id": "b58b-c72e-6d11-b452",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "24\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "3",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "2+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "6",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "-2",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "2",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "-",
+                "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
           }
@@ -11963,7 +11969,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Death Jester\nLoadout: This model is equipped with: shrieker cannon; Jester's blade; flip belt.\nCosts: 1 model = 65 pts\nELIGIBLE_ENH:4b3a-dac3-6e9c-d0a0,fdfd-fcef-617f-3434,8a13-be05-521c-fab1"
+        "comment": "Composition: 1 Death Jester\nLoadout: This model is equipped with: shrieker cannon; Jester's blade; flip belt.\nCosts: 1 model = 60 pts\nELIGIBLE_ENH:4b3a-dac3-6e9c-d0a0,fdfd-fcef-617f-3434,8a13-be05-521c-fab1"
       },
       {
         "name": "Drazhar",
@@ -11985,12 +11991,6 @@
             "targetId": "18f3-e774-3b4d-5e2c"
           },
           {
-            "name": "Aeldari",
-            "id": "4e8a-6638-cddf-03c2",
-            "primary": false,
-            "targetId": "1412-e3a1-6dee-4df5"
-          },
-          {
             "name": "Infantry",
             "id": "c4f3-4040-f05d-0fbf",
             "primary": false,
@@ -12001,6 +12001,12 @@
             "id": "b783-1329-0481-0154",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Aeldari",
+            "id": "4e8a-6638-cddf-03c2",
+            "primary": false,
+            "targetId": "1412-e3a1-6dee-4df5"
           },
           {
             "name": "Blades for Hire",
@@ -12317,10 +12323,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Grotesques",
-            "id": "0333-4b70-a21f-4f7d",
+            "name": "Aeldari",
+            "id": "168a-99fb-8bb5-f697",
             "primary": false,
-            "targetId": "121b-a7d9-6089-6835"
+            "targetId": "1412-e3a1-6dee-4df5"
           },
           {
             "name": "Haemonculus Covens",
@@ -12329,16 +12335,16 @@
             "targetId": "d5fe-512a-adde-9159"
           },
           {
+            "name": "Grotesques",
+            "id": "0333-4b70-a21f-4f7d",
+            "primary": false,
+            "targetId": "121b-a7d9-6089-6835"
+          },
+          {
             "name": "Infantry",
             "id": "38eb-c07c-7260-0d11",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Aeldari",
-            "id": "168a-99fb-8bb5-f697",
-            "primary": false,
-            "targetId": "1412-e3a1-6dee-4df5"
           },
           {
             "name": "Faction: Drukhari",
@@ -12828,18 +12834,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Haemonculus Covens",
-            "id": "be72-066a-9f46-2ac5",
-            "primary": false,
-            "targetId": "d5fe-512a-adde-9159"
-          },
-          {
-            "name": "Infantry",
-            "id": "f507-4b9d-25d9-cf0e",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Haemonculus",
             "id": "52fb-2c97-308c-f6d3",
             "primary": false,
@@ -12850,6 +12844,18 @@
             "id": "0a20-4487-2af5-945f",
             "primary": false,
             "targetId": "1412-e3a1-6dee-4df5"
+          },
+          {
+            "name": "Haemonculus Covens",
+            "id": "be72-066a-9f46-2ac5",
+            "primary": false,
+            "targetId": "d5fe-512a-adde-9159"
+          },
+          {
+            "name": "Infantry",
+            "id": "f507-4b9d-25d9-cf0e",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Drukhari",
@@ -13195,12 +13201,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "5cf3-774b-bea8-6aaf",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Kabal",
             "id": "e98e-0c08-bc37-c4a8",
             "primary": false,
@@ -13223,6 +13223,12 @@
             "id": "e159-cb08-1061-b96f",
             "primary": false,
             "targetId": "1412-e3a1-6dee-4df5"
+          },
+          {
+            "name": "Infantry",
+            "id": "5cf3-774b-bea8-6aaf",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Drukhari",
@@ -15039,16 +15045,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Fly",
-            "id": "65c1-3739-643c-6645",
+            "name": "Aeldari",
+            "id": "3510-d3b9-2b2f-5c15",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Mounted",
-            "id": "42d5-b30f-fc3f-3eed",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
+            "targetId": "1412-e3a1-6dee-4df5"
           },
           {
             "name": "Hellions",
@@ -15063,10 +15063,16 @@
             "targetId": "08a8-9b64-42f4-15cb"
           },
           {
-            "name": "Aeldari",
-            "id": "3510-d3b9-2b2f-5c15",
+            "name": "Fly",
+            "id": "65c1-3739-643c-6645",
             "primary": false,
-            "targetId": "1412-e3a1-6dee-4df5"
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Mounted",
+            "id": "42d5-b30f-fc3f-3eed",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Faction: Drukhari",
@@ -16053,16 +16059,16 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Aeldari",
-            "id": "3dbe-b265-c77a-a990",
-            "primary": false,
-            "targetId": "1412-e3a1-6dee-4df5"
-          },
-          {
             "name": "Blades for Hire",
             "id": "1c0b-4570-ef2f-47e3",
             "primary": false,
             "targetId": "c2fb-f16b-d183-0717"
+          },
+          {
+            "name": "Aeldari",
+            "id": "3dbe-b265-c77a-a990",
+            "primary": false,
+            "targetId": "1412-e3a1-6dee-4df5"
           },
           {
             "name": "Incubi",
@@ -16803,16 +16809,10 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Kabalite Warriors",
-            "id": "d53c-460e-2eca-53fc",
+            "name": "Infantry",
+            "id": "561a-376d-7d5b-b352",
             "primary": false,
-            "targetId": "271e-34c6-bf32-8317"
-          },
-          {
-            "name": "Aeldari",
-            "id": "7acc-8767-2eac-bcc4",
-            "primary": false,
-            "targetId": "1412-e3a1-6dee-4df5"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Kabal",
@@ -16821,10 +16821,16 @@
             "targetId": "52f2-a87c-7a38-f40e"
           },
           {
-            "name": "Infantry",
-            "id": "561a-376d-7d5b-b352",
+            "name": "Aeldari",
+            "id": "7acc-8767-2eac-bcc4",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "1412-e3a1-6dee-4df5"
+          },
+          {
+            "name": "Kabalite Warriors",
+            "id": "d53c-460e-2eca-53fc",
+            "primary": false,
+            "targetId": "271e-34c6-bf32-8317"
           },
           {
             "name": "Faction: Drukhari",
@@ -18112,6 +18118,30 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Kharseth",
+            "id": "0917-6aff-613f-19e6",
+            "primary": false,
+            "targetId": "09e9-5db0-db75-8199"
+          },
+          {
+            "name": "Anhrathe",
+            "id": "81ba-290f-6514-bf4d",
+            "primary": false,
+            "targetId": "390a-27c4-082c-060e"
+          },
+          {
+            "name": "Psyker",
+            "id": "247f-093c-9779-be9f",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
+            "name": "Character",
+            "id": "30a8-55ea-fc31-abfc",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Aeldari",
             "id": "8f80-5976-a54c-0a2a",
             "primary": false,
@@ -18124,46 +18154,22 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Character",
-            "id": "30a8-55ea-fc31-abfc",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Psyker",
-            "id": "247f-093c-9779-be9f",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
-            "name": "Anhrathe",
-            "id": "81ba-290f-6514-bf4d",
-            "primary": false,
-            "targetId": "390a-27c4-082c-060e"
-          },
-          {
-            "name": "Kharseth",
-            "id": "0917-6aff-613f-19e6",
-            "primary": false,
-            "targetId": "09e9-5db0-db75-8199"
-          },
-          {
             "name": "Allied Stub",
             "id": "b185-8cae-daf4-ac8d",
             "primary": false,
             "targetId": "2225-11af-0dea-dcd3"
           },
           {
-            "name": "Faction: Drukhari",
-            "id": "f580-0dc0-9d14-8f3b",
-            "primary": false,
-            "targetId": "1015-db48-a2fa-c7da"
-          },
-          {
             "name": "Faction: Asuryani",
             "id": "9887-6639-c08d-88b8",
             "primary": false,
             "targetId": "4378-1827-4988-be4e"
+          },
+          {
+            "name": "Faction: Drukhari",
+            "id": "f580-0dc0-9d14-8f3b",
+            "primary": false,
+            "targetId": "1015-db48-a2fa-c7da"
           }
         ],
         "costs": [
@@ -18495,12 +18501,6 @@
             "targetId": "1412-e3a1-6dee-4df5"
           },
           {
-            "name": "Character",
-            "id": "a3ae-71d6-2107-54db",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
             "name": "Kabal",
             "id": "3aa5-2fca-bc56-93c4",
             "primary": false,
@@ -18511,6 +18511,12 @@
             "id": "c170-5108-3d6c-a7a6",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Character",
+            "id": "a3ae-71d6-2107-54db",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Lady Malys",
@@ -18865,24 +18871,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Lelith Hesperax",
-            "id": "fba2-6fc9-7713-5df6",
-            "primary": false,
-            "targetId": "bb87-88a2-b6c0-3e4c"
-          },
-          {
-            "name": "Succubus",
-            "id": "bdcf-7783-d191-6e42",
-            "primary": false,
-            "targetId": "85e7-efb9-21ae-6f79"
-          },
-          {
-            "name": "Infantry",
-            "id": "7fae-9853-218c-19e8",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Wych Cult",
             "id": "a07c-1225-d2e4-017c",
             "primary": false,
@@ -18895,10 +18883,28 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Infantry",
+            "id": "7fae-9853-218c-19e8",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Aeldari",
             "id": "609b-70d7-0bec-4c62",
             "primary": false,
             "targetId": "1412-e3a1-6dee-4df5"
+          },
+          {
+            "name": "Lelith Hesperax",
+            "id": "fba2-6fc9-7713-5df6",
+            "primary": false,
+            "targetId": "bb87-88a2-b6c0-3e4c"
+          },
+          {
+            "name": "Succubus",
+            "id": "bdcf-7783-d191-6e42",
+            "primary": false,
+            "targetId": "85e7-efb9-21ae-6f79"
           },
           {
             "name": "Faction: Drukhari",
@@ -19178,10 +19184,10 @@
             "targetId": "1412-e3a1-6dee-4df5"
           },
           {
-            "name": "Blades for Hire",
-            "id": "c723-c409-f884-0247",
-            "primary": false,
-            "targetId": "c2fb-f16b-d183-0717"
+            "name": "Infantry",
+            "id": "526f-a91b-16c1-706c",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Mandrakes",
@@ -19190,10 +19196,10 @@
             "targetId": "b8d8-5f0b-86ba-fcfa"
           },
           {
-            "name": "Infantry",
-            "id": "526f-a91b-16c1-706c",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Blades for Hire",
+            "id": "c723-c409-f884-0247",
+            "primary": false,
+            "targetId": "c2fb-f16b-d183-0717"
           },
           {
             "name": "Faction: Drukhari",
@@ -19648,10 +19654,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "1434-456e-2673-b318",
+            "name": "Prince Yriel",
+            "id": "7b4d-405a-93ba-c50d",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "ac9f-c86f-0dc9-af9b"
           },
           {
             "name": "Anhrathe",
@@ -19660,16 +19666,10 @@
             "targetId": "390a-27c4-082c-060e"
           },
           {
-            "name": "Prince Yriel",
-            "id": "7b4d-405a-93ba-c50d",
+            "name": "Character",
+            "id": "1434-456e-2673-b318",
             "primary": false,
-            "targetId": "ac9f-c86f-0dc9-af9b"
-          },
-          {
-            "name": "Infantry",
-            "id": "9f96-d32a-b59e-7440",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Aeldari",
@@ -19678,22 +19678,28 @@
             "targetId": "1412-e3a1-6dee-4df5"
           },
           {
+            "name": "Infantry",
+            "id": "9f96-d32a-b59e-7440",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Allied Stub",
             "id": "457d-6ee0-6c55-1503",
             "primary": false,
             "targetId": "2225-11af-0dea-dcd3"
           },
           {
-            "name": "Faction: Drukhari",
-            "id": "394c-4cc4-bbef-7006",
-            "primary": false,
-            "targetId": "1015-db48-a2fa-c7da"
-          },
-          {
             "name": "Faction: Asuryani",
             "id": "cf68-c189-e96f-a1a2",
             "primary": false,
             "targetId": "4378-1827-4988-be4e"
+          },
+          {
+            "name": "Faction: Drukhari",
+            "id": "394c-4cc4-bbef-7006",
+            "primary": false,
+            "targetId": "1015-db48-a2fa-c7da"
           }
         ],
         "costs": [
@@ -19822,46 +19828,46 @@
             ]
           },
           {
-            "name": "Spear of Twilight",
-            "id": "ea94-3e38-7c52-ca9c",
+            "name": "Eye of Wrath",
+            "id": "da6a-456c-b8c1-d8c2",
             "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
             "characteristics": [
               {
                 "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
+                "$text": "6\"",
+                "typeId": "9896-9419-16a1-92fc"
               },
               {
                 "name": "A",
-                "$text": "5",
-                "typeId": "2337-daa1-6682-b110"
+                "$text": "3",
+                "typeId": "3bb-c35f-f54-fb08"
               },
               {
-                "name": "WS",
+                "name": "BS",
                 "$text": "2+",
-                "typeId": "95d1-95f-45b4-11d6"
+                "typeId": "94d-8a98-cf90-183e"
               },
               {
                 "name": "S",
-                "$text": "7",
-                "typeId": "ab33-d393-96ce-ccba"
+                "$text": "6",
+                "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "-3",
-                "typeId": "41a0-1301-112a-e2f2"
+                "$text": "-2",
+                "typeId": "9ead-8a10-520-de15"
               },
               {
                 "name": "D",
-                "$text": "3",
-                "typeId": "3254-9fe6-d824-513e"
+                "$text": "2",
+                "typeId": "a354-c1c8-a745-f9e3"
               },
               {
                 "name": "Keywords",
-                "$text": "lance",
-                "typeId": "893f-9000-ccf7-648e"
+                "$text": "assault, pistol",
+                "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
           },
@@ -19910,46 +19916,46 @@
             ]
           },
           {
-            "name": "Eye of Wrath",
-            "id": "78bc-1073-161d-0ac2",
+            "name": "Spear of Twilight",
+            "id": "6870-f9ea-c01b-e906",
             "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
             "characteristics": [
               {
                 "name": "Range",
-                "$text": "6\"",
-                "typeId": "9896-9419-16a1-92fc"
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
               },
               {
                 "name": "A",
-                "$text": "3",
-                "typeId": "3bb-c35f-f54-fb08"
+                "$text": "5",
+                "typeId": "2337-daa1-6682-b110"
               },
               {
-                "name": "BS",
+                "name": "WS",
                 "$text": "2+",
-                "typeId": "94d-8a98-cf90-183e"
+                "typeId": "95d1-95f-45b4-11d6"
               },
               {
                 "name": "S",
-                "$text": "6",
-                "typeId": "2229-f494-25db-c5d3"
+                "$text": "7",
+                "typeId": "ab33-d393-96ce-ccba"
               },
               {
                 "name": "AP",
-                "$text": "-2",
-                "typeId": "9ead-8a10-520-de15"
+                "$text": "-3",
+                "typeId": "41a0-1301-112a-e2f2"
               },
               {
                 "name": "D",
-                "$text": "2",
-                "typeId": "a354-c1c8-a745-f9e3"
+                "$text": "3",
+                "typeId": "3254-9fe6-d824-513e"
               },
               {
                 "name": "Keywords",
-                "$text": "assault, pistol",
-                "typeId": "7f1b-8591-2fcf-d01c"
+                "$text": "lance",
+                "typeId": "893f-9000-ccf7-648e"
               }
             ]
           }
@@ -20017,9 +20023,9 @@
           },
           {
             "name": "Strategic Commander",
-            "id": "65b4-18e2-aabf-abaa",
+            "id": "3eef-221e-7bf7-0f4e",
             "hidden": false,
-            "targetId": "840a-01a7-4b74-d2c6",
+            "targetId": "49a9-425c-cef9-287a",
             "type": "rule"
           },
           {
@@ -20064,24 +20070,6 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Frame",
-            "id": "651c-39f3-c961-de36",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Fly",
-            "id": "a66c-87b5-6d4f-9f23",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Transport",
-            "id": "d6fc-e31a-2813-81e3",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
             "name": "Vehicle",
             "id": "77aa-cc6b-cd19-db27",
             "primary": false,
@@ -20098,6 +20086,24 @@
             "id": "3b28-3fed-94f5-23d9",
             "primary": false,
             "targetId": "1412-e3a1-6dee-4df5"
+          },
+          {
+            "name": "Frame",
+            "id": "651c-39f3-c961-de36",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Fly",
+            "id": "a66c-87b5-6d4f-9f23",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Transport",
+            "id": "d6fc-e31a-2813-81e3",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Faction: Drukhari",
@@ -20672,28 +20678,22 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Kabal",
-            "id": "8cc5-2b61-615d-5ae8",
-            "primary": false,
-            "targetId": "52f2-a87c-7a38-f40e"
-          },
-          {
             "name": "Vehicle",
             "id": "b6a2-e979-757d-d33e",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Ravager",
-            "id": "3913-a5fc-2ab8-4567",
+            "name": "Kabal",
+            "id": "8cc5-2b61-615d-5ae8",
             "primary": false,
-            "targetId": "1fe4-0b11-cde3-c12f"
+            "targetId": "52f2-a87c-7a38-f40e"
           },
           {
-            "name": "Aeldari",
-            "id": "ae84-afc1-d0b0-be55",
+            "name": "Fly",
+            "id": "b835-74b5-a808-a977",
             "primary": false,
-            "targetId": "1412-e3a1-6dee-4df5"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Frame",
@@ -20702,10 +20702,16 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Fly",
-            "id": "b835-74b5-a808-a977",
+            "name": "Aeldari",
+            "id": "ae84-afc1-d0b0-be55",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "1412-e3a1-6dee-4df5"
+          },
+          {
+            "name": "Ravager",
+            "id": "3913-a5fc-2ab8-4567",
+            "primary": false,
+            "targetId": "1fe4-0b11-cde3-c12f"
           },
           {
             "name": "Faction: Drukhari",
@@ -21100,10 +21106,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Raven Strike Fighter",
-            "id": "dd81-6651-9f09-3903",
+            "name": "Aircraft",
+            "id": "0c88-73a7-9222-e762",
             "primary": false,
-            "targetId": "923f-0375-37b6-d6d2"
+            "targetId": "63f1-e6e8-f6f6-a4f0"
           },
           {
             "name": "Aeldari",
@@ -21112,10 +21118,10 @@
             "targetId": "1412-e3a1-6dee-4df5"
           },
           {
-            "name": "Aircraft",
-            "id": "0c88-73a7-9222-e762",
+            "name": "Raven Strike Fighter",
+            "id": "dd81-6651-9f09-3903",
             "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
+            "targetId": "923f-0375-37b6-d6d2"
           },
           {
             "name": "Vehicle",
@@ -21463,22 +21469,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "523c-9647-d4bd-5d5e",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Fly",
             "id": "070c-41a4-bd85-af3b",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Aircraft",
-            "id": "4a44-ef21-e0ed-ee2e",
-            "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
+            "name": "Vehicle",
+            "id": "523c-9647-d4bd-5d5e",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Aeldari",
@@ -21491,6 +21491,12 @@
             "id": "76c3-f353-d0f1-c180",
             "primary": false,
             "targetId": "ebaa-04cc-b716-2267"
+          },
+          {
+            "name": "Aircraft",
+            "id": "4a44-ef21-e0ed-ee2e",
+            "primary": false,
+            "targetId": "63f1-e6e8-f6f6-a4f0"
           },
           {
             "name": "Faction: Drukhari",
@@ -22297,22 +22303,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Reaper",
-            "id": "0e5c-3946-f45b-7677",
-            "primary": false,
-            "targetId": "97f5-7a17-0ab3-97a4"
-          },
-          {
             "name": "Aeldari",
             "id": "1915-4412-ffef-24f0",
             "primary": false,
             "targetId": "1412-e3a1-6dee-4df5"
           },
           {
-            "name": "Fly",
-            "id": "1bfc-6f0b-d535-b916",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "name": "Vehicle",
+            "id": "016c-3639-3fe6-11a4",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Kabal",
@@ -22321,10 +22321,16 @@
             "targetId": "52f2-a87c-7a38-f40e"
           },
           {
-            "name": "Vehicle",
-            "id": "016c-3639-3fe6-11a4",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Fly",
+            "id": "1bfc-6f0b-d535-b916",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Reaper",
+            "id": "0e5c-3946-f45b-7677",
+            "primary": false,
+            "targetId": "97f5-7a17-0ab3-97a4"
           },
           {
             "name": "Faction: Drukhari",
@@ -22718,24 +22724,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Mounted",
-            "id": "406f-b427-4c70-0ab2",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
-            "name": "Fly",
-            "id": "2d22-5026-f9ba-dc4a",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Wych Cult",
-            "id": "1a62-fda7-dc87-4af5",
-            "primary": false,
-            "targetId": "08a8-9b64-42f4-15cb"
-          },
-          {
             "name": "Reavers",
             "id": "f956-a6c1-9412-c278",
             "primary": false,
@@ -22746,6 +22734,24 @@
             "id": "874f-f645-54e6-0ab6",
             "primary": false,
             "targetId": "1412-e3a1-6dee-4df5"
+          },
+          {
+            "name": "Fly",
+            "id": "2d22-5026-f9ba-dc4a",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Mounted",
+            "id": "406f-b427-4c70-0ab2",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
+            "name": "Wych Cult",
+            "id": "1a62-fda7-dc87-4af5",
+            "primary": false,
+            "targetId": "08a8-9b64-42f4-15cb"
           },
           {
             "name": "Faction: Drukhari",
@@ -23567,28 +23573,22 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Scourges with Heavy Weapons",
-            "id": "07d2-e4b3-e770-8169",
+            "name": "Blades for Hire",
+            "id": "1a72-4932-3bee-e8c6",
             "primary": false,
-            "targetId": "44e7-6130-ca9f-037c"
-          },
-          {
-            "name": "Scourges",
-            "id": "c363-0312-28f6-9b53",
-            "primary": false,
-            "targetId": "c8ee-896c-1768-ea28"
-          },
-          {
-            "name": "Aeldari",
-            "id": "35e8-8b40-79b5-7f27",
-            "primary": false,
-            "targetId": "1412-e3a1-6dee-4df5"
+            "targetId": "c2fb-f16b-d183-0717"
           },
           {
             "name": "Jump Pack",
             "id": "786e-38cd-c618-bb69",
             "primary": false,
             "targetId": "dda2-bb0a-215e-ad9c"
+          },
+          {
+            "name": "Aeldari",
+            "id": "35e8-8b40-79b5-7f27",
+            "primary": false,
+            "targetId": "1412-e3a1-6dee-4df5"
           },
           {
             "name": "Grenades",
@@ -23609,10 +23609,16 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Blades for Hire",
-            "id": "1a72-4932-3bee-e8c6",
+            "name": "Scourges with Heavy Weapons",
+            "id": "07d2-e4b3-e770-8169",
             "primary": false,
-            "targetId": "c2fb-f16b-d183-0717"
+            "targetId": "44e7-6130-ca9f-037c"
+          },
+          {
+            "name": "Scourges",
+            "id": "c363-0312-28f6-9b53",
+            "primary": false,
+            "targetId": "c8ee-896c-1768-ea28"
           },
           {
             "name": "Faction: Drukhari",
@@ -24582,22 +24588,16 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
+            "name": "Jump Pack",
+            "id": "beec-3c31-c97f-9327",
+            "primary": false,
+            "targetId": "dda2-bb0a-215e-ad9c"
+          },
+          {
             "name": "Aeldari",
             "id": "d8b6-bfef-2670-dd3c",
             "primary": false,
             "targetId": "1412-e3a1-6dee-4df5"
-          },
-          {
-            "name": "Scourges with Shardcarbines",
-            "id": "ad8b-56a5-c5bc-ca10",
-            "primary": false,
-            "targetId": "45e0-c8ba-c077-76ae"
-          },
-          {
-            "name": "Scourges",
-            "id": "fb2a-3d60-1273-afe2",
-            "primary": false,
-            "targetId": "c8ee-896c-1768-ea28"
           },
           {
             "name": "Blades for Hire",
@@ -24606,10 +24606,16 @@
             "targetId": "c2fb-f16b-d183-0717"
           },
           {
-            "name": "Jump Pack",
-            "id": "beec-3c31-c97f-9327",
+            "name": "Scourges",
+            "id": "fb2a-3d60-1273-afe2",
             "primary": false,
-            "targetId": "dda2-bb0a-215e-ad9c"
+            "targetId": "c8ee-896c-1768-ea28"
+          },
+          {
+            "name": "Scourges with Shardcarbines",
+            "id": "ad8b-56a5-c5bc-ca10",
+            "primary": false,
+            "targetId": "45e0-c8ba-c077-76ae"
           },
           {
             "name": "Faction: Drukhari",
@@ -25487,24 +25493,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Aeldari",
-            "id": "0c2a-1982-e200-e5b3",
-            "primary": false,
-            "targetId": "1412-e3a1-6dee-4df5"
-          },
-          {
-            "name": "Psyker",
-            "id": "ad18-9906-f476-d88c",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
-            "name": "Grenades",
-            "id": "d214-e533-c728-5217",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Shadowseer",
             "id": "18ab-39ff-7163-132d",
             "primary": false,
@@ -25517,22 +25505,40 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
+            "name": "Grenades",
+            "id": "d214-e533-c728-5217",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Psyker",
+            "id": "ad18-9906-f476-d88c",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
+            "name": "Aeldari",
+            "id": "0c2a-1982-e200-e5b3",
+            "primary": false,
+            "targetId": "1412-e3a1-6dee-4df5"
+          },
+          {
             "name": "Allied Stub",
             "id": "7c8d-e591-4c55-9afd",
             "primary": false,
             "targetId": "2225-11af-0dea-dcd3"
           },
           {
-            "name": "Faction: Harlequins",
-            "id": "2a67-3d93-91c4-16c0",
-            "primary": false,
-            "targetId": "a5a2-d0c0-0349-d226"
-          },
-          {
             "name": "Faction: Drukhari",
             "id": "1b31-9fb1-ae3b-3dbe",
             "primary": false,
             "targetId": "1015-db48-a2fa-c7da"
+          },
+          {
+            "name": "Faction: Harlequins",
+            "id": "2a67-3d93-91c4-16c0",
+            "primary": false,
+            "targetId": "a5a2-d0c0-0349-d226"
           }
         ],
         "costs": [
@@ -25690,7 +25696,7 @@
           },
           {
             "name": "Miststave",
-            "id": "fb55-b5aa-f7b6-949a",
+            "id": "e99f-7aa2-8e40-5aa8",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -25929,7 +25935,7 @@
                     "profiles": [
                       {
                         "name": "Shuriken pistol",
-                        "id": "f3db-832a-5f60-377c",
+                        "id": "6cf6-5e02-4b5d-203e",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -26024,7 +26030,7 @@
                     "profiles": [
                       {
                         "name": "Neuro disruptor",
-                        "id": "cc65-827d-73e3-f746",
+                        "id": "3dca-dd23-c541-f456",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -26101,16 +26107,16 @@
             "targetId": "1412-e3a1-6dee-4df5"
           },
           {
-            "name": "Skyweavers",
-            "id": "0856-3890-5147-e9ba",
-            "primary": false,
-            "targetId": "c3fb-5bd9-8acc-1106"
-          },
-          {
             "name": "Mounted",
             "id": "5be4-09f3-8807-7f65",
             "primary": true,
             "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
+            "name": "Skyweavers",
+            "id": "0856-3890-5147-e9ba",
+            "primary": false,
+            "targetId": "c3fb-5bd9-8acc-1106"
           },
           {
             "name": "Allied Stub",
@@ -26119,23 +26125,23 @@
             "targetId": "2225-11af-0dea-dcd3"
           },
           {
-            "name": "Faction: Drukhari",
-            "id": "901a-0cb5-abf1-7be9",
-            "primary": false,
-            "targetId": "1015-db48-a2fa-c7da"
-          },
-          {
             "name": "Faction: Harlequins",
             "id": "e528-6a53-5e23-6a51",
             "primary": false,
             "targetId": "a5a2-d0c0-0349-d226"
+          },
+          {
+            "name": "Faction: Drukhari",
+            "id": "901a-0cb5-abf1-7be9",
+            "primary": false,
+            "targetId": "1015-db48-a2fa-c7da"
           }
         ],
         "costs": [
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -26243,52 +26249,8 @@
             ]
           },
           {
-            "name": "Shuriken cannon",
-            "id": "520f-d5f3-1627-d1de",
-            "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "24\"",
-                "typeId": "9896-9419-16a1-92fc"
-              },
-              {
-                "name": "A",
-                "$text": "3",
-                "typeId": "3bb-c35f-f54-fb08"
-              },
-              {
-                "name": "BS",
-                "$text": "3+",
-                "typeId": "94d-8a98-cf90-183e"
-              },
-              {
-                "name": "S",
-                "$text": "6",
-                "typeId": "2229-f494-25db-c5d3"
-              },
-              {
-                "name": "AP",
-                "$text": "-1",
-                "typeId": "9ead-8a10-520-de15"
-              },
-              {
-                "name": "D",
-                "$text": "2",
-                "typeId": "a354-c1c8-a745-f9e3"
-              },
-              {
-                "name": "Keywords",
-                "$text": "lethal hits",
-                "typeId": "7f1b-8591-2fcf-d01c"
-              }
-            ]
-          },
-          {
             "name": "Star bolas",
-            "id": "3bed-d8cd-3abe-9be8",
+            "id": "bcd2-0e9f-c613-9d84",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -26332,7 +26294,7 @@
           },
           {
             "name": "Close combat weapon",
-            "id": "0c2a-139b-4791-cfd9",
+            "id": "d877-957e-d46e-2c62",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -26371,6 +26333,50 @@
                 "name": "Keywords",
                 "$text": "-",
                 "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          },
+          {
+            "name": "Shuriken cannon",
+            "id": "fe1d-7710-056c-37f0",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "24\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "3",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "3+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "6",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "-1",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "2",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "lethal hits",
+                "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
           }
@@ -26502,7 +26508,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 90
+                    "value": 80
                   },
                   {
                     "name": "Crusade Points",
@@ -26601,7 +26607,7 @@
                 "profiles": [
                   {
                     "name": "Skyweaver haywire cannon",
-                    "id": "d078-0db7-a677-10f0",
+                    "id": "87a4-656c-76f3-a610",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
@@ -26697,7 +26703,7 @@
                 "profiles": [
                   {
                     "name": "Zephyrglaive",
-                    "id": "c3c0-e8fb-2949-9723",
+                    "id": "e9c2-a863-15c5-eab6",
                     "hidden": false,
                     "typeId": "8a40-4aaa-c780-9046",
                     "typeName": "Melee Weapons",
@@ -26744,7 +26750,7 @@
             ]
           }
         ],
-        "comment": "Composition: 2-4 Skyweavers\nLoadout: Every model is equipped with: shuriken cannon; star bolas; close combat weapon.\nCosts: 2 models = 90 pts; 4 models = 180 pts"
+        "comment": "Composition: 2-4 Skyweavers\nLoadout: Every model is equipped with: shuriken cannon; star bolas; close combat weapon.\nCosts: 2 models = 80 pts; 4 models = 160 pts"
       },
       {
         "name": "Solitaire",
@@ -26758,6 +26764,12 @@
             "id": "d51d-102e-91d7-848f",
             "primary": true,
             "targetId": "4f3a-f0f7-6647-348d"
+          },
+          {
+            "name": "Solitaire",
+            "id": "90b5-2d5c-a65f-3e1f",
+            "primary": false,
+            "targetId": "619e-9999-f8b2-2a25"
           },
           {
             "name": "Infantry",
@@ -26776,12 +26788,6 @@
             "id": "f9d5-d148-c264-5758",
             "primary": false,
             "targetId": "1412-e3a1-6dee-4df5"
-          },
-          {
-            "name": "Solitaire",
-            "id": "90b5-2d5c-a65f-3e1f",
-            "primary": false,
-            "targetId": "619e-9999-f8b2-2a25"
           },
           {
             "name": "Allied Stub",
@@ -26806,7 +26812,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 95
           },
           {
             "name": "Crusade Points",
@@ -27037,7 +27043,7 @@
             "type": "rule"
           }
         ],
-        "comment": "Composition: 1 Solitaire - EPIC HERO\nLoadout: This model is equipped with: Solitaire weapons, flip belt.\nCosts: 1 model = 105 pts"
+        "comment": "Composition: 1 Solitaire - EPIC HERO\nLoadout: This model is equipped with: Solitaire weapons, flip belt.\nCosts: 1 model = 95 pts"
       },
       {
         "name": "Starfangs",
@@ -27046,6 +27052,12 @@
         "import": true,
         "type": "unit",
         "categoryLinks": [
+          {
+            "name": "Vehicle",
+            "id": "5952-033e-2ca1-8368",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
           {
             "name": "Starfangs",
             "id": "bd80-9f34-c91a-a5dc",
@@ -27057,6 +27069,12 @@
             "id": "1060-5e1c-9c08-f94f",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Smoke",
+            "id": "22af-f6a2-f5d5-89ce",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Fly",
@@ -27077,18 +27095,6 @@
             "targetId": "1412-e3a1-6dee-4df5"
           },
           {
-            "name": "Smoke",
-            "id": "22af-f6a2-f5d5-89ce",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "5952-033e-2ca1-8368",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Allied Stub",
             "id": "0ed2-5877-4507-3d16",
             "primary": false,
@@ -27101,16 +27107,16 @@
             "targetId": "1015-db48-a2fa-c7da"
           },
           {
-            "name": "Faction: Ynnari",
-            "id": "443b-fcf9-59d0-5bc5",
-            "primary": false,
-            "targetId": "9a21-190a-9d31-35d2"
-          },
-          {
             "name": "Faction: Asuryani",
             "id": "eb87-73b6-4679-1322",
             "primary": false,
             "targetId": "4378-1827-4988-be4e"
+          },
+          {
+            "name": "Faction: Ynnari",
+            "id": "443b-fcf9-59d0-5bc5",
+            "primary": false,
+            "targetId": "9a21-190a-9d31-35d2"
           }
         ],
         "costs": [
@@ -27225,46 +27231,46 @@
             ]
           },
           {
-            "name": "Wraithbone hull",
-            "id": "0eb1-cc98-1f48-75c2",
+            "name": "Starfang grenade launcher",
+            "id": "bf31-150d-5bb5-ddb1",
             "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
             "characteristics": [
               {
                 "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
+                "$text": "36\"",
+                "typeId": "9896-9419-16a1-92fc"
               },
               {
                 "name": "A",
-                "$text": "3",
-                "typeId": "2337-daa1-6682-b110"
+                "$text": "D3",
+                "typeId": "3bb-c35f-f54-fb08"
               },
               {
-                "name": "WS",
-                "$text": "4+",
-                "typeId": "95d1-95f-45b4-11d6"
+                "name": "BS",
+                "$text": "3+",
+                "typeId": "94d-8a98-cf90-183e"
               },
               {
                 "name": "S",
                 "$text": "6",
-                "typeId": "ab33-d393-96ce-ccba"
+                "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "0",
-                "typeId": "41a0-1301-112a-e2f2"
+                "$text": "-3",
+                "typeId": "9ead-8a10-520-de15"
               },
               {
                 "name": "D",
-                "$text": "1",
-                "typeId": "3254-9fe6-d824-513e"
+                "$text": "2",
+                "typeId": "a354-c1c8-a745-f9e3"
               },
               {
                 "name": "Keywords",
-                "$text": "-",
-                "typeId": "893f-9000-ccf7-648e"
+                "$text": "assault, blast",
+                "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
           },
@@ -27313,46 +27319,46 @@
             ]
           },
           {
-            "name": "Starfang grenade launcher",
-            "id": "9dbe-9e5f-6230-924f",
+            "name": "Wraithbone hull",
+            "id": "e4f7-bec4-a0a0-1960",
             "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
             "characteristics": [
               {
                 "name": "Range",
-                "$text": "36\"",
-                "typeId": "9896-9419-16a1-92fc"
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
               },
               {
                 "name": "A",
-                "$text": "D3",
-                "typeId": "3bb-c35f-f54-fb08"
+                "$text": "3",
+                "typeId": "2337-daa1-6682-b110"
               },
               {
-                "name": "BS",
-                "$text": "3+",
-                "typeId": "94d-8a98-cf90-183e"
+                "name": "WS",
+                "$text": "4+",
+                "typeId": "95d1-95f-45b4-11d6"
               },
               {
                 "name": "S",
                 "$text": "6",
-                "typeId": "2229-f494-25db-c5d3"
+                "typeId": "ab33-d393-96ce-ccba"
               },
               {
                 "name": "AP",
-                "$text": "-3",
-                "typeId": "9ead-8a10-520-de15"
+                "$text": "0",
+                "typeId": "41a0-1301-112a-e2f2"
               },
               {
                 "name": "D",
-                "$text": "2",
-                "typeId": "a354-c1c8-a745-f9e3"
+                "$text": "1",
+                "typeId": "3254-9fe6-d824-513e"
               },
               {
                 "name": "Keywords",
-                "$text": "assault, blast",
-                "typeId": "7f1b-8591-2fcf-d01c"
+                "$text": "-",
+                "typeId": "893f-9000-ccf7-648e"
               }
             ]
           }
@@ -27400,9 +27406,9 @@
           },
           {
             "name": "Hallucinogen Grenades",
-            "id": "f98d-d93d-2018-c1c7",
+            "id": "e6e4-c981-c8f6-c82a",
             "hidden": false,
-            "targetId": "f217-41b3-2628-1cbb",
+            "targetId": "e48f-1046-6e44-cb09",
             "type": "rule"
           }
         ],
@@ -27549,28 +27555,10 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Vehicle",
-            "id": "48fa-8db7-3bc7-4c10",
+            "name": "Starweaver",
+            "id": "6a78-c116-a3b4-2406",
             "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Aeldari",
-            "id": "b24c-341e-8df2-d480",
-            "primary": false,
-            "targetId": "1412-e3a1-6dee-4df5"
-          },
-          {
-            "name": "Transport",
-            "id": "c3bd-c582-b216-b39d",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
-            "name": "Smoke",
-            "id": "5ee4-3e18-7400-59f3",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "5c15-70f2-f4e0-b3b5"
           },
           {
             "name": "Frame",
@@ -27579,16 +27567,34 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Starweaver",
-            "id": "6a78-c116-a3b4-2406",
-            "primary": false,
-            "targetId": "5c15-70f2-f4e0-b3b5"
-          },
-          {
             "name": "Fly",
             "id": "1dc2-fa5a-27e4-4a29",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Smoke",
+            "id": "5ee4-3e18-7400-59f3",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Transport",
+            "id": "c3bd-c582-b216-b39d",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Aeldari",
+            "id": "b24c-341e-8df2-d480",
+            "primary": false,
+            "targetId": "1412-e3a1-6dee-4df5"
+          },
+          {
+            "name": "Vehicle",
+            "id": "48fa-8db7-3bc7-4c10",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Allied Stub",
@@ -27597,16 +27603,16 @@
             "targetId": "2225-11af-0dea-dcd3"
           },
           {
-            "name": "Faction: Harlequins",
-            "id": "ef49-cf39-4119-4ae7",
-            "primary": false,
-            "targetId": "a5a2-d0c0-0349-d226"
-          },
-          {
             "name": "Faction: Drukhari",
             "id": "3533-bd4c-703d-15bc",
             "primary": false,
             "targetId": "1015-db48-a2fa-c7da"
+          },
+          {
+            "name": "Faction: Harlequins",
+            "id": "ef49-cf39-4119-4ae7",
+            "primary": false,
+            "targetId": "a5a2-d0c0-0349-d226"
           }
         ],
         "costs": [
@@ -27735,52 +27741,8 @@
             ]
           },
           {
-            "name": "Close combat weapon",
-            "id": "80aa-2e47-2cc3-32a0",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "4",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "3+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "3",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "0",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "1",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "-",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
             "name": "Shuriken cannon",
-            "id": "3bab-0e3f-0806-c56d",
+            "id": "afd0-76a8-dc34-1b25",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -27819,6 +27781,50 @@
                 "name": "Keywords",
                 "$text": "lethal hits",
                 "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Close combat weapon",
+            "id": "b6eb-f85f-59a8-e79b",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "4",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "3+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "3",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "0",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "-",
+                "typeId": "893f-9000-ccf7-648e"
               }
             ]
           }
@@ -27942,6 +27948,12 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Aeldari",
+            "id": "860c-3d88-cc64-0f5c",
+            "primary": false,
+            "targetId": "1412-e3a1-6dee-4df5"
+          },
+          {
             "name": "Infantry",
             "id": "32cd-43a4-3202-d07c",
             "primary": false,
@@ -27952,12 +27964,6 @@
             "id": "a00b-d7b0-7f36-0a47",
             "primary": false,
             "targetId": "08a8-9b64-42f4-15cb"
-          },
-          {
-            "name": "Aeldari",
-            "id": "860c-3d88-cc64-0f5c",
-            "primary": false,
-            "targetId": "1412-e3a1-6dee-4df5"
           },
           {
             "name": "Succubus",
@@ -28258,6 +28264,24 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Talos",
+            "id": "5112-4081-a8aa-f605",
+            "primary": false,
+            "targetId": "6afd-3c45-2fe1-8a0f"
+          },
+          {
+            "name": "Aeldari",
+            "id": "fdb5-63c2-2037-238a",
+            "primary": false,
+            "targetId": "1412-e3a1-6dee-4df5"
+          },
+          {
+            "name": "Fly",
+            "id": "e211-11b8-5bf9-41d4",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
             "name": "Haemonculus Covens",
             "id": "696c-7662-3d06-0e9a",
             "primary": false,
@@ -28268,24 +28292,6 @@
             "id": "a919-6d99-af97-b297",
             "primary": true,
             "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
-            "name": "Aeldari",
-            "id": "fdb5-63c2-2037-238a",
-            "primary": false,
-            "targetId": "1412-e3a1-6dee-4df5"
-          },
-          {
-            "name": "Talos",
-            "id": "5112-4081-a8aa-f605",
-            "primary": false,
-            "targetId": "6afd-3c45-2fe1-8a0f"
-          },
-          {
-            "name": "Fly",
-            "id": "e211-11b8-5bf9-41d4",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Faction: Drukhari",
@@ -29067,10 +29073,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Transport",
-            "id": "14fb-3783-e8f2-4639",
+            "name": "Fly",
+            "id": "eab3-06f6-a7d4-81b7",
             "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Aeldari",
@@ -29085,16 +29091,16 @@
             "targetId": "2f6f-444b-47e8-8e8a"
           },
           {
+            "name": "Transport",
+            "id": "14fb-3783-e8f2-4639",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
             "name": "Vehicle",
             "id": "a8e9-1904-86d3-e639",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Fly",
-            "id": "eab3-06f6-a7d4-81b7",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Faction: Drukhari",
@@ -29421,12 +29427,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "b55c-e1f2-e75f-176e",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Troupe",
             "id": "5cc1-c237-a948-6203",
             "primary": false,
@@ -29445,29 +29445,35 @@
             "targetId": "1412-e3a1-6dee-4df5"
           },
           {
+            "name": "Infantry",
+            "id": "b55c-e1f2-e75f-176e",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Allied Stub",
             "id": "9041-79bc-2087-8f52",
             "primary": false,
             "targetId": "2225-11af-0dea-dcd3"
           },
           {
-            "name": "Faction: Drukhari",
-            "id": "0091-2d4d-ad00-2125",
-            "primary": false,
-            "targetId": "1015-db48-a2fa-c7da"
-          },
-          {
             "name": "Faction: Harlequins",
             "id": "2eb4-6568-dfc3-0ff4",
             "primary": false,
             "targetId": "a5a2-d0c0-0349-d226"
+          },
+          {
+            "name": "Faction: Drukhari",
+            "id": "0091-2d4d-ad00-2125",
+            "primary": false,
+            "targetId": "1015-db48-a2fa-c7da"
           }
         ],
         "costs": [
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -29589,52 +29595,8 @@
             ]
           },
           {
-            "name": "Fusion pistol",
-            "id": "48ec-901f-2796-050c",
-            "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "6\"",
-                "typeId": "9896-9419-16a1-92fc"
-              },
-              {
-                "name": "A",
-                "$text": "1",
-                "typeId": "3bb-c35f-f54-fb08"
-              },
-              {
-                "name": "BS",
-                "$text": "3+",
-                "typeId": "94d-8a98-cf90-183e"
-              },
-              {
-                "name": "S",
-                "$text": "8",
-                "typeId": "2229-f494-25db-c5d3"
-              },
-              {
-                "name": "AP",
-                "$text": "-4",
-                "typeId": "9ead-8a10-520-de15"
-              },
-              {
-                "name": "D",
-                "$text": "D6",
-                "typeId": "a354-c1c8-a745-f9e3"
-              },
-              {
-                "name": "Keywords",
-                "$text": "assault, melta 2, pistol",
-                "typeId": "7f1b-8591-2fcf-d01c"
-              }
-            ]
-          },
-          {
             "name": "Neuro disruptor",
-            "id": "c71d-8cfd-9b29-0f82",
+            "id": "6ff6-0d29-b327-fb98",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -29672,6 +29634,50 @@
               {
                 "name": "Keywords",
                 "$text": "anti-infantry 2+, assault, pistol",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Fusion pistol",
+            "id": "1b21-333d-f1fa-a057",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "6\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "1",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "3+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "8",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "-4",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "D6",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "assault, melta 2, pistol",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -29911,7 +29917,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 105
+                    "value": 100
                   },
                   {
                     "name": "Crusade Points",
@@ -29960,7 +29966,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 120
+                    "value": 105
                   },
                   {
                     "name": "Crusade Points",
@@ -30083,7 +30089,7 @@
                     "profiles": [
                       {
                         "name": "Harlequin's blade",
-                        "id": "a705-4fbc-d536-f5cb",
+                        "id": "51cd-bd62-91d9-e5ae",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -30325,7 +30331,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Lead Player; 4-11 Players\nLoadout: Every model is equipped with: shuriken pistol; Harlequin's blade, flip belt.\nCosts: 5 models = 85 pts; 6 models = 100 pts; 11 models = 190 pts; 12 models = 205 pts"
+        "comment": "Composition: 1 Lead Player; 4-11 Players\nLoadout: Every model is equipped with: shuriken pistol; Harlequin's blade, flip belt.\nCosts: 5 models = 75 pts; 6 models = 90 pts; 11 models = 175 pts; 12 models = 180 pts"
       },
       {
         "name": "Troupe Master",
@@ -30341,10 +30347,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Aeldari",
-            "id": "eb6e-897b-cf9b-e5ac",
+            "name": "Infantry",
+            "id": "0aca-5480-ac98-a8ed",
             "primary": false,
-            "targetId": "1412-e3a1-6dee-4df5"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Grenades",
@@ -30353,16 +30359,16 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
+            "name": "Aeldari",
+            "id": "eb6e-897b-cf9b-e5ac",
+            "primary": false,
+            "targetId": "1412-e3a1-6dee-4df5"
+          },
+          {
             "name": "Troupe Master",
             "id": "c12c-5620-45cc-fe68",
             "primary": false,
             "targetId": "e2d3-0eca-7332-2232"
-          },
-          {
-            "name": "Infantry",
-            "id": "0aca-5480-ac98-a8ed",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Allied Stub",
@@ -30371,16 +30377,16 @@
             "targetId": "2225-11af-0dea-dcd3"
           },
           {
-            "name": "Faction: Drukhari",
-            "id": "2919-849e-5de3-118f",
-            "primary": false,
-            "targetId": "1015-db48-a2fa-c7da"
-          },
-          {
             "name": "Faction: Harlequins",
             "id": "56b3-742d-bf96-1517",
             "primary": false,
             "targetId": "a5a2-d0c0-0349-d226"
+          },
+          {
+            "name": "Faction: Drukhari",
+            "id": "2919-849e-5de3-118f",
+            "primary": false,
+            "targetId": "1015-db48-a2fa-c7da"
           }
         ],
         "costs": [
@@ -30726,7 +30732,7 @@
                     "profiles": [
                       {
                         "name": "Shuriken pistol",
-                        "id": "75b2-6db2-0729-4a3e",
+                        "id": "a7cb-006b-1b90-5ff1",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -30821,7 +30827,7 @@
                     "profiles": [
                       {
                         "name": "Fusion pistol",
-                        "id": "58a1-f472-1359-95bb",
+                        "id": "e914-1c81-36f9-f23b",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -30916,7 +30922,7 @@
                     "profiles": [
                       {
                         "name": "Neuro disruptor",
-                        "id": "e516-e8cb-5007-976f",
+                        "id": "5c22-f3cc-2fe1-1b70",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -31038,7 +31044,7 @@
                     "profiles": [
                       {
                         "name": "Troupe Master's blade",
-                        "id": "4970-6512-2a96-5d05",
+                        "id": "9022-9e64-a6d1-b902",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -31133,7 +31139,7 @@
                     "profiles": [
                       {
                         "name": "Harlequin's special weapon",
-                        "id": "ebf2-6370-0f15-8fba",
+                        "id": "1001-dcde-2032-2b7a",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -31198,30 +31204,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "d011-db2d-17a7-10cd",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Infantry",
-            "id": "66a6-1469-7186-71ba",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Haemonculus Covens",
-            "id": "ca6a-335c-10fa-45e6",
-            "primary": false,
-            "targetId": "d5fe-512a-adde-9159"
-          },
-          {
-            "name": "Aeldari",
-            "id": "d85f-f3cf-5052-26ee",
-            "primary": false,
-            "targetId": "1412-e3a1-6dee-4df5"
-          },
-          {
             "name": "Haemonculus",
             "id": "f912-50f1-dee3-7cb9",
             "primary": false,
@@ -31232,6 +31214,30 @@
             "id": "3d55-2bb4-c31b-b2ee",
             "primary": false,
             "targetId": "aec7-c52c-4e4f-12ae"
+          },
+          {
+            "name": "Character",
+            "id": "d011-db2d-17a7-10cd",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Haemonculus Covens",
+            "id": "ca6a-335c-10fa-45e6",
+            "primary": false,
+            "targetId": "d5fe-512a-adde-9159"
+          },
+          {
+            "name": "Infantry",
+            "id": "66a6-1469-7186-71ba",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Aeldari",
+            "id": "d85f-f3cf-5052-26ee",
+            "primary": false,
+            "targetId": "1412-e3a1-6dee-4df5"
           },
           {
             "name": "Faction: Drukhari",
@@ -31588,6 +31594,12 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
+            "name": "Transport",
+            "id": "bacc-e0a7-88e3-9035",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
             "name": "Frame",
             "id": "3a6e-a52d-7ab7-7380",
             "primary": false,
@@ -31600,22 +31612,16 @@
             "targetId": "1412-e3a1-6dee-4df5"
           },
           {
-            "name": "Venom",
-            "id": "3946-502b-59c5-a2c0",
-            "primary": false,
-            "targetId": "7d05-0cd7-27e3-156f"
-          },
-          {
-            "name": "Transport",
-            "id": "bacc-e0a7-88e3-9035",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
             "name": "Vehicle",
             "id": "b011-5e9a-0c68-9aae",
             "primary": false,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Venom",
+            "id": "3946-502b-59c5-a2c0",
+            "primary": false,
+            "targetId": "7d05-0cd7-27e3-156f"
           },
           {
             "name": "Fly",
@@ -32147,12 +32153,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "8927-8c6a-81b2-81d2",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Voidraven Bomber",
             "id": "ea81-f59a-32c4-5ecd",
             "primary": false,
@@ -32165,16 +32165,22 @@
             "targetId": "1412-e3a1-6dee-4df5"
           },
           {
+            "name": "Aircraft",
+            "id": "5625-e11c-c5d0-d6d6",
+            "primary": false,
+            "targetId": "63f1-e6e8-f6f6-a4f0"
+          },
+          {
             "name": "Fly",
             "id": "fb91-bd73-04ab-5e82",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Aircraft",
-            "id": "5625-e11c-c5d0-d6d6",
-            "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
+            "name": "Vehicle",
+            "id": "8927-8c6a-81b2-81d2",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Drukhari",
@@ -32798,6 +32804,24 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Vehicle",
+            "id": "c96f-c280-3a95-07de",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Voidweaver",
+            "id": "8202-57c6-609a-c4c3",
+            "primary": false,
+            "targetId": "95ed-4c4b-d2dc-5017"
+          },
+          {
+            "name": "Frame",
+            "id": "8fe3-af74-163e-0086",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
             "name": "Fly",
             "id": "6d17-f533-944f-a9ab",
             "primary": false,
@@ -32810,47 +32834,29 @@
             "targetId": "1412-e3a1-6dee-4df5"
           },
           {
-            "name": "Vehicle",
-            "id": "c96f-c280-3a95-07de",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Frame",
-            "id": "8fe3-af74-163e-0086",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Voidweaver",
-            "id": "8202-57c6-609a-c4c3",
-            "primary": false,
-            "targetId": "95ed-4c4b-d2dc-5017"
-          },
-          {
             "name": "Allied Stub",
             "id": "31d4-5999-799e-740f",
             "primary": false,
             "targetId": "2225-11af-0dea-dcd3"
           },
           {
-            "name": "Faction: Drukhari",
-            "id": "add1-871f-6ec7-b45b",
-            "primary": false,
-            "targetId": "1015-db48-a2fa-c7da"
-          },
-          {
             "name": "Faction: Harlequins",
             "id": "ded2-da21-989d-0747",
             "primary": false,
             "targetId": "a5a2-d0c0-0349-d226"
+          },
+          {
+            "name": "Faction: Drukhari",
+            "id": "add1-871f-6ec7-b45b",
+            "primary": false,
+            "targetId": "1015-db48-a2fa-c7da"
           }
         ],
         "costs": [
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -32959,7 +32965,7 @@
           },
           {
             "name": "Close combat weapon",
-            "id": "3f5a-88ef-d9b0-c01e",
+            "id": "896a-7f8b-41f5-8094",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -33003,7 +33009,7 @@
           },
           {
             "name": "Shuriken cannon",
-            "id": "a5c4-61c8-9012-3054",
+            "id": "db03-5cb5-dcb3-7e22",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -33185,7 +33191,7 @@
                     "profiles": [
                       {
                         "name": "Voidweaver haywire cannon",
-                        "id": "d19b-0bea-3824-c6c5",
+                        "id": "5ed4-e680-115c-f84b",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -33280,7 +33286,7 @@
                     "profiles": [
                       {
                         "name": "Prismatic cannon - focused lances",
-                        "id": "650a-094b-0238-f58e",
+                        "id": "27ca-981e-9b7c-f954",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -33373,7 +33379,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Voidweaver\nLoadout: This model is equipped with: 2 shuriken cannons; Voidweaver haywire cannon; close combat weapon.\nCosts: 1 model = 115 pts"
+        "comment": "Composition: 1 Voidweaver\nLoadout: This model is equipped with: 2 shuriken cannons; Voidweaver haywire cannon; close combat weapon.\nCosts: 1 model = 105 pts"
       },
       {
         "name": "Wracks",
@@ -33387,6 +33393,12 @@
             "id": "08ba-b26d-beda-5e52",
             "primary": true,
             "targetId": "e338-111e-d0c6-b687"
+          },
+          {
+            "name": "Infantry",
+            "id": "589a-c132-668d-97f1",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Wracks",
@@ -33405,12 +33417,6 @@
             "id": "a91e-e350-729b-52fb",
             "primary": false,
             "targetId": "d5fe-512a-adde-9159"
-          },
-          {
-            "name": "Infantry",
-            "id": "589a-c132-668d-97f1",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Drukhari",
@@ -34395,22 +34401,22 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
+            "name": "Infantry",
+            "id": "3bc8-2b72-2510-4163",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Grenades",
             "id": "8d55-bc9e-f92a-a782",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Wyches",
-            "id": "8abe-996e-ce01-c1cb",
+            "name": "Wych Cult",
+            "id": "68b2-17d7-db9a-8b88",
             "primary": false,
-            "targetId": "72e0-5c72-4abb-d059"
-          },
-          {
-            "name": "Infantry",
-            "id": "3bc8-2b72-2510-4163",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "08a8-9b64-42f4-15cb"
           },
           {
             "name": "Aeldari",
@@ -34419,10 +34425,10 @@
             "targetId": "1412-e3a1-6dee-4df5"
           },
           {
-            "name": "Wych Cult",
-            "id": "68b2-17d7-db9a-8b88",
+            "name": "Wyches",
+            "id": "8abe-996e-ce01-c1cb",
             "primary": false,
-            "targetId": "08a8-9b64-42f4-15cb"
+            "targetId": "72e0-5c72-4abb-d059"
           },
           {
             "name": "Faction: Drukhari",
@@ -35312,15 +35318,15 @@
                 ]
               },
               {
-                "name": "Stratagem: POISONER'S ART (1CP)",
-                "id": "bda9-5bf5-24cd-981c",
+                "name": "Stratagem: POSTMORTALITY (1CP)",
+                "id": "ef61-795a-b463-62c4",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Covenite Coterie - Epic Deed Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, just after a Haemonculus Covens unit from your army has fought.\n\nTARGET: That HAEMONCULUS COVENS unit.\n\nEFFECT: Select one enemy unit (excluding VEHICLES) hit by one or more of your unit's attacks this phase. Until the end of the battle, that enemy unit is poisoned. At the start of each Command phase, roll one D6 for each poisoned unit on the battlefield: on a 4+, that unit suffers D3 mortal wounds.",
+                    "$text": "[Covenite Coterie - Epic Deed Stratagem | Either player's turn | Any phase]\nWHEN: Any phase.\n\nTARGET: One HAEMONCULUS model from your army that was just destroyed. You can use this Stratagem on that model even though it was just destroyed.\n\nEFFECT: Spend 1-3 Pain tokens. At the end of the phase, set up the destroyed model on the battlefield, unengaged and as close as possible to where it was destroyed. That model is not part of an attached unit and its unit has a starting strength of 1. That model has a number of wounds remaining equal to the number of Pain tokens you just spent.\n\nRESTRICTION: You cannot use this Stratagem if you have 0 Pain tokens, and you cannot target the same HAEMONCULUS model with this Stratagem more than once per battle.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -35340,29 +35346,15 @@
                 ]
               },
               {
-                "name": "Stratagem: POSTMORTALITY (1CP)",
-                "id": "ef61-795a-b463-62c4",
+                "name": "Stratagem: POISONER'S ART (1CP)",
+                "id": "bda9-5bf5-24cd-981c",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Covenite Coterie - Epic Deed Stratagem | Either player's turn | Any phase]\nWHEN: Any phase.\n\nTARGET: One HAEMONCULUS model from your army that was just destroyed. You can use this Stratagem on that model even though it was just destroyed.\n\nEFFECT: Spend 1-3 Pain tokens. At the end of the phase, set up the destroyed model on the battlefield, unengaged and as close as possible to where it was destroyed. That model is not part of an attached unit and its unit has a starting strength of 1. That model has a number of wounds remaining equal to the number of Pain tokens you just spent.\n\nRESTRICTION: You cannot use this Stratagem if you have 0 Pain tokens, and you cannot target the same HAEMONCULUS model with this Stratagem more than once per battle.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
-                "name": "Stratagem: ENFOLDING NIGHTMARE (1CP)",
-                "id": "6c03-ea13-2100-5a35",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Covenite Coterie - Strategic Ploy Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has shot.\n\nTARGET: One HAEMONCULUS COVENS unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Your unit can make a surge move of up to D6\".",
+                    "$text": "[Covenite Coterie - Epic Deed Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, just after a Haemonculus Covens unit from your army has fought.\n\nTARGET: That HAEMONCULUS COVENS unit.\n\nEFFECT: Select one enemy unit (excluding VEHICLES) hit by one or more of your unit's attacks this phase. Until the end of the battle, that enemy unit is poisoned. At the start of each Command phase, roll one D6 for each poisoned unit on the battlefield: on a 4+, that unit suffers D3 mortal wounds.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -35377,6 +35369,20 @@
                   {
                     "name": "Description",
                     "$text": "[Covenite Coterie - Strategic Ploy Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase.\n\nTARGET: One Haemonculus Covens unit from your army that has not been selected to fight this phase.\n\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit that is Battle-shocked, that attack has the [DEVASTATING WOUNDS] ability.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: ENFOLDING NIGHTMARE (1CP)",
+                "id": "6c03-ea13-2100-5a35",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Covenite Coterie - Strategic Ploy Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has shot.\n\nTARGET: One HAEMONCULUS COVENS unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Your unit can make a surge move of up to D6\".",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -35467,15 +35473,15 @@
                 ]
               },
               {
-                "name": "Stratagem: PLANNED STRIKES (1CP)",
-                "id": "caee-54e6-41fd-62d3",
+                "name": "Stratagem: SCULPTING THE STAGE (1CP)",
+                "id": "72c0-0e8b-d985-16ce",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Exhibition of Slaughter Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, when a friendly WYCH CULT unit is selected to fight.\n\nTARGET: That WYCH CULT unit.\n\nEFFECT: Your unit's melee attacks have [LETHAL HITS].",
+                    "$text": "[Exhibition of Slaughter Stratagem | Your turn | Movement phase]\nWHEN: Your Movement phase, when a friendly WYCH CULT unit is selected to make an advance/fall-back move.\n\nTARGET: That WYCH CULT unit.\n\nEFFECT: That move does not prevent your unit from being eligible to start an action.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -35495,15 +35501,15 @@
                 ]
               },
               {
-                "name": "Stratagem: SCULPTING THE STAGE (1CP)",
-                "id": "72c0-0e8b-d985-16ce",
+                "name": "Stratagem: PLANNED STRIKES (1CP)",
+                "id": "caee-54e6-41fd-62d3",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Exhibition of Slaughter Stratagem | Your turn | Movement phase]\nWHEN: Your Movement phase, when a friendly WYCH CULT unit is selected to make an advance/fall-back move.\n\nTARGET: That WYCH CULT unit.\n\nEFFECT: That move does not prevent your unit from being eligible to start an action.",
+                    "$text": "[Exhibition of Slaughter Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, when a friendly WYCH CULT unit is selected to fight.\n\nTARGET: That WYCH CULT unit.\n\nEFFECT: Your unit's melee attacks have [LETHAL HITS].",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -35594,6 +35600,20 @@
                 ]
               },
               {
+                "name": "Stratagem: SHADOWS' REACH (1CP)",
+                "id": "3bdd-b3bc-8689-c8e7",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Kabalite Agonysts Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase, when a friendly BLADES FOR HIRE/KABAL unit has shot.\n\nTARGET: That BLADES FOR HIRE/KABAL unit.\n\nEFFECT: Those attacks do not prevent your unit from being hidden.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
                 "name": "Stratagem: PRIORITISED VICTIM (1CP)",
                 "id": "0c4e-6040-91f8-0d18",
                 "hidden": false,
@@ -35617,20 +35637,6 @@
                   {
                     "name": "Description",
                     "$text": "[Kabalite Agonysts Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase, when a friendly KABALITE WARRIORS unit is selected to shoot.\n\nTARGET: That KABALITE WARRIORS unit.\n\nEFFECT: Your unit's ranged attacks have [IGNORES COVER].",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
-                "name": "Stratagem: SHADOWS' REACH (1CP)",
-                "id": "3bdd-b3bc-8689-c8e7",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Kabalite Agonysts Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase, when a friendly BLADES FOR HIRE/KABAL unit has shot.\n\nTARGET: That BLADES FOR HIRE/KABAL unit.\n\nEFFECT: Those attacks do not prevent your unit from being hidden.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -35721,20 +35727,6 @@
                 ]
               },
               {
-                "name": "Stratagem: MAKING A POINT (1CP)",
-                "id": "de7f-6d11-4ce3-3060",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Kabalite Cartel - Battle Tactic Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One Kabalite Warriors or Hand of the Archon unit from your army that has not been selected to shoot this phase.\n\nEFFECT: Until the end of the phase, improve the Ballistic Skill and Armour Penetration characteristics of ranged weapons equipped by models in your unit by 1.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: TAKEN ALIVE (1CP)",
                 "id": "5359-f221-4fd8-f630",
                 "hidden": false,
@@ -35749,15 +35741,15 @@
                 ]
               },
               {
-                "name": "Stratagem: ENEMIES WITHOUT NUMBER (1CP)",
-                "id": "b7bb-7b6e-1466-3bd9",
+                "name": "Stratagem: MAKING A POINT (1CP)",
+                "id": "de7f-6d11-4ce3-3060",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Kabalite Cartel - Epic Deed Stratagem | Your turn | Command phase]\nWHEN: Your Command phase, just after you complete a Contract.\n\nTARGET: One Archon WARLORD from your army.\n\nEFFECT: Select one new Contract (this can be one you have already completed), then select one unit from your opponent's army that is on the battlefield and matches the 'Contract' description in that Contract. Until that Contract is completed, that unit is your Contract unit and the Murderous Agenda Detachment rule applies as normal.",
+                    "$text": "[Kabalite Cartel - Battle Tactic Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One Kabalite Warriors or Hand of the Archon unit from your army that has not been selected to shoot this phase.\n\nEFFECT: Until the end of the phase, improve the Ballistic Skill and Armour Penetration characteristics of ranged weapons equipped by models in your unit by 1.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -35772,6 +35764,20 @@
                   {
                     "name": "Description",
                     "$text": "[Kabalite Cartel - Epic Deed Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: Your Shooting phase or the Fight phase.\n\nTARGET: One Kabal or Blades for Hire unit from your army that has not been selected to shoot or fight this phase.\n\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets your Contract unit, an unmodified Hit roll of 5+ scores a Critical Hit.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: ENEMIES WITHOUT NUMBER (1CP)",
+                "id": "b7bb-7b6e-1466-3bd9",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Kabalite Cartel - Epic Deed Stratagem | Your turn | Command phase]\nWHEN: Your Command phase, just after you complete a Contract.\n\nTARGET: One Archon WARLORD from your army.\n\nEFFECT: Select one new Contract (this can be one you have already completed), then select one unit from your opponent's army that is on the battlefield and matches the 'Contract' description in that Contract. Until that Contract is completed, that unit is your Contract unit and the Murderous Agenda Detachment rule applies as normal.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -35890,34 +35896,6 @@
                 ]
               },
               {
-                "name": "Stratagem: INSENSIBLE TO PAIN (2CP)",
-                "id": "cf7e-0ed4-0403-b987",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Realspace Raiders - Battle Tactic Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: Your opponent's Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\nTARGET: One Haemonculus Covens unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
-                "name": "Stratagem: INSTINCTIVE SPITE (1CP)",
-                "id": "5cfb-91cb-ccd3-37df",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Realspace Raiders - Battle Tactic Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: Start of your Shooting phase or the start of the Fight phase.\n\nTARGET: Up to two Drukhari Battleline units from your army, or one other Drukhari unit from your army.\n\nEFFECT: You can spend 1 Pain token. Until the end of the phase, each time a model in each of those units makes an attack that targets an enemy unit that is Below Half-strength, add 1 to the Hit roll. If you spent 1 Pain token, add 1 to the Wound roll as well.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: EAGER FOR THE KILL (1CP)",
                 "id": "10fe-4ee3-0917-9830",
                 "hidden": false,
@@ -35927,6 +35905,20 @@
                   {
                     "name": "Description",
                     "$text": "[Realspace Raiders - Battle Tactic Stratagem | Your turn | Movement phase]\nWHEN: Start of your Movement phase.\n\nTARGET: Up to two Wyches units from your army, or one other Drukhari unit from your army, that have not been selected to move this phase.\n\nEFFECT: Until the end of the phase, each time one of those units Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in that unit (this is not cumulative with the Reavers' Matchless Swiftness ability).",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: INSENSIBLE TO PAIN (2CP)",
+                "id": "cf7e-0ed4-0403-b987",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Realspace Raiders - Battle Tactic Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: Your opponent's Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\nTARGET: One Haemonculus Covens unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -35946,15 +35938,15 @@
                 ]
               },
               {
-                "name": "Stratagem: DARK HARVEST (1CP)",
-                "id": "f977-4fd7-02e6-feda",
+                "name": "Stratagem: INSTINCTIVE SPITE (1CP)",
+                "id": "5cfb-91cb-ccd3-37df",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Realspace Raiders - Strategic Ploy Stratagem | Either player's turn | Fight phase]\nWHEN: Start of the Fight phase.\n\nTARGET: Up to two Wracks units from your army, or one other Drukhari unit from your army.\n\nEFFECT: Until the end of the phase, melee weapons equipped by models in each of those units have the [LETHAL HITS] ability.",
+                    "$text": "[Realspace Raiders - Battle Tactic Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: Start of your Shooting phase or the start of the Fight phase.\n\nTARGET: Up to two Drukhari Battleline units from your army, or one other Drukhari unit from your army.\n\nEFFECT: You can spend 1 Pain token. Until the end of the phase, each time a model in each of those units makes an attack that targets an enemy unit that is Below Half-strength, add 1 to the Hit roll. If you spent 1 Pain token, add 1 to the Wound roll as well.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -35969,6 +35961,20 @@
                   {
                     "name": "Description",
                     "$text": "[Realspace Raiders - Strategic Ploy Stratagem | Your turn | Shooting phase]\nWHEN: End of your Shooting phase.\n\nTARGET: Up to two Kabalite Warriors units from your army, or one other Drukhari unit from your army (excluding ScouRGES and Aircraft).\n\nEFFECT: Each of those units can make a Normal move of up to 6\".\n\nRESTRICTIONS: You cannot select units that are within Engagement Range of one or more enemy units. Until the end of the turn, those units are not eligible to declare a charge.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: DARK HARVEST (1CP)",
+                "id": "f977-4fd7-02e6-feda",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Realspace Raiders - Strategic Ploy Stratagem | Either player's turn | Fight phase]\nWHEN: Start of the Fight phase.\n\nTARGET: Up to two Wracks units from your army, or one other Drukhari unit from your army.\n\nEFFECT: Until the end of the phase, melee weapons equipped by models in each of those units have the [LETHAL HITS] ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -36087,20 +36093,6 @@
                 ]
               },
               {
-                "name": "Stratagem: SHORTEN THE ODDS (1CP)",
-                "id": "195b-aa56-09f1-39ee",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Reaper's Wager - Strategic Ploy Stratagem | Your turn | Movement phase]\nWHEN: Your Movement phase, just after a Drukhari or Harlequins unit from your army has Advanced.\n\nTARGET: That unit.\n\nEFFECT: Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: DANCE MACABRE (2CP)",
                 "id": "4810-42e8-8c3a-d62f",
                 "hidden": false,
@@ -36115,20 +36107,6 @@
                 ]
               },
               {
-                "name": "Stratagem: SCINTILLATING TEMPO (1CP)",
-                "id": "6c6e-c7a3-b780-67b6",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Reaper's Wager - Strategic Ploy Stratagem | Your turn | Movement or Charge phase]\nWHEN: Your Movement phase or your Charge phase, just after a Drukhari or Harlequins unit from your army is selected to make a Normal, Advance or Fall Back move, is set up on the battlefield, or declares a charge.\n\nTARGET: That unit.\n\nEFFECT: Until the end of the turn, enemy units cannot use the Fire Overwatch Stratagem to shoot at your unit.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: FATEFUL ROLE (1CP)",
                 "id": "4bd0-76dd-8782-21fc",
                 "hidden": false,
@@ -36138,6 +36116,34 @@
                   {
                     "name": "Description",
                     "$text": "[Reaper's Wager - Strategic Ploy Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, just after an enemy unit has selected its targets.\n\nTARGET: One Drukhari or Harlequins unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if that unit is losing the wager: on a 4+, do not remove it from play. That destroyed model can fight after the attacking model's unit has finished making its attacks, and is then removed from play.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: SHORTEN THE ODDS (1CP)",
+                "id": "195b-aa56-09f1-39ee",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Reaper's Wager - Strategic Ploy Stratagem | Your turn | Movement phase]\nWHEN: Your Movement phase, just after a Drukhari or Harlequins unit from your army has Advanced.\n\nTARGET: That unit.\n\nEFFECT: Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: SCINTILLATING TEMPO (1CP)",
+                "id": "6c6e-c7a3-b780-67b6",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Reaper's Wager - Strategic Ploy Stratagem | Your turn | Movement or Charge phase]\nWHEN: Your Movement phase or your Charge phase, just after a Drukhari or Harlequins unit from your army is selected to make a Normal, Advance or Fall Back move, is set up on the battlefield, or declares a charge.\n\nTARGET: That unit.\n\nEFFECT: Until the end of the turn, enemy units cannot use the Fire Overwatch Stratagem to shoot at your unit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -36256,15 +36262,15 @@
                 ]
               },
               {
-                "name": "Stratagem: SWOOPING MOCKERY (1CP)",
-                "id": "d5f0-2dcc-a721-12e3",
+                "name": "Stratagem: WRAITHLIKE RETREAT (1CP)",
+                "id": "3bbb-bfc8-e03c-d895",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Skysplinter Assault - Strategic Ploy Stratagem | Opponent's turn | Movement phase]\nWHEN: Your opponent's Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.\n\nTARGET: One Drukhari Transport from your army that is within 8\" of that enemy unit.\n\nEFFECT: Your TRANSPORT can make a Normal move of up to 6\".",
+                    "$text": "[Skysplinter Assault - Strategic Ploy Stratagem | Either player's turn | Fight phase]\nWHEN: End of the Fight phase.\n\nTARGET: One DRUKHARI INFANTRY unit from your army that fought this phase.\n\nEFFECT: Your unit can make a Normal or Fall Back move, but unless it is a WYCHES unit, it must end that move wholly within 3\" horizontally and 5\" vertically of a friendly DRUKHARI TRANSPORT and must embark within that TRANSPORT at the end of that move (otherwise, it cannot make that move). Your unit can embark within that TRANSPORT in a turn it disembarked from that TRANSPORT.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -36284,15 +36290,15 @@
                 ]
               },
               {
-                "name": "Stratagem: WRAITHLIKE RETREAT (1CP)",
-                "id": "3bbb-bfc8-e03c-d895",
+                "name": "Stratagem: SWOOPING MOCKERY (1CP)",
+                "id": "d5f0-2dcc-a721-12e3",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Skysplinter Assault - Strategic Ploy Stratagem | Either player's turn | Fight phase]\nWHEN: End of the Fight phase.\n\nTARGET: One DRUKHARI INFANTRY unit from your army that fought this phase.\n\nEFFECT: Your unit can make a Normal or Fall Back move, but unless it is a WYCHES unit, it must end that move wholly within 3\" horizontally and 5\" vertically of a friendly DRUKHARI TRANSPORT and must embark within that TRANSPORT at the end of that move (otherwise, it cannot make that move). Your unit can embark within that TRANSPORT in a turn it disembarked from that TRANSPORT.",
+                    "$text": "[Skysplinter Assault - Strategic Ploy Stratagem | Opponent's turn | Movement phase]\nWHEN: Your opponent's Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.\n\nTARGET: One Drukhari Transport from your army that is within 8\" of that enemy unit.\n\nEFFECT: Your TRANSPORT can make a Normal move of up to 6\".",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -36411,20 +36417,6 @@
                 ]
               },
               {
-                "name": "Stratagem: ACROBATIC DISPLAY (1CP)",
-                "id": "f379-6fe0-8530-ab4a",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Spectacle of Spite - Battle Tactic Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has selected its targets.\n\nTARGET: One Wych Cult unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, models in your unit have a 5+ invulnerable save.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: DEADLY DEBUT (1CP)",
                 "id": "c95c-41ab-1abe-992c",
                 "hidden": false,
@@ -36439,15 +36431,29 @@
                 ]
               },
               {
-                "name": "Stratagem: PRETERNATURAL AGILITY (1CP)",
-                "id": "8ae2-e3dd-5871-189c",
+                "name": "Stratagem: ACROBATIC DISPLAY (1CP)",
+                "id": "f379-6fe0-8530-ab4a",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Spectacle of Spite - Strategic Ploy Stratagem | Your turn | Movement or Charge phase]\nWHEN: Start of your Movement or Charge phase.\n\nTARGET: One Wych Cult unit from your army.\n\nEFFECT: Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, you can ignore any or all modifiers to its Move characteristic and to Advance and Charge rolls made for it and, until the end of the turn, each time a model in your unit makes such a move, it can move horizontally through models (when doing so, such a model can move within Engagement Range of such models but cannot end a Normal or Advance move within Engagement Range of them).",
+                    "$text": "[Spectacle of Spite - Battle Tactic Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has selected its targets.\n\nTARGET: One Wych Cult unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, models in your unit have a 5+ invulnerable save.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: BERSERK FUGUE (2CP)",
+                "id": "9a24-3703-df71-4f30",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Spectacle of Spite - Strategic Ploy Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, just after an enemy unit has selected its targets.\n\nTARGET: One Wych Cult unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -36467,15 +36473,15 @@
                 ]
               },
               {
-                "name": "Stratagem: BERSERK FUGUE (2CP)",
-                "id": "9a24-3703-df71-4f30",
+                "name": "Stratagem: PRETERNATURAL AGILITY (1CP)",
+                "id": "8ae2-e3dd-5871-189c",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Spectacle of Spite - Strategic Ploy Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, just after an enemy unit has selected its targets.\n\nTARGET: One Wych Cult unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+                    "$text": "[Spectacle of Spite - Strategic Ploy Stratagem | Your turn | Movement or Charge phase]\nWHEN: Start of your Movement or Charge phase.\n\nTARGET: One Wych Cult unit from your army.\n\nEFFECT: Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, you can ignore any or all modifiers to its Move characteristic and to Advance and Charge rolls made for it and, until the end of the turn, each time a model in your unit makes such a move, it can move horizontally through models (when doing so, such a model can move within Engagement Range of such models but cannot end a Normal or Advance move within Engagement Range of them).",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -36566,6 +36572,20 @@
                 ]
               },
               {
+                "name": "Stratagem: DIVIDENDS OF AGONY (1CP)",
+                "id": "9b24-20ca-be60-fcda",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Tools of Torment Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, when a friendly HAEMONCULUS COVENS unit destroys an enemy unit.\n\nTARGET: That HAEMONCULUS COVENS unit.\n\nEFFECT: Select one visible enemy unit within 12\" of your unit. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
                 "name": "Stratagem: URGENT METAMORPHOSIS (1CP)",
                 "id": "faa9-594d-2896-4b28",
                 "hidden": false,
@@ -36589,20 +36609,6 @@
                   {
                     "name": "Description",
                     "$text": "[Tools of Torment Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: Your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly HAEMONCULUS COVENS unit.\n\nTARGET: That HAEMONCULUS COVENS unit.\n\nEFFECT: Attacks that target your unit have -1 AP until that enemy unit has attacked.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
-                "name": "Stratagem: DIVIDENDS OF AGONY (1CP)",
-                "id": "9b24-20ca-be60-fcda",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Tools of Torment Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, when a friendly HAEMONCULUS COVENS unit destroys an enemy unit.\n\nTARGET: That HAEMONCULUS COVENS unit.\n\nEFFECT: Select one visible enemy unit within 12\" of your unit. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

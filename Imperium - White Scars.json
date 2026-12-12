@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 7,
+    "revision": 8,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -143,10 +143,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Infantry",
-            "id": "ffb2-b87e-c204-4aa4",
+            "name": "Imperium",
+            "id": "9552-ff51-82a1-d2c1",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Explosives",
+            "id": "dd6e-473c-1dad-e427",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Captain",
@@ -161,16 +167,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Imperium",
-            "id": "9552-ff51-82a1-d2c1",
+            "name": "Infantry",
+            "id": "ffb2-b87e-c204-4aa4",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Explosives",
-            "id": "dd6e-473c-1dad-e427",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Tacticus",
@@ -472,8 +472,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "716e-4b4a-65d6-7ea5",
-                    "childName": "Vanguard Veteran Squad",
+                    "childId": "807f-1fb9-3359-9e7f",
+                    "childName": "Bladeguard Veteran Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -483,15 +483,6 @@
                   {
                     "childId": "6f9d-f3a9-0d1c-64f4",
                     "childName": "Sternguard Veteran Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "f334-cf3a-d459-7c9e",
-                    "childName": "Intercessor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -517,8 +508,17 @@
                     "value": 1
                   },
                   {
-                    "childId": "807f-1fb9-3359-9e7f",
-                    "childName": "Bladeguard Veteran Squad",
+                    "childId": "f334-cf3a-d459-7c9e",
+                    "childName": "Intercessor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "716e-4b4a-65d6-7ea5",
+                    "childName": "Vanguard Veteran Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -600,10 +600,10 @@
             "targetId": "2d7f-1892-2fd0-e29c"
           },
           {
-            "name": "Character",
-            "id": "50ed-1395-30ca-0bca",
+            "name": "Mounted",
+            "id": "6c52-27c3-2883-2e5c",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Explosives",
@@ -618,10 +618,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Mounted",
-            "id": "6c52-27c3-2883-2e5c",
+            "name": "Character",
+            "id": "50ed-1395-30ca-0bca",
             "primary": false,
-            "targetId": "14a0-40c9-2748-ae6e"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Suboden Khan",
@@ -630,16 +630,16 @@
             "targetId": "4ae9-5daa-261d-e217"
           },
           {
-            "name": "Faction: Adeptus Astartes",
-            "id": "f1a7-f3ed-6dd0-4ca8",
-            "primary": false,
-            "targetId": "6e7-40c-58d9-e402"
-          },
-          {
             "name": "Faction: White Scars",
             "id": "b9da-b723-5890-3aa0",
             "primary": false,
             "targetId": "5c0e-2250-dd3a-1df9"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "f1a7-f3ed-6dd0-4ca8",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
           }
         ],
         "costs": [

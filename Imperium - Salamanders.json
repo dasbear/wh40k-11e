@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 8,
+    "revision": 9,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -148,22 +148,22 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Imperium",
-            "id": "1843-6f68-832a-658c",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Explosives",
             "id": "eaa7-e934-b81e-481c",
             "primary": false,
             "targetId": "e33d-891d-33aa-e9bf"
           },
           {
-            "name": "Character",
-            "id": "1bcc-6380-29f7-8ed8",
+            "name": "Imperium",
+            "id": "1843-6f68-832a-658c",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Tacticus",
+            "id": "6f73-8ce8-7d86-7304",
+            "primary": false,
+            "targetId": "87b6-bbee-a03b-5538"
           },
           {
             "name": "Infantry",
@@ -178,10 +178,10 @@
             "targetId": "2d7f-1892-2fd0-e29c"
           },
           {
-            "name": "Tacticus",
-            "id": "6f73-8ce8-7d86-7304",
+            "name": "Character",
+            "id": "1bcc-6380-29f7-8ed8",
             "primary": false,
-            "targetId": "87b6-bbee-a03b-5538"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Adrax Agatone",
@@ -190,16 +190,16 @@
             "targetId": "4ac1-a1be-e6d0-e2ef"
           },
           {
-            "name": "Faction: Adeptus Astartes",
-            "id": "659e-42e8-20c1-bd66",
-            "primary": false,
-            "targetId": "6e7-40c-58d9-e402"
-          },
-          {
             "name": "Faction: Salamanders",
             "id": "4721-d44a-5bbd-99d5",
             "primary": false,
             "targetId": "65e4-13-4fa8-b36c"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "659e-42e8-20c1-bd66",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
           }
         ],
         "costs": [
@@ -433,6 +433,15 @@
                 "type": "or",
                 "conditions": [
                   {
+                    "childId": "33a2-5468-5387-4c19",
+                    "childName": "Sternguard Veteran Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "2252-6eb8-9726-d9a3",
                     "childName": "Infernus Squad",
                     "field": "selections",
@@ -442,8 +451,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "33a2-5468-5387-4c19",
-                    "childName": "Sternguard Veteran Squad",
+                    "childId": "d287-a3e5-a4b9-df3b",
+                    "childName": "Assault Intercessor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -471,15 +480,6 @@
                   {
                     "childId": "98e5-a5cb-4005-6ea0",
                     "childName": "Company Heroes",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "d287-a3e5-a4b9-df3b",
-                    "childName": "Assault Intercessor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -564,18 +564,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Explosives",
-            "id": "9e54-6e99-7a44-345b",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
-            "name": "Tacticus",
-            "id": "223a-17f3-1101-c87d",
-            "primary": false,
-            "targetId": "87b6-bbee-a03b-5538"
-          },
-          {
             "name": "Character",
             "id": "1507-2cd6-8ee6-96fe",
             "primary": false,
@@ -588,10 +576,22 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
+            "name": "Tacticus",
+            "id": "223a-17f3-1101-c87d",
+            "primary": false,
+            "targetId": "87b6-bbee-a03b-5538"
+          },
+          {
             "name": "Imperium",
             "id": "e368-d429-40e0-29f0",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Explosives",
+            "id": "9e54-6e99-7a44-345b",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Vulkan He'stan",
@@ -600,16 +600,16 @@
             "targetId": "ae7b-d4d4-6603-157a"
           },
           {
-            "name": "Faction: Adeptus Astartes",
-            "id": "cff0-63f5-e8c4-bd2c",
-            "primary": false,
-            "targetId": "6e7-40c-58d9-e402"
-          },
-          {
             "name": "Faction: Salamanders",
             "id": "dbf5-3ad7-0153-9116",
             "primary": false,
             "targetId": "65e4-13-4fa8-b36c"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "cff0-63f5-e8c4-bd2c",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
           }
         ],
         "costs": [
@@ -732,7 +732,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "- Assault Intercessor Squad\n- Bladeguard Veteran Squad\n- Company Heroes\n- Eradicator Squad with Melta Rifles\n- Infernus Squad\n- Vanguard Veteran Squad",
+                "$text": "- Assault Intercessor Squad\n- Bladeguard Veteran Squad\n- Company Heroes\n- Eradicator Squad with Melta Rifles\n- Infernus Squad\n- Sternguard Veteran Squad\n- Vanguard Veteran Squad",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -887,8 +887,26 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d1be-a4ec-df74-8a21",
-                    "childName": "Eradicator Squad with Melta Rifles",
+                    "childId": "b513-d5f2-796e-45dc",
+                    "childName": "Vanguard Veteran Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "98e5-a5cb-4005-6ea0",
+                    "childName": "Company Heroes",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "33a2-5468-5387-4c19",
+                    "childName": "Sternguard Veteran Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -914,15 +932,6 @@
                     "value": 1
                   },
                   {
-                    "childId": "b513-d5f2-796e-45dc",
-                    "childName": "Vanguard Veteran Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "8893-f61c-a433-73c6",
                     "childName": "Bladeguard Veteran Squad",
                     "field": "selections",
@@ -932,8 +941,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "98e5-a5cb-4005-6ea0",
-                    "childName": "Company Heroes",
+                    "childId": "d1be-a4ec-df74-8a21",
+                    "childName": "Eradicator Squad with Melta Rifles",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,

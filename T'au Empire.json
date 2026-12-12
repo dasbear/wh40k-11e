@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 12,
+    "revision": 13,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1328,12 +1328,6 @@
         "description": "At the end of your opponent's Fight phase, select one visible enemy unit (excluding Lone Operative units) within 24\" of this unit, and roll six D6 for that unit: For each 4+, that unit suffers 1 mortal wound."
       },
       {
-        "name": "Puretide's Teachings",
-        "id": "7c29-9ffb-33ed-6dd3",
-        "hidden": false,
-        "description": "Once per battle round, you can target this model's unit with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP."
-      },
-      {
         "name": "Rapid Deployment",
         "id": "9e84-8696-9aa6-0bfa",
         "hidden": false,
@@ -1394,6 +1388,12 @@
         "description": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks that cannot FLY. That enemy unit must take a Battle-shock test."
       },
       {
+        "name": "Strategic Commander",
+        "id": "80cf-d8e6-2ded-2ec7",
+        "hidden": false,
+        "description": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+      },
+      {
         "name": "Structural Analyser",
         "id": "6f1b-ad67-0308-fca9",
         "hidden": false,
@@ -1422,6 +1422,12 @@
         "id": "4bdd-9f84-7eb0-da2b",
         "hidden": false,
         "description": "While a friendly T'AU EMPIRE unit is within 6\" of this unit, each time that unit takes a Battle-shock or Leadership test, add 1 to that test."
+      },
+      {
+        "name": "Tactical Leader (Once per battle round, per army)",
+        "id": "7ea3-71fc-a4a9-d250",
+        "hidden": false,
+        "description": "When you target this unit with a core stratagem, that use is -1 CP."
       },
       {
         "name": "Target Uploaded",
@@ -1506,12 +1512,6 @@
         "id": "843c-47b8-1026-9a33",
         "hidden": false,
         "description": "While this model is leading a unit, add 1 to the Attacks characteristic of ranged weapons equipped by models in that unit."
-      },
-      {
-        "name": "War Leader",
-        "id": "24d1-7642-eefb-20b4",
-        "hidden": false,
-        "description": "Once per battle round, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP."
       },
       {
         "name": "Way of the Short Blade",
@@ -1668,18 +1668,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "6526-ca39-c560-fb57",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Ethereal",
-            "id": "dbd2-a362-836c-9518",
-            "primary": false,
-            "targetId": "307f-242b-7600-f18d"
-          },
-          {
             "name": "Aun'Shi",
             "id": "395d-0992-8975-bb4c",
             "primary": false,
@@ -1690,6 +1678,18 @@
             "id": "b832-7cf6-38bc-7f2b",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Character",
+            "id": "6526-ca39-c560-fb57",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Ethereal",
+            "id": "dbd2-a362-836c-9518",
+            "primary": false,
+            "targetId": "307f-242b-7600-f18d"
           },
           {
             "name": "Faction: T'au Empire",
@@ -1894,8 +1894,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "2f4b-166b-9adb-f47c",
-                    "childName": "Kroot Carnivores",
+                    "childId": "8be3-00b5-3ef1-e2f1",
+                    "childName": "Breacher Team",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -1903,8 +1903,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "8be3-00b5-3ef1-e2f1",
-                    "childName": "Breacher Team",
+                    "childId": "2f4b-166b-9adb-f47c",
+                    "childName": "Kroot Carnivores",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -1994,10 +1994,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Infantry",
-            "id": "4c54-17e5-c20d-e262",
+            "name": "Ethereal",
+            "id": "9709-df7d-d772-7e3d",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "307f-242b-7600-f18d"
           },
           {
             "name": "Aun'Va",
@@ -2006,10 +2006,10 @@
             "targetId": "1066-0669-5fd1-57d7"
           },
           {
-            "name": "Ethereal",
-            "id": "9709-df7d-d772-7e3d",
+            "name": "Infantry",
+            "id": "4c54-17e5-c20d-e262",
             "primary": false,
-            "targetId": "307f-242b-7600-f18d"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Character",
@@ -2344,10 +2344,10 @@
             "targetId": "de32-0a2f-9fa8-dd9f"
           },
           {
-            "name": "Vehicle",
-            "id": "675a-880e-c6de-f129",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Fly",
+            "id": "2656-699a-55bf-baa9",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Aircraft",
@@ -2356,10 +2356,10 @@
             "targetId": "63f1-e6e8-f6f6-a4f0"
           },
           {
-            "name": "Fly",
-            "id": "2656-699a-55bf-baa9",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "name": "Vehicle",
+            "id": "675a-880e-c6de-f129",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: T'au Empire",
@@ -3109,12 +3109,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "ef36-65ec-7033-7c0b",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Aircraft",
             "id": "033c-7305-ab45-9f92",
             "primary": false,
@@ -3131,6 +3125,12 @@
             "id": "dcd3-fc07-7c78-2ee4",
             "primary": false,
             "targetId": "569c-cfc0-d539-5bbb"
+          },
+          {
+            "name": "Vehicle",
+            "id": "ef36-65ec-7033-7c0b",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: T'au Empire",
@@ -4175,18 +4175,6 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Infantry",
-            "id": "adde-a4b8-2635-b2e6",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Fire Warrior",
-            "id": "a9ff-ec63-820b-46dd",
-            "primary": false,
-            "targetId": "a5a5-d916-a872-f8d4"
-          },
-          {
             "name": "Breacher Team",
             "id": "0a62-1165-c41b-64e0",
             "primary": false,
@@ -4199,10 +4187,22 @@
             "targetId": "f451-e0c9-8ceb-61da"
           },
           {
+            "name": "Fire Warrior",
+            "id": "a9ff-ec63-820b-46dd",
+            "primary": false,
+            "targetId": "a5a5-d916-a872-f8d4"
+          },
+          {
             "name": "Grenades",
             "id": "998f-b8e6-6775-d609",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Infantry",
+            "id": "adde-a4b8-2635-b2e6",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: T'au Empire",
@@ -4565,10 +4565,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Walker",
-            "id": "a2b4-776f-4460-9946",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "name": "Vehicle",
+            "id": "42db-6caf-964f-e7c1",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Battlesuit",
@@ -4583,10 +4583,10 @@
             "targetId": "6fd5-5eed-d76c-316b"
           },
           {
-            "name": "Vehicle",
-            "id": "42db-6caf-964f-e7c1",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Walker",
+            "id": "a2b4-776f-4460-9946",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Broadside Battlesuits",
@@ -5412,16 +5412,16 @@
             "targetId": "9712-f808-a6a3-7437"
           },
           {
-            "name": "Grenades",
-            "id": "9022-4f6d-86e9-c8bb",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Infantry",
             "id": "3593-741a-9b1c-44e2",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Grenades",
+            "id": "9022-4f6d-86e9-c8bb",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: T'au Empire",
@@ -5434,7 +5434,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 50
+            "value": 40
           },
           {
             "name": "Crusade Points",
@@ -5766,7 +5766,7 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "comment": "Composition: 1 Cadre Fireblade\nLoadout: This model is equipped with: Fireblade pulse rifle; close combat weapon.\nCosts: 1 model = 50 pts\nELIGIBLE_ENH:a004-cd0d-4c14-d2e6,68b2-28b7-84d2-79c4,cea3-d4fe-b47f-28d3,c1e6-9b8c-8cac-16a6,f7b9-4660-b079-715b,9631-3da7-8fc6-c6ec,a0d7-3359-c693-2bd3,fcaf-288d-98db-ef7c,2834-ed20-1985-c90e,827c-03ad-4b7b-1583"
+        "comment": "Composition: 1 Cadre Fireblade\nLoadout: This model is equipped with: Fireblade pulse rifle; close combat weapon.\nCosts: 1 model = 40 pts\nELIGIBLE_ENH:a004-cd0d-4c14-d2e6,68b2-28b7-84d2-79c4,cea3-d4fe-b47f-28d3,c1e6-9b8c-8cac-16a6,f7b9-4660-b079-715b,9631-3da7-8fc6-c6ec,a0d7-3359-c693-2bd3,fcaf-288d-98db-ef7c,2834-ed20-1985-c90e,827c-03ad-4b7b-1583"
       },
       {
         "name": "Commander Farsight",
@@ -5782,18 +5782,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Vehicle",
-            "id": "9442-e559-1492-da0d",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Walker",
-            "id": "8914-3bcf-39ac-6b86",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
             "name": "Fly",
             "id": "876f-5b79-bbf9-8c89",
             "primary": false,
@@ -5806,16 +5794,28 @@
             "targetId": "91e5-51bf-2a53-9580"
           },
           {
+            "name": "Battlesuit",
+            "id": "d9b4-0cc4-8585-b123",
+            "primary": false,
+            "targetId": "5e26-e316-7795-004b"
+          },
+          {
             "name": "Character",
             "id": "38ea-6277-535e-0ccb",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Battlesuit",
-            "id": "d9b4-0cc4-8585-b123",
+            "name": "Walker",
+            "id": "8914-3bcf-39ac-6b86",
             "primary": false,
-            "targetId": "5e26-e316-7795-004b"
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Vehicle",
+            "id": "9442-e559-1492-da0d",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: T'au Empire",
@@ -5937,7 +5937,7 @@
           },
           {
             "name": "INDEPENDENT POWER",
-            "id": "92f3-7808-a959-8d19",
+            "id": "93e4-8f5e-e86a-563f",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -6167,17 +6167,24 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "3f6e-a9fb-e311-19ba",
+            "hidden": false,
+            "targetId": "80cf-d8e6-2ded-2ec7",
+            "type": "rule"
+          },
+          {
             "name": "Way of the Short Blade",
-            "id": "c2ac-cbbc-e8f0-4c1e",
+            "id": "cdf8-f639-ed90-564a",
             "hidden": false,
             "targetId": "9e34-daae-29fd-12ab",
             "type": "rule"
           },
           {
-            "name": "Puretide's Teachings",
-            "id": "f1ee-f5e6-f38f-33b9",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "ffbb-a092-1925-1d4b",
             "hidden": false,
-            "targetId": "7c29-9ffb-33ed-6dd3",
+            "targetId": "7ea3-71fc-a4a9-d250",
             "type": "rule"
           }
         ],
@@ -6214,6 +6221,12 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
+            "name": "Walker",
+            "id": "702c-6a1c-d409-5b76",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
             "name": "Commander in Coldstar Battlesuit",
             "id": "c961-43e0-50f4-3896",
             "primary": false,
@@ -6230,12 +6243,6 @@
             "id": "a8d8-8aee-3095-f614",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Walker",
-            "id": "702c-6a1c-d409-5b76",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Faction: T'au Empire",
@@ -6357,7 +6364,7 @@
           },
           {
             "name": "Battlesuit Support System",
-            "id": "a91f-d244-04d9-0bc9",
+            "id": "1018-c342-5223-507c",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -6371,7 +6378,7 @@
           },
           {
             "name": "Shield Generator",
-            "id": "dec2-0d75-ba7f-3d42",
+            "id": "486f-1b3d-0976-cce1",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -6385,7 +6392,7 @@
           },
           {
             "name": "Weapon Support System",
-            "id": "9b1e-8dd0-0553-2e19",
+            "id": "6863-b0b4-4bbd-1ea8",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -6487,15 +6494,6 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "cef8-f32f-63ec-1275",
-                    "childName": "Crisis Fireknife Battlesuits",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "7a8e-e750-4e91-3f69",
                     "childName": "Crisis Starscythe Battlesuits",
                     "field": "selections",
@@ -6507,6 +6505,15 @@
                   {
                     "childId": "b3dc-d764-74ed-5ce3",
                     "childName": "Crisis Sunforge Battlesuits",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "cef8-f32f-63ec-1275",
+                    "childName": "Crisis Fireknife Battlesuits",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -6560,8 +6567,15 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "05b6-5d76-4d48-f2bc",
+            "hidden": false,
+            "targetId": "80cf-d8e6-2ded-2ec7",
+            "type": "rule"
+          },
+          {
             "name": "Coldstar Commander",
-            "id": "7973-7937-12d2-afad",
+            "id": "5b4c-c746-0fe9-7200",
             "hidden": false,
             "targetId": "933c-a8eb-0816-00a1",
             "type": "rule"
@@ -7591,22 +7605,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Fly",
-            "id": "ea23-3d95-0868-06e2",
+            "name": "Vehicle",
+            "id": "bf04-59a4-49d0-32ec",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Battlesuit",
             "id": "6547-364c-4467-f5c1",
             "primary": false,
             "targetId": "5e26-e316-7795-004b"
-          },
-          {
-            "name": "Vehicle",
-            "id": "bf04-59a4-49d0-32ec",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Commander in Crisis Battlesuit",
@@ -7619,6 +7627,12 @@
             "id": "a8b6-5232-177a-b641",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Fly",
+            "id": "ea23-3d95-0868-06e2",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Faction: T'au Empire",
@@ -7879,6 +7893,15 @@
                     "value": 1
                   },
                   {
+                    "childId": "cf0a-952c-c3b8-ede9",
+                    "childName": "Crisis Battlesuits",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "7a8e-e750-4e91-3f69",
                     "childName": "Crisis Starscythe Battlesuits",
                     "field": "selections",
@@ -7890,15 +7913,6 @@
                   {
                     "childId": "b3dc-d764-74ed-5ce3",
                     "childName": "Crisis Sunforge Battlesuits",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "cf0a-952c-c3b8-ede9",
-                    "childName": "Crisis Battlesuits",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -8905,6 +8919,18 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Commander in Enforcer Battlesuit",
+            "id": "2f5e-e157-2639-9fe4",
+            "primary": false,
+            "targetId": "76ac-5ba2-6e24-bf32"
+          },
+          {
+            "name": "Battlesuit",
+            "id": "cb13-414b-90cb-d3b5",
+            "primary": false,
+            "targetId": "5e26-e316-7795-004b"
+          },
+          {
             "name": "Fly",
             "id": "f482-df1b-dc52-7518",
             "primary": false,
@@ -8921,18 +8947,6 @@
             "id": "4578-85cd-af5f-3b7e",
             "primary": false,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Commander in Enforcer Battlesuit",
-            "id": "2f5e-e157-2639-9fe4",
-            "primary": false,
-            "targetId": "76ac-5ba2-6e24-bf32"
-          },
-          {
-            "name": "Battlesuit",
-            "id": "cb13-414b-90cb-d3b5",
-            "primary": false,
-            "targetId": "5e26-e316-7795-004b"
           },
           {
             "name": "Faction: T'au Empire",
@@ -9054,7 +9068,7 @@
           },
           {
             "name": "Battlesuit Support System",
-            "id": "3060-8bb7-4cc1-f52f",
+            "id": "c3ee-7b25-4276-0b0a",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -9068,7 +9082,7 @@
           },
           {
             "name": "Shield Generator",
-            "id": "5b27-9b14-6533-2252",
+            "id": "729d-c15f-686e-91bb",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -9082,7 +9096,7 @@
           },
           {
             "name": "Weapon Support System",
-            "id": "6af0-5239-1c1b-587d",
+            "id": "a548-e9fc-d88a-4946",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -9257,8 +9271,15 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "4f4e-025f-2d8d-1a75",
+            "hidden": false,
+            "targetId": "80cf-d8e6-2ded-2ec7",
+            "type": "rule"
+          },
+          {
             "name": "Enforcer Commander",
-            "id": "2a32-f445-1e3a-7322",
+            "id": "4367-b3e7-697c-3dc6",
             "hidden": false,
             "targetId": "01cf-18fc-5097-f691",
             "type": "rule"
@@ -10193,10 +10214,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Commander Shadowsun",
-            "id": "1a1f-54cd-a251-a40e",
+            "name": "Character",
+            "id": "1a92-b20d-6e7d-cc56",
             "primary": false,
-            "targetId": "6a99-e01c-c453-c58b"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Fly",
@@ -10205,22 +10226,22 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Battlesuit",
-            "id": "cc34-830a-f99d-c9ce",
-            "primary": false,
-            "targetId": "5e26-e316-7795-004b"
-          },
-          {
             "name": "Infantry",
             "id": "7a07-d46e-9f4e-fb49",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Character",
-            "id": "1a92-b20d-6e7d-cc56",
+            "name": "Commander Shadowsun",
+            "id": "1a1f-54cd-a251-a40e",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "6a99-e01c-c453-c58b"
+          },
+          {
+            "name": "Battlesuit",
+            "id": "cc34-830a-f99d-c9ce",
+            "primary": false,
+            "targetId": "5e26-e316-7795-004b"
           },
           {
             "name": "Faction: T'au Empire",
@@ -10342,7 +10363,7 @@
           },
           {
             "name": "Advanced Guardian Drone",
-            "id": "aca2-c4be-540f-d8ee",
+            "id": "b7bc-171d-dff4-3b5d",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -10356,7 +10377,7 @@
           },
           {
             "name": "Command-link Drone (Aura)",
-            "id": "39fb-ee91-e9be-166f",
+            "id": "c9bc-26a7-9d66-fa70",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -10370,7 +10391,7 @@
           },
           {
             "name": "SUPREME COMMANDER",
-            "id": "1154-1dc8-5238-b9bd",
+            "id": "8e6e-aefa-837f-7d32",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -10633,15 +10654,22 @@
             "type": "rule"
           },
           {
+            "name": "Strategic Commander",
+            "id": "af58-8fce-7551-f364",
+            "hidden": false,
+            "targetId": "80cf-d8e6-2ded-2ec7",
+            "type": "rule"
+          },
+          {
             "name": "Agile Combatant",
-            "id": "6cfa-4b64-823e-88d6",
+            "id": "83bc-16e8-2d0c-7841",
             "hidden": false,
             "targetId": "6586-4e35-eb4a-07c4",
             "type": "rule"
           },
           {
             "name": "Hero of the Empire (Aura)",
-            "id": "6206-b81a-7ee6-6a03",
+            "id": "7222-5236-57e1-57f6",
             "hidden": false,
             "targetId": "a327-38ea-500e-3247",
             "type": "rule"
@@ -10668,16 +10696,16 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Fly",
+            "id": "5d5d-04b3-a83a-f464",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
             "name": "Battlesuit",
             "id": "2970-15b3-5bfc-be34",
             "primary": false,
             "targetId": "5e26-e316-7795-004b"
-          },
-          {
-            "name": "Crisis",
-            "id": "5113-0f24-948d-8180",
-            "primary": false,
-            "targetId": "1101-8cd7-cc49-62c2"
           },
           {
             "name": "Vehicle",
@@ -10686,16 +10714,16 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
+            "name": "Crisis",
+            "id": "5113-0f24-948d-8180",
+            "primary": false,
+            "targetId": "1101-8cd7-cc49-62c2"
+          },
+          {
             "name": "Walker",
             "id": "e62c-75d3-4351-7f83",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Fly",
-            "id": "5d5d-04b3-a83a-f464",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Crisis Battlesuits",
@@ -12458,16 +12486,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "c0de-a1d5-f70a-7da1",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Walker",
-            "id": "278a-3595-a803-38a1",
+            "name": "Crisis",
+            "id": "afd9-b663-7654-277f",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "targetId": "1101-8cd7-cc49-62c2"
           },
           {
             "name": "Fly",
@@ -12482,16 +12504,22 @@
             "targetId": "5e26-e316-7795-004b"
           },
           {
-            "name": "Crisis",
-            "id": "afd9-b663-7654-277f",
+            "name": "Walker",
+            "id": "278a-3595-a803-38a1",
             "primary": false,
-            "targetId": "1101-8cd7-cc49-62c2"
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Starscythe",
             "id": "d1b8-335d-7870-cad7",
             "primary": false,
             "targetId": "4c3b-84cd-0c8e-2bfc"
+          },
+          {
+            "name": "Vehicle",
+            "id": "c0de-a1d5-f70a-7da1",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Crisis Starscythe Battlesuits",
@@ -12977,22 +13005,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "4501-ba77-b3ce-7228",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Crisis",
             "id": "45ab-2a51-8668-5eaf",
             "primary": false,
             "targetId": "1101-8cd7-cc49-62c2"
           },
           {
-            "name": "Battlesuit",
-            "id": "c74a-c684-02a6-16e4",
-            "primary": false,
-            "targetId": "5e26-e316-7795-004b"
+            "name": "Vehicle",
+            "id": "4501-ba77-b3ce-7228",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Sunforge",
@@ -13001,16 +13023,22 @@
             "targetId": "514a-4a8b-1479-a099"
           },
           {
+            "name": "Fly",
+            "id": "3403-ed71-9731-7681",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
             "name": "Walker",
             "id": "70a6-9444-095d-1586",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
           },
           {
-            "name": "Fly",
-            "id": "3403-ed71-9731-7681",
+            "name": "Battlesuit",
+            "id": "c74a-c684-02a6-16e4",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "5e26-e316-7795-004b"
           },
           {
             "name": "Crisis Sunforge Battlesuits",
@@ -13337,10 +13365,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "853b-5215-851a-5f11",
+            "name": "Darkstrider",
+            "id": "94a8-a3f4-0a92-ac70",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "46ce-2189-2046-2036"
           },
           {
             "name": "Infantry",
@@ -13349,16 +13377,16 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
+            "name": "Character",
+            "id": "853b-5215-851a-5f11",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Markerlight",
             "id": "fcd3-f797-96fc-0316",
             "primary": false,
             "targetId": "f451-e0c9-8ceb-61da"
-          },
-          {
-            "name": "Darkstrider",
-            "id": "94a8-a3f4-0a92-ac70",
-            "primary": false,
-            "targetId": "46ce-2189-2046-2036"
           },
           {
             "name": "Faction: T'au Empire",
@@ -13682,16 +13710,10 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Fly",
-            "id": "1250-882e-a920-9b38",
+            "name": "Devilfish",
+            "id": "3f71-bd95-105c-d085",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Frame",
-            "id": "987c-2f86-c1f5-cb82",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "eefc-fdfe-18c9-c3b7"
           },
           {
             "name": "Transport",
@@ -13700,10 +13722,16 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Devilfish",
-            "id": "3f71-bd95-105c-d085",
+            "name": "Frame",
+            "id": "987c-2f86-c1f5-cb82",
             "primary": false,
-            "targetId": "eefc-fdfe-18c9-c3b7"
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Fly",
+            "id": "1250-882e-a920-9b38",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Vehicle",
@@ -14377,6 +14405,12 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
+            "name": "Vehicle",
+            "id": "c271-c2fb-c64a-32a4",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Drone Sentry Turret",
             "id": "a861-cb53-1cb3-ead2",
             "primary": false,
@@ -14387,12 +14421,6 @@
             "id": "572b-4ec0-3e22-74e7",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Vehicle",
-            "id": "c271-c2fb-c64a-32a4",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: T'au Empire",
@@ -15005,16 +15033,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "3d09-1b41-1fa7-1a4a",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Ethereal",
             "id": "8ba9-730b-78fb-6700",
             "primary": false,
             "targetId": "307f-242b-7600-f18d"
+          },
+          {
+            "name": "Infantry",
+            "id": "3d09-1b41-1fa7-1a4a",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: T'au Empire",
@@ -15027,7 +15055,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 50
+            "value": 40
           },
           {
             "name": "Crusade Points",
@@ -15399,7 +15427,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Ethereal\nLoadout: This model is equipped with: honour stave.\nCosts: 1 model = 50 pts\nELIGIBLE_ENH:a004-cd0d-4c14-d2e6,68b2-28b7-84d2-79c4,cea3-d4fe-b47f-28d3,c1e6-9b8c-8cac-16a6,f7b9-4660-b079-715b,9631-3da7-8fc6-c6ec,a0d7-3359-c693-2bd3,fcaf-288d-98db-ef7c,ee3f-6de4-efed-b680,827c-03ad-4b7b-1583"
+        "comment": "Composition: 1 Ethereal\nLoadout: This model is equipped with: honour stave.\nCosts: 1 model = 40 pts\nELIGIBLE_ENH:a004-cd0d-4c14-d2e6,68b2-28b7-84d2-79c4,cea3-d4fe-b47f-28d3,c1e6-9b8c-8cac-16a6,f7b9-4660-b079-715b,9631-3da7-8fc6-c6ec,a0d7-3359-c693-2bd3,fcaf-288d-98db-ef7c,ee3f-6de4-efed-b680,827c-03ad-4b7b-1583"
       },
       {
         "name": "Firesight Team",
@@ -15415,10 +15443,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "5f33-8ef5-6c21-d5eb",
+            "name": "Firesight Team",
+            "id": "ebb4-6c87-eb07-66ce",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "c69a-1b09-baca-33d6"
           },
           {
             "name": "Markerlight",
@@ -15427,10 +15455,10 @@
             "targetId": "f451-e0c9-8ceb-61da"
           },
           {
-            "name": "Firesight Team",
-            "id": "ebb4-6c87-eb07-66ce",
+            "name": "Infantry",
+            "id": "5f33-8ef5-6c21-d5eb",
             "primary": false,
-            "targetId": "c69a-1b09-baca-33d6"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: T'au Empire",
@@ -15769,6 +15797,12 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Fly",
+            "id": "c725-81f6-7d0f-2c9c",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
             "name": "Smoke",
             "id": "823c-0371-6487-9a77",
             "primary": false,
@@ -15787,22 +15821,16 @@
             "targetId": "226c-13c6-5ccd-6c1f"
           },
           {
-            "name": "Walker",
-            "id": "c0b6-b82d-525a-bbdb",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Fly",
-            "id": "c725-81f6-7d0f-2c9c",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
             "name": "Vehicle",
             "id": "6b82-29cc-c74d-f38d",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Walker",
+            "id": "c0b6-b82d-525a-bbdb",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Ghostkeel Battlesuit",
@@ -16782,16 +16810,16 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Monster",
-            "id": "333e-7460-b72c-2b61",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
             "name": "Kroot",
             "id": "468a-ab2d-70b1-ec8b",
             "primary": false,
             "targetId": "4dc1-0018-a7e3-bffb"
+          },
+          {
+            "name": "Monster",
+            "id": "333e-7460-b72c-2b61",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Faction: T'au Empire",
@@ -17401,10 +17429,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "de50-7196-d35a-9750",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Hammerhead Gunship",
+            "id": "09d1-90e3-031f-44ae",
+            "primary": false,
+            "targetId": "0190-5870-c12c-73f4"
           },
           {
             "name": "Fly",
@@ -17413,10 +17441,10 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Hammerhead Gunship",
-            "id": "09d1-90e3-031f-44ae",
-            "primary": false,
-            "targetId": "0190-5870-c12c-73f4"
+            "name": "Vehicle",
+            "id": "de50-7196-d35a-9750",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Frame",
@@ -18403,10 +18431,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "2bca-b174-8568-83ca",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Heavy Gun Drones",
+            "id": "4ea0-1e84-0316-1457",
+            "primary": false,
+            "targetId": "b0ed-0434-2304-1fe4"
           },
           {
             "name": "Fly",
@@ -18415,10 +18443,10 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Heavy Gun Drones",
-            "id": "4ea0-1e84-0316-1457",
-            "primary": false,
-            "targetId": "b0ed-0434-2304-1fe4"
+            "name": "Vehicle",
+            "id": "2bca-b174-8568-83ca",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: T'au Empire",
@@ -18802,12 +18830,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Knarloc Riders",
-            "id": "7b66-19c0-282f-c7f9",
-            "primary": false,
-            "targetId": "2f30-e890-84a2-aa47"
-          },
-          {
             "name": "Kroot",
             "id": "38a3-1de5-c070-8964",
             "primary": false,
@@ -18818,6 +18840,12 @@
             "id": "ec0b-f9ba-d409-0c86",
             "primary": true,
             "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
+            "name": "Knarloc Riders",
+            "id": "7b66-19c0-282f-c7f9",
+            "primary": false,
+            "targetId": "2f30-e890-84a2-aa47"
           },
           {
             "name": "Faction: T'au Empire",
@@ -19139,16 +19167,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "8822-9261-7d34-cb04",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Grenades",
-            "id": "e380-1664-b595-31d4",
+            "name": "Carnivores",
+            "id": "1cb1-5206-1dc8-f54b",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "1940-0c82-152e-33f6"
           },
           {
             "name": "Kroot",
@@ -19157,10 +19179,16 @@
             "targetId": "4dc1-0018-a7e3-bffb"
           },
           {
-            "name": "Carnivores",
-            "id": "1cb1-5206-1dc8-f54b",
+            "name": "Grenades",
+            "id": "e380-1664-b595-31d4",
             "primary": false,
-            "targetId": "1940-0c82-152e-33f6"
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Infantry",
+            "id": "8822-9261-7d34-cb04",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Kroot Carnivores",
@@ -20010,12 +20038,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Farstalkers",
-            "id": "fe3e-bcf7-1a77-2202",
-            "primary": false,
-            "targetId": "e1ac-afc1-71c3-c8a6"
-          },
-          {
             "name": "Grenades",
             "id": "1188-12ae-ae54-6c3e",
             "primary": false,
@@ -20026,6 +20048,12 @@
             "id": "04f8-d3a4-6a1c-b87c",
             "primary": false,
             "targetId": "4dc1-0018-a7e3-bffb"
+          },
+          {
+            "name": "Farstalkers",
+            "id": "fe3e-bcf7-1a77-2202",
+            "primary": false,
+            "targetId": "e1ac-afc1-71c3-c8a6"
           },
           {
             "name": "Infantry",
@@ -20977,28 +21005,28 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Shaper",
-            "id": "daa5-f299-ee39-a8be",
-            "primary": false,
-            "targetId": "ae28-9caa-1915-e4d2"
-          },
-          {
             "name": "Infantry",
             "id": "71d0-9fc7-73be-06a6",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Kroot",
-            "id": "43b5-97bf-0aea-1e3d",
+            "name": "Shaper",
+            "id": "daa5-f299-ee39-a8be",
             "primary": false,
-            "targetId": "4dc1-0018-a7e3-bffb"
+            "targetId": "ae28-9caa-1915-e4d2"
           },
           {
             "name": "Flesh Shaper",
             "id": "6a13-2cb7-3b48-3051",
             "primary": false,
             "targetId": "66b3-3703-9af0-2ee2"
+          },
+          {
+            "name": "Kroot",
+            "id": "43b5-97bf-0aea-1e3d",
+            "primary": false,
+            "targetId": "4dc1-0018-a7e3-bffb"
           },
           {
             "name": "Kroot Flesh Shaper",
@@ -21743,10 +21771,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Mounted",
-            "id": "35aa-f49e-b92d-e47c",
+            "name": "Kroot",
+            "id": "d8a2-9968-dfcb-2db3",
             "primary": false,
-            "targetId": "14a0-40c9-2748-ae6e"
+            "targetId": "4dc1-0018-a7e3-bffb"
           },
           {
             "name": "Lone-Spear",
@@ -21755,10 +21783,10 @@
             "targetId": "5cce-3937-9105-6b29"
           },
           {
-            "name": "Kroot",
-            "id": "d8a2-9968-dfcb-2db3",
+            "name": "Mounted",
+            "id": "35aa-f49e-b92d-e47c",
             "primary": false,
-            "targetId": "4dc1-0018-a7e3-bffb"
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Kroot Lone-Spear",
@@ -21908,7 +21936,7 @@
               },
               {
                 "name": "S",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "ab33-d393-96ce-ccba"
               },
               {
@@ -22342,12 +22370,6 @@
             "targetId": "4dc1-0018-a7e3-bffb"
           },
           {
-            "name": "Infantry",
-            "id": "0844-d421-e1cc-c893",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Shaper",
             "id": "aef8-6da9-1406-340d",
             "primary": false,
@@ -22358,6 +22380,12 @@
             "id": "1c58-048f-c6e3-b2bb",
             "primary": false,
             "targetId": "bf61-ae60-8159-868d"
+          },
+          {
+            "name": "Infantry",
+            "id": "0844-d421-e1cc-c893",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Kroot Trail Shaper",
@@ -22724,16 +22752,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Kroot",
-            "id": "83f9-cb98-51b4-d855",
+            "name": "Shaper",
+            "id": "67b6-26d8-8142-1995",
             "primary": false,
-            "targetId": "4dc1-0018-a7e3-bffb"
-          },
-          {
-            "name": "Infantry",
-            "id": "af65-adea-09af-636c",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "ae28-9caa-1915-e4d2"
           },
           {
             "name": "War shaper",
@@ -22742,10 +22764,16 @@
             "targetId": "0be8-87cc-87e4-ad19"
           },
           {
-            "name": "Shaper",
-            "id": "67b6-26d8-8142-1995",
+            "name": "Infantry",
+            "id": "af65-adea-09af-636c",
             "primary": false,
-            "targetId": "ae28-9caa-1915-e4d2"
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Kroot",
+            "id": "83f9-cb98-51b4-d855",
+            "primary": false,
+            "targetId": "4dc1-0018-a7e3-bffb"
           },
           {
             "name": "Kroot War Shaper",
@@ -23150,10 +23178,10 @@
             "type": "rule"
           },
           {
-            "name": "War Leader",
-            "id": "920d-eba4-b791-5b19",
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "dc83-f9d1-bdc6-cb90",
             "hidden": false,
-            "targetId": "24d1-7642-eefb-20b4",
+            "targetId": "7ea3-71fc-a4a9-d250",
             "type": "rule"
           },
           {
@@ -23329,6 +23357,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Krootox Rampagers",
+            "id": "96bd-2b16-d6b1-70d8",
+            "primary": false,
+            "targetId": "4a44-617a-8228-0d70"
+          },
+          {
             "name": "Kroot",
             "id": "6bae-7c72-31d2-13c0",
             "primary": false,
@@ -23345,12 +23379,6 @@
             "id": "1ef1-1b3c-9a23-2913",
             "primary": true,
             "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
-            "name": "Krootox Rampagers",
-            "id": "96bd-2b16-d6b1-70d8",
-            "primary": false,
-            "targetId": "4a44-617a-8228-0d70"
           },
           {
             "name": "Faction: T'au Empire",
@@ -23515,8 +23543,8 @@
             ]
           },
           {
-            "name": "Close combat weapon",
-            "id": "9e50-0fcc-66a8-684f",
+            "name": "Hunting blades",
+            "id": "0031-fc30-346b-50f8",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -23559,8 +23587,8 @@
             ]
           },
           {
-            "name": "Krootox fists",
-            "id": "66ff-6cb8-27a4-dc6b",
+            "name": "Rampager fists",
+            "id": "6562-a005-11d7-4a76",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -23821,12 +23849,6 @@
             "targetId": "14a0-40c9-2748-ae6e"
           },
           {
-            "name": "Grenades",
-            "id": "bb2b-37f0-22d4-bdcc",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Kroot",
             "id": "fa37-5c83-7671-fd50",
             "primary": false,
@@ -23837,6 +23859,12 @@
             "id": "da91-1b5d-9b44-46af",
             "primary": false,
             "targetId": "47c0-382f-2ef9-129d"
+          },
+          {
+            "name": "Grenades",
+            "id": "bb2b-37f0-22d4-bdcc",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: T'au Empire",
@@ -24426,10 +24454,10 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Fly",
-            "id": "c9a9-3867-4fa1-af89",
+            "name": "Longstrike",
+            "id": "32fb-374c-1d39-e8df",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "f94f-dfc2-21bc-daae"
           },
           {
             "name": "Character",
@@ -24438,10 +24466,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Longstrike",
-            "id": "32fb-374c-1d39-e8df",
+            "name": "Fly",
+            "id": "c9a9-3867-4fa1-af89",
             "primary": false,
-            "targetId": "f94f-dfc2-21bc-daae"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Faction: T'au Empire",
@@ -25412,22 +25440,10 @@
             "targetId": "f451-e0c9-8ceb-61da"
           },
           {
-            "name": "Vehicle",
-            "id": "866e-4ec5-8334-c18e",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Aircraft",
-            "id": "eee6-1e4a-db8b-7387",
+            "name": "Titanic",
+            "id": "d382-86a0-fa14-5886",
             "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
-          },
-          {
-            "name": "Fly",
-            "id": "3a3e-2d02-b0b8-91e3",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Frame",
@@ -25436,16 +25452,28 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Titanic",
-            "id": "d382-86a0-fa14-5886",
+            "name": "Fly",
+            "id": "3a3e-2d02-b0b8-91e3",
             "primary": false,
-            "targetId": "5929-ad51-d006-e008"
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Aircraft",
+            "id": "eee6-1e4a-db8b-7387",
+            "primary": false,
+            "targetId": "63f1-e6e8-f6f6-a4f0"
           },
           {
             "name": "Transport",
             "id": "76ca-9c5b-f9d1-2592",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Vehicle",
+            "id": "866e-4ec5-8334-c18e",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: T'au Empire",
@@ -25982,18 +26010,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Orca Dropship",
-            "id": "fa37-f199-9373-6b87",
-            "primary": false,
-            "targetId": "8012-a437-1785-ef40"
-          },
-          {
-            "name": "Vehicle",
-            "id": "7e79-2ac6-0e39-c652",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Aircraft",
             "id": "312d-555a-0ec0-c132",
             "primary": false,
@@ -26016,6 +26032,18 @@
             "id": "c261-dfec-5ef4-dc36",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Vehicle",
+            "id": "7e79-2ac6-0e39-c652",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Orca Dropship",
+            "id": "fa37-f199-9373-6b87",
+            "primary": false,
+            "targetId": "8012-a437-1785-ef40"
           },
           {
             "name": "Faction: T'au Empire",
@@ -26372,16 +26400,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "d861-1e8c-e123-816a",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Grenades",
-            "id": "58fe-6c83-e09f-cb33",
+            "name": "Pathfinder Team",
+            "id": "0722-c572-beb2-0393",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "555e-9c0e-9e46-10d0"
           },
           {
             "name": "Markerlight",
@@ -26390,10 +26412,16 @@
             "targetId": "f451-e0c9-8ceb-61da"
           },
           {
-            "name": "Pathfinder Team",
-            "id": "0722-c572-beb2-0393",
+            "name": "Grenades",
+            "id": "58fe-6c83-e09f-cb33",
             "primary": false,
-            "targetId": "555e-9c0e-9e46-10d0"
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Infantry",
+            "id": "d861-1e8c-e123-816a",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: T'au Empire",
@@ -27416,16 +27444,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "55f0-ea73-16f0-8b07",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Fly",
-            "id": "3a3e-7ea3-7448-09c2",
+            "name": "Piranhas",
+            "id": "9887-d473-af9c-7082",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "5b14-56ac-a2d2-f1ba"
           },
           {
             "name": "Frame",
@@ -27434,10 +27456,16 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Piranhas",
-            "id": "9887-d473-af9c-7082",
+            "name": "Fly",
+            "id": "3a3e-7ea3-7448-09c2",
             "primary": false,
-            "targetId": "5b14-56ac-a2d2-f1ba"
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Vehicle",
+            "id": "55f0-ea73-16f0-8b07",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: T'au Empire",
@@ -28177,18 +28205,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "R'varna",
-            "id": "4b10-9c8e-5ad7-3c6b",
-            "primary": false,
-            "targetId": "1258-960a-6b31-5197"
-          },
-          {
-            "name": "Battlesuit",
-            "id": "73d4-b4cb-897e-8579",
-            "primary": false,
-            "targetId": "5e26-e316-7795-004b"
-          },
-          {
             "name": "Fly",
             "id": "dfd9-569c-0d9c-b13b",
             "primary": false,
@@ -28205,6 +28221,18 @@
             "id": "a94b-af4b-5693-c10e",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Battlesuit",
+            "id": "73d4-b4cb-897e-8579",
+            "primary": false,
+            "targetId": "5e26-e316-7795-004b"
+          },
+          {
+            "name": "R'varna",
+            "id": "4b10-9c8e-5ad7-3c6b",
+            "primary": false,
+            "targetId": "1258-960a-6b31-5197"
           },
           {
             "name": "R'varna Battlesuit",
@@ -29217,28 +29245,28 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Markerlight",
-            "id": "a414-4e13-0a36-edb2",
-            "primary": false,
-            "targetId": "f451-e0c9-8ceb-61da"
-          },
-          {
-            "name": "Vehicle",
-            "id": "d203-99d6-9649-f42b",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Remora Stealth Drones",
             "id": "f0e0-d041-8b0b-281c",
             "primary": false,
             "targetId": "5220-01c5-8ea9-0e05"
           },
           {
+            "name": "Markerlight",
+            "id": "a414-4e13-0a36-edb2",
+            "primary": false,
+            "targetId": "f451-e0c9-8ceb-61da"
+          },
+          {
             "name": "Fly",
             "id": "5810-9d86-0d14-c615",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Vehicle",
+            "id": "d203-99d6-9649-f42b",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: T'au Empire",
@@ -29587,16 +29615,16 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
-            "name": "Frame",
-            "id": "6f34-e9d0-86ee-c9cc",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Remote sensor tower",
             "id": "0e2d-0bf7-0f50-05b1",
             "primary": false,
             "targetId": "be2f-b665-29e8-6013"
+          },
+          {
+            "name": "Frame",
+            "id": "6f34-e9d0-86ee-c9cc",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Faction: T'au Empire",
@@ -29830,22 +29858,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "4028-0896-ab1d-b76d",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Walker",
-            "id": "2ae9-5347-b38d-b810",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
             "name": "Fly",
             "id": "e1dd-559d-dd70-7f74",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Riptide",
+            "id": "fe69-a247-556a-9c58",
+            "primary": false,
+            "targetId": "3b47-e735-5e39-52dc"
           },
           {
             "name": "Battlesuit",
@@ -29854,10 +29876,16 @@
             "targetId": "5e26-e316-7795-004b"
           },
           {
-            "name": "Riptide",
-            "id": "fe69-a247-556a-9c58",
+            "name": "Walker",
+            "id": "2ae9-5347-b38d-b810",
             "primary": false,
-            "targetId": "3b47-e735-5e39-52dc"
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Vehicle",
+            "id": "4028-0896-ab1d-b76d",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Riptide Battlesuit",
@@ -29876,7 +29904,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 190
+            "value": 180
           },
           {
             "name": "Crusade Points",
@@ -30783,7 +30811,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Riptide Battlesuit\nLoadout: This model is equipped with: heavy burst cannon; twin plasma rifle; Riptide fists.\nCosts: 1 model = 190 pts; 1 model = 220 pts; per Ion accelerator = 25 pts"
+        "comment": "Composition: 1 Riptide Battlesuit\nLoadout: This model is equipped with: heavy burst cannon; twin plasma rifle; Riptide fists.\nCosts: 1 model = 180 pts; 1 model = 210 pts; per Ion accelerator = 25 pts"
       },
       {
         "name": "Shas'o R'alai [Legends]",
@@ -30799,10 +30827,34 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Walker",
+            "id": "19db-8c23-3c22-2104",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Markerlight",
+            "id": "b5c1-b71a-8479-a0b4",
+            "primary": false,
+            "targetId": "f451-e0c9-8ceb-61da"
+          },
+          {
+            "name": "Character",
+            "id": "1047-ebd7-f013-8b46",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Fly",
             "id": "a062-1def-c2f0-8413",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Vehicle",
+            "id": "f711-32e0-06c0-79e3",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Battlesuit",
@@ -30815,30 +30867,6 @@
             "id": "64bd-f7ab-1ff5-f0b7",
             "primary": false,
             "targetId": "89dd-e77a-7b3e-a593"
-          },
-          {
-            "name": "Vehicle",
-            "id": "f711-32e0-06c0-79e3",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Walker",
-            "id": "19db-8c23-3c22-2104",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Character",
-            "id": "1047-ebd7-f013-8b46",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Markerlight",
-            "id": "b5c1-b71a-8479-a0b4",
-            "primary": false,
-            "targetId": "f451-e0c9-8ceb-61da"
           },
           {
             "name": "Faction: T'au Empire",
@@ -31863,24 +31891,6 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Fly",
-            "id": "8476-f5fa-f561-4642",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Battlesuit",
-            "id": "66cb-f68b-b1b9-9cb7",
-            "primary": false,
-            "targetId": "5e26-e316-7795-004b"
-          },
-          {
-            "name": "Grenades",
-            "id": "5a88-ba3f-34aa-f2b8",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Markerlight",
             "id": "20b5-8190-07a1-1ca4",
             "primary": false,
@@ -31891,6 +31901,24 @@
             "id": "a0da-c6e6-2a98-4d30",
             "primary": false,
             "targetId": "303c-5f43-4bb0-fceb"
+          },
+          {
+            "name": "Battlesuit",
+            "id": "66cb-f68b-b1b9-9cb7",
+            "primary": false,
+            "targetId": "5e26-e316-7795-004b"
+          },
+          {
+            "name": "Fly",
+            "id": "8476-f5fa-f561-4642",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Grenades",
+            "id": "5a88-ba3f-34aa-f2b8",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Stealth Battlesuits",
@@ -32631,10 +32659,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Towering",
-            "id": "4369-c90c-f3ea-e08f",
-            "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
+            "name": "Vehicle",
+            "id": "c5fc-c6aa-f136-d010",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Walker",
@@ -32643,16 +32671,16 @@
             "targetId": "6dda-e157-334d-e93a"
           },
           {
-            "name": "Vehicle",
-            "id": "c5fc-c6aa-f136-d010",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Titanic",
             "id": "c956-7dfb-6d02-81c2",
             "primary": false,
             "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Towering",
+            "id": "4369-c90c-f3ea-e08f",
+            "primary": false,
+            "targetId": "d666-e2c9-b6cc-5716"
           },
           {
             "name": "Stormsurge",
@@ -32671,7 +32699,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 375
+            "value": 360
           },
           {
             "name": "Crusade Points",
@@ -33648,7 +33676,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Stormsurge\nLoadout: This model is equipped with: cluster rocket system; destroyer missiles; pulse driver cannon; 2 twin smart missile system; twin T'au flamer; thunderous footfalls.\nCosts: 1 model = 375 pts; 1 model = 400 pts"
+        "comment": "Composition: 1 Stormsurge\nLoadout: This model is equipped with: cluster rocket system; destroyer missiles; pulse driver cannon; 2 twin smart missile system; twin T'au flamer; thunderous footfalls.\nCosts: 1 model = 360 pts; 1 model = 385 pts"
       },
       {
         "name": "Strike Team",
@@ -33670,10 +33698,10 @@
             "targetId": "9cfc-bec5-828c-4ce7"
           },
           {
-            "name": "Markerlight",
-            "id": "6c78-785b-7a82-9fa2",
+            "name": "Infantry",
+            "id": "2fbe-ab83-3565-edcb",
             "primary": false,
-            "targetId": "f451-e0c9-8ceb-61da"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Grenades",
@@ -33682,10 +33710,10 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Infantry",
-            "id": "2fbe-ab83-3565-edcb",
+            "name": "Markerlight",
+            "id": "6c78-785b-7a82-9fa2",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "f451-e0c9-8ceb-61da"
           },
           {
             "name": "Fire Warrior",
@@ -33704,7 +33732,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -34150,7 +34178,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Fire Warrior Shas'ui; 9 Fire Warriors\nLoadout: Every model is equipped with: pulse pistol; pulse rifle; close combat weapon.\nCosts: 10 models = 70 pts"
+        "comment": "Composition: 1 Fire Warrior Shas'ui; 9 Fire Warriors\nLoadout: Every model is equipped with: pulse pistol; pulse rifle; close combat weapon.\nCosts: 10 models = 65 pts"
       },
       {
         "name": "Sun Shark Bomber",
@@ -34159,6 +34187,18 @@
         "import": true,
         "type": "model",
         "categoryLinks": [
+          {
+            "name": "Sun Shark Bomber",
+            "id": "c348-af66-82de-8dca",
+            "primary": false,
+            "targetId": "0f9e-e084-b5f4-04ad"
+          },
+          {
+            "name": "Vehicle",
+            "id": "2b21-68d9-df95-c81b",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
           {
             "name": "Aircraft",
             "id": "17fc-9ee8-466d-72f8",
@@ -34176,18 +34216,6 @@
             "id": "5d37-8ed0-d58a-c109",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Sun Shark Bomber",
-            "id": "c348-af66-82de-8dca",
-            "primary": false,
-            "targetId": "0f9e-e084-b5f4-04ad"
-          },
-          {
-            "name": "Vehicle",
-            "id": "2b21-68d9-df95-c81b",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: T'au Empire",
@@ -34791,18 +34819,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Titanic",
-            "id": "72bf-32ac-622c-4cae",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Ta'unar Supremacy Armour",
-            "id": "42e3-67c7-dfdb-0f34",
-            "primary": false,
-            "targetId": "3428-f7a3-e870-8b29"
-          },
-          {
             "name": "Walker",
             "id": "0be0-508a-8b27-e6b2",
             "primary": false,
@@ -34815,6 +34831,12 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
+            "name": "Ta'unar Supremacy Armour",
+            "id": "42e3-67c7-dfdb-0f34",
+            "primary": false,
+            "targetId": "3428-f7a3-e870-8b29"
+          },
+          {
             "name": "Frame",
             "id": "2d71-f738-caba-8dd5",
             "primary": false,
@@ -34825,6 +34847,12 @@
             "id": "746c-059b-bd27-7530",
             "primary": false,
             "targetId": "d666-e2c9-b6cc-5716"
+          },
+          {
+            "name": "Titanic",
+            "id": "72bf-32ac-622c-4cae",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Faction: T'au Empire",
@@ -36084,10 +36112,10 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Fly",
-            "id": "6549-e5a4-0e92-6167",
+            "name": "Tetras",
+            "id": "fef2-be65-f9dd-bbca",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "ae76-2659-24ec-a115"
           },
           {
             "name": "Markerlight",
@@ -36096,10 +36124,10 @@
             "targetId": "f451-e0c9-8ceb-61da"
           },
           {
-            "name": "Tetras",
-            "id": "fef2-be65-f9dd-bbca",
+            "name": "Fly",
+            "id": "6549-e5a4-0e92-6167",
             "primary": false,
-            "targetId": "ae76-2659-24ec-a115"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Faction: T'au Empire",
@@ -36517,30 +36545,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "The Twin Lance",
-            "id": "9b71-334d-522f-9ab7",
-            "primary": false,
-            "targetId": "4962-91c9-cf68-045a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "94cd-39f4-2be8-5d89",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Walker",
-            "id": "7d84-f099-006e-191c",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Fly",
-            "id": "656c-fe3b-62e4-bb9a",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
             "name": "Character",
             "id": "32cf-c6f0-a059-c32f",
             "primary": false,
@@ -36553,6 +36557,30 @@
             "targetId": "5e26-e316-7795-004b"
           },
           {
+            "name": "The Twin Lance",
+            "id": "9b71-334d-522f-9ab7",
+            "primary": false,
+            "targetId": "4962-91c9-cf68-045a"
+          },
+          {
+            "name": "Vehicle",
+            "id": "94cd-39f4-2be8-5d89",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Fly",
+            "id": "656c-fe3b-62e4-bb9a",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Walker",
+            "id": "7d84-f099-006e-191c",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
             "name": "Faction: T'au Empire",
             "id": "11f9-68d1-cddb-3d75",
             "primary": false,
@@ -36563,7 +36591,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 240
+            "value": 250
           },
           {
             "name": "Crusade Points",
@@ -37150,7 +37178,7 @@
             "type": "selectionEntry"
           }
         ],
-        "comment": "Composition: 1 Ri'Lantar - EPIC HERO; 1 Ri'Locai - EPIC HERO\nLoadout: Ri'Lantar is equipped with: 1 fusion eliminator; 1 XV pulse pistol; 1 shardstorm burst system; 1 MV15 gun drone. Ri'Locai is equipped with: 1 ion scattercannon; 1 XV pulse pistol; 1 shardstorm burst system; 1 MV15 gun drone.\nCosts: 2 models = 240 pts"
+        "comment": "Composition: 1 Ri'Lantar - EPIC HERO; 1 Ri'Locai - EPIC HERO\nLoadout: Ri'Lantar is equipped with: 1 fusion eliminator; 1 XV pulse pistol; 1 shardstorm burst system; 1 MV15 gun drone. Ri'Locai is equipped with: 1 ion scattercannon; 1 XV pulse pistol; 1 shardstorm burst system; 1 MV15 gun drone.\nCosts: 2 models = 250 pts"
       },
       {
         "name": "Tidewall Droneport",
@@ -37166,6 +37194,24 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
+            "name": "Fly",
+            "id": "2a3d-2267-1ed7-d0de",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Vehicle",
+            "id": "4c7d-c3d1-cb24-7f76",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Tidewall Droneport",
+            "id": "bdc2-4c4a-62a1-7049",
+            "primary": false,
+            "targetId": "a317-af90-aa93-c88d"
+          },
+          {
             "name": "Frame",
             "id": "d514-ef86-d281-c829",
             "primary": false,
@@ -37176,24 +37222,6 @@
             "id": "5705-de09-dbd6-021d",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
-            "name": "Vehicle",
-            "id": "4c7d-c3d1-cb24-7f76",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Fly",
-            "id": "2a3d-2267-1ed7-d0de",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Tidewall Droneport",
-            "id": "bdc2-4c4a-62a1-7049",
-            "primary": false,
-            "targetId": "a317-af90-aa93-c88d"
           },
           {
             "name": "Faction: T'au Empire",
@@ -37444,22 +37472,16 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
-            "name": "Transport",
-            "id": "7b8d-3515-0dbf-354e",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
             "name": "Vehicle",
             "id": "8d01-3042-4f4a-5b10",
             "primary": false,
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Fly",
-            "id": "32be-de1e-28bf-8680",
+            "name": "Tidewall Gunrig",
+            "id": "65a7-8a19-c63f-9414",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "13ab-11c8-fecb-ae1d"
           },
           {
             "name": "Frame",
@@ -37468,10 +37490,16 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Tidewall Gunrig",
-            "id": "65a7-8a19-c63f-9414",
+            "name": "Fly",
+            "id": "32be-de1e-28bf-8680",
             "primary": false,
-            "targetId": "13ab-11c8-fecb-ae1d"
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Transport",
+            "id": "7b8d-3515-0dbf-354e",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Faction: T'au Empire",
@@ -37715,6 +37743,18 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
+            "name": "Frame",
+            "id": "d786-be7c-2a63-9718",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Tidewall Shieldline",
+            "id": "15b5-4ae2-8c61-ff34",
+            "primary": false,
+            "targetId": "1e41-3e7f-dd93-384d"
+          },
+          {
             "name": "Fly",
             "id": "592a-ee7b-f87e-4482",
             "primary": false,
@@ -37731,18 +37771,6 @@
             "id": "3c46-8686-0323-87e3",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
-            "name": "Tidewall Shieldline",
-            "id": "15b5-4ae2-8c61-ff34",
-            "primary": false,
-            "targetId": "1e41-3e7f-dd93-384d"
-          },
-          {
-            "name": "Frame",
-            "id": "d786-be7c-2a63-9718",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Faction: T'au Empire",
@@ -38182,18 +38210,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "9a72-243f-7230-24b9",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Aircraft",
-            "id": "208a-e60a-35f3-214e",
-            "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
-          },
-          {
             "name": "Fly",
             "id": "3a49-d71e-4303-fdf8",
             "primary": false,
@@ -38204,6 +38220,18 @@
             "id": "0a13-421c-c648-498e",
             "primary": false,
             "targetId": "a769-96c8-497f-6c51"
+          },
+          {
+            "name": "Aircraft",
+            "id": "208a-e60a-35f3-214e",
+            "primary": false,
+            "targetId": "63f1-e6e8-f6f6-a4f0"
+          },
+          {
+            "name": "Vehicle",
+            "id": "9a72-243f-7230-24b9",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: T'au Empire",
@@ -39450,12 +39478,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "518c-6a6b-5e85-71c3",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Fly",
             "id": "4a83-0b4c-e5b4-bccf",
             "primary": false,
@@ -39466,6 +39488,12 @@
             "id": "7d9e-2d6c-d878-464f",
             "primary": false,
             "targetId": "b093-d4d2-420c-234d"
+          },
+          {
+            "name": "Vehicle",
+            "id": "518c-6a6b-5e85-71c3",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: T'au Empire",
@@ -40679,6 +40707,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "XV9 Hazard",
+            "id": "47f2-2c5e-c956-7828",
+            "primary": false,
+            "targetId": "30f1-bd37-cf21-04d5"
+          },
+          {
             "name": "Walker",
             "id": "467f-4d1e-928e-3136",
             "primary": false,
@@ -40695,12 +40729,6 @@
             "id": "2151-226b-f11b-b3b5",
             "primary": false,
             "targetId": "5e26-e316-7795-004b"
-          },
-          {
-            "name": "XV9 Hazard",
-            "id": "47f2-2c5e-c956-7828",
-            "primary": false,
-            "targetId": "30f1-bd37-cf21-04d5"
           },
           {
             "name": "Vehicle",
@@ -41688,10 +41716,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "2639-dcd1-d5b9-1d1d",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Fly",
+            "id": "30ad-5e74-9781-a45e",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Walker",
@@ -41700,22 +41728,22 @@
             "targetId": "6dda-e157-334d-e93a"
           },
           {
-            "name": "Fly",
-            "id": "30ad-5e74-9781-a45e",
+            "name": "Y'vahra",
+            "id": "b1a3-5e7a-0bbd-5573",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "6b99-3fc4-17f1-8659"
+          },
+          {
+            "name": "Vehicle",
+            "id": "2639-dcd1-d5b9-1d1d",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Battlesuit",
             "id": "3d9f-341a-adff-d9ff",
             "primary": false,
             "targetId": "5e26-e316-7795-004b"
-          },
-          {
-            "name": "Y'vahra",
-            "id": "b1a3-5e7a-0bbd-5573",
-            "primary": false,
-            "targetId": "6b99-3fc4-17f1-8659"
           },
           {
             "name": "Y'vahra Battlesuit",
@@ -42366,6 +42394,20 @@
                 ]
               },
               {
+                "name": "Stratagem: MARKER BEACON (1CP)",
+                "id": "2cf6-9189-f4b2-b432",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Advanced Acquisition Cadre Stratagem | Your turn | Movement phase]\nWHEN: End of your Movement phase.\n\nTARGET: One friendly PATHFINDER TEAM/STEALTH BATTLESUITS unit.\n\nEFFECT: Select one objective your unit is controlling. That objective is secured.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
                 "name": "Stratagem: MICRODRONE SUPPORT (1CP)",
                 "id": "2a2a-6587-ae1c-8594",
                 "hidden": false,
@@ -42389,20 +42431,6 @@
                   {
                     "name": "Description",
                     "$text": "[Advanced Acquisition Cadre Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, when an enemy unit targets a friendly PATHFINDER TEAM/ STEALTH BATTLESUITS unit, if that friendly unit is hidden.\n\nTARGET: That PATHFINDER TEAM/STEALTH BATTLESUITS unit.\n\nEFFECT: Your unit has +1 Sv.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
-                "name": "Stratagem: MARKER BEACON (1CP)",
-                "id": "2cf6-9189-f4b2-b432",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Advanced Acquisition Cadre Stratagem | Your turn | Movement phase]\nWHEN: End of your Movement phase.\n\nTARGET: One friendly PATHFINDER TEAM/STEALTH BATTLESUITS unit.\n\nEFFECT: Select one objective your unit is controlling. That objective is secured.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -42487,7 +42515,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Friendly KROOT/VESPID STINGWINGS units have the following ability:\nHarnessed Alien Instincts: In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is prey-marked:\n\n- While a unit is prey-marked, that unit has +3\" detection range\n\nFriendly GHOSTKEEL BATTLESUIT/STEALTH BATTLESUITS units have the following ability:\n\nLocalised Stealth Projectors (Aura): When a friendly KROOT/VESPID STINGWINGS unit within 6\" of this unit has shot, those attacks do not prevent that unit from being hidden.\nThis detachment has the AUXILIARIES tag and cannot be taken with another AUXILIARIES detachment.",
+                    "$text": "Friendly KROOT/VESPID STINGWINGS units have the following ability:\n\nHarnessed Alien Instincts: In your Shooting phase, this unit can select one visible enemy unit within 24\". That enemy unit is prey-marked:\n\n- While a unit is prey-marked, that unit has +3\" detection range\n\nFriendly GHOSTKEEL BATTLESUIT/PATHFINDER TEAM/STEALTH BATTLESUITS units have the following ability:\nLocalised Stealth Projectors (Aura): When a friendly KROOT/VESPID STINGWINGS unit within 9\" of this unit has shot, those attacks do not prevent that unit from being hidden.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -42677,15 +42705,15 @@
                 ]
               },
               {
-                "name": "Stratagem: POINT-BLANK AMBUSH (1CP)",
-                "id": "b093-a33d-86d2-17e0",
+                "name": "Stratagem: WALL OF MIRRORS (1CP)",
+                "id": "7a03-ba28-021d-bb10",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Kauyon - Battle Tactic Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One T'AU EMPIRE unit from your army that has not been selected to shoot this phase.\n\nEFFECT: Until the end of the phase, each time a model in your unit makes a ranged attack that targets an enemy unit within 9\", improve the Armour Penetration characteristic of that attack by 1.\n\nRESTRICTIONS: You cannot use this Stratagem during the first or second battle rounds.",
+                    "$text": "[Kauyon - Battle Tactic Stratagem | Opponent's turn | Fight phase]\nWHEN: End of your opponent's Fight phase.\n\nTARGET: One Stealth, Ghostkeel or Commander Shadowsun unit from your army.\n\nEFFECT: Remove your unit from the battlefield and place it into Strategic Reserves.\n\nRESTRICTIONS: You cannot target a unit that is within Engagement Range of one or more enemy units.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -42705,20 +42733,6 @@
                 ]
               },
               {
-                "name": "Stratagem: WALL OF MIRRORS (1CP)",
-                "id": "7a03-ba28-021d-bb10",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Kauyon - Battle Tactic Stratagem | Opponent's turn | Fight phase]\nWHEN: End of your opponent's Fight phase.\n\nTARGET: One Stealth, Ghostkeel or Commander Shadowsun unit from your army.\n\nEFFECT: Remove your unit from the battlefield and place it into Strategic Reserves.\n\nRESTRICTIONS: You cannot target a unit that is within Engagement Range of one or more enemy units.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: COORDINATE TO ENGAGE (1CP)",
                 "id": "073b-d806-d516-7917",
                 "hidden": false,
@@ -42733,15 +42747,15 @@
                 ]
               },
               {
-                "name": "Stratagem: COMBAT EMBARKATION (1CP)",
-                "id": "dc4d-21a8-c74c-9115",
+                "name": "Stratagem: POINT-BLANK AMBUSH (1CP)",
+                "id": "b093-a33d-86d2-17e0",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Kauyon - Wargear Stratagem | Opponent's turn | Charge phase]\nWHEN: Your opponent's Charge phase, just after an enemy unit has declared a charge.\n\nTARGET: One T'au Empire Infantry unit from your army that was selected as one of the targets of that charge, and one friendly Transport.\n\nEFFECT: Your unit can embark within that TRANSPORT. If it does, your opponent can select new targets for that charge.\n\nRESTRICTIONS: Every model in your T'AU EMPIRE INFANTRY unit must be within 3\" of that TRANSPORT and there must be sufficient transport capacity to embark the entire unit.",
+                    "$text": "[Kauyon - Battle Tactic Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One T'AU EMPIRE unit from your army that has not been selected to shoot this phase.\n\nEFFECT: Until the end of the phase, each time a model in your unit makes a ranged attack that targets an enemy unit within 9\", improve the Armour Penetration characteristic of that attack by 1.\n\nRESTRICTIONS: You cannot use this Stratagem during the first or second battle rounds.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -42755,7 +42769,21 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Kauyon - Wargear Stratagem | Opponent's turn | Charge phase]\nWHEN: Your opponent's charge phase, just after an enemy unit has selected its charge target.\n\nTARGET: One T'AU EMPIRE GRENADES unit from your army that was selected as one of the targets of that charge.\n\nEFFECT: That enemy unit must immediately take a Battle-shock test, and until the end of the phase, subtract 2 from Charge rolls made for that enemy unit.\n\nRESTRICTION: You cannot target a unit that is within Engagement Range of one or more enemy units.",
+                    "$text": "[Kauyon - Wargear Stratagem | Opponent's turn | Charge phase]\nWHEN: Your opponent's charge phase, just after an enemy unit has selected its charge target.\n\nTARGET: One T'AU EMPIRE GRENADES unit from your army that was selected as one of the targets of that charge.\n\nEFFECT: That enemy unit must immediately take a Battle-shock test, and until the end of the phase, subtract 1 from Charge rolls made for that enemy unit.\n\nRESTRICTION: You cannot target a unit that is within Engagement Range of one or more enemy units.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: COMBAT EMBARKATION (1CP)",
+                "id": "dc4d-21a8-c74c-9115",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Kauyon - Wargear Stratagem | Opponent's turn | Charge phase]\nWHEN: Your opponent's Charge phase, just after an enemy unit has declared a charge.\n\nTARGET: One T'au Empire Infantry unit from your army that was selected as one of the targets of that charge, and one friendly Transport.\n\nEFFECT: Your unit can embark within that TRANSPORT. If it does, your opponent can select new targets for that charge.\n\nRESTRICTIONS: Every model in your T'AU EMPIRE INFANTRY unit must be within 3\" of that TRANSPORT and there must be sufficient transport capacity to embark the entire unit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -42874,20 +42902,6 @@
                 ]
               },
               {
-                "name": "Stratagem: JOIN THE HUNT (2CP)",
-                "id": "df4d-da4d-2444-f13f",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Kroot Hunting Pack - Battle Tactic Stratagem | Either player's turn | Any phase]\nWHEN: Any phase.\n\nTARGET: One Kroot Infantry or Kroot Hounds unit from your army that was just destroyed. You can use this Stratagem on that unit even though it was just destroyed.\n\nEFFECT: Add a new unit to your army identical to your destroyed unit, in Strategic Reserves, at its Starting Strength.\n\nRESTRICTIONS: This Stratagem cannot be used to return destroyed Character units to Attached units. You can only use this Stratagem once per battle.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: A TRAP WELL LAID (1CP)",
                 "id": "475b-b261-4b40-11d7",
                 "hidden": false,
@@ -42897,6 +42911,20 @@
                   {
                     "name": "Description",
                     "$text": "[Kroot Hunting Pack - Battle Tactic Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: Your Shooting phase or the Fight phase.\n\nTARGET: One Kroot unit from your army that has not been selected to shoot or fight this phase.\n\nEFFECT: After your unit has resolved its attacks this phase, select one enemy unit that was hit by one or more of those attacks. Until the end of the phase, each time a KROOT model from your army makes an attack that targets that enemy unit, unless the attacking unit is Battle-shocked, improve the Armour Penetration characteristic of that attack by 1.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: JOIN THE HUNT (2CP)",
+                "id": "df4d-da4d-2444-f13f",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Kroot Hunting Pack - Battle Tactic Stratagem | Either player's turn | Any phase]\nWHEN: Any phase.\n\nTARGET: One Kroot Infantry or Kroot Hounds unit from your army that was just destroyed. You can use this Stratagem on that unit even though it was just destroyed.\n\nEFFECT: Add a new unit to your army identical to your destroyed unit, in Strategic Reserves, at its Starting Strength.\n\nRESTRICTIONS: This Stratagem cannot be used to return destroyed Character units to Attached units. You can only use this Stratagem once per battle.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -42916,20 +42944,6 @@
                 ]
               },
               {
-                "name": "Stratagem: THE GRISLY FEAST (1CP)",
-                "id": "855f-4985-18b9-ab4a",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Kroot Hunting Pack - Strategic Ploy Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase.\n\nTARGET: One Kroot unit from your army that destroyed one or more enemy units this phase.\n\nEFFECT: In your opponent's next Command phase, each enemy unit within 6\" of your unit must take a Battle-shock test. If the unit taking that test is Below Half-strength, subtract 1 from that test. Enemy units affected by this Stratagem do not need to take any other Battle-shock tests in the same phase.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: GUERRILLA WARRIORS (1CP)",
                 "id": "bac9-815a-135f-97e0",
                 "hidden": false,
@@ -42939,6 +42953,20 @@
                   {
                     "name": "Description",
                     "$text": "[Kroot Hunting Pack - Strategic Ploy Stratagem | Your turn | Movement phase]\nWHEN: Your Movement phase, just after a Kroot unit from your army Falls Back.\n\nTARGET: That KROOT unit.\n\nEFFECT: Until the end of the turn, your unit is eligible to shoot and declare a charge.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: THE GRISLY FEAST (1CP)",
+                "id": "855f-4985-18b9-ab4a",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Kroot Hunting Pack - Strategic Ploy Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase.\n\nTARGET: One Kroot unit from your army that destroyed one or more enemy units this phase.\n\nEFFECT: In your opponent's next Command phase, each enemy unit within 6\" of your unit must take a Battle-shock test. If the unit taking that test is Below Half-strength, subtract 1 from that test. Enemy units affected by this Stratagem do not need to take any other Battle-shock tests in the same phase.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -43057,6 +43085,20 @@
                 ]
               },
               {
+                "name": "Stratagem: COMBAT DEBARKATION (1CP)",
+                "id": "3f2d-3b54-c5aa-ca42",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Mont'ka - Battle Tactic Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One T'au Empire Infantry unit from your army that disembarked from a TRANSPORT this turn.\n\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets the closest enemy unit, you can re-roll the Wound roll.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
                 "name": "Stratagem: FOCUSED FIRE (1CP)",
                 "id": "9a7f-1031-7787-12f3",
                 "hidden": false,
@@ -43066,20 +43108,6 @@
                   {
                     "name": "Description",
                     "$text": "[Mont'ka - Battle Tactic Stratagem | Your turn | Shooting phase]\nWHEN: Start of your Shooting phase.\n\nTARGET: Two T'AU EMPIRE units from your army that have not been selected to shoot this phase, and one enemy unit.\n\nEFFECT: Until the end of the phase, each time a model in either of your units makes an attack, it can only target that enemy unit (and only if it is an eligible target for that attack), and when resolving that attack, improve the Armour Penetration characteristic by 1.\n\nRESTRICTIONS: You cannot use this Stratagem during the fourth or fifth battle rounds.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
-                "name": "Stratagem: PINPOINT COUNTER-OFFENSIVE (1CP)",
-                "id": "877e-5cfa-8ee4-bc71",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Mont'ka - Battle Tactic Stratagem | Either player's turn | Any phase]\nWHEN: Any phase.\n\nTARGET: One T'AU EMPIRE unit (excluding Kroot units) from your army that was just destroyed. You can use this Stratagem on that unit even though it was just destroyed.\n\nEFFECT: Until the end of the battle, each time a T'AU EMPIRE unit (excluding KROOT units) from your army makes an attack that targets the enemy unit that just destroyed your unit, you can re-roll the Hit roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -43099,15 +43127,15 @@
                 ]
               },
               {
-                "name": "Stratagem: COMBAT DEBARKATION (1CP)",
-                "id": "3f2d-3b54-c5aa-ca42",
+                "name": "Stratagem: PINPOINT COUNTER-OFFENSIVE (1CP)",
+                "id": "877e-5cfa-8ee4-bc71",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Mont'ka - Battle Tactic Stratagem | Your turn | Shooting phase]\nWHEN: Your Shooting phase.\n\nTARGET: One T'au Empire Infantry unit from your army that disembarked from a TRANSPORT this turn.\n\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets the closest enemy unit, you can re-roll the Wound roll.",
+                    "$text": "[Mont'ka - Battle Tactic Stratagem | Either player's turn | Any phase]\nWHEN: Any phase.\n\nTARGET: One T'AU EMPIRE unit (excluding Kroot units) from your army that was just destroyed. You can use this Stratagem on that unit even though it was just destroyed.\n\nEFFECT: Until the end of the battle, each time a T'AU EMPIRE unit (excluding KROOT units) from your army makes an attack that targets the enemy unit that just destroyed your unit, you can re-roll the Hit roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -43268,6 +43296,20 @@
                 ]
               },
               {
+                "name": "Stratagem: GRAV-INHIBITOR FIELD (1CP)",
+                "id": "3047-38b3-19de-9a61",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Retaliation Cadre - Strategic Ploy Stratagem | Opponent's turn | Charge phase]\nWHEN: Your opponent's Charge phase, just after an enemy unit has declared a charge.\n\nTARGET: One T'au Empire Battlesuit unit from your army that was selected as a target of that charge.\n\nEFFECT: That enemy unit must immediately take a Battle-shock test and you must roll one D6 for each model in that enemy unit: for each 6, that enemy unit suffers 1 mortal wound.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
                 "name": "Stratagem: THE TORCHSTAR GAMBIT (1CP)",
                 "id": "1bcc-f55c-6f91-c4d5",
                 "hidden": false,
@@ -43291,20 +43333,6 @@
                   {
                     "name": "Description",
                     "$text": "[Retaliation Cadre - Strategic Ploy Stratagem | Your turn | Movement phase]\nWHEN: Your Movement phase.\n\nTARGET: One T'au Empire Battlesuit unit from your army that is arriving using the Deep Strike ability this phase.\n\nEFFECT: Your unit can be set up anywhere on the battlefield that is more than 6\" horizontally away from all enemy models.\n\nRESTRICTIONS: A unit targeted with this Stratagem is not eligible to declare a charge in the same turn.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
-                "name": "Stratagem: GRAV-INHIBITOR FIELD (1CP)",
-                "id": "3047-38b3-19de-9a61",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Retaliation Cadre - Strategic Ploy Stratagem | Opponent's turn | Charge phase]\nWHEN: Your opponent's Charge phase, just after an enemy unit has declared a charge.\n\nTARGET: One T'au Empire Battlesuit unit from your army that was selected as a target of that charge.\n\nEFFECT: That enemy unit must immediately take a Battle-shock test and you must roll one D6 for each model in that enemy unit: for each 6, that enemy unit suffers 1 mortal wound.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 6,
+    "revision": 7,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -138,16 +138,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Imperium",
-            "id": "c1a6-4e38-56a5-d758",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Infantry",
             "id": "4e7a-c2cc-99ee-42fd",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Imperium",
+            "id": "c1a6-4e38-56a5-d758",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Terminator",
@@ -174,16 +174,16 @@
             "targetId": "149f-0c11-c9b1-c16b"
           },
           {
-            "name": "Faction: Adeptus Astartes",
-            "id": "0dd9-2083-d425-d7b4",
-            "primary": false,
-            "targetId": "6e7-40c-58d9-e402"
-          },
-          {
             "name": "Faction: Imperial Fists",
             "id": "c188-7d2e-0453-80c9",
             "primary": false,
             "targetId": "97aa-d0e4-71c7-96c3"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "0dd9-2083-d425-d7b4",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
           }
         ],
         "costs": [
@@ -373,8 +373,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "0b13-d735-8399-2cf6",
-                    "childName": "Terminator Squad",
+                    "childId": "cbc4-3788-e6e8-691f",
+                    "childName": "Terminator Assault Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -382,8 +382,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "cbc4-3788-e6e8-691f",
-                    "childName": "Terminator Assault Squad",
+                    "childId": "0b13-d735-8399-2cf6",
+                    "childName": "Terminator Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -466,16 +466,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Captain",
-            "id": "efeb-f782-9d31-c0e8",
+            "name": "Character",
+            "id": "165c-3db2-cca6-6022",
             "primary": false,
-            "targetId": "2d7f-1892-2fd0-e29c"
-          },
-          {
-            "name": "Infantry",
-            "id": "832c-76af-155c-bcc9",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Gravis",
@@ -484,10 +478,16 @@
             "targetId": "5b6b-21a8-070f-db06"
           },
           {
-            "name": "Character",
-            "id": "165c-3db2-cca6-6022",
+            "name": "Infantry",
+            "id": "832c-76af-155c-bcc9",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Captain",
+            "id": "efeb-f782-9d31-c0e8",
+            "primary": false,
+            "targetId": "2d7f-1892-2fd0-e29c"
           },
           {
             "name": "Imperium",
@@ -502,16 +502,16 @@
             "targetId": "3c7a-d626-1739-34a5"
           },
           {
-            "name": "Faction: Imperial Fists",
-            "id": "2b3f-f2ce-32c6-5a59",
-            "primary": false,
-            "targetId": "97aa-d0e4-71c7-96c3"
-          },
-          {
             "name": "Faction: Adeptus Astartes",
             "id": "be63-4e4f-bd70-2b4f",
             "primary": false,
             "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Faction: Imperial Fists",
+            "id": "2b3f-f2ce-32c6-5a59",
+            "primary": false,
+            "targetId": "97aa-d0e4-71c7-96c3"
           }
         ],
         "costs": [
@@ -754,8 +754,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "f269-2b48-a461-12bf",
-                    "childName": "Aggressor Squad",
+                    "childId": "f96f-b67f-c42d-0f09",
+                    "childName": "Eradicator Squad with Melta Rifles",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -763,8 +763,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "f96f-b67f-c42d-0f09",
-                    "childName": "Eradicator Squad with Melta Rifles",
+                    "childId": "f269-2b48-a461-12bf",
+                    "childName": "Aggressor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,

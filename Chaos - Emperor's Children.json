@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 20,
+    "revision": 21,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -711,22 +711,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Smoke",
-            "id": "cfa0-8d07-e8ee-aaf3",
+            "name": "Slaanesh",
+            "id": "aa34-02cd-b542-a5c0",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Frame",
-            "id": "3f5e-2cd3-d000-069e",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Transport",
-            "id": "c6a5-b6d1-2f09-5488",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
+            "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
             "name": "Vehicle",
@@ -735,16 +723,28 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
+            "name": "Transport",
+            "id": "c6a5-b6d1-2f09-5488",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Frame",
+            "id": "3f5e-2cd3-d000-069e",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Smoke",
+            "id": "cfa0-8d07-e8ee-aaf3",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
             "name": "Chaos",
             "id": "61b5-0bd7-758b-f128",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Slaanesh",
-            "id": "aa34-02cd-b542-a5c0",
-            "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
             "name": "Land Raider",
@@ -1461,6 +1461,12 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
+            "name": "Rhino",
+            "id": "a200-4a35-237c-af93",
+            "primary": false,
+            "targetId": "50a2-5557-84bb-ca4d"
+          },
+          {
             "name": "Vehicle",
             "id": "ef1d-6bf9-bf06-d7ca",
             "primary": false,
@@ -1489,12 +1495,6 @@
             "id": "30d3-eccd-470b-4c53",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Rhino",
-            "id": "a200-4a35-237c-af93",
-            "primary": false,
-            "targetId": "50a2-5557-84bb-ca4d"
           },
           {
             "name": "Slaanesh",
@@ -2108,16 +2108,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Slaanesh",
-            "id": "856f-1aa9-7d92-338c",
-            "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
-          },
-          {
             "name": "Chaos Spawn",
             "id": "71a4-5163-bb16-cd58",
             "primary": false,
             "targetId": "8418-7637-659e-4589"
+          },
+          {
+            "name": "Beast",
+            "id": "45ec-70c2-4aab-e25f",
+            "primary": true,
+            "targetId": "4c3e-9310-a516-3590"
           },
           {
             "name": "Chaos",
@@ -2126,10 +2126,10 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Beast",
-            "id": "45ec-70c2-4aab-e25f",
-            "primary": true,
-            "targetId": "4c3e-9310-a516-3590"
+            "name": "Slaanesh",
+            "id": "856f-1aa9-7d92-338c",
+            "primary": false,
+            "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
             "name": "Faction: Emperor's Children",
@@ -2346,12 +2346,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Slaanesh",
-            "id": "5595-a90b-dbb1-aed2",
-            "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
-          },
-          {
             "name": "Infantry",
             "id": "d9f0-0d79-3940-1d00",
             "primary": true,
@@ -2364,16 +2358,22 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Terminator Squad",
-            "id": "0fad-b6bc-ef0e-a1c4",
+            "name": "Slaanesh",
+            "id": "5595-a90b-dbb1-aed2",
             "primary": false,
-            "targetId": "9b34-c9e5-b54d-4e28"
+            "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
             "name": "Terminator",
             "id": "cfde-8090-2f90-cfdd",
             "primary": false,
             "targetId": "740a-892c-8958-defa"
+          },
+          {
+            "name": "Terminator Squad",
+            "id": "0fad-b6bc-ef0e-a1c4",
+            "primary": false,
+            "targetId": "9b34-c9e5-b54d-4e28"
           },
           {
             "name": "Chaos Terminators",
@@ -3281,10 +3281,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Daemon Prince",
-            "id": "caca-c8b8-a116-bc33",
+            "name": "Chaos",
+            "id": "480e-fa2b-58b0-4bc0",
             "primary": false,
-            "targetId": "4f09-0141-6c70-6c5a"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Daemon",
@@ -3293,22 +3293,22 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Chaos",
-            "id": "480e-fa2b-58b0-4bc0",
+            "name": "Slaanesh",
+            "id": "737e-5c8e-b57d-f70d",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "b2a9-ede5-7a83-4da8"
+          },
+          {
+            "name": "Daemon Prince",
+            "id": "caca-c8b8-a116-bc33",
+            "primary": false,
+            "targetId": "4f09-0141-6c70-6c5a"
           },
           {
             "name": "Monster",
             "id": "4803-bd4b-bc96-172b",
             "primary": false,
             "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
-            "name": "Slaanesh",
-            "id": "737e-5c8e-b57d-f70d",
-            "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
             "name": "Daemon Prince of Slaanesh",
@@ -3712,22 +3712,10 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Chaos",
-            "id": "d22c-ae53-6c0c-d3e3",
+            "name": "Slaanesh",
+            "id": "792c-328a-3e33-84a0",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Fly",
-            "id": "4bd5-03f4-654b-01ab",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Monster",
-            "id": "f813-95c7-16f4-3433",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
+            "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
             "name": "Daemon Prince with Wings",
@@ -3736,10 +3724,22 @@
             "targetId": "5916-e9d8-6e68-7f42"
           },
           {
-            "name": "Slaanesh",
-            "id": "792c-328a-3e33-84a0",
+            "name": "Monster",
+            "id": "f813-95c7-16f4-3433",
             "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
+            "name": "Fly",
+            "id": "4bd5-03f4-654b-01ab",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Chaos",
+            "id": "d22c-ae53-6c0c-d3e3",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Daemon Prince of Slaanesh with Wings",
@@ -4137,28 +4137,10 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Infantry",
-            "id": "bca6-0d12-3c86-eb8a",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Daemonettes",
             "id": "f7af-5e59-e5a9-bc63",
             "primary": false,
             "targetId": "ac7c-47fe-6e12-9e76"
-          },
-          {
-            "name": "Summoned",
-            "id": "1daa-deec-0db8-5c3e",
-            "primary": false,
-            "targetId": "0146-d226-bb4f-acc7"
-          },
-          {
-            "name": "Chaos",
-            "id": "e11b-5074-b4d5-b31c",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Slaanesh",
@@ -4167,10 +4149,28 @@
             "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
+            "name": "Summoned",
+            "id": "1daa-deec-0db8-5c3e",
+            "primary": false,
+            "targetId": "0146-d226-bb4f-acc7"
+          },
+          {
             "name": "Daemon",
             "id": "a8b2-d715-3ce7-838b",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Chaos",
+            "id": "e11b-5074-b4d5-b31c",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Infantry",
+            "id": "bca6-0d12-3c86-eb8a",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Legions of Excess",
@@ -4575,22 +4575,10 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Walker",
-            "id": "3a8d-5764-aec9-e2e6",
+            "name": "Defiler",
+            "id": "d2be-b4c2-7521-3b0c",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Chaos",
-            "id": "f12e-ac63-08f3-4507",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Slaanesh",
-            "id": "3fcf-488f-fd04-c7d5",
-            "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
+            "targetId": "18e4-cf83-881a-1b78"
           },
           {
             "name": "Daemon",
@@ -4599,10 +4587,22 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Defiler",
-            "id": "d2be-b4c2-7521-3b0c",
+            "name": "Slaanesh",
+            "id": "3fcf-488f-fd04-c7d5",
             "primary": false,
-            "targetId": "18e4-cf83-881a-1b78"
+            "targetId": "b2a9-ede5-7a83-4da8"
+          },
+          {
+            "name": "Chaos",
+            "id": "f12e-ac63-08f3-4507",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Walker",
+            "id": "3a8d-5764-aec9-e2e6",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Faction: Emperor's Children",
@@ -6226,6 +6226,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Summoned",
+            "id": "f54a-65a7-af1e-c405",
+            "primary": false,
+            "targetId": "0146-d226-bb4f-acc7"
+          },
+          {
             "name": "Slaanesh",
             "id": "3878-44b0-81d7-e640",
             "primary": false,
@@ -6238,16 +6244,10 @@
             "targetId": "1b79-1c83-1bc6-6b08"
           },
           {
-            "name": "Summoned",
-            "id": "f54a-65a7-af1e-c405",
-            "primary": false,
-            "targetId": "0146-d226-bb4f-acc7"
-          },
-          {
-            "name": "Daemon",
-            "id": "efd0-73c9-b1a1-d823",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
+            "name": "Beast",
+            "id": "a1b5-81b3-0e32-4649",
+            "primary": true,
+            "targetId": "4c3e-9310-a516-3590"
           },
           {
             "name": "Chaos",
@@ -6256,10 +6256,10 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Beast",
-            "id": "a1b5-81b3-0e32-4649",
-            "primary": true,
-            "targetId": "4c3e-9310-a516-3590"
+            "name": "Daemon",
+            "id": "efd0-73c9-b1a1-d823",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Faction: Legions of Excess",
@@ -7045,10 +7045,28 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Daemon",
-            "id": "035c-1376-77b1-cdb8",
+            "name": "Fulgrim",
+            "id": "44b3-30a4-7b8f-7082",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
+            "targetId": "8a5c-f18f-ec6f-400d"
+          },
+          {
+            "name": "Primarch",
+            "id": "d04f-7521-3374-9c3a",
+            "primary": false,
+            "targetId": "6474-0ce3-6b5a-120c"
+          },
+          {
+            "name": "Monster",
+            "id": "47b3-b9fb-75bd-866c",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
+            "name": "Mobile",
+            "id": "5870-e6b9-8e0c-f491",
+            "primary": false,
+            "targetId": "355c-0ee6-3cde-6c71"
           },
           {
             "name": "Fly",
@@ -7063,6 +7081,12 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Daemon",
+            "id": "035c-1376-77b1-cdb8",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
             "name": "Chaos",
             "id": "f6e2-f5cb-5c96-6b41",
             "primary": false,
@@ -7073,30 +7097,6 @@
             "id": "e85d-9b0f-af1c-fe35",
             "primary": false,
             "targetId": "b2a9-ede5-7a83-4da8"
-          },
-          {
-            "name": "Primarch",
-            "id": "d04f-7521-3374-9c3a",
-            "primary": false,
-            "targetId": "6474-0ce3-6b5a-120c"
-          },
-          {
-            "name": "Fulgrim",
-            "id": "44b3-30a4-7b8f-7082",
-            "primary": false,
-            "targetId": "8a5c-f18f-ec6f-400d"
-          },
-          {
-            "name": "Monster",
-            "id": "47b3-b9fb-75bd-866c",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
-            "name": "Mobile",
-            "id": "5870-e6b9-8e0c-f491",
-            "primary": false,
-            "targetId": "355c-0ee6-3cde-6c71"
           },
           {
             "name": "Faction: Emperor's Children",
@@ -7528,28 +7528,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Heldrake",
-            "id": "24c6-33d4-5a5a-5ac0",
-            "primary": false,
-            "targetId": "b4c8-99a8-4a63-d44e"
-          },
-          {
-            "name": "Vehicle",
-            "id": "f68a-3d3e-1717-312d",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Chaos",
-            "id": "622b-ab5a-c691-6b4c",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Daemon",
             "id": "9dd5-51ef-8b3e-6f79",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Heldrake",
+            "id": "24c6-33d4-5a5a-5ac0",
+            "primary": false,
+            "targetId": "b4c8-99a8-4a63-d44e"
           },
           {
             "name": "Slaanesh",
@@ -7558,10 +7546,22 @@
             "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
+            "name": "Chaos",
+            "id": "622b-ab5a-c691-6b4c",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
             "name": "Fly",
             "id": "d576-262d-550a-2c47",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Vehicle",
+            "id": "f68a-3d3e-1717-312d",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Emperor's Children",
@@ -8038,18 +8038,6 @@
             "targetId": "051d-ebc7-cbc1-c502"
           },
           {
-            "name": "Infantry",
-            "id": "b917-e50f-be19-98d6",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Grenades",
-            "id": "6f28-9645-fe16-c0ae",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Chaos",
             "id": "95d5-e9b0-969d-261c",
             "primary": false,
@@ -8060,6 +8048,18 @@
             "id": "b827-8e3e-f6fb-4d12",
             "primary": false,
             "targetId": "b2a9-ede5-7a83-4da8"
+          },
+          {
+            "name": "Grenades",
+            "id": "6f28-9645-fe16-c0ae",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Infantry",
+            "id": "b917-e50f-be19-98d6",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Emperor's Children",
@@ -8971,6 +8971,36 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Psyker",
+            "id": "692a-f608-e3f3-4f57",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
+            "name": "Chaos",
+            "id": "6e52-28d5-5ded-f742",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Daemon",
+            "id": "fccd-832d-96fb-62ed",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Summoned",
+            "id": "6d26-6bd3-b59c-d9d2",
+            "primary": false,
+            "targetId": "0146-d226-bb4f-acc7"
+          },
+          {
+            "name": "Slaanesh",
+            "id": "ffcc-de26-9be3-1cd9",
+            "primary": false,
+            "targetId": "b2a9-ede5-7a83-4da8"
+          },
+          {
             "name": "Keeper of Secrets",
             "id": "d48b-5037-6bc9-27c2",
             "primary": false,
@@ -8981,36 +9011,6 @@
             "id": "ebe9-effe-4be7-e7e7",
             "primary": false,
             "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
-            "name": "Slaanesh",
-            "id": "ffcc-de26-9be3-1cd9",
-            "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
-          },
-          {
-            "name": "Summoned",
-            "id": "6d26-6bd3-b59c-d9d2",
-            "primary": false,
-            "targetId": "0146-d226-bb4f-acc7"
-          },
-          {
-            "name": "Daemon",
-            "id": "fccd-832d-96fb-62ed",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Chaos",
-            "id": "6e52-28d5-5ded-f742",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Psyker",
-            "id": "692a-f608-e3f3-4f57",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Faction: Legions of Excess",
@@ -9742,16 +9742,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Slaanesh",
-            "id": "4bbb-7f16-212c-4f4f",
+            "name": "Chaos",
+            "id": "20a9-1b5a-7043-a7d5",
             "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
-          },
-          {
-            "name": "Lord Exultant",
-            "id": "22d5-a401-921b-ab42",
-            "primary": false,
-            "targetId": "3c7d-f56b-6578-f6e8"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Grenades",
@@ -9766,10 +9760,16 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Chaos",
-            "id": "20a9-1b5a-7043-a7d5",
+            "name": "Lord Exultant",
+            "id": "22d5-a401-921b-ab42",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "3c7d-f56b-6578-f6e8"
+          },
+          {
+            "name": "Slaanesh",
+            "id": "4bbb-7f16-212c-4f4f",
+            "primary": false,
+            "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
             "name": "Faction: Emperor's Children",
@@ -10855,18 +10855,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "12fc-fe2a-90ba-4ffe",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Grenades",
-            "id": "fe59-30f5-4443-e5f8",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Chaos",
             "id": "0016-c728-2a9b-5234",
             "primary": false,
@@ -10883,6 +10871,18 @@
             "id": "3654-cb15-c075-b2cc",
             "primary": false,
             "targetId": "e328-a12a-83c6-5f7b"
+          },
+          {
+            "name": "Infantry",
+            "id": "12fc-fe2a-90ba-4ffe",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Grenades",
+            "id": "fe59-30f5-4443-e5f8",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Faction: Emperor's Children",
@@ -11412,24 +11412,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "f16f-a502-c51a-3581",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Infantry",
-            "id": "cf43-87e0-f558-79e3",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Lucius the Eternal",
-            "id": "6778-1293-b744-17d0",
-            "primary": false,
-            "targetId": "e657-2a8c-3f14-d291"
-          },
-          {
             "name": "Chaos",
             "id": "25d9-2829-a3e2-604c",
             "primary": false,
@@ -11440,6 +11422,24 @@
             "id": "ced5-ed9d-0e3a-bd9c",
             "primary": false,
             "targetId": "b2a9-ede5-7a83-4da8"
+          },
+          {
+            "name": "Lucius the Eternal",
+            "id": "6778-1293-b744-17d0",
+            "primary": false,
+            "targetId": "e657-2a8c-3f14-d291"
+          },
+          {
+            "name": "Infantry",
+            "id": "cf43-87e0-f558-79e3",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Character",
+            "id": "f16f-a502-c51a-3581",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Faction: Emperor's Children",
@@ -11764,24 +11764,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Slaanesh",
-            "id": "81bb-d8bc-2812-c642",
-            "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
-          },
-          {
-            "name": "Maulerfiend",
-            "id": "5ce5-acab-f7da-a181",
-            "primary": false,
-            "targetId": "06c3-1a31-63d9-60b2"
-          },
-          {
-            "name": "Daemon",
-            "id": "a0d4-8e51-8bb4-5422",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
             "name": "Vehicle",
             "id": "8452-051b-9cb8-c036",
             "primary": true,
@@ -11792,6 +11774,24 @@
             "id": "87b9-d05b-ea5d-3eff",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Maulerfiend",
+            "id": "5ce5-acab-f7da-a181",
+            "primary": false,
+            "targetId": "06c3-1a31-63d9-60b2"
+          },
+          {
+            "name": "Slaanesh",
+            "id": "81bb-d8bc-2812-c642",
+            "primary": false,
+            "targetId": "b2a9-ede5-7a83-4da8"
+          },
+          {
+            "name": "Daemon",
+            "id": "a0d4-8e51-8bb4-5422",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Chaos",
@@ -12301,10 +12301,10 @@
             "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
-            "name": "Chaos",
-            "id": "c32e-3c80-cc3b-72b4",
+            "name": "Noise Marines",
+            "id": "696e-615c-02e7-5d4b",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "4a37-87b7-c62d-2f98"
           },
           {
             "name": "Infantry",
@@ -12313,10 +12313,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Noise Marines",
-            "id": "696e-615c-02e7-5d4b",
+            "name": "Chaos",
+            "id": "c32e-3c80-cc3b-72b4",
             "primary": false,
-            "targetId": "4a37-87b7-c62d-2f98"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Emperor's Children",
@@ -12939,6 +12939,18 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Chaos",
+            "id": "0960-195e-f97e-3378",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Daemon",
+            "id": "ea9d-168a-e0dc-f6e2",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
             "name": "Seekers",
             "id": "ca13-8d2f-e0d4-8075",
             "primary": false,
@@ -12955,18 +12967,6 @@
             "id": "5298-e881-5aba-cb6d",
             "primary": false,
             "targetId": "0146-d226-bb4f-acc7"
-          },
-          {
-            "name": "Daemon",
-            "id": "ea9d-168a-e0dc-f6e2",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Chaos",
-            "id": "0960-195e-f97e-3378",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Mounted",
@@ -13546,6 +13546,12 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Shalaxi Helbane",
+            "id": "629e-c264-a53e-ed12",
+            "primary": false,
+            "targetId": "5cac-d2bb-7fc8-59e9"
+          },
+          {
             "name": "Chaos",
             "id": "fd06-4f61-1d08-bcde",
             "primary": false,
@@ -13558,16 +13564,10 @@
             "targetId": "b2a9-ede5-7a83-4da8"
           },
           {
-            "name": "Psyker",
-            "id": "3083-ce8f-a5b4-6933",
+            "name": "Summoned",
+            "id": "8ae7-adf7-7fa1-353e",
             "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
-            "name": "Character",
-            "id": "eccf-a948-46e8-1965",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "0146-d226-bb4f-acc7"
           },
           {
             "name": "Monster",
@@ -13576,10 +13576,10 @@
             "targetId": "9693-cf84-fe69-37a9"
           },
           {
-            "name": "Shalaxi Helbane",
-            "id": "629e-c264-a53e-ed12",
+            "name": "Character",
+            "id": "eccf-a948-46e8-1965",
             "primary": false,
-            "targetId": "5cac-d2bb-7fc8-59e9"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Daemon",
@@ -13588,10 +13588,10 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Summoned",
-            "id": "8ae7-adf7-7fa1-353e",
+            "name": "Psyker",
+            "id": "3083-ce8f-a5b4-6933",
             "primary": false,
-            "targetId": "0146-d226-bb4f-acc7"
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Faction: Legions of Excess",
@@ -14018,18 +14018,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Slaanesh",
-            "id": "2c41-1931-2c17-2f44",
-            "primary": false,
-            "targetId": "b2a9-ede5-7a83-4da8"
-          },
-          {
-            "name": "Sorcerer",
-            "id": "60c2-af3b-e720-c00b",
-            "primary": false,
-            "targetId": "b2e7-f9bc-7b2a-48d7"
-          },
-          {
             "name": "Infantry",
             "id": "410a-db11-453c-b76d",
             "primary": false,
@@ -14052,6 +14040,18 @@
             "id": "e9e7-664a-b38c-294f",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Slaanesh",
+            "id": "2c41-1931-2c17-2f44",
+            "primary": false,
+            "targetId": "b2a9-ede5-7a83-4da8"
+          },
+          {
+            "name": "Sorcerer",
+            "id": "60c2-af3b-e720-c00b",
+            "primary": false,
+            "targetId": "b2e7-f9bc-7b2a-48d7"
           },
           {
             "name": "Faction: Emperor's Children",
@@ -14495,12 +14495,6 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Tormentors",
-            "id": "4f20-6555-15c7-3b41",
-            "primary": false,
-            "targetId": "e665-8e83-2f15-45b7"
-          },
-          {
             "name": "Infantry",
             "id": "fa22-00cd-c0ce-ca9e",
             "primary": false,
@@ -14523,6 +14517,12 @@
             "id": "ec99-5d6e-9b35-182c",
             "primary": false,
             "targetId": "b2a9-ede5-7a83-4da8"
+          },
+          {
+            "name": "Tormentors",
+            "id": "4f20-6555-15c7-3b41",
+            "primary": false,
+            "targetId": "e665-8e83-2f15-45b7"
           },
           {
             "name": "Faction: Emperor's Children",
@@ -15879,15 +15879,15 @@
                 ]
               },
               {
-                "name": "Stratagem: SUSTAINED BY AGONY (1CP)",
-                "id": "c56f-1e6e-6992-2e70",
+                "name": "Stratagem: UNCANNY REACTIONS (1CP)",
+                "id": "a50c-b17d-ac3d-e85a",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Carnival of Excess - Battle Tactic Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, just after an Emperor's Children unit from your army destroys an enemy unit.\n\nTARGET: That EMPEROR'S CHILDREN unit.\n\nEFFECT: Select one friendly Legions of Excess unit within 6\" of your unit. One model in that LEGIONS OF EXCESS unit recovers up to 3 lost wounds or, if it is a Daemonettes unit, return upto D3+3 destroyed models to it instead.",
+                    "$text": "[Carnival of Excess - Battle Tactic Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has selected its targets.\n\nTARGET: One Slaanesh unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -15907,29 +15907,15 @@
                 ]
               },
               {
-                "name": "Stratagem: UNCANNY REACTIONS (1CP)",
-                "id": "a50c-b17d-ac3d-e85a",
+                "name": "Stratagem: SUSTAINED BY AGONY (1CP)",
+                "id": "c56f-1e6e-6992-2e70",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Carnival of Excess - Battle Tactic Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has selected its targets.\n\nTARGET: One Slaanesh unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
-                "name": "Stratagem: ECSTATIC SLAUGHTER (1CP)",
-                "id": "d20b-8a65-c24b-b347",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Carnival of Excess - Strategic Ploy Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, just after a LEGIONS OF EXCESS unit from your army destroys an enemy unit.\n\nTARGET: That Legions OF Excess unit and one friendly Emperor's Children unit within 6\" of it that is not within Engagement Range of one or more enemy units.\n\nEFFECT: Your EMPEROR'S CHILDREN unit can declare a charge. If it does so and it has already been selected to fight this phase, it cannot fight again this phase.",
+                    "$text": "[Carnival of Excess - Battle Tactic Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, just after an Emperor's Children unit from your army destroys an enemy unit.\n\nTARGET: That EMPEROR'S CHILDREN unit.\n\nEFFECT: Select one friendly Legions of Excess unit within 6\" of your unit. One model in that LEGIONS OF EXCESS unit recovers up to 3 lost wounds or, if it is a Daemonettes unit, return upto D3+3 destroyed models to it instead.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -15944,6 +15930,20 @@
                   {
                     "name": "Description",
                     "$text": "[Carnival of Excess - Strategic Ploy Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase.\n\nTARGET: One Slaanesh Beasts, Slaanesh Infantry or SLAANESH Mounted unit from your army that has not been selected to fight this phase.\n\nEFFECT: Until the end of the phase, each time a model in your unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\". When doing so, it does not need to end that move closer to the closest enemy model, provided it ends that move as close as possible to the closest enemy unit.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: ECSTATIC SLAUGHTER (1CP)",
+                "id": "d20b-8a65-c24b-b347",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Carnival of Excess - Strategic Ploy Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, just after a LEGIONS OF EXCESS unit from your army destroys an enemy unit.\n\nTARGET: That Legions OF Excess unit and one friendly Emperor's Children unit within 6\" of it that is not within Engagement Range of one or more enemy units.\n\nEFFECT: Your EMPEROR'S CHILDREN unit can declare a charge. If it does so and it has already been selected to fight this phase, it cannot fight again this phase.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -16077,20 +16077,6 @@
                 ]
               },
               {
-                "name": "Stratagem: UNSHAKEABLE OPPONENTS (1CP)",
-                "id": "05b4-5c6c-5d9e-3339",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Coterie of the Conceited - Epic Deed Stratagem | Either player's turn | Command phase]\nWHEN: Command phase.\n\nTARGET: One Emperor's Children unit from your army.\n\nEFFECT: Until the end of the turn, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack's Ballistic Skill or Weapon Skill characteristic; the Hit roll; the Wound roll.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: UNBOUND ARROGANCE (1CP)",
                 "id": "97b1-1af1-5a01-e80b",
                 "hidden": false,
@@ -16105,15 +16091,15 @@
                 ]
               },
               {
-                "name": "Stratagem: PROTECTION OF THE DARK PRINCE (1CP)",
-                "id": "ec75-2de8-6e0b-e72f",
+                "name": "Stratagem: UNSHAKEABLE OPPONENTS (1CP)",
+                "id": "05b4-5c6c-5d9e-3339",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Coterie of the Conceited - Strategic Ploy Stratagem | Either player's turn | Any phase]\nWHEN: Any phase, just after a mortal wound or attack is allocated to a model in an Emperor's Children unit from your army.\n\nTARGET: That EMPEROR'S CHILDREN unit.\n\nEFFECT: Until the end of the phase, models in your unit have the Feel No Pain 6+ ability, and the Feel No Pain 4+ ability against mortal wounds.",
+                    "$text": "[Coterie of the Conceited - Epic Deed Stratagem | Either player's turn | Command phase]\nWHEN: Command phase.\n\nTARGET: One Emperor's Children unit from your army.\n\nEFFECT: Until the end of the turn, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack's Ballistic Skill or Weapon Skill characteristic; the Hit roll; the Wound roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -16128,6 +16114,20 @@
                   {
                     "name": "Description",
                     "$text": "[Coterie of the Conceited - Strategic Ploy Stratagem | Either player's turn | Fight phase]\nWHEN: Start of the Fight phase.\n\nTARGET: One Emperor's Children Infantry unit from your army.\n\nEFFECT: Until the end of the phase, each time an enemy model within Engagement Range of your unit selects targets, it must select your unit as the target of its attacks.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: PROTECTION OF THE DARK PRINCE (1CP)",
+                "id": "ec75-2de8-6e0b-e72f",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Coterie of the Conceited - Strategic Ploy Stratagem | Either player's turn | Any phase]\nWHEN: Any phase, just after a mortal wound or attack is allocated to a model in an Emperor's Children unit from your army.\n\nTARGET: That EMPEROR'S CHILDREN unit.\n\nEFFECT: Until the end of the phase, models in your unit have the Feel No Pain 6+ ability, and the Feel No Pain 4+ ability against mortal wounds.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -16302,20 +16302,6 @@
                 ]
               },
               {
-                "name": "Stratagem: CATALYTIC STIMULUS (1CP)",
-                "id": "1526-110f-4b45-9a3e",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Court of the Phoenician Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has shot.\n\nTARGET: One EMPEROR'S CHILDREN unit from your army that lost one or more wounds as a result of those attacks.\n\nEFFECT: Your unit can make a surge move of up to D6\".",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: EUPHORIC INSPIRATION (1CP)",
                 "id": "b692-98c9-4459-05da",
                 "hidden": false,
@@ -16325,6 +16311,20 @@
                   {
                     "name": "Description",
                     "$text": "[Court of the Phoenician Stratagem | Your turn | Charge phase]\nWHEN: Your Charge phase.\n\nTARGET: One Emperor's Children Daemon unit from your army.\n\nEFFECT: Until the end of the phase, you can re-roll Charge rolls for friendly Emperor's Children units within 6\" of your unit.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: CATALYTIC STIMULUS (1CP)",
+                "id": "1526-110f-4b45-9a3e",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Court of the Phoenician Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has shot.\n\nTARGET: One EMPEROR'S CHILDREN unit from your army that lost one or more wounds as a result of those attacks.\n\nEFFECT: Your unit can make a surge move of up to D6\".",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -16415,6 +16415,20 @@
                 ]
               },
               {
+                "name": "Stratagem: PSYCHEDELIC SOULFLAME (1CP)",
+                "id": "b18f-b5c3-2c70-5834",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Elegant Brutes Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: Your Shooting phase or the Fight phase, when a friendly EMPEROR'S CHILDREN TERMINATOR unit is selected to attack.\n\nTARGET: That EMPEROR'S CHILDREN TERMINATOR unit\n\nEFFECT: Your unit's attacks have +2 S.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
                 "name": "Stratagem: WARP PLUNGE (1CP)",
                 "id": "2a6a-1220-4c9d-c164",
                 "hidden": false,
@@ -16438,20 +16452,6 @@
                   {
                     "name": "Description",
                     "$text": "[Elegant Brutes Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: Your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly EMPEROR'S CHILDREN TERMINATOR unit.\n\nTARGET: That EMPEROR'S CHILDREN TERMINATOR unit.\n\nEFFECT: Attacks that target your unit with a S greater than your unit's T have -1 to wound rolls.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
-                "name": "Stratagem: PSYCHEDELIC SOULFLAME (1CP)",
-                "id": "b18f-b5c3-2c70-5834",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Elegant Brutes Stratagem | Either player's turn | Shooting or Fight phase]\nWHEN: Your Shooting phase or the Fight phase, when a friendly EMPEROR'S CHILDREN TERMINATOR unit is selected to attack.\n\nTARGET: That EMPEROR'S CHILDREN TERMINATOR unit\n\nEFFECT: Your unit's attacks have +2 S.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -16669,34 +16669,6 @@
                 ]
               },
               {
-                "name": "Stratagem: CAPRICIOUS REACTIONS (1CP)",
-                "id": "8898-2917-1a04-359e",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Mercurial Host - Battle Tactic Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has selected its targets.\n\nTARGET: One Emperor's Children unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
-                "name": "Stratagem: HONOUR THE PRINCE (1CP)",
-                "id": "60b2-4cfa-a17a-6a71",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Mercurial Host - Battle Tactic Stratagem | Your turn | Movement phase]\nWHEN: Your Movement phase.\n\nTARGET: One Emperor's Children Infantry unit from your army that has not been selected to move this phase.\n\nEFFECT: Until the end of the phase, if your unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: COMBAT STIMMS (2CP)",
                 "id": "71a4-a447-5c62-3db3",
                 "hidden": false,
@@ -16725,15 +16697,29 @@
                 ]
               },
               {
-                "name": "Stratagem: DARK VIGOUR (1CP)",
-                "id": "1f2c-aafe-4811-ff59",
+                "name": "Stratagem: HONOUR THE PRINCE (1CP)",
+                "id": "60b2-4cfa-a17a-6a71",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
                 "typeName": "Abilities",
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "[Mercurial Host - Strategic Ploy Stratagem | Opponent's turn | Movement phase]\nWHEN: Your opponent's Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.\n\nTARGET: One Emperor's Children unit from your army (excluding Beasts and Vehicles) that is within 8\" of the enemy unit that just ended that move.\n\nEFFECT: Your unit can make a Normal move of up to 6\".",
+                    "$text": "[Mercurial Host - Battle Tactic Stratagem | Your turn | Movement phase]\nWHEN: Your Movement phase.\n\nTARGET: One Emperor's Children Infantry unit from your army that has not been selected to move this phase.\n\nEFFECT: Until the end of the phase, if your unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: CAPRICIOUS REACTIONS (1CP)",
+                "id": "8898-2917-1a04-359e",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Mercurial Host - Battle Tactic Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has selected its targets.\n\nTARGET: One Emperor's Children unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -16748,6 +16734,20 @@
                   {
                     "name": "Description",
                     "$text": "[Mercurial Host - Strategic Ploy Stratagem | Opponent's turn | Fight phase]\nWHEN: End of your opponent's Fight phase.\n\nTARGET: One Emperor's Children unit from your army that is wholly within 9\" of one or more battlefield edges and not within 3\" horizontally of one or more enemy units.\n\nEFFECT: Remove your unit from the battlefield and place it into Strategic Reserves.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: DARK VIGOUR (1CP)",
+                "id": "1f2c-aafe-4811-ff59",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Mercurial Host - Strategic Ploy Stratagem | Opponent's turn | Movement phase]\nWHEN: Your opponent's Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.\n\nTARGET: One Emperor's Children unit from your army (excluding Beasts and Vehicles) that is within 8\" of the enemy unit that just ended that move.\n\nEFFECT: Your unit can make a Normal move of up to 6\".",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -16838,6 +16838,20 @@
                 ]
               },
               {
+                "name": "Stratagem: DEFT PARRY (1CP)",
+                "id": "8895-edef-582a-90bd",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Peerless Bladesmen - Battle Tactic Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, just after an enemy unit has selected its targets.\n\nTARGET: One Emperor's Children unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
                 "name": "Stratagem: INCESSANT VIOLENCE (1CP)",
                 "id": "9e5a-a664-3353-a93c",
                 "hidden": false,
@@ -16861,20 +16875,6 @@
                   {
                     "name": "Description",
                     "$text": "[Peerless Bladesmen - Battle Tactic Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase.\n\nTARGET: One Emperor's Children unit from your army that made a Charge move this turn and has not been selected to fight this phase.\n\nEFFECT: Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
-                "name": "Stratagem: DEFT PARRY (1CP)",
-                "id": "8895-edef-582a-90bd",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Peerless Bladesmen - Battle Tactic Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase, just after an enemy unit has selected its targets.\n\nTARGET: One Emperor's Children unit from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -17021,20 +17021,6 @@
                 ]
               },
               {
-                "name": "Stratagem: OUTFLANKING STRIKE (1CP)",
-                "id": "2ea6-5035-dfbe-f32b",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Rapid Evisceration - Strategic Ploy Stratagem | Opponent's turn | Fight phase]\nWHEN: End of your opponent's Fight phase.\n\nTARGET: One Emperor's Children Transport from your army, or up to two Emperor's Children Dedicated Transports from your army.\n\nEFFECT: For each of those TRANSPORTS wholly within 9\" of one or more battlefield edges, remove it from the battlefield and place it into Strategic Reserves.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: REACTIVE DISEMBARKATION (1CP)",
                 "id": "1943-0194-0db1-b737",
                 "hidden": false,
@@ -17044,6 +17030,20 @@
                   {
                     "name": "Description",
                     "$text": "[Rapid Evisceration - Strategic Ploy Stratagem | Opponent's turn | Shooting phase]\nWHEN: Your opponent's Shooting phase, just after an enemy unit has selected its targets.\n\nTARGET: One Emperor's Children Transport from your army that was selected as the target of one or more of the attacking unit's attacks.\n\nEFFECT: One Emperor's Children unit embarked within your TRANSPORT can disembark. When doing so, models in that unit can be set up anywhere on the battlefield wholly within 6\" of that TRANSPORT and not within Engagement Range of one or more enemy units.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: OUTFLANKING STRIKE (1CP)",
+                "id": "2ea6-5035-dfbe-f32b",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Rapid Evisceration - Strategic Ploy Stratagem | Opponent's turn | Fight phase]\nWHEN: End of your opponent's Fight phase.\n\nTARGET: One Emperor's Children Transport from your army, or up to two Emperor's Children Dedicated Transports from your army.\n\nEFFECT: For each of those TRANSPORTS wholly within 9\" of one or more battlefield edges, remove it from the battlefield and place it into Strategic Reserves.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -17063,20 +17063,6 @@
                 ]
               },
               {
-                "name": "Stratagem: CEASELESS ONSLAUGHT (1CP)",
-                "id": "25d7-61fe-a7ce-d47d",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Rapid Evisceration - Strategic Ploy Stratagem | Your turn | Charge phase]\nWHEN: Your Charge phase.\n\nTARGET: One Emperor's Children unit from your army that disembarked from a Transport that made a Normal move this turn.\n\nEFFECT: Your EMPEROR'S CHILDREN unit is treated as having made an assault disembark move (Core Rules, 18.06) for that disembarkation.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: ADVANCE AND CLAIM (1CP)",
                 "id": "e7c1-2b10-4a71-03b4",
                 "hidden": false,
@@ -17086,6 +17072,20 @@
                   {
                     "name": "Description",
                     "$text": "[Rapid Evisceration - Strategic Ploy Stratagem | Your turn | Command phase]\nWHEN: Your Command phase.\n\nTARGET: One Emperor's Children Transport from your army that has one or more Tormentors units embarked within it (excluding Battle-shocked units).\n\nEFFECT: Select one objective marker you control that your TRANSPORT is within range of. That objective marker remains under your control until your opponent's Level of Control over that objective marker is greater than yours at the end of a phase.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: CEASELESS ONSLAUGHT (1CP)",
+                "id": "25d7-61fe-a7ce-d47d",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Rapid Evisceration - Strategic Ploy Stratagem | Your turn | Charge phase]\nWHEN: Your Charge phase.\n\nTARGET: One Emperor's Children unit from your army that disembarked from a Transport that made a Normal move this turn.\n\nEFFECT: Your EMPEROR'S CHILDREN unit is treated as having made an assault disembark move (Core Rules, 18.06) for that disembarkation.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -17190,20 +17190,6 @@
                 ]
               },
               {
-                "name": "Stratagem: DEVOTED DUELLISTS (1CP)",
-                "id": "44e5-dfbc-29a5-8dba",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Slaanesh's Chosen - Battle Tactic Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase.\n\nTARGET: One or more Emperor's Children Character units from your army that have not been selected to fight this phase.\n\nEFFECT: Select one enemy unit. Until the end of the phase, melee weapons equipped by models in those CHARACTER units have the [SUSTAINED HITS 1] ability while targeting that enemy unit.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
                 "name": "Stratagem: REFUSAL TO BE OUTDONE (1CP)",
                 "id": "77a4-e8be-2f1a-66fa",
                 "hidden": false,
@@ -17213,6 +17199,20 @@
                   {
                     "name": "Description",
                     "$text": "[Slaanesh's Chosen - Battle Tactic Stratagem | Your turn | Charge phase]\nWHEN: Your Charge phase, when a friendly EMPEROR'S CHILDREN CHARACTER unit within 12\" of an engaged enemy unit declares a charge.\n\nTARGET: That EMPEROR'S CHILDREN CHARACTER unit.\n\nEFFECT: Your unit can re-roll charge rolls. Your unit must end that charge move engaged with one or more of those enemy units.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
+                "name": "Stratagem: DEVOTED DUELLISTS (1CP)",
+                "id": "44e5-dfbc-29a5-8dba",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Slaanesh's Chosen - Battle Tactic Stratagem | Either player's turn | Fight phase]\nWHEN: Fight phase.\n\nTARGET: One or more Emperor's Children Character units from your army that have not been selected to fight this phase.\n\nEFFECT: Select one enemy unit. Until the end of the phase, melee weapons equipped by models in those CHARACTER units have the [SUSTAINED HITS 1] ability while targeting that enemy unit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -17345,6 +17345,20 @@
                 ]
               },
               {
+                "name": "Stratagem: INTOXICATED BY TRIUMPH (1CP)",
+                "id": "60da-fee1-3c57-b192",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "[Spectacle of Slaughter Stratagem | Opponent's turn | Movement phase]\nWHEN: Your opponent's Movement phase, when an enemy unit that was engaged with a friendly FLAWLESS BLADES unit ends a fall-back move, if that FLAWLESS BLADES unit is unengaged.\n\nTARGET: That FLAWLESS BLADES unit.\n\nEFFECT: Your unit can make a normal move of up to D3+3\".",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
+              {
                 "name": "Stratagem: HONOUR IS FOR FOOLS (1CP)",
                 "id": "ba85-d958-4a7f-1cc3",
                 "hidden": false,
@@ -17368,20 +17382,6 @@
                   {
                     "name": "Description",
                     "$text": "[Spectacle of Slaughter Stratagem | Your turn | Charge phase]\nWHEN: Your Charge phase, when a friendly FLAWLESS BLADES unit starts a charge move.\n\nTARGET: That FLAWLESS BLADES unit.\n\nEFFECT: Your unit can move through models (excluding MONSTER/VEHICLE models).",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
-                "name": "Stratagem: INTOXICATED BY TRIUMPH (1CP)",
-                "id": "60da-fee1-3c57-b192",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "[Spectacle of Slaughter Stratagem | Opponent's turn | Movement phase]\nWHEN: Your opponent's Movement phase, when an enemy unit that was engaged with a friendly FLAWLESS BLADES unit ends a fall-back move, if that FLAWLESS BLADES unit is unengaged.\n\nTARGET: That FLAWLESS BLADES unit.\n\nEFFECT: Your unit can make a normal move of up to D3+3\".",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

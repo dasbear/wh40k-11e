@@ -31,6 +31,13 @@ echo "==> Verifying tests and schema validation after sync..."
 python3 -m unittest discover -s tests -v
 python3 -m tools.wahapedia_sync validate
 
+echo "==> Running GW points and overlay reconciliation..."
+python3 -m tools.gw_reconcile run --report-dir "$REPORT_DIR"
+
+echo "==> Verifying schema validation and manifest after GW reconciliation..."
+python3 -m tools.wahapedia_sync validate
+python3 -m tools.wahapedia_sync manifest --check
+
 if git diff --quiet && [ -z "$(git status --porcelain -- '*.json' .wahapedia-state.json)" ]; then
   echo "==> No catalogue or manifest changes detected. Nothing to commit."
   exit 0

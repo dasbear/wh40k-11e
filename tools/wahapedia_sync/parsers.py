@@ -286,18 +286,37 @@ def _split_weapon_combo(raw_item: str) -> WargearChoiceItem:
     return WargearChoiceItem(raw=clean, quantity=qty, weapon_names=tuple(weapons))
 
 
+_NUMBER_WORDS = {
+    "one": 1, "two": 2, "three": 3, "four": 4, "five": 5,
+    "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10,
+}
+
+
 def _parse_subject(prefix: str) -> tuple[str, str, int | None, int | None]:
     """Classify subject prefix -> (scope, target_model, ratio_per, max_count)."""
     p = normalize_quotes(prefix).strip()
 
-    # "For every 10 models in this unit, 1 Boy model"
+    # "For every 10 models in this unit, 1 Boy model" — ratio wording also
+    # appears as "in the unit", with spelled-out counts ("up to two"), and
+    # with unit-level subjects ("this unit can be equipped with 2 ...")
+    # where no leading count follows the comma.
     m = re.match(
-        r"For\s+every\s+(\d+)\s+models?\s+in\s+this\s+unit,\s+(?:up\s+to\s+)?(\d+)\s+(.+)",
+        r"For\s+every\s+(\d+)\s+models?\s+in\s+(?:this|the)\s+unit,?\s+(.*)",
         p,
         re.IGNORECASE,
     )
     if m:
-        return "ratio", m.group(3).strip(), int(m.group(1)), int(m.group(2))
+        rest = m.group(2).strip()
+        cm = re.match(
+            r"(?:up\s+to\s+)?(\d+|one|two|three|four|five|six|seven|eight|nine|ten)\s+(.+)",
+            rest,
+            re.IGNORECASE,
+        )
+        if cm:
+            tok = cm.group(1).lower()
+            count = int(tok) if tok.isdigit() else _NUMBER_WORDS[tok]
+            return "ratio", cm.group(2).strip(), int(m.group(1)), count
+        return "ratio", rest or p, int(m.group(1)), None
 
     # "Up to 2 Boy models"
     m = re.match(r"Up\s+to\s+(\d+)\s+(.+)", p, re.IGNORECASE)

@@ -118,6 +118,33 @@ class TestParsers(unittest.TestCase):
         self.assertEqual((opts[2].scope, opts[2].ratio_per, opts[2].max_count), ("ratio", 10, 1))
         self.assertEqual(opts[3].choices[0].weapon_names, ("Attack Squig",))
 
+    def test_parse_wargear_ratio_variants(self) -> None:
+        rows = [
+            # "in the unit" + digit count (Corsair Skyreavers wording)
+            {"line": "1", "description": "For every 5 models in the unit, up to 2 Skyreaver models can each have their shuriken pistol and Corsair blade replaced with one of the following:<ul><li>1 blaster</li><li>1 shredder</li></ul>"},
+            # spelled-out count (Tempestus Scions wording)
+            {"line": "2", "description": "For every 5 models in this unit, up to two Tempestus Scions can each have their hot-shot lasgun replaced with one of the following:<ul><li>1 flamer</li><li>1 grenade launcher</li></ul>"},
+            # spelled-out "one" + possessive (Kroot Carnivores wording)
+            {"line": "3", "description": "For every 10 models in this unit, one Kroot Carnivore\u2019s Kroot rifle can be replaced with 1 Tanglebomb launcher."},
+            # unit-level subject, count lives in the tail (Dragon Knights wording)
+            {"line": "4", "description": "For every 3 models in this unit, this unit can be equipped with 2 Drakolithe."},
+            # ratio equip-choice (Reavers wording)
+            {"line": "5", "description": "For every 3 models in this unit, 1 model can be equipped with one of the following:<ul><li>1 cluster caltrops</li><li>1 grav-talon</li></ul>"},
+            # genuine flat cap: no per-size wording, must NOT become ratio
+            {"line": "6", "description": "1 Deathwatch Veteran model can have their Boltgun and Power Weapon replaced with 1 Black Shield Blades."},
+        ]
+        opts = parse_wargear_options(rows)
+        self.assertEqual(
+            [o.kind for o in opts],
+            ["replace_choice", "replace_choice", "replace_single", "equip_single", "equip_choice", "replace_single"],
+        )
+        self.assertEqual((opts[0].scope, opts[0].ratio_per, opts[0].max_count), ("ratio", 5, 2))
+        self.assertEqual((opts[1].scope, opts[1].ratio_per, opts[1].max_count), ("ratio", 5, 2))
+        self.assertEqual((opts[2].scope, opts[2].ratio_per, opts[2].max_count), ("ratio", 10, 1))
+        self.assertEqual((opts[3].scope, opts[3].ratio_per, opts[3].max_count), ("ratio", 3, None))
+        self.assertEqual((opts[4].scope, opts[4].ratio_per, opts[4].max_count), ("ratio", 3, 1))
+        self.assertEqual((opts[5].scope, opts[5].max_count), ("up_to", 1))
+
 
 class TestBuilderAndValidator(unittest.TestCase):
     def _sample_dataset(self) -> WahapediaDataset:
@@ -264,6 +291,62 @@ class TestBuilderAndValidator(unittest.TestCase):
             cat_names = {c["name"] for c in wh["categoryLinks"]}
             self.assertIn("Take and Hold", cat_names)
             self.assertIn("3DP Detachment", cat_names)
+
+    def test_ratio_wargear_options_have_no_flat_max(self) -> None:
+        """Ratio ("for every N models") options scale with unit size, so the
+        builder must not cap them at the per-N allowance; genuine per-unit
+        caps keep their max."""
+        gs = GameSystemIndex.from_file(REPO_DIR / GAME_SYSTEM_FILENAME)
+        ds = self._sample_dataset()
+        ds.datasheets_options.append(
+            {"datasheet_id": "DS2", "line": "1", "button": "", "description": "For every 10 models in this unit, 1 Boy model can have their Shoota replaced with 1 Big Shoota."}
+        )
+        ds.datasheets_options.append(
+            {"datasheet_id": "DS2", "line": "2", "button": "", "description": "1 Boy model can have their Shoota replaced with 1 Rokkit Launcha."}
+        )
+        for line, name, rng, a, bs in [
+            ("4", "Shoota", "18", "2", "5"),
+            ("5", "Big Shoota", "36", "3", "5"),
+            ("6", "Rokkit Launcha", "24", "1", "5"),
+        ]:
+            ds.datasheets_wargear.append(
+                {"datasheet_id": "DS2", "line": line, "line_in_wargear": "1", "dice": "", "name": name, "description": "", "range": rng, "type": "Ranged", "A": a, "BS_WS": bs, "S": "4", "AP": "0", "D": "1"}
+            )
+
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp)
+            shutil.copy(REPO_DIR / GAME_SYSTEM_FILENAME, p / GAME_SYSTEM_FILENAME)
+            shutil.copy(REPO_DIR / "Unaligned Forces.json", p / "Unaligned Forces.json")
+            build_catalogues(ds, p, gs, filter_filenames={"Orks.json"}, write=True)
+            cat = json.loads((p / "Orks.json").read_text(encoding="utf-8"))["catalogue"]
+
+        boyz = next(e for e in cat["sharedSelectionEntries"] if e["name"] == "Boyz")
+
+        def find_entry(node, name):
+            if isinstance(node, dict):
+                if node.get("name") == name and node.get("type") == "upgrade":
+                    return node
+                for v in node.values():
+                    hit = find_entry(v, name)
+                    if hit is not None:
+                        return hit
+            elif isinstance(node, list):
+                for v in node:
+                    hit = find_entry(v, name)
+                    if hit is not None:
+                        return hit
+            return None
+
+        def max_values(entry):
+            return [c["value"] for c in (entry.get("constraints") or []) if c.get("type") == "max"]
+
+        big_shoota = find_entry(boyz, "Big Shoota")
+        self.assertIsNotNone(big_shoota)
+        self.assertEqual(max_values(big_shoota), [], "ratio option must not carry a flat max")
+
+        rokkit = find_entry(boyz, "Rokkit Launcha")
+        self.assertIsNotNone(rokkit)
+        self.assertEqual(max_values(rokkit), [1], "genuine 1-per-unit cap must keep its max")
 
     def test_det_id_format(self) -> None:
         gid = det_id("a", "b", "c")

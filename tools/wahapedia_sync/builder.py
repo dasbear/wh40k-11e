@@ -1136,7 +1136,7 @@ class CatalogueBuilder:
                     "comment": opt.raw_text,
                     "selectionEntries": sub_entries,
                 }
-                if opt.max_count is not None:
+                if opt.max_count is not None and opt.scope != "ratio":
                     grp_dict["constraints"] = [
                         {
                             "id": det_id(grp_id, "c-max"),
@@ -1168,7 +1168,10 @@ class CatalogueBuilder:
                     "comment": opt.raw_text,
                     "costs": self.gs.make_costs(pts=ch_cost),
                 }
-                if opt.scope == "single" or opt.max_count == 1:
+                # Ratio options scale with unit size: their max_count is the
+                # per-N-models allowance, not an absolute cap, so they get no
+                # flat max constraint (same as ratio multi-choice groups).
+                if opt.scope == "single" or (opt.max_count == 1 and opt.scope != "ratio"):
                     se_dict["constraints"] = [
                         {
                             "id": det_id(se_id, "c-max"),

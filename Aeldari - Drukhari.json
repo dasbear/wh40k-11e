@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 11,
+    "revision": 12,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -6126,6 +6126,94 @@
             ]
           },
           {
+            "name": "Corsair blade",
+            "id": "44e9-dda1-72fb-0d94",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "3",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "3+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "4",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "-2",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "-",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          },
+          {
+            "name": "Shuriken pistol",
+            "id": "385f-8704-256a-181c",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "12\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "1",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "3+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "4",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "-1",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "assault, pistol",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
             "name": "Blast pistol",
             "id": "c374-e40e-4084-342a",
             "hidden": false,
@@ -6366,172 +6454,14 @@
             "sortIndex": 5,
             "selectionEntryGroups": [
               {
-                "name": "For every 5 models in the unit, up to 2 Skyreaver models: shuriken pistol & Corsair blade",
-                "id": "91e4-0033-597c-2222",
-                "defaultSelectionEntryId": "49e9-d864-8857-4a75",
+                "name": "Skyreaver models: shuriken pistol & Corsair blade Options",
+                "id": "bbee-7cce-1918-11d1",
                 "hidden": false,
                 "comment": "For every 5 models in the unit, up to 2 Skyreaver models can each have their shuriken pistol and Corsair blade replaced with one of the following*: - 1 blaster and 1 close combat weapon - 1 flamer and 1 close combat weapon - 1 fusion gun and 1 close combat weapon - 1 shredder and 1 close combat weapon",
-                "constraints": [
-                  {
-                    "id": "99c4-5a19-99bd-6d51",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "min",
-                    "value": 1
-                  },
-                  {
-                    "id": "8a8d-9780-52b7-02c7",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
                 "selectionEntries": [
                   {
-                    "name": "shuriken pistol & Corsair blade",
-                    "id": "49e9-d864-8857-4a75",
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "costs": [
-                      {
-                        "name": "pts",
-                        "typeId": "51b2-306e-1021-d207",
-                        "value": 0
-                      },
-                      {
-                        "name": "Crusade Points",
-                        "typeId": "b03b-c239-15a5-da55",
-                        "value": 0
-                      },
-                      {
-                        "name": "Crusade: Battle Honours",
-                        "typeId": "75bb-ded1-c86d-bdf0",
-                        "value": 0
-                      },
-                      {
-                        "name": "Crusade: Experience",
-                        "typeId": "a623-fe74-1d33-cddf",
-                        "value": 0
-                      },
-                      {
-                        "name": "Crusade: Weapon Modifications",
-                        "typeId": "716d-91b7-d55a-1022",
-                        "value": 0
-                      },
-                      {
-                        "name": "Blackstone Fragments",
-                        "typeId": "ac6b-ced3-9b5e-9a6e",
-                        "value": 0
-                      },
-                      {
-                        "name": "Detachment Points",
-                        "typeId": "82ae-1066-5107-6ae0",
-                        "value": 0
-                      },
-                      {
-                        "name": "Enhancements",
-                        "typeId": "f759-1bc4-cb3a-f0d2",
-                        "value": 0
-                      }
-                    ],
-                    "profiles": [
-                      {
-                        "name": "Shuriken pistol",
-                        "id": "2673-b7c1-9811-e760",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {
-                            "name": "Range",
-                            "$text": "12\"",
-                            "typeId": "9896-9419-16a1-92fc"
-                          },
-                          {
-                            "name": "A",
-                            "$text": "1",
-                            "typeId": "3bb-c35f-f54-fb08"
-                          },
-                          {
-                            "name": "BS",
-                            "$text": "3+",
-                            "typeId": "94d-8a98-cf90-183e"
-                          },
-                          {
-                            "name": "S",
-                            "$text": "4",
-                            "typeId": "2229-f494-25db-c5d3"
-                          },
-                          {
-                            "name": "AP",
-                            "$text": "-1",
-                            "typeId": "9ead-8a10-520-de15"
-                          },
-                          {
-                            "name": "D",
-                            "$text": "1",
-                            "typeId": "a354-c1c8-a745-f9e3"
-                          },
-                          {
-                            "name": "Keywords",
-                            "$text": "assault, pistol",
-                            "typeId": "7f1b-8591-2fcf-d01c"
-                          }
-                        ]
-                      },
-                      {
-                        "name": "Corsair blade",
-                        "id": "a61a-880d-2ef7-754f",
-                        "hidden": false,
-                        "typeId": "8a40-4aaa-c780-9046",
-                        "typeName": "Melee Weapons",
-                        "characteristics": [
-                          {
-                            "name": "Range",
-                            "$text": "Melee",
-                            "typeId": "914c-b413-91e3-a132"
-                          },
-                          {
-                            "name": "A",
-                            "$text": "3",
-                            "typeId": "2337-daa1-6682-b110"
-                          },
-                          {
-                            "name": "WS",
-                            "$text": "3+",
-                            "typeId": "95d1-95f-45b4-11d6"
-                          },
-                          {
-                            "name": "S",
-                            "$text": "4",
-                            "typeId": "ab33-d393-96ce-ccba"
-                          },
-                          {
-                            "name": "AP",
-                            "$text": "-2",
-                            "typeId": "41a0-1301-112a-e2f2"
-                          },
-                          {
-                            "name": "D",
-                            "$text": "1",
-                            "typeId": "3254-9fe6-d824-513e"
-                          },
-                          {
-                            "name": "Keywords",
-                            "$text": "-",
-                            "typeId": "893f-9000-ccf7-648e"
-                          }
-                        ]
-                      }
-                    ]
-                  },
-                  {
                     "name": "blaster & close combat weapon",
-                    "id": "c76f-681a-72b5-d8bf",
+                    "id": "3095-1216-c133-4d30",
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
@@ -6580,7 +6510,7 @@
                     "profiles": [
                       {
                         "name": "Blaster",
-                        "id": "038c-7e1c-959e-c526",
+                        "id": "ca6e-8123-c308-b464",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -6624,7 +6554,7 @@
                       },
                       {
                         "name": "Close combat weapon",
-                        "id": "2b0f-4bac-cc79-4d9f",
+                        "id": "e57f-4e3b-27c4-a194",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -6670,7 +6600,7 @@
                   },
                   {
                     "name": "flamer & close combat weapon",
-                    "id": "aa2d-9bfe-f9b4-1717",
+                    "id": "80b7-9913-4286-6831",
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
@@ -6719,7 +6649,7 @@
                     "profiles": [
                       {
                         "name": "Flamer",
-                        "id": "0cd4-ab6a-b8ba-a31a",
+                        "id": "ba3f-004c-c853-32cc",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -6763,7 +6693,7 @@
                       },
                       {
                         "name": "Close combat weapon",
-                        "id": "445a-bd1e-7e15-4c57",
+                        "id": "cf39-5733-4d92-6ff2",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -6809,7 +6739,7 @@
                   },
                   {
                     "name": "fusion gun & close combat weapon",
-                    "id": "825c-9654-04fa-921f",
+                    "id": "f348-a36f-ec4f-7d06",
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
@@ -6858,7 +6788,7 @@
                     "profiles": [
                       {
                         "name": "Fusion gun",
-                        "id": "a780-4858-008c-7825",
+                        "id": "536f-5837-8c6b-f61c",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -6902,7 +6832,7 @@
                       },
                       {
                         "name": "Close combat weapon",
-                        "id": "dddc-07fa-5050-c555",
+                        "id": "dd37-6337-8eba-8db4",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -6948,7 +6878,7 @@
                   },
                   {
                     "name": "shredder & close combat weapon",
-                    "id": "4ab8-c7aa-c920-b19f",
+                    "id": "753b-4f1a-02b4-c209",
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
@@ -6997,7 +6927,7 @@
                     "profiles": [
                       {
                         "name": "Shredder",
-                        "id": "a0f4-5fad-4604-1c39",
+                        "id": "0553-f75e-ab1c-6e9a",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -7041,7 +6971,7 @@
                       },
                       {
                         "name": "Close combat weapon",
-                        "id": "0a97-d5e2-d07f-8071",
+                        "id": "4fb4-b18d-5e5f-567a",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -16778,16 +16708,6 @@
                     "typeId": "f759-1bc4-cb3a-f0d2",
                     "value": 0
                   }
-                ],
-                "constraints": [
-                  {
-                    "id": "4d7c-7a4b-22f5-5d50",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
                 ]
               }
             ]
@@ -23547,16 +23467,6 @@
                         "value": 0
                       }
                     ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "3ee3-142b-40f9-aa96",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
                   }
                 ]
               }

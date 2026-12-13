@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": true,
-    "revision": 13,
+    "revision": 14,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -8519,16 +8519,6 @@
                     "name": "Enhancements",
                     "typeId": "f759-1bc4-cb3a-f0d2",
                     "value": 0
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "064e-344b-c128-1c43",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
                   }
                 ],
                 "profiles": [
@@ -19449,16 +19439,6 @@
                     "typeId": "f759-1bc4-cb3a-f0d2",
                     "value": 0
                   }
-                ],
-                "constraints": [
-                  {
-                    "id": "2c13-05d9-3682-b32d",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
                 ]
               },
               {
@@ -24452,16 +24432,6 @@
                     "value": 0
                   }
                 ],
-                "constraints": [
-                  {
-                    "id": "19ed-57af-b3b5-37e2",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
                 "profiles": [
                   {
                     "name": "Flamer",
@@ -24556,16 +24526,6 @@
                     "name": "Enhancements",
                     "typeId": "f759-1bc4-cb3a-f0d2",
                     "value": 0
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "ae05-5078-de85-935c",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
                   }
                 ]
               }
@@ -33478,16 +33438,6 @@
                     "typeId": "f759-1bc4-cb3a-f0d2",
                     "value": 0
                   }
-                ],
-                "constraints": [
-                  {
-                    "id": "8b49-6922-4fa9-8743",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
                 ]
               },
               {
@@ -33537,16 +33487,6 @@
                     "name": "Enhancements",
                     "typeId": "f759-1bc4-cb3a-f0d2",
                     "value": 0
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "7c75-aa1a-7b46-f9fa",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
                   }
                 ]
               }
@@ -105023,6 +104963,50 @@
             ]
           },
           {
+            "name": "Hot-shot lasgun",
+            "id": "b2ba-3a89-c7f5-1ee8",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "24\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "1",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "3+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "3",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "-1",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "rapid fire 1",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
             "name": "Close combat weapon",
             "id": "6aa0-7006-0cc1-2c03",
             "hidden": false,
@@ -105249,128 +105233,14 @@
             "sortIndex": 5,
             "selectionEntryGroups": [
               {
-                "name": "For every 5 models in this unit, up to two Tempestus Scions: hot-shot lasgun",
-                "id": "0a7e-bb1f-9ecf-add5",
-                "defaultSelectionEntryId": "ac8e-50e5-efbb-652a",
+                "name": "Tempestus Scions: hot-shot lasgun Options",
+                "id": "616c-d1fa-c740-bb25",
                 "hidden": false,
                 "comment": "For every 5 models in this unit, up to two Tempestus Scions can each have their hot-shot lasgun replaced with one of the following*: - 1 flamer - 1 grenade launcher - 1 hot-shot volley gun - 1 meltagun - 1 plasma gun",
-                "constraints": [
-                  {
-                    "id": "7558-15df-151a-94f3",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "min",
-                    "value": 1
-                  },
-                  {
-                    "id": "d46a-c99e-dcdd-24fb",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
                 "selectionEntries": [
                   {
-                    "name": "hot-shot lasgun",
-                    "id": "ac8e-50e5-efbb-652a",
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "costs": [
-                      {
-                        "name": "pts",
-                        "typeId": "51b2-306e-1021-d207",
-                        "value": 0
-                      },
-                      {
-                        "name": "Crusade Points",
-                        "typeId": "b03b-c239-15a5-da55",
-                        "value": 0
-                      },
-                      {
-                        "name": "Crusade: Battle Honours",
-                        "typeId": "75bb-ded1-c86d-bdf0",
-                        "value": 0
-                      },
-                      {
-                        "name": "Crusade: Experience",
-                        "typeId": "a623-fe74-1d33-cddf",
-                        "value": 0
-                      },
-                      {
-                        "name": "Crusade: Weapon Modifications",
-                        "typeId": "716d-91b7-d55a-1022",
-                        "value": 0
-                      },
-                      {
-                        "name": "Blackstone Fragments",
-                        "typeId": "ac6b-ced3-9b5e-9a6e",
-                        "value": 0
-                      },
-                      {
-                        "name": "Detachment Points",
-                        "typeId": "82ae-1066-5107-6ae0",
-                        "value": 0
-                      },
-                      {
-                        "name": "Enhancements",
-                        "typeId": "f759-1bc4-cb3a-f0d2",
-                        "value": 0
-                      }
-                    ],
-                    "profiles": [
-                      {
-                        "name": "Hot-shot lasgun",
-                        "id": "f0cb-a625-31b6-8e49",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {
-                            "name": "Range",
-                            "$text": "24\"",
-                            "typeId": "9896-9419-16a1-92fc"
-                          },
-                          {
-                            "name": "A",
-                            "$text": "1",
-                            "typeId": "3bb-c35f-f54-fb08"
-                          },
-                          {
-                            "name": "BS",
-                            "$text": "3+",
-                            "typeId": "94d-8a98-cf90-183e"
-                          },
-                          {
-                            "name": "S",
-                            "$text": "3",
-                            "typeId": "2229-f494-25db-c5d3"
-                          },
-                          {
-                            "name": "AP",
-                            "$text": "-1",
-                            "typeId": "9ead-8a10-520-de15"
-                          },
-                          {
-                            "name": "D",
-                            "$text": "1",
-                            "typeId": "a354-c1c8-a745-f9e3"
-                          },
-                          {
-                            "name": "Keywords",
-                            "$text": "rapid fire 1",
-                            "typeId": "7f1b-8591-2fcf-d01c"
-                          }
-                        ]
-                      }
-                    ]
-                  },
-                  {
                     "name": "flamer",
-                    "id": "d8b8-e6c2-7208-30a1",
+                    "id": "02bc-02c1-48f2-59a9",
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
@@ -105419,7 +105289,7 @@
                     "profiles": [
                       {
                         "name": "Flamer",
-                        "id": "ddee-786a-b0b1-8fc3",
+                        "id": "4d46-72a8-1ea3-188d",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -105465,7 +105335,7 @@
                   },
                   {
                     "name": "grenade launcher",
-                    "id": "aca1-dd47-9d29-b8c0",
+                    "id": "e808-af8c-ed0e-0416",
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
@@ -105514,7 +105384,7 @@
                     "profiles": [
                       {
                         "name": "Grenade launcher - frag",
-                        "id": "4d25-9969-5cb2-7c3c",
+                        "id": "0a72-6fab-6ccc-a992",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -105558,7 +105428,7 @@
                       },
                       {
                         "name": "Grenade launcher - krak",
-                        "id": "03ca-ceda-43ba-f5ee",
+                        "id": "2bba-b254-67e8-5a7a",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -105604,7 +105474,7 @@
                   },
                   {
                     "name": "hot-shot volley gun",
-                    "id": "f68d-abdc-9ca8-263a",
+                    "id": "b136-41ee-e2f1-07b1",
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
@@ -105653,7 +105523,7 @@
                     "profiles": [
                       {
                         "name": "Hot-shot volley gun",
-                        "id": "2b7e-4c87-e8e3-ffee",
+                        "id": "837b-aa0e-27ea-19dd",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -105699,7 +105569,7 @@
                   },
                   {
                     "name": "meltagun",
-                    "id": "4b94-03f6-b57c-4290",
+                    "id": "d8f3-93b3-c7e8-2fbb",
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
@@ -105748,7 +105618,7 @@
                     "profiles": [
                       {
                         "name": "Meltagun",
-                        "id": "b575-4ade-74bc-ff38",
+                        "id": "ef2a-70c4-8f19-02d9",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -105794,7 +105664,7 @@
                   },
                   {
                     "name": "plasma gun",
-                    "id": "4095-a889-e841-43b9",
+                    "id": "5b04-8d9f-c230-98fd",
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
@@ -105843,7 +105713,7 @@
                     "profiles": [
                       {
                         "name": "Plasma gun - standard",
-                        "id": "24fa-6159-3df9-65a6",
+                        "id": "1c45-1bd3-16af-c4b0",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -105887,7 +105757,7 @@
                       },
                       {
                         "name": "Plasma gun - supercharge",
-                        "id": "e4b3-cca1-f559-e38b",
+                        "id": "164a-7259-aa66-412c",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",

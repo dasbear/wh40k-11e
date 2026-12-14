@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": true,
-    "revision": 20,
+    "revision": 21,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -663,6 +663,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Accursed Cultists",
+            "id": "cb2d-57b6-b621-cc64",
+            "primary": false,
+            "targetId": "bceb-e8e7-9bc2-de6b"
+          },
+          {
             "name": "Infantry",
             "id": "63c3-cdac-8920-5216",
             "primary": true,
@@ -681,28 +687,22 @@
             "targetId": "f062-cd66-68ac-75a5"
           },
           {
-            "name": "Accursed Cultists",
-            "id": "cb2d-57b6-b621-cc64",
-            "primary": false,
-            "targetId": "bceb-e8e7-9bc2-de6b"
-          },
-          {
             "name": "Allied Stub",
             "id": "7bfb-1ed6-cc6b-4215",
             "primary": false,
             "targetId": "464e-2195-01e5-d051"
           },
           {
-            "name": "Faction: Heretic Astartes",
-            "id": "687b-7ca8-ed42-dd5f",
-            "primary": false,
-            "targetId": "1e42-dfae-cbdd-207d"
-          },
-          {
             "name": "Faction: Chaos Knights",
             "id": "1b2f-5b60-19af-360f",
             "primary": false,
             "targetId": "bb67-f191-6562-acc7"
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "687b-7ca8-ed42-dd5f",
+            "primary": false,
+            "targetId": "1e42-dfae-cbdd-207d"
           }
         ],
         "costs": [
@@ -1181,22 +1181,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Vehicle",
-            "id": "69af-065c-8f24-af4d",
+            "name": "Frame",
+            "id": "0c9e-b2ce-c12e-f5ed",
             "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Walker",
-            "id": "df82-41b5-d800-b503",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Titanic",
-            "id": "8b0c-5f89-9ec4-a14e",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Towering",
@@ -1205,22 +1193,34 @@
             "targetId": "d666-e2c9-b6cc-5716"
           },
           {
-            "name": "Frame",
-            "id": "0c9e-b2ce-c12e-f5ed",
+            "name": "Titanic",
+            "id": "8b0c-5f89-9ec4-a14e",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "5929-ad51-d006-e008"
           },
           {
-            "name": "Acastus",
-            "id": "0f36-b0fc-6e43-bf0c",
+            "name": "Walker",
+            "id": "df82-41b5-d800-b503",
             "primary": false,
-            "targetId": "f76f-29c1-de9-74c2"
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Vehicle",
+            "id": "69af-065c-8f24-af4d",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Knight Asterius",
             "id": "d193-ed77-f3ef-5dd8",
             "primary": false,
             "targetId": "b0aa-106b-8cf0-becb"
+          },
+          {
+            "name": "Acastus",
+            "id": "0f36-b0fc-6e43-bf0c",
+            "primary": false,
+            "targetId": "f76f-29c1-de9-74c2"
           },
           {
             "name": "Chaos",
@@ -1690,6 +1690,30 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Chaos",
+            "id": "5d4e-f58a-d7bd-8884",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Walker",
+            "id": "d51c-8fea-93cf-3cef",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Vehicle",
+            "id": "391d-3651-1445-e033",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Titanic",
+            "id": "acb2-9c22-156d-a490",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
             "name": "Knight Porphyrion",
             "id": "9032-8f33-e252-f136",
             "primary": false,
@@ -1712,30 +1736,6 @@
             "id": "66ac-eeac-6d03-ca74",
             "primary": false,
             "targetId": "d666-e2c9-b6cc-5716"
-          },
-          {
-            "name": "Titanic",
-            "id": "acb2-9c22-156d-a490",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Walker",
-            "id": "d51c-8fea-93cf-3cef",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "391d-3651-1445-e033",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Chaos",
-            "id": "5d4e-f58a-d7bd-8884",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Chaos Acastus Knight Porphyrion",
@@ -2686,6 +2686,24 @@
             "targetId": "d666-e2c9-b6cc-5716"
           },
           {
+            "name": "Titanic",
+            "id": "3b3b-2366-d80c-f126",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Vehicle",
+            "id": "5f6d-9567-8d4b-f2e1",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Walker",
+            "id": "af6f-51f6-b4bc-1547",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
             "name": "Knight Acheron",
             "id": "bc7c-bf34-b79a-0f84",
             "primary": false,
@@ -2702,24 +2720,6 @@
             "id": "f746-e0ea-5567-e217",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Titanic",
-            "id": "3b3b-2366-d80c-f126",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Walker",
-            "id": "af6f-51f6-b4bc-1547",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "5f6d-9567-8d4b-f2e1",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Chaos Cerastus Knight Acheron",
@@ -3175,16 +3175,16 @@
             "targetId": "d666-e2c9-b6cc-5716"
           },
           {
+            "name": "Cerastus",
+            "id": "d6a1-64ed-161c-e3d2",
+            "primary": false,
+            "targetId": "481c-3b2e-5c99-c248"
+          },
+          {
             "name": "Walker",
             "id": "da8d-8fba-850e-d706",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Titanic",
-            "id": "8b43-efc4-f18c-3554",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Knight Atrapos",
@@ -3193,10 +3193,10 @@
             "targetId": "23a4-0e47-2594-2c4a"
           },
           {
-            "name": "Cerastus",
-            "id": "d6a1-64ed-161c-e3d2",
+            "name": "Titanic",
+            "id": "8b43-efc4-f18c-3554",
             "primary": false,
-            "targetId": "481c-3b2e-5c99-c248"
+            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Chaos",
@@ -3732,16 +3732,28 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Chaos",
-            "id": "c573-b44a-88f7-56b0",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Towering",
             "id": "aa08-34a2-9dc0-1764",
             "primary": false,
             "targetId": "d666-e2c9-b6cc-5716"
+          },
+          {
+            "name": "Cerastus",
+            "id": "e700-e9ac-854e-6e78",
+            "primary": false,
+            "targetId": "481c-3b2e-5c99-c248"
+          },
+          {
+            "name": "Knight Castigator",
+            "id": "a01b-2ae7-679c-d916",
+            "primary": false,
+            "targetId": "dcf4-dc0c-f926-e9e9"
+          },
+          {
+            "name": "Chaos",
+            "id": "c573-b44a-88f7-56b0",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Titanic",
@@ -3760,18 +3772,6 @@
             "id": "cd56-4b5e-464d-b796",
             "primary": false,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Knight Castigator",
-            "id": "a01b-2ae7-679c-d916",
-            "primary": false,
-            "targetId": "dcf4-dc0c-f926-e9e9"
-          },
-          {
-            "name": "Cerastus",
-            "id": "e700-e9ac-854e-6e78",
-            "primary": false,
-            "targetId": "481c-3b2e-5c99-c248"
           },
           {
             "name": "Chaos Cerastus Knight Castigator",
@@ -4177,28 +4177,28 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Titanic",
-            "id": "dff6-7a29-d9ea-b60e",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
             "name": "Walker",
             "id": "24cc-4ba6-0528-3e02",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
           },
           {
+            "name": "Titanic",
+            "id": "dff6-7a29-d9ea-b60e",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Vehicle",
+            "id": "17c9-5e61-e644-46c9",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Knight Lancer",
             "id": "66d5-4be0-884b-255a",
             "primary": false,
             "targetId": "c75e-9216-bce4-e89c"
-          },
-          {
-            "name": "Cerastus",
-            "id": "ab56-4a28-238e-c0dd",
-            "primary": false,
-            "targetId": "481c-3b2e-5c99-c248"
           },
           {
             "name": "Towering",
@@ -4213,10 +4213,10 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Vehicle",
-            "id": "17c9-5e61-e644-46c9",
+            "name": "Cerastus",
+            "id": "ab56-4a28-238e-c0dd",
             "primary": false,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "481c-3b2e-5c99-c248"
           },
           {
             "name": "Chaos Cerastus Knight Lancer",
@@ -4608,22 +4608,34 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Abhorrent",
+            "id": "c35b-33fd-8281-1332",
+            "primary": false,
+            "targetId": "5c61-cd49-e311-ccd2"
+          },
+          {
+            "name": "Knight Magaera",
+            "id": "f70a-0fbe-0d84-b725",
+            "primary": false,
+            "targetId": "f381-6d30-3c14-433d"
+          },
+          {
             "name": "Walker",
             "id": "45c2-5840-bdc4-9fb2",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
           },
           {
-            "name": "Towering",
-            "id": "d81a-40d5-31bf-87ea",
-            "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
-          },
-          {
             "name": "Vehicle",
             "id": "3724-7f83-c24e-1690",
             "primary": false,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Towering",
+            "id": "d81a-40d5-31bf-87ea",
+            "primary": false,
+            "targetId": "d666-e2c9-b6cc-5716"
           },
           {
             "name": "Titanic",
@@ -4636,18 +4648,6 @@
             "id": "daa9-d470-07a7-e2d7",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Abhorrent",
-            "id": "c35b-33fd-8281-1332",
-            "primary": false,
-            "targetId": "5c61-cd49-e311-ccd2"
-          },
-          {
-            "name": "Knight Magaera",
-            "id": "f70a-0fbe-0d84-b725",
-            "primary": false,
-            "targetId": "f381-6d30-3c14-433d"
           },
           {
             "name": "Chaos Questoris Knight Magaera",
@@ -5360,24 +5360,6 @@
             "targetId": "d666-e2c9-b6cc-5716"
           },
           {
-            "name": "Chaos",
-            "id": "a9d5-bb50-000a-c30f",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Abhorrent",
-            "id": "eb0f-78ed-7219-759e",
-            "primary": false,
-            "targetId": "5c61-cd49-e311-ccd2"
-          },
-          {
-            "name": "Knight Styrix",
-            "id": "387c-0b52-1064-d1ab",
-            "primary": false,
-            "targetId": "a9d8-ba2f-da5d-39c9"
-          },
-          {
             "name": "Vehicle",
             "id": "280d-6c58-46f2-c97c",
             "primary": false,
@@ -5394,6 +5376,24 @@
             "id": "25c0-b11d-e0a3-8c98",
             "primary": false,
             "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Chaos",
+            "id": "a9d5-bb50-000a-c30f",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Abhorrent",
+            "id": "eb0f-78ed-7219-759e",
+            "primary": false,
+            "targetId": "5c61-cd49-e311-ccd2"
+          },
+          {
+            "name": "Knight Styrix",
+            "id": "387c-0b52-1064-d1ab",
+            "primary": false,
+            "targetId": "a9d8-ba2f-da5d-39c9"
           },
           {
             "name": "Chaos Questoris Knight Styrix",
@@ -6100,12 +6100,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "9de8-b0de-209f-5a33",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Grenades",
             "id": "148c-af7c-80cd-c018",
             "primary": false,
@@ -6128,6 +6122,12 @@
             "id": "bb54-1775-dcae-4f08",
             "primary": false,
             "targetId": "a264-697e-15c3-ea32"
+          },
+          {
+            "name": "Infantry",
+            "id": "9de8-b0de-209f-5a33",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Allied Stub",
@@ -6274,52 +6274,8 @@
             ]
           },
           {
-            "name": "Close combat weapon",
-            "id": "2094-93b2-05c1-f0b0",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "4",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "4+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "4",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "0",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "1",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "-",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
             "name": "Balefire pike",
-            "id": "6b86-df39-685b-8c03",
+            "id": "1c2b-ddfb-e247-6b4d",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -6358,6 +6314,50 @@
                 "name": "Keywords",
                 "$text": "IGNORES COVER, TORRENT",
                 "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Close combat weapon",
+            "id": "28cd-8f55-7277-e9c2",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "4",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "4+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "4",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "0",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "-",
+                "typeId": "893f-9000-ccf7-648e"
               }
             ]
           }
@@ -6515,6 +6515,12 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
+            "name": "Grenades",
+            "id": "7a00-0ac8-7099-2af7",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
             "name": "Damned",
             "id": "a276-f34f-af7e-db98",
             "primary": false,
@@ -6527,22 +6533,16 @@
             "targetId": "c9f7-86dd-df4b-7c3e"
           },
           {
-            "name": "Infantry",
-            "id": "8740-5871-d2fd-139a",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Grenades",
-            "id": "7a00-0ac8-7099-2af7",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Chaos",
             "id": "b17e-9f68-5788-d374",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Infantry",
+            "id": "8740-5871-d2fd-139a",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Allied Stub",
@@ -6551,16 +6551,16 @@
             "targetId": "464e-2195-01e5-d051"
           },
           {
-            "name": "Faction: Chaos Knights",
-            "id": "01f8-8ae6-96a9-f46b",
-            "primary": false,
-            "targetId": "bb67-f191-6562-acc7"
-          },
-          {
             "name": "Faction: Heretic Astartes",
             "id": "924f-5410-e635-8ac0",
             "primary": false,
             "targetId": "1e42-dfae-cbdd-207d"
+          },
+          {
+            "name": "Faction: Chaos Knights",
+            "id": "01f8-8ae6-96a9-f46b",
+            "primary": false,
+            "targetId": "bb67-f191-6562-acc7"
           }
         ],
         "costs": [
@@ -6676,7 +6676,7 @@
           },
           {
             "name": "Brutal assault weapon",
-            "id": "d563-06cb-af3e-bca8",
+            "id": "2219-9a80-4adc-b6fb",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -7057,7 +7057,7 @@
                     "profiles": [
                       {
                         "name": "Bolt pistol",
-                        "id": "18f2-40b5-87e2-6dda",
+                        "id": "c24a-bcab-e0e1-f91d",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -7122,24 +7122,6 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Grenades",
-            "id": "927e-ab8c-248a-e6fb",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Infantry",
-            "id": "ab3d-ae88-04d5-86ff",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Cultist Mob with Firearms",
-            "id": "4431-2076-30f2-4671",
-            "primary": false,
-            "targetId": "8dfc-0c0d-b85e-d1fa"
-          },
-          {
             "name": "Damned",
             "id": "b9bc-ae79-ad96-a7b1",
             "primary": false,
@@ -7150,6 +7132,24 @@
             "id": "326a-1be4-7eab-4646",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Infantry",
+            "id": "ab3d-ae88-04d5-86ff",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Grenades",
+            "id": "927e-ab8c-248a-e6fb",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Cultist Mob with Firearms",
+            "id": "4431-2076-30f2-4671",
+            "primary": false,
+            "targetId": "8dfc-0c0d-b85e-d1fa"
           },
           {
             "name": "Allied Stub",
@@ -7296,52 +7296,8 @@
             ]
           },
           {
-            "name": "Autogun",
-            "id": "c061-5307-9f82-6ecb",
-            "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "24\"",
-                "typeId": "9896-9419-16a1-92fc"
-              },
-              {
-                "name": "A",
-                "$text": "1",
-                "typeId": "3bb-c35f-f54-fb08"
-              },
-              {
-                "name": "BS",
-                "$text": "4+",
-                "typeId": "94d-8a98-cf90-183e"
-              },
-              {
-                "name": "S",
-                "$text": "3",
-                "typeId": "2229-f494-25db-c5d3"
-              },
-              {
-                "name": "AP",
-                "$text": "0",
-                "typeId": "9ead-8a10-520-de15"
-              },
-              {
-                "name": "D",
-                "$text": "1",
-                "typeId": "a354-c1c8-a745-f9e3"
-              },
-              {
-                "name": "Keywords",
-                "$text": "rapid fire 1",
-                "typeId": "7f1b-8591-2fcf-d01c"
-              }
-            ]
-          },
-          {
             "name": "Close combat weapon",
-            "id": "7672-6dcb-f6e3-8075",
+            "id": "8fae-0cd6-bff6-87e2",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -7380,6 +7336,50 @@
                 "name": "Keywords",
                 "$text": "-",
                 "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          },
+          {
+            "name": "Autogun",
+            "id": "31aa-58e7-8c25-30ac",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "24\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "1",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "4+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "3",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "0",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "rapid fire 1",
+                "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
           }
@@ -7644,7 +7644,7 @@
                     "profiles": [
                       {
                         "name": "Autopistol",
-                        "id": "7a85-3b75-634e-af9d",
+                        "id": "674c-4dcc-267d-69f0",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -7739,7 +7739,7 @@
                     "profiles": [
                       {
                         "name": "Bolt pistol",
-                        "id": "a862-b346-05e9-b898",
+                        "id": "cc1a-ff54-271b-9520",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -7839,7 +7839,7 @@
                 "profiles": [
                   {
                     "name": "Autopistol",
-                    "id": "bb77-9bb8-2267-3a59",
+                    "id": "b74c-f966-7d42-b816",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
@@ -7883,7 +7883,7 @@
                   },
                   {
                     "name": "Brutal assault weapon",
-                    "id": "9236-b3f5-1c83-0cee",
+                    "id": "1b53-7b46-29ab-8563",
                     "hidden": false,
                     "typeId": "8a40-4aaa-c780-9046",
                     "typeName": "Melee Weapons",
@@ -7979,7 +7979,7 @@
                 "profiles": [
                   {
                     "name": "Flamer",
-                    "id": "28e4-3e21-2120-7909",
+                    "id": "89eb-1278-f072-8651",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
@@ -8075,7 +8075,7 @@
                 "profiles": [
                   {
                     "name": "Heavy stubber",
-                    "id": "c888-5958-fac9-dd70",
+                    "id": "2358-05ca-ce1e-f098",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
@@ -8170,52 +8170,8 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Grenade launcher - krak",
-                    "id": "f088-ff95-19f5-86aa",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "$text": "24\"",
-                        "typeId": "9896-9419-16a1-92fc"
-                      },
-                      {
-                        "name": "A",
-                        "$text": "1",
-                        "typeId": "3bb-c35f-f54-fb08"
-                      },
-                      {
-                        "name": "BS",
-                        "$text": "4+",
-                        "typeId": "94d-8a98-cf90-183e"
-                      },
-                      {
-                        "name": "S",
-                        "$text": "9",
-                        "typeId": "2229-f494-25db-c5d3"
-                      },
-                      {
-                        "name": "AP",
-                        "$text": "-2",
-                        "typeId": "9ead-8a10-520-de15"
-                      },
-                      {
-                        "name": "D",
-                        "$text": "D3",
-                        "typeId": "a354-c1c8-a745-f9e3"
-                      },
-                      {
-                        "name": "Keywords",
-                        "$text": "-",
-                        "typeId": "7f1b-8591-2fcf-d01c"
-                      }
-                    ]
-                  },
-                  {
                     "name": "Grenade launcher - frag",
-                    "id": "77bc-69c0-d912-e603",
+                    "id": "0b25-afe6-3937-60de",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
@@ -8256,6 +8212,50 @@
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
+                  },
+                  {
+                    "name": "Grenade launcher - krak",
+                    "id": "a485-752d-6cad-9786",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "24\"",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "1",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "4+",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "9",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "D3",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "-",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ]
                   }
                 ]
               }
@@ -8278,6 +8278,36 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Psyker",
+            "id": "35bc-3825-982e-c05e",
+            "primary": false,
+            "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
+            "name": "Grenades",
+            "id": "24ec-0ec3-da19-e726",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Infantry",
+            "id": "3669-cfdd-067c-043f",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Cult Demagogue",
+            "id": "ba4e-60a9-9503-87fa",
+            "primary": false,
+            "targetId": "2766-7e96-a8d2-b00e"
+          },
+          {
+            "name": "Dark Commune",
+            "id": "50f8-d306-f8db-d05a",
+            "primary": false,
+            "targetId": "22db-fa9f-6e30-f126"
+          },
+          {
             "name": "Chaos",
             "id": "f755-7ad1-71e4-b9b7",
             "primary": false,
@@ -8290,52 +8320,22 @@
             "targetId": "f062-cd66-68ac-75a5"
           },
           {
-            "name": "Dark Commune",
-            "id": "50f8-d306-f8db-d05a",
-            "primary": false,
-            "targetId": "22db-fa9f-6e30-f126"
-          },
-          {
-            "name": "Psyker",
-            "id": "35bc-3825-982e-c05e",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
-            "name": "Cult Demagogue",
-            "id": "ba4e-60a9-9503-87fa",
-            "primary": false,
-            "targetId": "2766-7e96-a8d2-b00e"
-          },
-          {
-            "name": "Infantry",
-            "id": "3669-cfdd-067c-043f",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Grenades",
-            "id": "24ec-0ec3-da19-e726",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
             "name": "Allied Stub",
             "id": "7168-f332-6a98-145a",
             "primary": false,
             "targetId": "464e-2195-01e5-d051"
           },
           {
-            "name": "Faction: Chaos Knights",
-            "id": "b816-5c87-1637-fdbe",
-            "primary": false,
-            "targetId": "bb67-f191-6562-acc7"
-          },
-          {
             "name": "Faction: Heretic Astartes",
             "id": "9303-6e33-8845-fd56",
             "primary": false,
             "targetId": "1e42-dfae-cbdd-207d"
+          },
+          {
+            "name": "Faction: Chaos Knights",
+            "id": "b816-5c87-1637-fdbe",
+            "primary": false,
+            "targetId": "bb67-f191-6562-acc7"
           }
         ],
         "costs": [
@@ -8566,52 +8566,8 @@
             ]
           },
           {
-            "name": "Commune stave",
-            "id": "16a9-a430-e08b-1319",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "2",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "4+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "3",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "0",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "D3",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "devastating wounds",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
-            "name": "Warp Curse - witchfire",
-            "id": "41c9-f478-5a92-7d05",
+            "name": "Warp Curse - focused witchfire",
+            "id": "4e58-60a5-9e8e-9234",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -8633,7 +8589,7 @@
               },
               {
                 "name": "S",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
@@ -8648,8 +8604,52 @@
               },
               {
                 "name": "Keywords",
-                "$text": "psychic",
+                "$text": "hazardous, psychic, sustained hits 2",
                 "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Close combat weapon",
+            "id": "4b09-fde4-e8c2-cf5c",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "1",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "4+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "3",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "0",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "-",
+                "typeId": "893f-9000-ccf7-648e"
               }
             ]
           },
@@ -8698,8 +8698,8 @@
             ]
           },
           {
-            "name": "Close combat weapon",
-            "id": "f284-c438-7db4-386a",
+            "name": "Commune stave",
+            "id": "94f9-0735-dadf-6eea",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -8711,7 +8711,7 @@
               },
               {
                 "name": "A",
-                "$text": "1",
+                "$text": "2",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -8731,19 +8731,19 @@
               },
               {
                 "name": "D",
-                "$text": "1",
+                "$text": "D3",
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
                 "name": "Keywords",
-                "$text": "-",
+                "$text": "devastating wounds",
                 "typeId": "893f-9000-ccf7-648e"
               }
             ]
           },
           {
-            "name": "Warp Curse - focused witchfire",
-            "id": "e612-448f-ae18-9ec7",
+            "name": "Warp Curse - witchfire",
+            "id": "194a-652b-c26f-e4f9",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -8765,7 +8765,7 @@
               },
               {
                 "name": "S",
-                "$text": "5",
+                "$text": "4",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
@@ -8780,7 +8780,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "hazardous, psychic, sustained hits 2",
+                "$text": "psychic",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -9093,52 +9093,8 @@
             ]
           },
           {
-            "name": "Chainsword",
-            "id": "6e36-3b69-ed15-fc07",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "3",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "4+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "4",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "0",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "1",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "-",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
             "name": "Close combat weapon",
-            "id": "3a49-8f4b-7989-8a55",
+            "id": "7336-fab7-31c4-0cb5",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -9182,7 +9138,7 @@
           },
           {
             "name": "Autopistol",
-            "id": "5f14-e7f1-6125-9e9e",
+            "id": "d655-1c71-65d6-399c",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -9221,6 +9177,50 @@
                 "name": "Keywords",
                 "$text": "pistol",
                 "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Chainsword",
+            "id": "4986-68d1-f05b-993c",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "3",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "4+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "4",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "0",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "-",
+                "typeId": "893f-9000-ccf7-648e"
               }
             ]
           }
@@ -9437,52 +9437,8 @@
                     ],
                     "profiles": [
                       {
-                        "name": "Plasma pistol - standard",
-                        "id": "3a1a-886d-e312-12a5",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {
-                            "name": "Range",
-                            "$text": "12\"",
-                            "typeId": "9896-9419-16a1-92fc"
-                          },
-                          {
-                            "name": "A",
-                            "$text": "1",
-                            "typeId": "3bb-c35f-f54-fb08"
-                          },
-                          {
-                            "name": "BS",
-                            "$text": "4+",
-                            "typeId": "94d-8a98-cf90-183e"
-                          },
-                          {
-                            "name": "S",
-                            "$text": "7",
-                            "typeId": "2229-f494-25db-c5d3"
-                          },
-                          {
-                            "name": "AP",
-                            "$text": "-2",
-                            "typeId": "9ead-8a10-520-de15"
-                          },
-                          {
-                            "name": "D",
-                            "$text": "1",
-                            "typeId": "a354-c1c8-a745-f9e3"
-                          },
-                          {
-                            "name": "Keywords",
-                            "$text": "pistol",
-                            "typeId": "7f1b-8591-2fcf-d01c"
-                          }
-                        ]
-                      },
-                      {
                         "name": "Plasma pistol - supercharge",
-                        "id": "fac0-c598-f624-0db3",
+                        "id": "2715-7a3a-78e2-75dc",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -9520,6 +9476,50 @@
                           {
                             "name": "Keywords",
                             "$text": "hazardous, pistol",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Plasma pistol - standard",
+                        "id": "aff2-0489-03ec-a5a6",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "12\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "1",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "4+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "7",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "pistol",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -9698,7 +9698,7 @@
                 "profiles": [
                   {
                     "name": "Corrupted stave",
-                    "id": "e0c2-b891-827a-0138",
+                    "id": "7fe9-3ad5-c724-cfee",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
                     "typeName": "Ranged Weapons",
@@ -9742,7 +9742,7 @@
                   },
                   {
                     "name": "Corrupted stave",
-                    "id": "7fe9-3ad5-c724-cfee",
+                    "id": "57ab-83d1-7b5a-0e03",
                     "hidden": false,
                     "typeId": "8a40-4aaa-c780-9046",
                     "typeName": "Melee Weapons",
@@ -9799,10 +9799,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Gellerpox Infected",
-            "id": "c9a9-d03c-fc8a-e58a",
+            "name": "Damned",
+            "id": "9014-9ae7-ee89-513c",
             "primary": false,
-            "targetId": "b107-b579-d2a9-b018"
+            "targetId": "f062-cd66-68ac-75a5"
           },
           {
             "name": "Nurgle",
@@ -9811,16 +9811,16 @@
             "targetId": "ed0d-8e2a-225c-2340"
           },
           {
-            "name": "Damned",
-            "id": "9014-9ae7-ee89-513c",
-            "primary": false,
-            "targetId": "f062-cd66-68ac-75a5"
-          },
-          {
             "name": "Chaos",
             "id": "b6a8-7e8b-72d3-bb8d",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Gellerpox Infected",
+            "id": "c9a9-d03c-fc8a-e58a",
+            "primary": false,
+            "targetId": "b107-b579-d2a9-b018"
           },
           {
             "name": "Infantry",
@@ -10210,10 +10210,10 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Knight Abominant",
-            "id": "ac44-6bd4-c26d-50dc",
+            "name": "Titanic",
+            "id": "b244-23aa-e1bd-b029",
             "primary": false,
-            "targetId": "10e6-89c2-5173-4ee2"
+            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Walker",
@@ -10222,16 +10222,16 @@
             "targetId": "6dda-e157-334d-e93a"
           },
           {
-            "name": "Titanic",
-            "id": "b244-23aa-e1bd-b029",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
             "name": "Towering",
             "id": "9495-ace0-c6f4-6559",
             "primary": false,
             "targetId": "d666-e2c9-b6cc-5716"
+          },
+          {
+            "name": "Chaos",
+            "id": "a49d-41c1-4184-7cc2",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Abhorrent",
@@ -10240,16 +10240,16 @@
             "targetId": "5c61-cd49-e311-ccd2"
           },
           {
+            "name": "Knight Abominant",
+            "id": "ac44-6bd4-c26d-50dc",
+            "primary": false,
+            "targetId": "10e6-89c2-5173-4ee2"
+          },
+          {
             "name": "Psyker",
             "id": "4412-95dd-8d12-f4a4",
             "primary": false,
             "targetId": "13bf-2bee-3ae0-b414"
-          },
-          {
-            "name": "Chaos",
-            "id": "a49d-41c1-4184-7cc2",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Chaos Knights",
@@ -10693,10 +10693,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Abhorrent",
-            "id": "96ac-016f-5970-eee6",
+            "name": "Walker",
+            "id": "3a5a-582b-8280-d917",
             "primary": false,
-            "targetId": "5c61-cd49-e311-ccd2"
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Titanic",
@@ -10705,22 +10705,22 @@
             "targetId": "5929-ad51-d006-e008"
           },
           {
-            "name": "Walker",
-            "id": "3a5a-582b-8280-d917",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "8ad4-4f1f-485b-eb8c",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Towering",
             "id": "af5a-2422-7e41-bc69",
             "primary": false,
             "targetId": "d666-e2c9-b6cc-5716"
+          },
+          {
+            "name": "Abhorrent",
+            "id": "96ac-016f-5970-eee6",
+            "primary": false,
+            "targetId": "5c61-cd49-e311-ccd2"
+          },
+          {
+            "name": "Chaos",
+            "id": "b9cd-e3e4-83c1-ddcd",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Knight Desecrator",
@@ -10729,10 +10729,10 @@
             "targetId": "d80c-d884-b6d6-c31c"
           },
           {
-            "name": "Chaos",
-            "id": "b9cd-e3e4-83c1-ddcd",
+            "name": "Vehicle",
+            "id": "8ad4-4f1f-485b-eb8c",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Chaos Knights",
@@ -11403,36 +11403,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Vehicle",
-            "id": "a1fc-4574-e87a-c128",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Walker",
-            "id": "c54b-fb75-09bd-9695",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Titanic",
-            "id": "2962-a609-3839-064c",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Towering",
-            "id": "b635-f354-1125-330d",
-            "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
-          },
-          {
-            "name": "Chaos",
-            "id": "f0c5-7731-3f88-807c",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Knight Despoiler",
             "id": "ecd8-68cb-26b9-14c8",
             "primary": false,
@@ -11443,6 +11413,36 @@
             "id": "7832-df75-60cd-3d61",
             "primary": false,
             "targetId": "5c61-cd49-e311-ccd2"
+          },
+          {
+            "name": "Towering",
+            "id": "b635-f354-1125-330d",
+            "primary": false,
+            "targetId": "d666-e2c9-b6cc-5716"
+          },
+          {
+            "name": "Titanic",
+            "id": "2962-a609-3839-064c",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Walker",
+            "id": "c54b-fb75-09bd-9695",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Vehicle",
+            "id": "a1fc-4574-e87a-c128",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Chaos",
+            "id": "f0c5-7731-3f88-807c",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Chaos Knights",
@@ -13362,22 +13362,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Chaos",
-            "id": "2317-ad17-5e50-3c54",
+            "name": "Vehicle",
+            "id": "6741-e939-e277-aa29",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Towering",
-            "id": "0b84-be54-c67d-bd5d",
-            "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
-          },
-          {
-            "name": "Titanic",
-            "id": "261e-fbd6-64c1-5ef7",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Walker",
@@ -13386,16 +13374,28 @@
             "targetId": "6dda-e157-334d-e93a"
           },
           {
-            "name": "Vehicle",
-            "id": "6741-e939-e277-aa29",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Abhorrent",
             "id": "8cab-6fda-c44d-5533",
             "primary": false,
             "targetId": "5c61-cd49-e311-ccd2"
+          },
+          {
+            "name": "Titanic",
+            "id": "261e-fbd6-64c1-5ef7",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Towering",
+            "id": "0b84-be54-c67d-bd5d",
+            "primary": false,
+            "targetId": "d666-e2c9-b6cc-5716"
+          },
+          {
+            "name": "Chaos",
+            "id": "2317-ad17-5e50-3c54",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Knight Rampager",
@@ -13889,34 +13889,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Walker",
-            "id": "281f-e383-9818-49c0",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Titanic",
-            "id": "2aa1-4fca-14e2-556d",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Vehicle",
-            "id": "98c1-f4c3-27c8-2560",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Knight Ruinator",
             "id": "6cc4-4021-2c83-07b6",
             "primary": false,
             "targetId": "199e-f50a-4730-3c3a"
-          },
-          {
-            "name": "Chaos",
-            "id": "fafb-9ef2-6601-3dea",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Abhorrent",
@@ -13929,6 +13905,30 @@
             "id": "27b0-f33b-84e0-efd2",
             "primary": false,
             "targetId": "d666-e2c9-b6cc-5716"
+          },
+          {
+            "name": "Titanic",
+            "id": "2aa1-4fca-14e2-556d",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
+            "name": "Chaos",
+            "id": "fafb-9ef2-6601-3dea",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Walker",
+            "id": "281f-e383-9818-49c0",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Vehicle",
+            "id": "98c1-f4c3-27c8-2560",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Faction: Chaos Knights",
@@ -14372,22 +14372,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Vehicle",
+            "id": "f681-c4c6-f31f-27ef",
+            "primary": false,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Titanic",
             "id": "9649-be73-3aa1-fe39",
             "primary": false,
             "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Walker",
-            "id": "cf6f-1c64-de2c-d37b",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Chaos",
-            "id": "1fe5-7d91-2959-bb90",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Knight Tyrant",
@@ -14396,16 +14390,22 @@
             "targetId": "1c56-2e49-4478-7a06"
           },
           {
+            "name": "Chaos",
+            "id": "1fe5-7d91-2959-bb90",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
             "name": "Towering",
             "id": "5bd1-3647-46f5-d067",
             "primary": false,
             "targetId": "d666-e2c9-b6cc-5716"
           },
           {
-            "name": "Vehicle",
-            "id": "f681-c4c6-f31f-27ef",
+            "name": "Walker",
+            "id": "cf6f-1c64-de2c-d37b",
             "primary": false,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Faction: Chaos Knights",
@@ -15419,16 +15419,22 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Nurgle",
+            "id": "8f9e-84e7-2829-44c3",
+            "primary": false,
+            "targetId": "ed0d-8e2a-225c-2340"
+          },
+          {
             "name": "Damned",
             "id": "8672-3295-6c35-40fa",
             "primary": false,
             "targetId": "f062-cd66-68ac-75a5"
           },
           {
-            "name": "Swarm",
-            "id": "cf2f-08e7-3ffd-10d5",
-            "primary": true,
-            "targetId": "b00b-5bae-444f-964e"
+            "name": "Chaos",
+            "id": "caa5-467f-b814-6700",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Mutoid Vermin",
@@ -15437,16 +15443,10 @@
             "targetId": "650d-13b0-60d4-72db"
           },
           {
-            "name": "Nurgle",
-            "id": "8f9e-84e7-2829-44c3",
-            "primary": false,
-            "targetId": "ed0d-8e2a-225c-2340"
-          },
-          {
-            "name": "Chaos",
-            "id": "caa5-467f-b814-6700",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "name": "Swarm",
+            "id": "cf2f-08e7-3ffd-10d5",
+            "primary": true,
+            "targetId": "b00b-5bae-444f-964e"
           },
           {
             "name": "Faction: Chaos Knights",
@@ -15686,16 +15686,16 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Damned",
+            "id": "ff00-1765-5296-14d1",
+            "primary": false,
+            "targetId": "f062-cd66-68ac-75a5"
+          },
+          {
             "name": "Negavolt Cultists",
             "id": "eebd-823c-9f1a-9cc7",
             "primary": false,
             "targetId": "8069-5972-5d04-9026"
-          },
-          {
-            "name": "Infantry",
-            "id": "b848-45d2-cae8-75bd",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Chaos",
@@ -15704,10 +15704,10 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Damned",
-            "id": "ff00-1765-5296-14d1",
-            "primary": false,
-            "targetId": "f062-cd66-68ac-75a5"
+            "name": "Infantry",
+            "id": "b848-45d2-cae8-75bd",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: Chaos Knights",
@@ -15967,6 +15967,18 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Grenades",
+            "id": "4d8c-d5d1-25b7-3783",
+            "primary": false,
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Renegade Enforcer",
+            "id": "6ffa-02b7-5b13-a4b6",
+            "primary": false,
+            "targetId": "438d-abaf-c2b8-6e55"
+          },
+          {
             "name": "Infantry",
             "id": "a068-9d0c-452f-896b",
             "primary": false,
@@ -15983,18 +15995,6 @@
             "id": "27ee-7c05-5ff7-efba",
             "primary": false,
             "targetId": "f062-cd66-68ac-75a5"
-          },
-          {
-            "name": "Grenades",
-            "id": "4d8c-d5d1-25b7-3783",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Renegade Enforcer",
-            "id": "6ffa-02b7-5b13-a4b6",
-            "primary": false,
-            "targetId": "438d-abaf-c2b8-6e55"
           },
           {
             "name": "Faction: Chaos Knights",
@@ -16323,7 +16323,7 @@
                     "profiles": [
                       {
                         "name": "Enforcer pistol",
-                        "id": "d4d1-7b68-3d56-8a49",
+                        "id": "1aac-1a0d-ac7e-4f95",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -16418,7 +16418,7 @@
                     "profiles": [
                       {
                         "name": "Autogun",
-                        "id": "026f-8d9a-9f08-da29",
+                        "id": "5261-bee3-79ba-4d6b",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -16513,7 +16513,7 @@
                     "profiles": [
                       {
                         "name": "Lasgun",
-                        "id": "589b-abf0-63ac-7b35",
+                        "id": "6c7b-ba92-6aba-3ef0",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -16608,7 +16608,7 @@
                     "profiles": [
                       {
                         "name": "Shotgun",
-                        "id": "344a-f3d2-3f53-3fc8",
+                        "id": "ac9c-d90c-c90a-d882",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -16730,7 +16730,7 @@
                     "profiles": [
                       {
                         "name": "Enforcer melee weapon",
-                        "id": "bc24-fb16-881d-0772",
+                        "id": "d530-2536-ad0e-d80b",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -16825,7 +16825,7 @@
                     "profiles": [
                       {
                         "name": "Power fist",
-                        "id": "d898-3188-820f-689d",
+                        "id": "2eb1-8366-5d9a-d86b",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -16920,7 +16920,7 @@
                     "profiles": [
                       {
                         "name": "Power weapon",
-                        "id": "a077-6ea1-f8be-185b",
+                        "id": "b59f-908b-decf-1535",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -16985,12 +16985,6 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Renegade Heavy Weapons Squad",
-            "id": "1a74-c241-f35f-a911",
-            "primary": false,
-            "targetId": "0d64-3bfc-dc5d-606a"
-          },
-          {
             "name": "Chaos",
             "id": "2b13-bd89-0fd8-87e8",
             "primary": false,
@@ -17009,16 +17003,22 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Faction: Heretic Astartes",
-            "id": "0fa3-133e-dedf-ed21",
+            "name": "Renegade Heavy Weapons Squad",
+            "id": "1a74-c241-f35f-a911",
             "primary": false,
-            "targetId": "1e42-dfae-cbdd-207d"
+            "targetId": "0d64-3bfc-dc5d-606a"
           },
           {
             "name": "Faction: Chaos Knights",
             "id": "9731-2e40-c948-3574",
             "primary": false,
             "targetId": "bb67-f191-6562-acc7"
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "0fa3-133e-dedf-ed21",
+            "primary": false,
+            "targetId": "1e42-dfae-cbdd-207d"
           }
         ],
         "costs": [
@@ -17148,7 +17148,7 @@
           },
           {
             "name": "Renegade firearm",
-            "id": "7d90-e5d3-e754-6be6",
+            "id": "2add-6357-8cb5-c2d2",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -17192,7 +17192,7 @@
           },
           {
             "name": "Close combat weapons",
-            "id": "30d4-d8c6-44a1-35df",
+            "id": "11b6-ed9b-d698-ee0c",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -17236,7 +17236,7 @@
           },
           {
             "name": "Heavy stubber",
-            "id": "f8e2-5a32-e39f-14fd",
+            "id": "6cc1-a9ab-7f16-b2b0",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -17395,7 +17395,7 @@
                     "profiles": [
                       {
                         "name": "Autocannon",
-                        "id": "571d-9679-21f7-c8a2",
+                        "id": "23ae-48f6-a3ce-d8de",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -17490,7 +17490,7 @@
                     "profiles": [
                       {
                         "name": "Heavy bolter",
-                        "id": "1439-a096-dfdd-a127",
+                        "id": "b96c-ceb6-73dd-440a",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -17585,7 +17585,7 @@
                     "profiles": [
                       {
                         "name": "Lascannon",
-                        "id": "86c3-b806-576f-9820",
+                        "id": "3e79-1fa1-2efc-2f46",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -17679,52 +17679,8 @@
                     ],
                     "profiles": [
                       {
-                        "name": "Missile launcher - krak",
-                        "id": "ca41-df9a-1f46-0930",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {
-                            "name": "Range",
-                            "$text": "48\"",
-                            "typeId": "9896-9419-16a1-92fc"
-                          },
-                          {
-                            "name": "A",
-                            "$text": "1",
-                            "typeId": "3bb-c35f-f54-fb08"
-                          },
-                          {
-                            "name": "BS",
-                            "$text": "5+",
-                            "typeId": "94d-8a98-cf90-183e"
-                          },
-                          {
-                            "name": "S",
-                            "$text": "9",
-                            "typeId": "2229-f494-25db-c5d3"
-                          },
-                          {
-                            "name": "AP",
-                            "$text": "-2",
-                            "typeId": "9ead-8a10-520-de15"
-                          },
-                          {
-                            "name": "D",
-                            "$text": "D6",
-                            "typeId": "a354-c1c8-a745-f9e3"
-                          },
-                          {
-                            "name": "Keywords",
-                            "$text": "heavy",
-                            "typeId": "7f1b-8591-2fcf-d01c"
-                          }
-                        ]
-                      },
-                      {
                         "name": "Missile launcher - frag",
-                        "id": "756a-d53a-549d-0577",
+                        "id": "79e0-5312-0fe8-51a2",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -17762,6 +17718,50 @@
                           {
                             "name": "Keywords",
                             "$text": "blast, heavy",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Missile launcher - krak",
+                        "id": "3a15-6254-4acd-607d",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "48\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "1",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "5+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "9",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "D6",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "heavy",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -17819,7 +17819,7 @@
                     "profiles": [
                       {
                         "name": "Mortar",
-                        "id": "2699-d9be-7655-ae5a",
+                        "id": "306f-d29e-572e-cea1",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -17878,10 +17878,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Renegade Ogryn Beast Handler",
-            "id": "211b-d1d4-aad1-cf20",
+            "name": "Beasts",
+            "id": "e74e-2c9e-bd49-2336",
             "primary": false,
-            "targetId": "7f15-d868-d3df-c9cb"
+            "targetId": "e6ef-a9aa-83a7-d877"
           },
           {
             "name": "Chaos",
@@ -17890,16 +17890,16 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Beasts",
-            "id": "e74e-2c9e-bd49-2336",
-            "primary": false,
-            "targetId": "e6ef-a9aa-83a7-d877"
-          },
-          {
             "name": "Damned",
             "id": "068f-ce7b-436f-1b13",
             "primary": false,
             "targetId": "f062-cd66-68ac-75a5"
+          },
+          {
+            "name": "Renegade Ogryn Beast Handler",
+            "id": "211b-d1d4-aad1-cf20",
+            "primary": false,
+            "targetId": "7f15-d868-d3df-c9cb"
           },
           {
             "name": "Unit",
@@ -17908,16 +17908,16 @@
             "targetId": "1160-70ae-a862-b1a8"
           },
           {
-            "name": "Faction: Heretic Astartes",
-            "id": "838b-cdf9-f15a-127b",
-            "primary": false,
-            "targetId": "1e42-dfae-cbdd-207d"
-          },
-          {
             "name": "Faction: Chaos Knights",
             "id": "64d6-d327-43cf-ee4c",
             "primary": false,
             "targetId": "bb67-f191-6562-acc7"
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "838b-cdf9-f15a-127b",
+            "primary": false,
+            "targetId": "1e42-dfae-cbdd-207d"
           }
         ],
         "costs": [
@@ -18076,52 +18076,8 @@
             ]
           },
           {
-            "name": "Befouled claws and fangs",
-            "id": "af6b-b201-e2e1-16b6",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "2",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "3+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "5",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "0",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "1",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "-",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
             "name": "Mauler goad and ripper claw",
-            "id": "205c-e765-4cd9-db02",
+            "id": "7bc8-f50a-ce2c-4d9d",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -18154,6 +18110,50 @@
               {
                 "name": "D",
                 "$text": "2",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "-",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          },
+          {
+            "name": "Befouled claws and fangs",
+            "id": "5bd0-1535-199f-08fe",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "2",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "3+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "5",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "0",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "1",
                 "typeId": "3254-9fe6-d824-513e"
               },
               {
@@ -18353,22 +18353,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Renegade Ogryn Brutes",
-            "id": "7b05-f25f-5bdd-e21e",
-            "primary": false,
-            "targetId": "4be2-f38f-8b07-d9c0"
-          },
-          {
             "name": "Damned",
             "id": "f46f-838c-92fa-ddeb",
             "primary": false,
             "targetId": "f062-cd66-68ac-75a5"
           },
           {
-            "name": "Chaos",
-            "id": "39b4-525b-71d3-3b3e",
+            "name": "Renegade Ogryn Brutes",
+            "id": "7b05-f25f-5bdd-e21e",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "4be2-f38f-8b07-d9c0"
           },
           {
             "name": "Infantry",
@@ -18377,16 +18371,22 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Faction: Heretic Astartes",
-            "id": "7832-3dd2-4f20-5095",
+            "name": "Chaos",
+            "id": "39b4-525b-71d3-3b3e",
             "primary": false,
-            "targetId": "1e42-dfae-cbdd-207d"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Chaos Knights",
             "id": "6cff-6421-2735-9c9d",
             "primary": false,
             "targetId": "bb67-f191-6562-acc7"
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "7832-3dd2-4f20-5095",
+            "primary": false,
+            "targetId": "1e42-dfae-cbdd-207d"
           }
         ],
         "costs": [
@@ -18650,7 +18650,7 @@
                     "profiles": [
                       {
                         "name": "Ogryn weapon",
-                        "id": "57b3-6194-63b0-5503",
+                        "id": "5bb1-7f33-4481-4a87",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -18745,7 +18745,7 @@
                     "profiles": [
                       {
                         "name": "Ogryn power drill",
-                        "id": "18e0-0855-89da-a329",
+                        "id": "b76c-9d51-6ab5-bb02",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -18804,10 +18804,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Renegade Plague Ogryns",
-            "id": "09e3-c010-f238-77c7",
-            "primary": false,
-            "targetId": "3da9-6fd6-e36c-e6bd"
+            "name": "Infantry",
+            "id": "30e3-3a5f-4fba-66ca",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Damned",
@@ -18816,34 +18816,34 @@
             "targetId": "f062-cd66-68ac-75a5"
           },
           {
-            "name": "Chaos",
-            "id": "f562-2bd3-1d73-6cd5",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Infantry",
-            "id": "30e3-3a5f-4fba-66ca",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Nurgle",
             "id": "2b1b-e1ff-7569-d81e",
             "primary": false,
             "targetId": "ed0d-8e2a-225c-2340"
           },
           {
-            "name": "Faction: Heretic Astartes",
-            "id": "af54-fd5d-3162-b1f3",
+            "name": "Renegade Plague Ogryns",
+            "id": "09e3-c010-f238-77c7",
             "primary": false,
-            "targetId": "1e42-dfae-cbdd-207d"
+            "targetId": "3da9-6fd6-e36c-e6bd"
+          },
+          {
+            "name": "Chaos",
+            "id": "f562-2bd3-1d73-6cd5",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: Chaos Knights",
             "id": "d31e-5722-968e-5aff",
             "primary": false,
             "targetId": "bb67-f191-6562-acc7"
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "af54-fd5d-3162-b1f3",
+            "primary": false,
+            "targetId": "1e42-dfae-cbdd-207d"
           }
         ],
         "costs": [
@@ -19091,16 +19091,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "075a-761d-f64c-7c24",
+            "name": "Damned",
+            "id": "7b34-b06a-b28d-2bf5",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Psyker",
-            "id": "bb74-7570-af4b-d812",
-            "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
+            "targetId": "f062-cd66-68ac-75a5"
           },
           {
             "name": "Chaos",
@@ -19109,10 +19103,16 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Damned",
-            "id": "7b34-b06a-b28d-2bf5",
+            "name": "Psyker",
+            "id": "bb74-7570-af4b-d812",
             "primary": false,
-            "targetId": "f062-cd66-68ac-75a5"
+            "targetId": "13bf-2bee-3ae0-b414"
+          },
+          {
+            "name": "Infantry",
+            "id": "075a-761d-f64c-7c24",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Rogue Psyker",
@@ -19121,16 +19121,16 @@
             "targetId": "14ad-961a-93fd-312f"
           },
           {
-            "name": "Faction: Chaos Knights",
-            "id": "f5f5-de0c-b0af-8d2a",
-            "primary": false,
-            "targetId": "bb67-f191-6562-acc7"
-          },
-          {
             "name": "Faction: Heretic Astartes",
             "id": "9009-cf3d-e8f8-dfdf",
             "primary": false,
             "targetId": "1e42-dfae-cbdd-207d"
+          },
+          {
+            "name": "Faction: Chaos Knights",
+            "id": "f5f5-de0c-b0af-8d2a",
+            "primary": false,
+            "targetId": "bb67-f191-6562-acc7"
           }
         ],
         "costs": [
@@ -19574,10 +19574,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Grenades",
-            "id": "d8b8-589e-bc6e-ace8",
+            "name": "Traitor Enforcer",
+            "id": "b86e-3ef7-f89c-4b6b",
             "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
+            "targetId": "681e-33a7-c4d4-14a2"
           },
           {
             "name": "Damned",
@@ -19586,16 +19586,10 @@
             "targetId": "f062-cd66-68ac-75a5"
           },
           {
-            "name": "Traitor Enforcer",
-            "id": "b86e-3ef7-f89c-4b6b",
+            "name": "Grenades",
+            "id": "d8b8-589e-bc6e-ace8",
             "primary": false,
-            "targetId": "681e-33a7-c4d4-14a2"
-          },
-          {
-            "name": "Infantry",
-            "id": "19f4-e953-a7ab-1e23",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
             "name": "Chaos",
@@ -19604,22 +19598,28 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
+            "name": "Infantry",
+            "id": "19f4-e953-a7ab-1e23",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Allied Stub",
             "id": "c653-012b-d14f-a3bc",
             "primary": false,
             "targetId": "464e-2195-01e5-d051"
           },
           {
-            "name": "Faction: Chaos Knights",
-            "id": "294b-81ad-a175-c80e",
-            "primary": false,
-            "targetId": "bb67-f191-6562-acc7"
-          },
-          {
             "name": "Faction: Heretic Astartes",
             "id": "12fc-7e3d-5fb1-7af5",
             "primary": false,
             "targetId": "1e42-dfae-cbdd-207d"
+          },
+          {
+            "name": "Faction: Chaos Knights",
+            "id": "294b-81ad-a175-c80e",
+            "primary": false,
+            "targetId": "bb67-f191-6562-acc7"
           }
         ],
         "costs": [
@@ -19850,52 +19850,8 @@
             ]
           },
           {
-            "name": "Ogryn weapons",
-            "id": "587f-2424-ba3d-0b31",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "5",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "3+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "7",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "-1",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "2",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "-",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
             "name": "Bolt pistol",
-            "id": "1b05-fbe9-458b-6451",
+            "id": "a6da-b0bf-6ce9-eddc",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -19934,6 +19890,50 @@
                 "name": "Keywords",
                 "$text": "pistol",
                 "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Ogryn weapons",
+            "id": "5c35-7f2c-c8e4-0e5e",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "5",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "3+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "7",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "-1",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "2",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "-",
+                "typeId": "893f-9000-ccf7-648e"
               }
             ]
           }
@@ -20027,6 +20027,24 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Traitor Guardsmen Squad",
+            "id": "e304-1743-a60b-9a2b",
+            "primary": false,
+            "targetId": "18cb-a8a8-e8c8-d2f0"
+          },
+          {
+            "name": "Damned",
+            "id": "d05f-67a2-288f-da22",
+            "primary": false,
+            "targetId": "f062-cd66-68ac-75a5"
+          },
+          {
+            "name": "Infantry",
+            "id": "4817-0ea9-f454-5a44",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Grenades",
             "id": "e225-3544-c342-b873",
             "primary": false,
@@ -20037,24 +20055,6 @@
             "id": "16ff-e854-adba-6479",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Damned",
-            "id": "d05f-67a2-288f-da22",
-            "primary": false,
-            "targetId": "f062-cd66-68ac-75a5"
-          },
-          {
-            "name": "Traitor Guardsmen Squad",
-            "id": "e304-1743-a60b-9a2b",
-            "primary": false,
-            "targetId": "18cb-a8a8-e8c8-d2f0"
-          },
-          {
-            "name": "Infantry",
-            "id": "4817-0ea9-f454-5a44",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Allied Stub",
@@ -20188,7 +20188,7 @@
           },
           {
             "name": "Lasgun",
-            "id": "005d-2d7d-0b0c-0e18",
+            "id": "04d6-dbc9-cb2d-bb5f",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -20329,52 +20329,8 @@
                     ],
                     "profiles": [
                       {
-                        "name": "Cultist grenade launcher - krak",
-                        "id": "8928-35a2-8400-b9a5",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {
-                            "name": "Range",
-                            "$text": "24\"",
-                            "typeId": "9896-9419-16a1-92fc"
-                          },
-                          {
-                            "name": "A",
-                            "$text": "1",
-                            "typeId": "3bb-c35f-f54-fb08"
-                          },
-                          {
-                            "name": "BS",
-                            "$text": "4+",
-                            "typeId": "94d-8a98-cf90-183e"
-                          },
-                          {
-                            "name": "S",
-                            "$text": "9",
-                            "typeId": "2229-f494-25db-c5d3"
-                          },
-                          {
-                            "name": "AP",
-                            "$text": "-2",
-                            "typeId": "9ead-8a10-520-de15"
-                          },
-                          {
-                            "name": "D",
-                            "$text": "D3",
-                            "typeId": "a354-c1c8-a745-f9e3"
-                          },
-                          {
-                            "name": "Keywords",
-                            "$text": "-",
-                            "typeId": "7f1b-8591-2fcf-d01c"
-                          }
-                        ]
-                      },
-                      {
                         "name": "Cultist grenade launcher - frag",
-                        "id": "fabf-7c91-ec30-7a80",
+                        "id": "75f2-b81a-6844-9aba",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -20412,6 +20368,50 @@
                           {
                             "name": "Keywords",
                             "$text": "blast",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Cultist grenade launcher - krak",
+                        "id": "b2a1-3395-f5bf-0d25",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "24\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "1",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "4+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "9",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "D3",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "-",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -20469,7 +20469,7 @@
                     "profiles": [
                       {
                         "name": "Flamer",
-                        "id": "fd06-7100-2391-f76f",
+                        "id": "6825-217b-eacf-6ee5",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -20564,7 +20564,7 @@
                     "profiles": [
                       {
                         "name": "Meltagun",
-                        "id": "2de1-e0c1-30c8-ff11",
+                        "id": "c539-2804-8345-f6b0",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -20703,7 +20703,7 @@
                       },
                       {
                         "name": "Plasma gun - supercharge",
-                        "id": "3037-75a4-6e50-a3c2",
+                        "id": "22a9-a4a6-db42-23d2",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -20798,7 +20798,7 @@
                     "profiles": [
                       {
                         "name": "Cultist sniper rifle",
-                        "id": "0042-e155-a65d-79e9",
+                        "id": "e701-ecf1-cb5a-b78c",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -20920,7 +20920,7 @@
                     "profiles": [
                       {
                         "name": "Close combat weapon",
-                        "id": "1770-b008-c9aa-6a93",
+                        "id": "3130-5914-2cc6-d81c",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -21015,7 +21015,7 @@
                     "profiles": [
                       {
                         "name": "Chainsword",
-                        "id": "e009-0b09-bb28-7eb2",
+                        "id": "7769-caa4-f169-18d3",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -21110,7 +21110,7 @@
                     "profiles": [
                       {
                         "name": "Power weapon",
-                        "id": "264b-5bc1-29e1-6dbf",
+                        "id": "7156-8d74-efff-1eb5",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -21232,7 +21232,7 @@
                     "profiles": [
                       {
                         "name": "Corrupted pistol",
-                        "id": "9476-103b-68ef-8d0f",
+                        "id": "99d9-5511-1ee7-a394",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -21327,7 +21327,7 @@
                     "profiles": [
                       {
                         "name": "Boltgun",
-                        "id": "d0ef-fca7-16ac-adad",
+                        "id": "0b61-9f6e-d928-1739",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -21398,6 +21398,12 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
+            "name": "Chaos",
+            "id": "631b-63cb-048f-1f57",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
             "name": "War Dog",
             "id": "1c5b-5ab6-d121-ec4b",
             "primary": false,
@@ -21408,12 +21414,6 @@
             "id": "f58e-950f-0544-83ad",
             "primary": false,
             "targetId": "fb9e-cd96-761a-c00d"
-          },
-          {
-            "name": "Chaos",
-            "id": "631b-63cb-048f-1f57",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "War Dog Brigand",
@@ -21979,16 +21979,22 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "War Dog",
-            "id": "aa08-0062-8b11-4ef4",
-            "primary": false,
-            "targetId": "7564-0c2c-d44a-aa35"
-          },
-          {
             "name": "Chaos",
             "id": "345c-c099-d258-5268",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Executioner",
+            "id": "6815-976f-4a64-83d0",
+            "primary": false,
+            "targetId": "1f28-4eaa-3793-c38a"
+          },
+          {
+            "name": "War Dog",
+            "id": "aa08-0062-8b11-4ef4",
+            "primary": false,
+            "targetId": "7564-0c2c-d44a-aa35"
           },
           {
             "name": "Walker",
@@ -22001,12 +22007,6 @@
             "id": "5c41-7c9d-a503-b7a6",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Executioner",
-            "id": "6815-976f-4a64-83d0",
-            "primary": false,
-            "targetId": "1f28-4eaa-3793-c38a"
           },
           {
             "name": "War Dog Executioner",
@@ -22528,10 +22528,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Chaos",
-            "id": "6ccb-160d-e4e5-4656",
+            "name": "War Dog",
+            "id": "2dca-3cf5-d516-1658",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "7564-0c2c-d44a-aa35"
           },
           {
             "name": "Vehicle",
@@ -22552,10 +22552,10 @@
             "targetId": "2d9c-3a37-b11e-7c6f"
           },
           {
-            "name": "War Dog",
-            "id": "2dca-3cf5-d516-1658",
+            "name": "Chaos",
+            "id": "6ccb-160d-e4e5-4656",
             "primary": false,
-            "targetId": "7564-0c2c-d44a-aa35"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "War Dog Huntsman",
@@ -23121,10 +23121,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Walker",
-            "id": "459c-1f84-7f16-da73",
+            "name": "War Dog",
+            "id": "284e-3f58-d98b-2d8f",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "targetId": "7564-0c2c-d44a-aa35"
           },
           {
             "name": "Karnivore",
@@ -23133,10 +23133,10 @@
             "targetId": "62b5-714b-80b0-ce86"
           },
           {
-            "name": "War Dog",
-            "id": "284e-3f58-d98b-2d8f",
-            "primary": false,
-            "targetId": "7564-0c2c-d44a-aa35"
+            "name": "Vehicle",
+            "id": "4205-47c3-b7b3-4c9f",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Chaos",
@@ -23145,10 +23145,10 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Vehicle",
-            "id": "4205-47c3-b7b3-4c9f",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Walker",
+            "id": "459c-1f84-7f16-da73",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "War Dog Karnivore",
@@ -23670,6 +23670,12 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Moirax",
+            "id": "499a-3bf5-d330-266d",
+            "primary": false,
+            "targetId": "89d0-eca3-8709-6149"
+          },
+          {
             "name": "Vehicle",
             "id": "d282-bca9-ca5d-3d3d",
             "primary": true,
@@ -23692,12 +23698,6 @@
             "id": "263e-0d8e-fef1-5f26",
             "primary": false,
             "targetId": "7564-0c2c-d44a-aa35"
-          },
-          {
-            "name": "Moirax",
-            "id": "499a-3bf5-d330-266d",
-            "primary": false,
-            "targetId": "89d0-eca3-8709-6149"
           },
           {
             "name": "War Dog Moirax",
@@ -25104,18 +25104,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "War Dog",
-            "id": "148f-9d46-947a-0080",
-            "primary": false,
-            "targetId": "7564-0c2c-d44a-aa35"
-          },
-          {
-            "name": "Stalker",
-            "id": "eebc-39b8-8c99-0294",
-            "primary": false,
-            "targetId": "e3c6-d60f-4013-d49c"
-          },
-          {
             "name": "Vehicle",
             "id": "ddd4-0e7b-3aba-55a5",
             "primary": true,
@@ -25132,6 +25120,18 @@
             "id": "708c-d669-ba35-7219",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "War Dog",
+            "id": "148f-9d46-947a-0080",
+            "primary": false,
+            "targetId": "7564-0c2c-d44a-aa35"
+          },
+          {
+            "name": "Stalker",
+            "id": "eebc-39b8-8c99-0294",
+            "primary": false,
+            "targetId": "e3c6-d60f-4013-d49c"
           },
           {
             "name": "War Dog Stalker",

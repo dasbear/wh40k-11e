@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 8,
+    "revision": 9,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -128,6 +128,30 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Tacticus",
+            "id": "5a87-6ab7-7034-f7ca",
+            "primary": false,
+            "targetId": "605e-bca7-4380-381e"
+          },
+          {
+            "name": "Smoke",
+            "id": "b159-e997-0f91-3db8",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
+            "name": "Imperium",
+            "id": "8a6d-d98b-f928-9296",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Fly",
+            "id": "4dc0-79dc-c8a7-b428",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
             "name": "Explosives",
             "id": "fb63-29f0-0a6e-1a88",
             "primary": false,
@@ -152,34 +176,10 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Fly",
-            "id": "4dc0-79dc-c8a7-b428",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Imperium",
-            "id": "8a6d-d98b-f928-9296",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Jump Pack",
             "id": "a40b-24f0-572a-38a4",
             "primary": false,
             "targetId": "dda2-bb0a-215e-ad9c"
-          },
-          {
-            "name": "Tacticus",
-            "id": "5a87-6ab7-7034-f7ca",
-            "primary": false,
-            "targetId": "605e-bca7-4380-381e"
-          },
-          {
-            "name": "Smoke",
-            "id": "b159-e997-0f91-3db8",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Aethon Shaan",
@@ -484,22 +484,10 @@
             "targetId": "e33d-891d-33aa-e9bf"
           },
           {
-            "name": "Smoke",
-            "id": "8a35-2f1b-c5e0-994c",
+            "name": "Fly",
+            "id": "4064-19bc-822e-b710",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Phobos",
-            "id": "46ae-3fcf-3248-09e5",
-            "primary": false,
-            "targetId": "de41-19b4-5cd0-d7fe"
-          },
-          {
-            "name": "Jump Pack",
-            "id": "ca6c-233a-470b-8050",
-            "primary": false,
-            "targetId": "dda2-bb0a-215e-ad9c"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Imperium",
@@ -508,10 +496,22 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Fly",
-            "id": "4064-19bc-822e-b710",
+            "name": "Jump Pack",
+            "id": "ca6c-233a-470b-8050",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "dda2-bb0a-215e-ad9c"
+          },
+          {
+            "name": "Phobos",
+            "id": "46ae-3fcf-3248-09e5",
+            "primary": false,
+            "targetId": "de41-19b4-5cd0-d7fe"
+          },
+          {
+            "name": "Smoke",
+            "id": "8a35-2f1b-c5e0-994c",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Character",
@@ -538,16 +538,16 @@
             "targetId": "2bc7-4f0a-a01c-01ed"
           },
           {
-            "name": "Faction: Raven Guard",
-            "id": "aa35-399e-83a0-2e1a",
-            "primary": false,
-            "targetId": "84b7-7194-3b84-1b0c"
-          },
-          {
             "name": "Faction: Adeptus Astartes",
             "id": "2f25-6bb4-857f-5f7d",
             "primary": false,
             "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Faction: Raven Guard",
+            "id": "aa35-399e-83a0-2e1a",
+            "primary": false,
+            "targetId": "84b7-7194-3b84-1b0c"
           }
         ],
         "costs": [
@@ -781,8 +781,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "f4bb-c8fe-6264-c5b6",
-                    "childName": "Assault Intercessors With Jump Packs",
+                    "childId": "79e1-24b2-101b-b160",
+                    "childName": "Vanguard Veteran Squad With Jump Packs",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -790,8 +790,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "79e1-24b2-101b-b160",
-                    "childName": "Vanguard Veteran Squad With Jump Packs",
+                    "childId": "f4bb-c8fe-6264-c5b6",
+                    "childName": "Assault Intercessors With Jump Packs",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,

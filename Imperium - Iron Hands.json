@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 7,
+    "revision": 8,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -144,24 +144,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Terminator",
-            "id": "4aed-9fc5-585d-73f7",
-            "primary": false,
-            "targetId": "740a-892c-8958-defa"
-          },
-          {
-            "name": "Imperium",
-            "id": "f854-7f7e-888d-8224",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Captain",
-            "id": "fc2f-f53f-5263-57cf",
-            "primary": false,
-            "targetId": "2d7f-1892-2fd0-e29c"
-          },
-          {
             "name": "Infantry",
             "id": "3fee-9900-ea15-6ee7",
             "primary": false,
@@ -172,6 +154,24 @@
             "id": "1ffd-06d6-9011-8148",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Imperium",
+            "id": "f854-7f7e-888d-8224",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Terminator",
+            "id": "4aed-9fc5-585d-73f7",
+            "primary": false,
+            "targetId": "740a-892c-8958-defa"
+          },
+          {
+            "name": "Captain",
+            "id": "fc2f-f53f-5263-57cf",
+            "primary": false,
+            "targetId": "2d7f-1892-2fd0-e29c"
           },
           {
             "name": "Caanok Var",
@@ -423,8 +423,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6e3e-45b5-4a57-2d52",
-                    "childName": "Terminator Squad",
+                    "childId": "fab0-7001-ad24-7ff4",
+                    "childName": "Terminator Assault Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -432,8 +432,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "fab0-7001-ad24-7ff4",
-                    "childName": "Terminator Assault Squad",
+                    "childId": "6e3e-45b5-4a57-2d52",
+                    "childName": "Terminator Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -523,6 +523,12 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Gravis",
+            "id": "33ec-5860-8fb9-5f41",
+            "primary": false,
+            "targetId": "52aa-b4d3-faea-76ec"
+          },
+          {
             "name": "Character",
             "id": "89d2-7cbc-15c2-9069",
             "primary": false,
@@ -539,12 +545,6 @@
             "id": "21da-19ea-f265-1130",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Gravis",
-            "id": "33ec-5860-8fb9-5f41",
-            "primary": false,
-            "targetId": "52aa-b4d3-faea-76ec"
           },
           {
             "name": "Iron Father Feirros",
@@ -884,15 +884,6 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "773c-7b5e-0532-50c9",
-                    "childName": "Eradicator Squad with Heavy Bolters",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "4256-83d7-5922-251b",
                     "childName": "Aggressor Squad",
                     "field": "selections",
@@ -902,8 +893,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "8e74-2535-d493-7afe",
-                    "childName": "Eradicator Squad with Melta Rifles",
+                    "childId": "773c-7b5e-0532-50c9",
+                    "childName": "Eradicator Squad with Heavy Bolters",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -913,6 +904,15 @@
                   {
                     "childId": "9712-3430-1b8a-a0e2",
                     "childName": "Heavy Intercessor Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "8e74-2535-d493-7afe",
+                    "childName": "Eradicator Squad with Melta Rifles",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,

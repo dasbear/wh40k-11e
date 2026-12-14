@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 29,
+    "revision": 30,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -942,6 +942,12 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Infantry",
+            "id": "56de-523b-8eb2-8482",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Character",
             "id": "3872-3be2-842b-8de3",
             "primary": false,
@@ -952,12 +958,6 @@
             "id": "cfd7-1eb9-9231-33da",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Infantry",
-            "id": "56de-523b-8eb2-8482",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Aleya",
@@ -1280,6 +1280,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Terminator",
+            "id": "bb80-c69d-48cc-d4fb",
+            "primary": false,
+            "targetId": "740a-892c-8958-defa"
+          },
+          {
             "name": "Imperium",
             "id": "f846-2049-8269-29b3",
             "primary": false,
@@ -1290,12 +1296,6 @@
             "id": "c57b-c4f8-b8d5-1501",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Terminator",
-            "id": "bb80-c69d-48cc-d4fb",
-            "primary": false,
-            "targetId": "740a-892c-8958-defa"
           },
           {
             "name": "Allarus Custodians",
@@ -2008,10 +2008,10 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Imperium",
-            "id": "c87a-fc71-f439-152a",
+            "name": "Vehicle",
+            "id": "b1c6-81ba-a1b3-1af4",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Frame",
@@ -2020,10 +2020,10 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Vehicle",
-            "id": "b1c6-81ba-a1b3-1af4",
+            "name": "Smoke",
+            "id": "8881-a496-a6ab-d280",
             "primary": false,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Transport",
@@ -2032,10 +2032,10 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Smoke",
-            "id": "8881-a496-a6ab-d280",
+            "name": "Imperium",
+            "id": "c87a-fc71-f439-152a",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Anathema Psykana Rhino",
@@ -3634,16 +3634,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Imperium",
-            "id": "1b84-c06e-1c97-2a9c",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Infantry",
             "id": "1160-27c1-6001-ee6b",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Imperium",
+            "id": "1b84-c06e-1c97-2a9c",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Blade Champion",
@@ -4115,12 +4115,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "1582-90e5-b4f5-0a08",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Caladius",
             "id": "03d2-d995-e5b6-92da",
             "primary": false,
@@ -4133,12 +4127,6 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Frame",
-            "id": "211f-5f77-cb65-40cc",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Grav-assault",
             "id": "53b0-e1c9-15d7-a63d",
             "primary": false,
@@ -4149,6 +4137,18 @@
             "id": "c1c0-a369-1125-5a64",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Vehicle",
+            "id": "1582-90e5-b4f5-0a08",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Frame",
+            "id": "211f-5f77-cb65-40cc",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Caladius Annihilator Grav-Tank",
@@ -4707,22 +4707,22 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Frame",
-            "id": "b62d-eb8a-4848-b361",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Imperium",
-            "id": "3306-a6dd-8c9e-4a2a",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Fly",
             "id": "4975-339b-6b26-9a4b",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Grav-assault",
+            "id": "e9cc-1b81-bcf3-f6dc",
+            "primary": false,
+            "targetId": "964e-1ee0-62c8-e7c6"
+          },
+          {
+            "name": "Frame",
+            "id": "b62d-eb8a-4848-b361",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Caladius",
@@ -4731,16 +4731,16 @@
             "targetId": "0f26-1eda-31c1-1073"
           },
           {
+            "name": "Imperium",
+            "id": "3306-a6dd-8c9e-4a2a",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Vehicle",
             "id": "7dd9-cdb5-8744-067a",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Grav-assault",
-            "id": "e9cc-1b81-bcf3-f6dc",
-            "primary": false,
-            "targetId": "964e-1ee0-62c8-e7c6"
           },
           {
             "name": "Caladius Grav-Tank",
@@ -5305,10 +5305,10 @@
             "targetId": "6dda-e157-334d-e93a"
           },
           {
-            "name": "Vehicle",
-            "id": "dbc7-e524-919a-786c",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Imperium",
+            "id": "8d5f-12f8-a729-cea0",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Dreadnought",
@@ -5317,10 +5317,10 @@
             "targetId": "c97c-376-e2e0-1dd2"
           },
           {
-            "name": "Imperium",
-            "id": "8d5f-12f8-a729-cea0",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "name": "Vehicle",
+            "id": "dbc7-e524-919a-786c",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Contemptor-Achillus Dreadnought",
@@ -5974,18 +5974,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "3fbf-3d6c-ebbd-aca1",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Dreadnought",
-            "id": "b5fb-86ef-8b0c-d0ba",
-            "primary": false,
-            "targetId": "c97c-376-e2e0-1dd2"
-          },
-          {
             "name": "Walker",
             "id": "d4a8-072a-e45f-efe3",
             "primary": false,
@@ -5996,6 +5984,18 @@
             "id": "d71a-dd23-2e28-4a95",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Dreadnought",
+            "id": "b5fb-86ef-8b0c-d0ba",
+            "primary": false,
+            "targetId": "c97c-376-e2e0-1dd2"
+          },
+          {
+            "name": "Vehicle",
+            "id": "3fbf-3d6c-ebbd-aca1",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Contemptor-Galatus Dreadnought",
@@ -6327,6 +6327,12 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Imperium",
+            "id": "d415-e455-aa7a-9432",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Vehicle",
             "id": "f429-345f-9d54-6475",
             "primary": true,
@@ -6345,22 +6351,16 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Imperium",
-            "id": "d415-e455-aa7a-9432",
+            "name": "Grav-assault",
+            "id": "33c3-9df2-8298-4192",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "964e-1ee0-62c8-e7c6"
           },
           {
             "name": "Transport",
             "id": "b368-9fe2-754b-278d",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
-            "name": "Grav-assault",
-            "id": "33c3-9df2-8298-4192",
-            "primary": false,
-            "targetId": "964e-1ee0-62c8-e7c6"
           },
           {
             "name": "Coronus Grav-Carrier",
@@ -6946,12 +6946,6 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Infantry",
-            "id": "2047-bfb5-2147-f45c",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Imperium",
             "id": "f845-b968-1cf7-7822",
             "primary": false,
@@ -6962,6 +6956,12 @@
             "id": "547c-7b84-9ad2-b3e3",
             "primary": false,
             "targetId": "f9ca-5e42-559d-3c51"
+          },
+          {
+            "name": "Infantry",
+            "id": "2047-bfb5-2147-f45c",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Custodian Guard Sodality",
@@ -8004,16 +8004,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "a14d-85cf-4212-fe78",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Imperium",
             "id": "04de-352e-1da2-3f1a",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Infantry",
+            "id": "a14d-85cf-4212-fe78",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Trusted Sentinel",
@@ -8693,6 +8693,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Imperium",
+            "id": "0b59-0d62-b120-ff24",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Mounted",
             "id": "9909-97c1-72a8-b7d5",
             "primary": true,
@@ -8703,12 +8709,6 @@
             "id": "03b6-46c0-c2d5-f972",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Imperium",
-            "id": "0b59-0d62-b120-ff24",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Gyrfalcon Jetbike Sodality",
@@ -9342,16 +9342,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Imperium",
-            "id": "ba3a-06c4-2b9d-3f12",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Infantry",
             "id": "7578-8a43-b021-78ee",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Imperium",
+            "id": "ba3a-06c4-2b9d-3f12",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Support",
@@ -9366,16 +9366,16 @@
             "targetId": "d800-1bb9-030e-b35f"
           },
           {
-            "name": "Faction: Anathema Psykana",
-            "id": "457b-768c-b561-404e",
-            "primary": false,
-            "targetId": "b26e-f2b9-4fe8-b161"
-          },
-          {
             "name": "Faction: Adeptus Custodes",
             "id": "9b23-32b6-fb86-e4c5",
             "primary": false,
             "targetId": "eea5-aeaf-bbf0-d5ee"
+          },
+          {
+            "name": "Faction: Anathema Psykana",
+            "id": "457b-768c-b561-404e",
+            "primary": false,
+            "targetId": "b26e-f2b9-4fe8-b161"
           }
         ],
         "costs": [
@@ -10054,16 +10054,16 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Imperium",
-            "id": "2c0c-71cc-f5a0-018a",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Transport",
             "id": "6335-91f6-81b3-21ab",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Imperium",
+            "id": "2c0c-71cc-f5a0-018a",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Vehicle",
@@ -10492,16 +10492,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Fly",
-            "id": "0ca1-54b7-a000-335f",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Frame",
-            "id": "b354-f79c-a8fe-b4e7",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "name": "Vehicle",
+            "id": "2d70-1651-d328-33b8",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Grav-assault",
@@ -10516,10 +10510,16 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Vehicle",
-            "id": "2d70-1651-d328-33b8",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Fly",
+            "id": "0ca1-54b7-a000-335f",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Frame",
+            "id": "b354-f79c-a8fe-b4e7",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Pallas Grav-Attack",
@@ -11527,12 +11527,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "1f27-699d-b535-1784",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Imperium",
             "id": "3191-6e75-7108-3116",
             "primary": false,
@@ -11543,6 +11537,12 @@
             "id": "344c-6d2a-ad45-8da0",
             "primary": false,
             "targetId": "f9ca-5e42-559d-3c51"
+          },
+          {
+            "name": "Infantry",
+            "id": "1f27-699d-b535-1784",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Sagittarum Custodians Sodality",
@@ -12307,16 +12307,16 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Shield-Captain",
-            "id": "17ea-9556-2906-5622",
-            "primary": false,
-            "targetId": "e013-7d7b-fcd0-4d4d"
-          },
-          {
             "name": "Imperium",
             "id": "403d-ff65-98a2-0869",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Shield-Captain",
+            "id": "17ea-9556-2906-5622",
+            "primary": false,
+            "targetId": "e013-7d7b-fcd0-4d4d"
           },
           {
             "name": "Faction: Adeptus Custodes",
@@ -13401,10 +13401,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "38d7-4904-3a54-0ea5",
+            "name": "Imperium",
+            "id": "cc8c-fdc0-512d-275a",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Shield-Captain",
@@ -13419,10 +13419,10 @@
             "targetId": "740a-892c-8958-defa"
           },
           {
-            "name": "Imperium",
-            "id": "cc8c-fdc0-512d-275a",
+            "name": "Infantry",
+            "id": "38d7-4904-3a54-0ea5",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Shield-Captain in Allarus Terminator Armour",
@@ -14122,10 +14122,10 @@
             "targetId": "14a0-40c9-2748-ae6e"
           },
           {
-            "name": "Imperium",
-            "id": "5277-1785-7393-3885",
+            "name": "Fly",
+            "id": "0a3a-07c3-0b0a-d85b",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Shield-Captain",
@@ -14134,10 +14134,10 @@
             "targetId": "e013-7d7b-fcd0-4d4d"
           },
           {
-            "name": "Fly",
-            "id": "0a3a-07c3-0b0a-d85b",
+            "name": "Imperium",
+            "id": "5277-1785-7393-3885",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Shield-Captain on Dawneagle Jetbike",
@@ -14728,10 +14728,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Imperium",
-            "id": "9dc4-9ea5-a172-140a",
+            "name": "Dreadnought",
+            "id": "59af-54aa-f658-3b26",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "c97c-376-e2e0-1dd2"
           },
           {
             "name": "Vehicle",
@@ -14740,10 +14740,10 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Dreadnought",
-            "id": "59af-54aa-f658-3b26",
+            "name": "Imperium",
+            "id": "9dc4-9ea5-a172-140a",
             "primary": false,
-            "targetId": "c97c-376-e2e0-1dd2"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Walker",
@@ -15680,12 +15680,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Infantry",
-            "id": "f7cc-a0df-0767-3cdb",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Character",
             "id": "3560-8bfa-c16d-ac57",
             "primary": false,
@@ -15696,6 +15690,12 @@
             "id": "fa31-7d12-e585-6f18",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Infantry",
+            "id": "f7cc-a0df-0767-3cdb",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Trajann Valoris",
@@ -16137,16 +16137,16 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Imperium",
-            "id": "38c7-1e1b-4d71-46ab",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Shield-Captain",
             "id": "9588-aa2e-dbee-2c3f",
             "primary": false,
             "targetId": "e013-7d7b-fcd0-4d4d"
+          },
+          {
+            "name": "Imperium",
+            "id": "38c7-1e1b-4d71-46ab",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Valerian",
@@ -16914,18 +16914,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Imperium",
-            "id": "527b-70f5-687b-8944",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Fly",
-            "id": "40f6-f785-8873-7da1",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
             "name": "Explosives",
             "id": "e231-8d34-90e8-a57b",
             "primary": false,
@@ -16938,10 +16926,22 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
+            "name": "Imperium",
+            "id": "527b-70f5-687b-8944",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Jump Pack",
             "id": "ad6f-84e9-ca2c-a681",
             "primary": false,
             "targetId": "dda2-bb0a-215e-ad9c"
+          },
+          {
+            "name": "Fly",
+            "id": "40f6-f785-8873-7da1",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Venatari with Verutum Lances",
@@ -17820,22 +17820,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Imperium",
-            "id": "61aa-cb77-180c-380c",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Transport",
             "id": "3b28-15cc-dd80-de66",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
-            "name": "Frame",
-            "id": "38cf-d8cf-2ef9-151a",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Smoke",
@@ -17848,6 +17836,18 @@
             "id": "db0e-775d-518c-4a9c",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Frame",
+            "id": "38cf-d8cf-2ef9-151a",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Imperium",
+            "id": "61aa-cb77-180c-380c",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Venerable Land Raider",
@@ -18424,16 +18424,16 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Mounted",
-            "id": "8477-81ea-74fa-8281",
-            "primary": true,
-            "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
             "name": "Fly",
             "id": "4b28-8fbf-630f-526d",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Mounted",
+            "id": "8477-81ea-74fa-8281",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
           },
           {
             "name": "Vertus Praetors",
@@ -18989,16 +18989,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Imperium",
-            "id": "c64c-8549-f778-7205",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Infantry",
             "id": "4d82-8345-31ca-c474",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Imperium",
+            "id": "c64c-8549-f778-7205",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Vigilator Squad",
@@ -19007,16 +19007,16 @@
             "targetId": "4691-9b6e-d44a-4231"
           },
           {
-            "name": "Faction: Anathema Psykana",
-            "id": "fa6b-7a13-7c4e-2e32",
-            "primary": false,
-            "targetId": "b26e-f2b9-4fe8-b161"
-          },
-          {
             "name": "Faction: Adeptus Custodes",
             "id": "57b9-3af9-033f-be36",
             "primary": false,
             "targetId": "eea5-aeaf-bbf0-d5ee"
+          },
+          {
+            "name": "Faction: Anathema Psykana",
+            "id": "fa6b-7a13-7c4e-2e32",
+            "primary": false,
+            "targetId": "b26e-f2b9-4fe8-b161"
           }
         ],
         "costs": [

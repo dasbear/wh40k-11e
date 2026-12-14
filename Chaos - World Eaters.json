@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 25,
+    "revision": 26,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1031,22 +1031,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Fly",
-            "id": "91bc-823b-3986-73e4",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
             "name": "Character",
             "id": "e9fc-b808-9744-dd41",
             "primary": false,
             "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Monster",
-            "id": "8b24-c71c-0c9b-c3d8",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Khorne",
@@ -1071,6 +1059,18 @@
             "id": "af79-f5da-13c2-9700",
             "primary": false,
             "targetId": "0f47-48a6-b323-65dc"
+          },
+          {
+            "name": "Monster",
+            "id": "8b24-c71c-0c9b-c3d8",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
+            "name": "Fly",
+            "id": "91bc-823b-3986-73e4",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Chaos",
@@ -1420,16 +1420,28 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "c94c-7864-b707-fc66",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Blood Slaughterer",
+            "id": "63df-ed59-c7e0-f022",
+            "primary": false,
+            "targetId": "af87-1155-b13f-8026"
+          },
+          {
+            "name": "Frame",
+            "id": "36ff-c1ac-898c-d8f2",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Chaos",
             "id": "5a41-52ea-8b77-f1ca",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Vehicle",
+            "id": "c94c-7864-b707-fc66",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Walker",
@@ -1448,18 +1460,6 @@
             "id": "9c50-36d1-3456-7aad",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Blood Slaughterer",
-            "id": "63df-ed59-c7e0-f022",
-            "primary": false,
-            "targetId": "af87-1155-b13f-8026"
-          },
-          {
-            "name": "Frame",
-            "id": "36ff-c1ac-898c-d8f2",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Allied Stub",
@@ -1753,7 +1753,7 @@
                     "profiles": [
                       {
                         "name": "Impaler harpoon",
-                        "id": "4b5f-2e27-234f-3be7",
+                        "id": "ec57-0610-00be-5c46",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -1797,7 +1797,7 @@
                       },
                       {
                         "name": "Slaughter blade",
-                        "id": "d687-a66f-7ca6-e5f7",
+                        "id": "2796-482d-7687-fdc4",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -1892,7 +1892,7 @@
                     "profiles": [
                       {
                         "name": "Twin slaughter blade",
-                        "id": "d492-1059-2294-6ba2",
+                        "id": "6f71-f17e-e3d9-3194",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
@@ -1957,16 +1957,22 @@
             "targetId": "14a0-40c9-2748-ae6e"
           },
           {
-            "name": "Chaos",
-            "id": "d23e-471f-b77b-b37a",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Khorne",
             "id": "fce5-661c-6397-976e",
             "primary": false,
             "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Daemon",
+            "id": "8c6d-868b-d5af-7f21",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Chaos",
+            "id": "d23e-471f-b77b-b37a",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Summoned",
@@ -1979,12 +1985,6 @@
             "id": "c0e1-c2dd-ce7d-ef44",
             "primary": false,
             "targetId": "9b57-b448-35ef-6dbc"
-          },
-          {
-            "name": "Daemon",
-            "id": "8c6d-868b-d5af-7f21",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Faction: Blood Legions",
@@ -2591,24 +2591,6 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Chaos",
-            "id": "5e6d-0231-a2f6-5a74",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Daemon",
-            "id": "e608-6c97-e0eb-10f5",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Khorne",
-            "id": "0f08-4f31-a580-4746",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
-          },
-          {
             "name": "Bloodletters",
             "id": "9c2e-55e4-ecef-d889",
             "primary": false,
@@ -2625,6 +2607,24 @@
             "id": "05e4-cd5a-178f-2355",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Chaos",
+            "id": "5e6d-0231-a2f6-5a74",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Daemon",
+            "id": "e608-6c97-e0eb-10f5",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Khorne",
+            "id": "0f08-4f31-a580-4746",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
             "name": "Faction: Blood Legions",
@@ -3022,24 +3022,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Monster",
-            "id": "e1f8-529b-4797-8809",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
-            "name": "Bloodthirster",
-            "id": "e529-9cf0-f80a-7545",
-            "primary": false,
-            "targetId": "267c-c06c-e2bd-791d"
-          },
-          {
-            "name": "Summoned",
-            "id": "2f6f-ee11-0cc7-a883",
-            "primary": false,
-            "targetId": "1bf8-ec52-8b31-32ba"
-          },
-          {
             "name": "Khorne",
             "id": "97b3-0838-56da-1c0f",
             "primary": false,
@@ -3062,6 +3044,24 @@
             "id": "e982-aee9-6317-b615",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Monster",
+            "id": "e1f8-529b-4797-8809",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
+            "name": "Bloodthirster",
+            "id": "e529-9cf0-f80a-7545",
+            "primary": false,
+            "targetId": "267c-c06c-e2bd-791d"
+          },
+          {
+            "name": "Summoned",
+            "id": "2f6f-ee11-0cc7-a883",
+            "primary": false,
+            "targetId": "1bf8-ec52-8b31-32ba"
           },
           {
             "name": "Faction: Blood Legions",
@@ -3652,28 +3652,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Transport",
-            "id": "f174-3d12-7dc7-a666",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
-            "name": "Land Raider",
-            "id": "8b06-dfd4-898f-7ac1",
-            "primary": false,
-            "targetId": "713f-75f7-80ff-1f83"
-          },
-          {
             "name": "Frame",
             "id": "647b-9b9b-dbda-f0ba",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Khorne",
-            "id": "bbed-2370-c823-9917",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
             "name": "Smoke",
@@ -3682,16 +3664,34 @@
             "targetId": "6df-937-16bc-8c1a"
           },
           {
+            "name": "Chaos",
+            "id": "373a-ba04-367c-ee59",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Khorne",
+            "id": "bbed-2370-c823-9917",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Land Raider",
+            "id": "8b06-dfd4-898f-7ac1",
+            "primary": false,
+            "targetId": "713f-75f7-80ff-1f83"
+          },
+          {
             "name": "Vehicle",
             "id": "50a2-b588-1cec-2891",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Chaos",
-            "id": "373a-ba04-367c-ee59",
+            "name": "Transport",
+            "id": "f174-3d12-7dc7-a666",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Chaos Land Raider",
@@ -4407,12 +4407,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "f09a-e6d0-71f5-4ffb",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Predator Annihilator",
             "id": "bdf3-8f67-2ae0-851f",
             "primary": false,
@@ -4429,6 +4423,12 @@
             "id": "173e-8e0b-b2de-dd0b",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Vehicle",
+            "id": "f09a-e6d0-71f5-4ffb",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Smoke",
@@ -5312,6 +5312,18 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
+            "name": "Vehicle",
+            "id": "f27b-8d69-a76a-40b9",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Smoke",
+            "id": "d0ae-a5bb-2544-d372",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
             "name": "Khorne",
             "id": "b51e-1b19-7fcd-3683",
             "primary": false,
@@ -5322,18 +5334,6 @@
             "id": "6755-ded8-a6fe-cb20",
             "primary": false,
             "targetId": "8f9f-dea2-a610-ea09"
-          },
-          {
-            "name": "Smoke",
-            "id": "d0ae-a5bb-2544-d372",
-            "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "f27b-8d69-a76a-40b9",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Frame",
@@ -6211,10 +6211,10 @@
             "targetId": "ba07-411c-2832-1f79"
           },
           {
-            "name": "Frame",
-            "id": "4892-6c28-7775-4a79",
+            "name": "Vehicle",
+            "id": "bea1-13ca-7ffb-03a6",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Transport",
@@ -6223,10 +6223,10 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Vehicle",
-            "id": "bea1-13ca-7ffb-03a6",
+            "name": "Frame",
+            "id": "4892-6c28-7775-4a79",
             "primary": false,
-            "targetId": "dbd4-63-af05-998"
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Smoke",
@@ -6873,12 +6873,6 @@
             "targetId": "4c3e-9310-a516-3590"
           },
           {
-            "name": "Chaos",
-            "id": "32fe-34f4-9a06-d79c",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Spawn",
             "id": "415f-b069-577f-76a5",
             "primary": false,
@@ -6889,6 +6883,12 @@
             "id": "97f7-3168-95ac-08d0",
             "primary": false,
             "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Chaos",
+            "id": "32fe-34f4-9a06-d79c",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Chaos Spawn",
@@ -7118,10 +7118,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Terminator",
-            "id": "e8c1-6a2c-48a5-ec81",
+            "name": "Chaos",
+            "id": "0d0d-5796-6bec-92ed",
             "primary": false,
-            "targetId": "740a-892c-8958-defa"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Khorne",
@@ -7130,22 +7130,22 @@
             "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
-            "name": "Infantry",
-            "id": "f9e0-da2d-b9b0-c06a",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Chaos",
-            "id": "0d0d-5796-6bec-92ed",
+            "name": "Terminator",
+            "id": "e8c1-6a2c-48a5-ec81",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "740a-892c-8958-defa"
           },
           {
             "name": "Terminator Squad",
             "id": "6f0f-a8cc-c0c3-4890",
             "primary": false,
             "targetId": "c911-9a19-ac9f-2dbc"
+          },
+          {
+            "name": "Infantry",
+            "id": "f9e0-da2d-b9b0-c06a",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Chaos Terminators",
@@ -8182,18 +8182,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Aircraft",
-            "id": "10d1-c743-b37e-c567",
-            "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
-          },
-          {
-            "name": "Fly",
-            "id": "6315-35b3-9f8a-bb02",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
             "name": "Titanic",
             "id": "949d-98ba-8241-be11",
             "primary": false,
@@ -8206,10 +8194,10 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Transport",
-            "id": "c8f7-91a4-0e16-6cb3",
+            "name": "Thunderhawk",
+            "id": "4566-391f-d7c6-7bcd",
             "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
+            "targetId": "1a4d-51aa-9637-0c70"
           },
           {
             "name": "Chaos",
@@ -8218,10 +8206,22 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Thunderhawk",
-            "id": "4566-391f-d7c6-7bcd",
+            "name": "Transport",
+            "id": "c8f7-91a4-0e16-6cb3",
             "primary": false,
-            "targetId": "1a4d-51aa-9637-0c70"
+            "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Aircraft",
+            "id": "10d1-c743-b37e-c567",
+            "primary": false,
+            "targetId": "63f1-e6e8-f6f6-a4f0"
+          },
+          {
+            "name": "Fly",
+            "id": "6315-35b3-9f8a-bb02",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Allied Stub",
@@ -9005,28 +9005,28 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Daemon",
-            "id": "90a1-aaed-7b40-811e",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
             "name": "Daemon Prince",
             "id": "463c-f3e0-70e9-0277",
             "primary": false,
             "targetId": "4f09-0141-6c70-6c5a"
           },
           {
-            "name": "Monster",
-            "id": "2f6f-5266-00d1-3f20",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
             "name": "Khorne",
             "id": "429b-0e35-0680-2c15",
             "primary": false,
             "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Daemon",
+            "id": "90a1-aaed-7b40-811e",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Monster",
+            "id": "2f6f-5266-00d1-3f20",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Chaos",
@@ -9390,6 +9390,18 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Daemon Prince",
+            "id": "f29a-9d21-60bd-dfb7",
+            "primary": false,
+            "targetId": "4f09-0141-6c70-6c5a"
+          },
+          {
+            "name": "Monster",
+            "id": "2f4a-c350-26cc-a928",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
+          },
+          {
             "name": "Fly",
             "id": "6cfb-8d8e-28ca-ce9f",
             "primary": false,
@@ -9402,12 +9414,6 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Monster",
-            "id": "2f4a-c350-26cc-a928",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
             "name": "Khorne",
             "id": "d156-26f2-a3e4-8193",
             "primary": false,
@@ -9418,12 +9424,6 @@
             "id": "2849-4274-ab79-389b",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Daemon Prince",
-            "id": "f29a-9d21-60bd-dfb7",
-            "primary": false,
-            "targetId": "4f09-0141-6c70-6c5a"
           },
           {
             "name": "Daemon Prince of Khorne with Wings",
@@ -9775,6 +9775,12 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Defiler",
+            "id": "a742-96ce-cfd0-6f58",
+            "primary": false,
+            "targetId": "de37-cb8b-8a39-5697"
+          },
+          {
             "name": "Vehicle",
             "id": "89b7-2230-d4c6-a3ab",
             "primary": true,
@@ -9793,22 +9799,16 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Khorne",
-            "id": "d2a9-e968-240d-65e4",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
-          },
-          {
-            "name": "Defiler",
-            "id": "a742-96ce-cfd0-6f58",
-            "primary": false,
-            "targetId": "de37-cb8b-8a39-5697"
-          },
-          {
             "name": "Daemon",
             "id": "cf88-c436-dcfa-7ab2",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Khorne",
+            "id": "d2a9-e968-240d-65e4",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
             "name": "Faction: World Eaters",
@@ -11461,16 +11461,16 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Chaos",
-            "id": "5094-e4ad-39a6-40a7",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Khorne",
             "id": "1efe-f097-d2e8-f1b7",
             "primary": false,
             "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Chaos",
+            "id": "5094-e4ad-39a6-40a7",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Infantry",
@@ -11860,6 +11860,18 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Infantry",
+            "id": "519d-c530-3a67-a42a",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Chaos",
+            "id": "7023-8302-5fa6-40b2",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
             "name": "Khorne",
             "id": "772c-6f6a-6aab-22d8",
             "primary": false,
@@ -11876,18 +11888,6 @@
             "id": "06af-99d9-a76f-815a",
             "primary": false,
             "targetId": "3d1c-7f16-1489-fac3"
-          },
-          {
-            "name": "Chaos",
-            "id": "7023-8302-5fa6-40b2",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Infantry",
-            "id": "519d-c530-3a67-a42a",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Exalted Eightbound",
@@ -12283,10 +12283,16 @@
             "targetId": "1bf8-ec52-8b31-32ba"
           },
           {
-            "name": "Flesh Hounds",
-            "id": "8354-b27c-142d-7d9d",
+            "name": "Khorne",
+            "id": "6db9-32e7-33b4-b381",
             "primary": false,
-            "targetId": "6492-c0f7-ca8d-b3d8"
+            "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Daemon",
+            "id": "9961-3e58-fd85-d15d",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Beast",
@@ -12301,16 +12307,10 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Daemon",
-            "id": "9961-3e58-fd85-d15d",
+            "name": "Flesh Hounds",
+            "id": "8354-b27c-142d-7d9d",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Khorne",
-            "id": "6db9-32e7-33b4-b381",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
+            "targetId": "6492-c0f7-ca8d-b3d8"
           },
           {
             "name": "Faction: Blood Legions",
@@ -12729,16 +12729,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Khorne",
-            "id": "2338-e1b4-4373-1a12",
+            "name": "Forgefiend",
+            "id": "7afb-3586-9323-c70c",
             "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
-          },
-          {
-            "name": "Walker",
-            "id": "8d65-0371-3fc2-ad0e",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "targetId": "0830-b621-add3-06f4"
           },
           {
             "name": "Vehicle",
@@ -12747,22 +12741,28 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Chaos",
-            "id": "5904-036f-9f96-2361",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Forgefiend",
-            "id": "7afb-3586-9323-c70c",
-            "primary": false,
-            "targetId": "0830-b621-add3-06f4"
-          },
-          {
             "name": "Daemon",
             "id": "39a6-7e4a-ac52-2dbb",
             "primary": false,
             "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Walker",
+            "id": "8d65-0371-3fc2-ad0e",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Khorne",
+            "id": "2338-e1b4-4373-1a12",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Chaos",
+            "id": "5904-036f-9f96-2361",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: World Eaters",
@@ -13488,22 +13488,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Chaos",
-            "id": "72e6-2170-4d30-e4a0",
+            "name": "Goremongers",
+            "id": "3a75-fbf8-114a-a697",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Grenades",
-            "id": "d2be-a24b-3a39-6be3",
-            "primary": false,
-            "targetId": "5a61-81ac-eb7c-a87e"
-          },
-          {
-            "name": "Infantry",
-            "id": "1092-21ff-24ce-556f",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "4494-ed7a-f018-637c"
           },
           {
             "name": "Khorne",
@@ -13512,10 +13500,22 @@
             "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
-            "name": "Goremongers",
-            "id": "3a75-fbf8-114a-a697",
+            "name": "Grenades",
+            "id": "d2be-a24b-3a39-6be3",
             "primary": false,
-            "targetId": "4494-ed7a-f018-637c"
+            "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Chaos",
+            "id": "72e6-2170-4d30-e4a0",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Infantry",
+            "id": "1092-21ff-24ce-556f",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Faction: World Eaters",
@@ -13998,40 +13998,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "3936-4757-118d-3ecc",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Titanic",
             "id": "f565-937b-b16a-8bc0",
             "primary": false,
             "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Walker",
-            "id": "35da-5d7a-b512-2160",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Chaos",
-            "id": "c684-13b8-4cc1-ffa8",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Khorne",
-            "id": "c6de-2543-9ee4-181b",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
-          },
-          {
-            "name": "Frame",
-            "id": "c9b0-050a-3f7b-c78e",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Daemon",
@@ -14044,6 +14014,36 @@
             "id": "d86b-a035-d529-b253",
             "primary": false,
             "targetId": "e840-ee5d-cc06-c607"
+          },
+          {
+            "name": "Frame",
+            "id": "c9b0-050a-3f7b-c78e",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Khorne",
+            "id": "c6de-2543-9ee4-181b",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Vehicle",
+            "id": "3936-4757-118d-3ecc",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Chaos",
+            "id": "c684-13b8-4cc1-ffa8",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Walker",
+            "id": "35da-5d7a-b512-2160",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Allied Stub",
@@ -14170,52 +14170,8 @@
             ]
           },
           {
-            "name": "Demolisher cannon",
-            "id": "9ab3-6368-db66-3a31",
-            "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "24\"",
-                "typeId": "9896-9419-16a1-92fc"
-              },
-              {
-                "name": "A",
-                "$text": "D6+3",
-                "typeId": "3bb-c35f-f54-fb08"
-              },
-              {
-                "name": "BS",
-                "$text": "3+",
-                "typeId": "94d-8a98-cf90-183e"
-              },
-              {
-                "name": "S",
-                "$text": "14",
-                "typeId": "2229-f494-25db-c5d3"
-              },
-              {
-                "name": "AP",
-                "$text": "-3",
-                "typeId": "9ead-8a10-520-de15"
-              },
-              {
-                "name": "D",
-                "$text": "D6",
-                "typeId": "a354-c1c8-a745-f9e3"
-              },
-              {
-                "name": "Keywords",
-                "$text": "blast",
-                "typeId": "7f1b-8591-2fcf-d01c"
-              }
-            ]
-          },
-          {
             "name": "Hellmaw flame cannons",
-            "id": "afbe-d252-1769-fcec",
+            "id": "942f-7346-71b7-672d",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -14259,7 +14215,7 @@
           },
           {
             "name": "Hellcrusher claws - sweep",
-            "id": "99c5-7b70-ba1a-962c",
+            "id": "80c9-9873-1cc2-242c",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -14303,7 +14259,7 @@
           },
           {
             "name": "Scorpion cannon",
-            "id": "51f4-33d2-ede8-71dc",
+            "id": "5f0d-56f6-8b4c-f30d",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -14341,6 +14297,50 @@
               {
                 "name": "Keywords",
                 "$text": "sustained hits 1",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Demolisher cannon",
+            "id": "ab66-1c23-a641-f98a",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "24\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "D6+3",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "3+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "14",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "-3",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "D6",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "blast",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -14484,22 +14484,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Helbrute",
-            "id": "5fe8-f608-8e90-9705",
-            "primary": false,
-            "targetId": "735a-5377-6781-4005"
-          },
-          {
             "name": "Vehicle",
             "id": "ae3b-b528-1b99-e6e1",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Khorne",
-            "id": "a28b-5ad9-38c0-3b9e",
+            "name": "Walker",
+            "id": "1126-c8a2-f6c2-009e",
             "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Chaos",
@@ -14508,10 +14502,16 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Walker",
-            "id": "1126-c8a2-f6c2-009e",
+            "name": "Khorne",
+            "id": "a28b-5ad9-38c0-3b9e",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Helbrute",
+            "id": "5fe8-f608-8e90-9705",
+            "primary": false,
+            "targetId": "735a-5377-6781-4005"
           },
           {
             "name": "Faction: World Eaters",
@@ -16012,10 +16012,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Fly",
-            "id": "096f-d5d0-e753-05d2",
+            "name": "Heldrake",
+            "id": "f949-8280-a485-1689",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "f344-6797-e7c9-c457"
           },
           {
             "name": "Vehicle",
@@ -16024,16 +16024,16 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Heldrake",
-            "id": "f949-8280-a485-1689",
+            "name": "Fly",
+            "id": "096f-d5d0-e753-05d2",
             "primary": false,
-            "targetId": "f344-6797-e7c9-c457"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Daemon",
-            "id": "79b1-a6dd-c298-cce3",
+            "name": "Chaos",
+            "id": "0eff-c65f-13ff-c3f4",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Khorne",
@@ -16042,10 +16042,10 @@
             "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
-            "name": "Chaos",
-            "id": "0eff-c65f-13ff-c3f4",
+            "name": "Daemon",
+            "id": "79b1-a6dd-c298-cce3",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Faction: World Eaters",
@@ -16521,6 +16521,18 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Khorne",
+            "id": "24f3-8b6b-d200-5090",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Hell Blade",
+            "id": "e53c-d959-4161-788e",
+            "primary": false,
+            "targetId": "fba7-cdb1-b7b6-7769"
+          },
+          {
             "name": "Vehicle",
             "id": "6c6e-c27b-ead5-48dd",
             "primary": true,
@@ -16543,18 +16555,6 @@
             "id": "9dd6-fab6-3a80-a47b",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Khorne",
-            "id": "24f3-8b6b-d200-5090",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
-          },
-          {
-            "name": "Hell Blade",
-            "id": "e53c-d959-4161-788e",
-            "primary": false,
-            "targetId": "fba7-cdb1-b7b6-7769"
           },
           {
             "name": "Faction: World Eaters",
@@ -16676,7 +16676,7 @@
           },
           {
             "name": "Armoured hull",
-            "id": "9072-7ca8-9561-be28",
+            "id": "bbe2-2266-82f2-01d8",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -16872,7 +16872,7 @@
                     "profiles": [
                       {
                         "name": "Twin autocannon",
-                        "id": "7f31-5a31-a50e-93e3",
+                        "id": "47b9-aac9-295e-247b",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -16967,7 +16967,7 @@
                     "profiles": [
                       {
                         "name": "Twin lascannon",
-                        "id": "9289-50d9-0f19-3616",
+                        "id": "5f05-97b9-5d23-a510",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -17026,6 +17026,18 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Chaos",
+            "id": "c656-c816-785c-7c99",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Khorne",
+            "id": "8abe-5a78-68e4-0e1a",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
             "name": "Aircraft",
             "id": "e8a1-9436-0281-348f",
             "primary": false,
@@ -17038,28 +17050,16 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Chaos",
-            "id": "c656-c816-785c-7c99",
+            "name": "Hell Talon",
+            "id": "5bbf-dcda-d4bd-9d1d",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "4f53-4132-e373-f103"
           },
           {
             "name": "Fly",
             "id": "94bb-d67f-8a2d-db45",
             "primary": false,
             "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Khorne",
-            "id": "8abe-5a78-68e4-0e1a",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
-          },
-          {
-            "name": "Hell Talon",
-            "id": "5bbf-dcda-d4bd-9d1d",
-            "primary": false,
-            "targetId": "4f53-4132-e373-f103"
           },
           {
             "name": "Faction: World Eaters",
@@ -17181,7 +17181,7 @@
           },
           {
             "name": "Armoured hull",
-            "id": "1cf3-f981-d3a5-e86c",
+            "id": "00d6-716e-dcb1-4f96",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -17225,7 +17225,7 @@
           },
           {
             "name": "Twin lascannon",
-            "id": "5402-ad2a-b462-bfae",
+            "id": "19ba-8b78-9e2a-b4d8",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -17421,7 +17421,7 @@
                     "profiles": [
                       {
                         "name": "Autocannon",
-                        "id": "3e34-e8ba-8e7a-4b6d",
+                        "id": "6115-4fa2-3897-588d",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -17575,16 +17575,22 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Khorne",
-            "id": "448b-32ed-c0d4-db81",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
-          },
-          {
             "name": "Grenades",
             "id": "8428-bd4c-04b6-6ce6",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Chaos",
+            "id": "0be3-796e-9d6f-a254",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Khorne",
+            "id": "448b-32ed-c0d4-db81",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
             "name": "Infantry",
@@ -17597,12 +17603,6 @@
             "id": "3981-658a-97d1-0768",
             "primary": false,
             "targetId": "03ff-872d-a056-ecc6"
-          },
-          {
-            "name": "Chaos",
-            "id": "0be3-796e-9d6f-a254",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: World Eaters",
@@ -18295,22 +18295,16 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Chaos",
-            "id": "808b-9e9d-5cc6-7654",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Berzerkers",
             "id": "d3c7-486e-017f-4280",
             "primary": false,
             "targetId": "126b-57a1-8062-aa0b"
           },
           {
-            "name": "Khorne",
-            "id": "74e1-2c1f-4cff-1bbd",
+            "name": "Chaos",
+            "id": "808b-9e9d-5cc6-7654",
             "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Infantry",
@@ -18323,6 +18317,12 @@
             "id": "a4ae-de22-1fdb-d6c2",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Khorne",
+            "id": "74e1-2c1f-4cff-1bbd",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
             "name": "Khorne Berzerkers",
@@ -19253,40 +19253,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "b93a-414c-8530-4fc3",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Frame",
             "id": "b59f-1136-e351-0b58",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Titanic",
-            "id": "411b-cbde-0e85-47c2",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
-          },
-          {
-            "name": "Towering",
-            "id": "f614-9dbf-5c10-1fe8",
-            "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
-          },
-          {
-            "name": "Chaos",
-            "id": "e5b6-2e92-600a-6368",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
-            "name": "Khorne",
-            "id": "a010-d534-ad13-dc24",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
             "name": "Daemon",
@@ -19295,10 +19265,40 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
+            "name": "Vehicle",
+            "id": "b93a-414c-8530-4fc3",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Chaos",
+            "id": "e5b6-2e92-600a-6368",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Towering",
+            "id": "f614-9dbf-5c10-1fe8",
+            "primary": false,
+            "targetId": "d666-e2c9-b6cc-5716"
+          },
+          {
+            "name": "Khorne",
+            "id": "a010-d534-ad13-dc24",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
             "name": "Lord of Skulls",
             "id": "1885-bcf4-df55-3749",
             "primary": false,
             "targetId": "c00f-f9d3-442f-56d1"
+          },
+          {
+            "name": "Titanic",
+            "id": "411b-cbde-0e85-47c2",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Khorne Lord of Skulls",
@@ -20188,22 +20188,16 @@
             "targetId": "5a61-81ac-eb7c-a87e"
           },
           {
-            "name": "Character",
-            "id": "b155-50d8-6eb2-9fb1",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
             "name": "Infantry",
             "id": "d399-3127-a1c1-fa45",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Chaos",
-            "id": "3d70-fbc0-b52e-34e0",
+            "name": "Character",
+            "id": "b155-50d8-6eb2-9fb1",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Khârn the Betrayer",
@@ -20216,6 +20210,12 @@
             "id": "ab89-c511-fbc9-df29",
             "primary": false,
             "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Chaos",
+            "id": "3d70-fbc0-b52e-34e0",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Faction: World Eaters",
@@ -20570,6 +20570,18 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Daemon",
+            "id": "a280-07f6-7d46-9734",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
+          },
+          {
+            "name": "Kytan Ravager",
+            "id": "862b-28e0-ddf1-6522",
+            "primary": false,
+            "targetId": "45be-60a1-649d-7925"
+          },
+          {
             "name": "Vehicle",
             "id": "1c3a-9244-9d1c-0abb",
             "primary": true,
@@ -20598,18 +20610,6 @@
             "id": "bc11-e957-4f9e-c90b",
             "primary": false,
             "targetId": "4bd-5ee0-f179-2fc5"
-          },
-          {
-            "name": "Daemon",
-            "id": "a280-07f6-7d46-9734",
-            "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
-          },
-          {
-            "name": "Kytan Ravager",
-            "id": "862b-28e0-ddf1-6522",
-            "primary": false,
-            "targetId": "45be-60a1-649d-7925"
           },
           {
             "name": "Allied Stub",
@@ -20736,52 +20736,8 @@
             ]
           },
           {
-            "name": "Kytan cleaver - strike",
-            "id": "94af-ae52-501a-9aed",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "4",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "3+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "14",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "-4",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "6",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "-",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
             "name": "Kytan gatling cannon",
-            "id": "383e-e889-74dc-31b1",
+            "id": "0615-d086-0648-627f",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -20820,6 +20776,50 @@
                 "name": "Keywords",
                 "$text": "-",
                 "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Kytan cleaver - strike",
+            "id": "6eaf-3a0f-6149-3ae1",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "4",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "3+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "14",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "-4",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "6",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "-",
+                "typeId": "893f-9000-ccf7-648e"
               }
             ]
           },
@@ -20968,10 +20968,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "7d88-14b6-684c-9136",
+            "name": "Mounted",
+            "id": "d310-348f-de56-904a",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
+            "name": "Lord Invocatus",
+            "id": "be5e-0ba5-dac3-9949",
+            "primary": false,
+            "targetId": "738e-a8a1-7b66-2aca"
           },
           {
             "name": "Khorne",
@@ -20980,22 +20986,16 @@
             "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
-            "name": "Mounted",
-            "id": "d310-348f-de56-904a",
-            "primary": false,
-            "targetId": "14a0-40c9-2748-ae6e"
-          },
-          {
             "name": "Chaos",
             "id": "b711-7992-550c-2a29",
             "primary": false,
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Lord Invocatus",
-            "id": "be5e-0ba5-dac3-9949",
+            "name": "Character",
+            "id": "7d88-14b6-684c-9136",
             "primary": false,
-            "targetId": "738e-a8a1-7b66-2aca"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Faction: World Eaters",
@@ -21860,16 +21860,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Infantry",
+            "id": "a640-75ef-b040-fcba",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Master of Executions",
             "id": "5f3f-da32-bcd1-957b",
             "primary": false,
             "targetId": "fbfb-f99c-29ee-7750"
-          },
-          {
-            "name": "Khorne",
-            "id": "ad22-d927-158f-4adc",
-            "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
             "name": "Chaos",
@@ -21878,10 +21878,10 @@
             "targetId": "4c00-2578-faf5-6918"
           },
           {
-            "name": "Infantry",
-            "id": "a640-75ef-b040-fcba",
+            "name": "Khorne",
+            "id": "ad22-d927-158f-4adc",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
             "name": "Faction: World Eaters",
@@ -22213,22 +22213,22 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Walker",
-            "id": "e80c-2c10-0631-f81b",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
             "name": "Maulerfiend",
             "id": "9572-bf6d-a5b3-7803",
             "primary": false,
             "targetId": "650b-9667-caaa-04cd"
           },
           {
-            "name": "Daemon",
-            "id": "b4cc-fa0f-0d53-e557",
+            "name": "Walker",
+            "id": "e80c-2c10-0631-f81b",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Chaos",
+            "id": "3207-8a15-defe-f2ea",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Khorne",
@@ -22237,10 +22237,10 @@
             "targetId": "4bd-5ee0-f179-2fc5"
           },
           {
-            "name": "Chaos",
-            "id": "3207-8a15-defe-f2ea",
+            "name": "Daemon",
+            "id": "b4cc-fa0f-0d53-e557",
             "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Vehicle",
@@ -22768,34 +22768,22 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Skarbrand",
-            "id": "a6d6-be98-6f0f-ed82",
-            "primary": false,
-            "targetId": "b485-42bf-7c64-94ae"
-          },
-          {
             "name": "Summoned",
             "id": "82fc-38d1-e3c0-2c3e",
             "primary": false,
             "targetId": "1bf8-ec52-8b31-32ba"
           },
           {
-            "name": "Daemon",
-            "id": "e1fa-976f-04f9-00d5",
+            "name": "Monster",
+            "id": "09a1-db70-8612-e4d3",
             "primary": false,
-            "targetId": "9c0e-7e25-4580-e439"
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
-            "name": "Khorne",
-            "id": "1916-df65-348f-4d2b",
+            "name": "Skarbrand",
+            "id": "a6d6-be98-6f0f-ed82",
             "primary": false,
-            "targetId": "4bd-5ee0-f179-2fc5"
-          },
-          {
-            "name": "Chaos",
-            "id": "d53b-41ae-7055-dc7f",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
+            "targetId": "b485-42bf-7c64-94ae"
           },
           {
             "name": "Character",
@@ -22804,10 +22792,22 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Monster",
-            "id": "09a1-db70-8612-e4d3",
+            "name": "Chaos",
+            "id": "d53b-41ae-7055-dc7f",
             "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
+            "targetId": "4c00-2578-faf5-6918"
+          },
+          {
+            "name": "Khorne",
+            "id": "1916-df65-348f-4d2b",
+            "primary": false,
+            "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Daemon",
+            "id": "e1fa-976f-04f9-00d5",
+            "primary": false,
+            "targetId": "9c0e-7e25-4580-e439"
           },
           {
             "name": "Faction: Blood Legions",
@@ -23152,16 +23152,16 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Chaos",
-            "id": "db83-d8e2-a50f-f982",
-            "primary": false,
-            "targetId": "4c00-2578-faf5-6918"
-          },
-          {
             "name": "Khorne",
             "id": "82eb-3f9f-f595-e744",
             "primary": false,
             "targetId": "4bd-5ee0-f179-2fc5"
+          },
+          {
+            "name": "Chaos",
+            "id": "db83-d8e2-a50f-f982",
+            "primary": false,
+            "targetId": "4c00-2578-faf5-6918"
           },
           {
             "name": "Daemon",
@@ -23170,16 +23170,16 @@
             "targetId": "9c0e-7e25-4580-e439"
           },
           {
-            "name": "Slaughterbound",
-            "id": "9b0b-e622-9074-516b",
-            "primary": false,
-            "targetId": "2ffc-1013-0d9f-5766"
-          },
-          {
             "name": "Possessed",
             "id": "67eb-a832-07b3-d5be",
             "primary": false,
             "targetId": "3d1c-7f16-1489-fac3"
+          },
+          {
+            "name": "Slaughterbound",
+            "id": "9b0b-e622-9074-516b",
+            "primary": false,
+            "targetId": "2ffc-1013-0d9f-5766"
           },
           {
             "name": "Faction: World Eaters",

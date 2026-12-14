@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 12,
+    "revision": 13,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -49,6 +49,11 @@
       {
         "name": "Blood Angels Captain",
         "id": "2055-000c-9bd5-5e88",
+        "hidden": false
+      },
+      {
+        "name": "Blood Angels Chaplain with Jump Pack",
+        "id": "527f-5886-d215-4e2a",
         "hidden": false
       },
       {
@@ -180,6 +185,14 @@
         "hidden": false,
         "import": true,
         "targetId": "3149-1678-5a0f-1532",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Blood Angels Chaplain with Jump Pack",
+        "id": "5b05-51b2-1456-b75a",
+        "hidden": false,
+        "import": true,
+        "targetId": "49cb-920d-7eda-4fec",
         "type": "selectionEntry"
       },
       {
@@ -333,6 +346,12 @@
         "description": "In your opponent's Shooting phase, when an enemy unit has shot, if this unit was hit by those attacks, it can make a surge move of up to D6+1\"."
       },
       {
+        "name": "Exhortation of Rage",
+        "id": "06f2-6ee8-3fcd-e24f",
+        "hidden": false,
+        "description": "While this unit is at or below half-strength, this unit's melee attacks can re-roll wound rolls."
+      },
+      {
         "name": "Finest Hour (Once per battle, per unit)",
         "id": "29f7-ba83-a655-ab68",
         "hidden": false,
@@ -361,6 +380,12 @@
         "id": "7647-bf20-fbbe-f4ee",
         "hidden": false,
         "description": "Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls."
+      },
+      {
+        "name": "Litany of Hate",
+        "id": "677c-fb01-00b1-1dad",
+        "hidden": false,
+        "description": "This unit's melee attacks have [LANCE]."
       },
       {
         "name": "Lost to Fury",
@@ -438,28 +463,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Chaplain",
-            "id": "7cfc-7431-d0f6-83b2",
+            "name": "Imperium",
+            "id": "d558-28a9-03c0-b700",
             "primary": false,
-            "targetId": "8cc8-de12-6f30-89ff"
-          },
-          {
-            "name": "Character",
-            "id": "20ec-8699-aa83-73e3",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Fly",
-            "id": "46b7-22f8-cafd-5c64",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Jump Pack",
-            "id": "4f14-fb30-57a1-13e7",
-            "primary": false,
-            "targetId": "dda2-bb0a-215e-ad9c"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Tacticus",
@@ -468,10 +475,28 @@
             "targetId": "97c8-f099-b074-767a"
           },
           {
-            "name": "Imperium",
-            "id": "d558-28a9-03c0-b700",
+            "name": "Jump Pack",
+            "id": "4f14-fb30-57a1-13e7",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "dda2-bb0a-215e-ad9c"
+          },
+          {
+            "name": "Fly",
+            "id": "46b7-22f8-cafd-5c64",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Character",
+            "id": "20ec-8699-aa83-73e3",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Chaplain",
+            "id": "7cfc-7431-d0f6-83b2",
+            "primary": false,
+            "targetId": "8cc8-de12-6f30-89ff"
           },
           {
             "name": "Infantry",
@@ -486,16 +511,16 @@
             "targetId": "af4f-a23f-eaf7-d7ad"
           },
           {
-            "name": "Faction: Blood Angels",
-            "id": "3338-7aa1-190b-eeb6",
-            "primary": false,
-            "targetId": "62ac-ef42-27b4-ae7"
-          },
-          {
             "name": "Faction: Adeptus Astartes",
             "id": "e69a-2833-a3f9-e566",
             "primary": false,
             "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Faction: Blood Angels",
+            "id": "3338-7aa1-190b-eeb6",
+            "primary": false,
+            "targetId": "62ac-ef42-27b4-ae7"
           }
         ],
         "costs": [
@@ -786,16 +811,16 @@
             "targetId": "0638-97ab-21ec-657f"
           },
           {
-            "name": "Faction: Adeptus Astartes",
-            "id": "efc7-6f87-4a3f-4c64",
-            "primary": false,
-            "targetId": "6e7-40c-58d9-e402"
-          },
-          {
             "name": "Faction: Blood Angels",
             "id": "97bd-5d18-b392-ff76",
             "primary": false,
             "targetId": "62ac-ef42-27b4-ae7"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "efc7-6f87-4a3f-4c64",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
           }
         ],
         "costs": [
@@ -1719,12 +1744,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "87f8-bd84-b816-41db",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Captain",
             "id": "efb0-af94-f3e5-90c9",
             "primary": false,
@@ -1749,22 +1768,28 @@
             "targetId": "97c8-f099-b074-767a"
           },
           {
+            "name": "Infantry",
+            "id": "87f8-bd84-b816-41db",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Blood Angels Captain",
             "id": "6296-a94a-e0dd-7409",
             "primary": false,
             "targetId": "2055-000c-9bd5-5e88"
           },
           {
-            "name": "Faction: Blood Angels",
-            "id": "6f26-94d9-5c4b-2624",
-            "primary": false,
-            "targetId": "62ac-ef42-27b4-ae7"
-          },
-          {
             "name": "Faction: Adeptus Astartes",
             "id": "87aa-155e-92a7-cf1b",
             "primary": false,
             "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Faction: Blood Angels",
+            "id": "6f26-94d9-5c4b-2624",
+            "primary": false,
+            "targetId": "62ac-ef42-27b4-ae7"
           }
         ],
         "costs": [
@@ -1910,8 +1935,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "cba9-46b3-33e6-1cde",
-                    "childName": "Infernus Squad",
+                    "childId": "377a-b016-4b86-c869",
+                    "childName": "Sternguard Veteran Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -1919,8 +1944,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "ea23-8987-9048-8def",
-                    "childName": "Assault Intercessor Squad",
+                    "childId": "1f35-dcb7-17f8-9797",
+                    "childName": "Company Heroes",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -1937,8 +1962,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "377a-b016-4b86-c869",
-                    "childName": "Sternguard Veteran Squad",
+                    "childId": "ea23-8987-9048-8def",
+                    "childName": "Assault Intercessor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -1946,8 +1971,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "1f35-dcb7-17f8-9797",
-                    "childName": "Company Heroes",
+                    "childId": "cba9-46b3-33e6-1cde",
+                    "childName": "Infernus Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -2577,6 +2602,420 @@
         "comment": "Composition: 1 Blood Angels Captain model\nLoadout: This model is equipped with: 1 Heavy Bolt Pistol; 1 Master-crafted Chainsword.\nCosts: 1 model = 90 pts\nELIGIBLE_ENH:1201-6ff0-ddc7-b84b,f8ef-13b8-5220-ff72,3ced-2152-c211-0631,fd6f-a776-c640-9293,a9b0-8222-2c52-182d,c323-9c7b-4d8a-b483,b4e1-7b6a-4a4b-9ba9,0c93-01ee-ac1b-d953,aa41-3e92-9471-3b88,ba64-1225-4f68-7bb5,b285-c0f5-23d7-d273,bb52-8df4-c141-6217,27f7-cd6f-b24e-e02d,7654-312f-aadb-4488,e70f-8d38-db2a-d8ca,6cc5-ed9e-591f-59c7,219f-56ce-4c45-e5a3,4652-b7ff-0be8-fcdd,e7d1-9790-bcef-07ee,4677-e2b4-bde6-93d2,9a12-fa33-ce58-29a9,d8f6-a6d5-dc48-df37,d627-f8e0-c77a-e30a,c685-f432-2cc5-fc1f,21b0-70c5-22ce-90ec,3453-4da8-754a-d367,bead-8630-6f4e-1fae,9f37-40c1-8a08-3e58,30af-1c74-91e7-9208,b6ee-4292-8b2c-0458,8b26-1660-3971-3f6f,96f1-30a6-6b86-058f,07ff-f0be-8851-427d,76fb-c134-712c-ba4a,7f47-bc6d-ea6d-16ab,6503-01d4-5d85-938f,ccac-fb95-8f7a-2b97,15d3-dc51-d7df-60b7,a41e-46c9-c10d-287b,c36c-6372-e8af-920b,85d7-d4f9-8c0f-1d1f,5f92-a50b-29f7-b6f9,d638-819a-6685-168e,0abb-4470-0a97-1d72,a385-8319-8151-a36a,0244-a195-6b27-2259,4200-4183-4135-6971,99b7-fcae-771a-4c2b,3089-eb25-4da5-e41b,ba0c-d2b5-104b-db94,3982-9220-5c7b-6251,0d52-75f2-3939-dc8f,9607-e7cf-5950-6592"
       },
       {
+        "name": "Blood Angels Chaplain with Jump Pack",
+        "id": "49cb-920d-7eda-4fec",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {
+            "name": "Character",
+            "id": "3c02-2fec-d86a-d3ba",
+            "primary": true,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Chaplain",
+            "id": "9c6e-bddf-207d-7536",
+            "primary": false,
+            "targetId": "8cc8-de12-6f30-89ff"
+          },
+          {
+            "name": "Explosives",
+            "id": "0419-4da2-1dcf-8a89",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Fly",
+            "id": "81c7-a9da-34f8-cabf",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Imperium",
+            "id": "38ce-48d5-b89d-55c5",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Infantry",
+            "id": "ae83-9af6-a8bc-16cd",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Jump Pack",
+            "id": "bc84-3873-382d-a34f",
+            "primary": false,
+            "targetId": "dda2-bb0a-215e-ad9c"
+          },
+          {
+            "name": "Tacticus",
+            "id": "1464-5c87-b0d7-9c7b",
+            "primary": false,
+            "targetId": "97c8-f099-b074-767a"
+          },
+          {
+            "name": "Blood Angels Chaplain with Jump Pack",
+            "id": "e2ae-a086-35cf-19ac",
+            "primary": false,
+            "targetId": "527f-5886-d215-4e2a"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "9567-e3c0-2689-6b19",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Faction: Blood Angels",
+            "id": "6546-a25b-f057-4fce",
+            "primary": false,
+            "targetId": "62ac-ef42-27b4-ae7"
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 75
+          },
+          {
+            "name": "Crusade Points",
+            "typeId": "b03b-c239-15a5-da55",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Battle Honours",
+            "typeId": "75bb-ded1-c86d-bdf0",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Experience",
+            "typeId": "a623-fe74-1d33-cddf",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Weapon Modifications",
+            "typeId": "716d-91b7-d55a-1022",
+            "value": 0
+          },
+          {
+            "name": "Blackstone Fragments",
+            "typeId": "ac6b-ced3-9b5e-9a6e",
+            "value": 0
+          },
+          {
+            "name": "Detachment Points",
+            "typeId": "82ae-1066-5107-6ae0",
+            "value": 0
+          },
+          {
+            "name": "Enhancements",
+            "typeId": "f759-1bc4-cb3a-f0d2",
+            "value": 0
+          }
+        ],
+        "constraints": [
+          {
+            "id": "04db-eb25-68f1-8f3a",
+            "field": "selections",
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 3
+          },
+          {
+            "id": "f8e8-e85f-f765-0881",
+            "childId": "any",
+            "field": "f759-1bc4-cb3a-f0d2",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "message": "An Attached Unit can only take 1 Enhancement.",
+            "scope": "root-entry",
+            "shared": true,
+            "traverseAssociationGroup": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Blood Angels Chaplain with Jump Pack",
+            "id": "c06e-f241-d15a-9f81",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {
+                "name": "M",
+                "$text": "12\"",
+                "typeId": "e703-ecb6-5ce7-aec1"
+              },
+              {
+                "name": "T",
+                "$text": "5",
+                "typeId": "d29d-cf75-fc2d-34a4"
+              },
+              {
+                "name": "Sv",
+                "$text": "3+",
+                "typeId": "450-a17e-9d5e-29da"
+              },
+              {
+                "name": "W",
+                "$text": "4",
+                "typeId": "750a-a2ec-90d3-21fe"
+              },
+              {
+                "name": "LD",
+                "$text": "5+",
+                "typeId": "58d2-b879-49c7-43bc"
+              },
+              {
+                "name": "OC",
+                "$text": "1",
+                "typeId": "bef7-942a-1a23-59f8"
+              },
+              {
+                "name": "InSv",
+                "$text": "4+",
+                "typeId": "55a7-5b54-c60d-11dc"
+              }
+            ]
+          },
+          {
+            "name": "Leader",
+            "id": "2094-8df4-142f-12c3",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "- Assault Intercessors With Jump Packs\n- Death Company Marines With Jump Packs\n- Vanguard Veteran Squad With Jump Packs",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Inferno Pistol",
+            "id": "d2ad-0e34-7921-5fec",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "9\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "1",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "3+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "8",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "-3",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "D3+2",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "CLOSE-QUARTERS, Melta 1",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Crozius Arcanum",
+            "id": "3200-6179-d612-d663",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "5",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "2+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "6",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "-1",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "2",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "CLEAVE 1",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "a734-120e-8839-49fb",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "8357-1dbb-c8dc-90b9",
+                    "childName": "Assault Intercessors With Jump Packs",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "2d18-0e2a-d3b1-ed0c",
+                    "childName": "Vanguard Veteran Squad With Jump Packs",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "31e9-b75e-8d22-c976",
+                    "childName": "Death Company Marines With Jump Packs",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "04db-eb25-68f1-8f3a",
+            "type": "set",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "d62d-db22-4893-4bc0",
+                "childName": "1. Incursion (1000 Point limit)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deep Strike",
+            "id": "4ea9-436b-1741-b446",
+            "hidden": false,
+            "targetId": "7cb5-dd6b-dd87-ad3b",
+            "type": "rule"
+          },
+          {
+            "name": "Leader",
+            "id": "6200-4fb0-432c-a94a",
+            "hidden": false,
+            "targetId": "b4dd-3e1f-41cb-218f",
+            "type": "rule"
+          },
+          {
+            "name": "Combat Doctrines",
+            "id": "6c48-3944-a4ab-1684",
+            "hidden": false,
+            "targetId": "acc8-44a4-3018-6b21",
+            "type": "rule"
+          },
+          {
+            "name": "Litany of Hate",
+            "id": "ede4-42c0-31aa-6016",
+            "hidden": false,
+            "targetId": "677c-fb01-00b1-1dad",
+            "type": "rule"
+          },
+          {
+            "name": "Exhortation of Rage",
+            "id": "42a7-877d-133c-9602",
+            "hidden": false,
+            "targetId": "06f2-6ee8-3fcd-e24f",
+            "type": "rule"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "a764-c760-364f-e829",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "6a61-a020-77da-8061",
+            "type": "selectionEntry"
+          },
+          {
+            "name": "Enhancements",
+            "id": "8301-5c4a-676f-f496",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "5879-0680-c0ea-d7f6",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "comment": "Composition: 1 Blood Angels Chaplain with Jump Pack model\nLoadout: This model is equipped with: 1 Crozius Arcanum; 1 Inferno Pistol.\nCosts: 1 model = 75 pts\nELIGIBLE_ENH:1201-6ff0-ddc7-b84b,3ced-2152-c211-0631,c323-9c7b-4d8a-b483,b4e1-7b6a-4a4b-9ba9,0c93-01ee-ac1b-d953,aa41-3e92-9471-3b88,ba64-1225-4f68-7bb5,b285-c0f5-23d7-d273,bb52-8df4-c141-6217,27f7-cd6f-b24e-e02d,7654-312f-aadb-4488,e70f-8d38-db2a-d8ca,6cc5-ed9e-591f-59c7,219f-56ce-4c45-e5a3,4652-b7ff-0be8-fcdd,e7d1-9790-bcef-07ee,4677-e2b4-bde6-93d2,9a12-fa33-ce58-29a9,d8f6-a6d5-dc48-df37,d627-f8e0-c77a-e30a,c685-f432-2cc5-fc1f,21b0-70c5-22ce-90ec,3453-4da8-754a-d367,bead-8630-6f4e-1fae,30af-1c74-91e7-9208,b6ee-4292-8b2c-0458,8b26-1660-3971-3f6f,96f1-30a6-6b86-058f,07ff-f0be-8851-427d,76fb-c134-712c-ba4a,7f47-bc6d-ea6d-16ab,cd15-6e80-dca9-ea55,7e71-57a7-0542-99d3,6503-01d4-5d85-938f,ccac-fb95-8f7a-2b97,06d6-68c6-961f-d8c6,15d3-dc51-d7df-60b7,a41e-46c9-c10d-287b,c36c-6372-e8af-920b,85d7-d4f9-8c0f-1d1f,5f92-a50b-29f7-b6f9,0abb-4470-0a97-1d72,a385-8319-8151-a36a,0244-a195-6b27-2259,4200-4183-4135-6971,99b7-fcae-771a-4c2b,3089-eb25-4da5-e41b,ba0c-d2b5-104b-db94,0d52-75f2-3939-dc8f,9607-e7cf-5950-6592"
+      },
+      {
         "name": "Chief Librarian Mephiston",
         "id": "fc55-a180-3b9b-5b37",
         "hidden": false,
@@ -2590,16 +3029,22 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Tacticus",
+            "id": "d170-617f-905e-5b8a",
+            "primary": false,
+            "targetId": "97c8-f099-b074-767a"
+          },
+          {
             "name": "Infantry",
             "id": "c2f1-07b2-c7ac-8826",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Imperium",
-            "id": "fd24-a32f-80e2-9bcb",
+            "name": "Character",
+            "id": "b836-21a4-9691-5362",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Explosives",
@@ -2614,16 +3059,10 @@
             "targetId": "13bf-2bee-3ae0-b414"
           },
           {
-            "name": "Character",
-            "id": "b836-21a4-9691-5362",
+            "name": "Imperium",
+            "id": "fd24-a32f-80e2-9bcb",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Tacticus",
-            "id": "d170-617f-905e-5b8a",
-            "primary": false,
-            "targetId": "97c8-f099-b074-767a"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Chief Librarian Mephiston",
@@ -3075,18 +3514,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Infantry",
-            "id": "8b33-21e8-d80a-e566",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Fly",
-            "id": "ea8e-e585-f36d-03d7",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
             "name": "Imperium",
             "id": "7a85-0a71-a759-166a",
             "primary": false,
@@ -3105,16 +3532,28 @@
             "targetId": "dda2-bb0a-215e-ad9c"
           },
           {
-            "name": "Explosives",
-            "id": "2534-a254-cfa5-e9ca",
+            "name": "Fly",
+            "id": "ea8e-e585-f36d-03d7",
             "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Chapter Master",
             "id": "9f19-6935-bc0c-268e",
             "primary": false,
             "targetId": "8b5b-2a45-4da5-23c3"
+          },
+          {
+            "name": "Explosives",
+            "id": "2534-a254-cfa5-e9ca",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Infantry",
+            "id": "8b33-21e8-d80a-e566",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Character",
@@ -3372,6 +3811,15 @@
                 "type": "or",
                 "conditions": [
                   {
+                    "childId": "2d18-0e2a-d3b1-ed0c",
+                    "childName": "Vanguard Veteran Squad With Jump Packs",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "568d-950a-bd33-54bb",
                     "childName": "Sanguinary Guard",
                     "field": "selections",
@@ -3383,15 +3831,6 @@
                   {
                     "childId": "8357-1dbb-c8dc-90b9",
                     "childName": "Assault Intercessors With Jump Packs",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "2d18-0e2a-d3b1-ed0c",
-                    "childName": "Vanguard Veteran Squad With Jump Packs",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -3474,6 +3913,12 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Tacticus",
+            "id": "ea64-266f-998f-f5fd",
+            "primary": false,
+            "targetId": "97c8-f099-b074-767a"
+          },
+          {
             "name": "Infantry",
             "id": "01bf-709b-4e7e-8154",
             "primary": false,
@@ -3502,12 +3947,6 @@
             "id": "bdcd-347a-006a-9f08",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Tacticus",
-            "id": "ea64-266f-998f-f5fd",
-            "primary": false,
-            "targetId": "97c8-f099-b074-767a"
           },
           {
             "name": "Death Company Captain",
@@ -4328,22 +4767,10 @@
             "targetId": "2d7f-1892-2fd0-e29c"
           },
           {
-            "name": "Infantry",
-            "id": "98d1-de1e-b640-40bd",
+            "name": "Imperium",
+            "id": "20ad-da3d-60c6-5bac",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Tacticus",
-            "id": "f6cc-24e1-7a41-4d1e",
-            "primary": false,
-            "targetId": "97c8-f099-b074-767a"
-          },
-          {
-            "name": "Explosives",
-            "id": "2bc4-234e-3fe0-9c2e",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Jump Pack",
@@ -4352,10 +4779,16 @@
             "targetId": "dda2-bb0a-215e-ad9c"
           },
           {
-            "name": "Imperium",
-            "id": "20ad-da3d-60c6-5bac",
+            "name": "Explosives",
+            "id": "2bc4-234e-3fe0-9c2e",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Death Company",
+            "id": "f67e-c4f8-debd-5669",
+            "primary": false,
+            "targetId": "7278-781b-ce6c-d23c"
           },
           {
             "name": "Fly",
@@ -4364,10 +4797,16 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Death Company",
-            "id": "f67e-c4f8-debd-5669",
+            "name": "Tacticus",
+            "id": "f6cc-24e1-7a41-4d1e",
             "primary": false,
-            "targetId": "7278-781b-ce6c-d23c"
+            "targetId": "97c8-f099-b074-767a"
+          },
+          {
+            "name": "Infantry",
+            "id": "98d1-de1e-b640-40bd",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Death Company Captain with Jump Pack",
@@ -5722,10 +6161,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "4cf0-a53f-c17e-4b5d",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Death Company",
+            "id": "79d0-4ad2-dec6-840d",
+            "primary": false,
+            "targetId": "7278-781b-ce6c-d23c"
+          },
+          {
+            "name": "Dreadnought",
+            "id": "7363-75b2-0ca8-ee9d",
+            "primary": false,
+            "targetId": "c97c-376-e2e0-1dd2"
           },
           {
             "name": "Walker",
@@ -5734,22 +6179,16 @@
             "targetId": "6dda-e157-334d-e93a"
           },
           {
-            "name": "Death Company",
-            "id": "79d0-4ad2-dec6-840d",
-            "primary": false,
-            "targetId": "7278-781b-ce6c-d23c"
+            "name": "Vehicle",
+            "id": "4cf0-a53f-c17e-4b5d",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Imperium",
             "id": "ad25-a45a-3e86-e468",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Dreadnought",
-            "id": "7363-75b2-0ca8-ee9d",
-            "primary": false,
-            "targetId": "c97c-376-e2e0-1dd2"
           },
           {
             "name": "Death Company Dreadnought",
@@ -6574,16 +7013,16 @@
             "targetId": "6d54-0ddf-cd5c-ab89"
           },
           {
-            "name": "Faction: Blood Angels",
-            "id": "377d-049f-7f49-24aa",
-            "primary": false,
-            "targetId": "62ac-ef42-27b4-ae7"
-          },
-          {
             "name": "Faction: Adeptus Astartes",
             "id": "0d8c-4297-41c7-6c38",
             "primary": false,
             "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Faction: Blood Angels",
+            "id": "377d-049f-7f49-24aa",
+            "primary": false,
+            "targetId": "62ac-ef42-27b4-ae7"
           }
         ],
         "costs": [
@@ -8083,22 +8522,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Fly",
-            "id": "5924-8285-922d-438e",
+            "name": "Tacticus",
+            "id": "f951-ed20-0c55-f095",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "97c8-f099-b074-767a"
           },
           {
             "name": "Infantry",
             "id": "1baa-859d-b089-ae5f",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Tacticus",
-            "id": "f951-ed20-0c55-f095",
-            "primary": false,
-            "targetId": "97c8-f099-b074-767a"
           },
           {
             "name": "Jump Pack",
@@ -8117,6 +8550,12 @@
             "id": "d550-6182-c59e-1924",
             "primary": false,
             "targetId": "7278-781b-ce6c-d23c"
+          },
+          {
+            "name": "Fly",
+            "id": "5924-8285-922d-438e",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Imperium",
@@ -9221,30 +9660,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "ae3e-aef7-61c8-6137",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Explosives",
-            "id": "63c8-c4b8-c80a-3c73",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
-            "name": "Fly",
-            "id": "0892-9338-007a-9d7a",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Jump Pack",
-            "id": "3d35-c039-7c00-85d1",
-            "primary": false,
-            "targetId": "dda2-bb0a-215e-ad9c"
-          },
-          {
             "name": "Tacticus",
             "id": "ab83-3798-ca95-58af",
             "primary": false,
@@ -9263,16 +9678,40 @@
             "targetId": "7278-781b-ce6c-d23c"
           },
           {
-            "name": "Chaplain",
-            "id": "2d82-9146-b899-c090",
+            "name": "Jump Pack",
+            "id": "3d35-c039-7c00-85d1",
             "primary": false,
-            "targetId": "8cc8-de12-6f30-89ff"
+            "targetId": "dda2-bb0a-215e-ad9c"
           },
           {
             "name": "Infantry",
             "id": "8a2e-bc41-2d41-2682",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Fly",
+            "id": "0892-9338-007a-9d7a",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Explosives",
+            "id": "63c8-c4b8-c80a-3c73",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Character",
+            "id": "ae3e-aef7-61c8-6137",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Chaplain",
+            "id": "2d82-9146-b899-c090",
+            "primary": false,
+            "targetId": "8cc8-de12-6f30-89ff"
           },
           {
             "name": "Lemartes",
@@ -9602,18 +10041,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Explosives",
-            "id": "8cca-3387-43f7-7984",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
-            "name": "Infantry",
-            "id": "e985-a46f-a777-c38f",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Tacticus",
             "id": "320a-9d04-dc9f-c32f",
             "primary": false,
@@ -9636,6 +10063,18 @@
             "id": "5b94-9b31-e91f-5039",
             "primary": false,
             "targetId": "dda2-bb0a-215e-ad9c"
+          },
+          {
+            "name": "Explosives",
+            "id": "8cca-3387-43f7-7984",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Infantry",
+            "id": "e985-a46f-a777-c38f",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Sanguinary Guard",
@@ -10203,18 +10642,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "b02c-cd5e-f006-1f30",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
-            "name": "Explosives",
-            "id": "0577-e0e4-2f39-bba1",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
             "name": "Tacticus",
             "id": "191b-3167-4905-23ac",
             "primary": false,
@@ -10225,6 +10652,18 @@
             "id": "f9cf-195a-04b4-0ec1",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Explosives",
+            "id": "0577-e0e4-2f39-bba1",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Infantry",
+            "id": "b02c-cd5e-f006-1f30",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Support",
@@ -10239,16 +10678,16 @@
             "targetId": "c825-8dc4-de41-2d3d"
           },
           {
-            "name": "Faction: Blood Angels",
-            "id": "2180-7170-ca42-6cc0",
-            "primary": false,
-            "targetId": "62ac-ef42-27b4-ae7"
-          },
-          {
             "name": "Faction: Adeptus Astartes",
             "id": "f518-e87e-e60e-df29",
             "primary": false,
             "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Faction: Blood Angels",
+            "id": "2180-7170-ca42-6cc0",
+            "primary": false,
+            "targetId": "62ac-ef42-27b4-ae7"
           }
         ],
         "costs": [
@@ -10482,24 +10921,6 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "377a-b016-4b86-c869",
-                    "childName": "Sternguard Veteran Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "ea23-8987-9048-8def",
-                    "childName": "Assault Intercessor Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "cba9-46b3-33e6-1cde",
                     "childName": "Infernus Squad",
                     "field": "selections",
@@ -10511,6 +10932,15 @@
                   {
                     "childId": "1f35-dcb7-17f8-9797",
                     "childName": "Company Heroes",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "e11d-2733-bb98-349a",
+                    "childName": "Bladeguard Veteran Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -10545,8 +10975,17 @@
                     "value": 1
                   },
                   {
-                    "childId": "e11d-2733-bb98-349a",
-                    "childName": "Bladeguard Veteran Squad",
+                    "childId": "377a-b016-4b86-c869",
+                    "childName": "Sternguard Veteran Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ea23-8987-9048-8def",
+                    "childName": "Assault Intercessor Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -10643,22 +11082,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "02df-55d7-dfda-e667",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
             "name": "Infantry",
             "id": "5299-be0f-b7a6-9432",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Fly",
-            "id": "b842-819d-b466-f4d2",
+            "name": "Tacticus",
+            "id": "c70e-f441-e5d8-c7ea",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "97c8-f099-b074-767a"
           },
           {
             "name": "Imperium",
@@ -10673,10 +11106,16 @@
             "targetId": "dda2-bb0a-215e-ad9c"
           },
           {
-            "name": "Tacticus",
-            "id": "c70e-f441-e5d8-c7ea",
+            "name": "Fly",
+            "id": "b842-819d-b466-f4d2",
             "primary": false,
-            "targetId": "97c8-f099-b074-767a"
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Character",
+            "id": "02df-55d7-dfda-e667",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "The Sanguinor",

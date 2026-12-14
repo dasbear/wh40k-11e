@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 18,
+    "revision": 19,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -323,10 +323,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Smoke",
-            "id": "2ca4-2410-35e7-73a6",
+            "name": "Fly",
+            "id": "14e2-19bc-6726-4482",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Imperium",
@@ -335,22 +335,22 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Fly",
-            "id": "14e2-19bc-6726-4482",
+            "name": "Smoke",
+            "id": "2ca4-2410-35e7-73a6",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Transport",
-            "id": "1a44-42c0-8a82-e5b3",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Vehicle",
             "id": "4229-15ba-7329-6833",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Transport",
+            "id": "1a44-42c0-8a82-e5b3",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Corvus Blackstar",
@@ -1180,12 +1180,6 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Imperium",
-            "id": "2475-4607-639c-b24a",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Terminator",
             "id": "7a6a-4dc5-71f2-f36a",
             "primary": false,
@@ -1202,6 +1196,12 @@
             "id": "813a-9753-c541-7cd4",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Imperium",
+            "id": "2475-4607-639c-b24a",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Deathwatch Terminator Squad",
@@ -2727,12 +2727,6 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Imperium",
-            "id": "ae9d-afa9-c312-754e",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Infantry",
             "id": "d9d2-aaf0-a002-a487",
             "primary": false,
@@ -2749,6 +2743,12 @@
             "id": "a9bf-5ce1-d58e-8cf7",
             "primary": false,
             "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Imperium",
+            "id": "ae9d-afa9-c312-754e",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Deathwatch Veterans",
@@ -4538,6 +4538,12 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
+            "name": "Tacticus",
+            "id": "318a-f5c7-1798-fe4a",
+            "primary": false,
+            "targetId": "d546-dfc2-3a7a-8418"
+          },
+          {
             "name": "Gravis",
             "id": "de9c-75ec-6a31-fa20",
             "primary": false,
@@ -4556,12 +4562,6 @@
             "targetId": "e33d-891d-33aa-e9bf"
           },
           {
-            "name": "Tacticus",
-            "id": "318a-f5c7-1798-fe4a",
-            "primary": false,
-            "targetId": "d546-dfc2-3a7a-8418"
-          },
-          {
             "name": "Kill Team",
             "id": "0831-d211-f0e0-b231",
             "primary": false,
@@ -4574,16 +4574,16 @@
             "targetId": "5578-d100-b655-3b24"
           },
           {
-            "name": "Faction: Adeptus Astartes",
-            "id": "338a-5dec-0ee9-91f3",
-            "primary": false,
-            "targetId": "6e7-40c-58d9-e402"
-          },
-          {
             "name": "Faction: Deathwatch",
             "id": "bb88-6c4f-592c-8170",
             "primary": false,
             "targetId": "d39c-9989-db7f-d815"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "338a-5dec-0ee9-91f3",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
           }
         ],
         "costs": [
@@ -6131,16 +6131,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Kill Team",
-            "id": "0f40-9711-2c05-9ca1",
-            "primary": false,
-            "targetId": "81b0-a893-4fb7-c298"
-          },
-          {
             "name": "Infantry",
             "id": "5414-7ff1-0aa6-69ff",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Kill Team",
+            "id": "0f40-9711-2c05-9ca1",
+            "primary": false,
+            "targetId": "81b0-a893-4fb7-c298"
           },
           {
             "name": "Explosives",
@@ -6167,16 +6167,16 @@
             "targetId": "16b4-6d86-5fdd-3a73"
           },
           {
-            "name": "Faction: Adeptus Astartes",
-            "id": "8918-53d0-ac60-338b",
-            "primary": false,
-            "targetId": "6e7-40c-58d9-e402"
-          },
-          {
             "name": "Faction: Deathwatch",
             "id": "5856-c13c-3153-f62b",
             "primary": false,
             "targetId": "d39c-9989-db7f-d815"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "8918-53d0-ac60-338b",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
           }
         ],
         "costs": [
@@ -8540,28 +8540,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Imperium",
-            "id": "9b23-1ba5-8f88-768e",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
             "name": "Infantry",
             "id": "e823-2882-65c7-b71d",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Kill Team",
-            "id": "927d-a6b9-f3f4-37e2",
+            "name": "Imperium",
+            "id": "9b23-1ba5-8f88-768e",
             "primary": false,
-            "targetId": "81b0-a893-4fb7-c298"
-          },
-          {
-            "name": "Explosives",
-            "id": "4ea4-bddf-73cf-38d0",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Gravis",
@@ -8570,22 +8558,34 @@
             "targetId": "f9c8-d11a-b5f4-1a53"
           },
           {
+            "name": "Explosives",
+            "id": "4ea4-bddf-73cf-38d0",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Kill Team",
+            "id": "927d-a6b9-f3f4-37e2",
+            "primary": false,
+            "targetId": "81b0-a893-4fb7-c298"
+          },
+          {
             "name": "Indomitor Kill Team",
             "id": "3576-862b-22e8-a8ce",
             "primary": false,
             "targetId": "1fa4-8f67-3bb6-d814"
           },
           {
-            "name": "Faction: Adeptus Astartes",
-            "id": "d93a-63bd-7e05-fb73",
-            "primary": false,
-            "targetId": "6e7-40c-58d9-e402"
-          },
-          {
             "name": "Faction: Deathwatch",
             "id": "fd5f-1279-039c-3922",
             "primary": false,
             "targetId": "d39c-9989-db7f-d815"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "d93a-63bd-7e05-fb73",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
           }
         ],
         "costs": [
@@ -9638,10 +9638,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "95d5-c681-69d0-e81a",
+            "name": "Ordo Xenos",
+            "id": "0a67-5c88-3c18-fe97",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "d4a9-8d49-ddc2-d084"
           },
           {
             "name": "Kill Team Cassius",
@@ -9650,22 +9650,10 @@
             "targetId": "389d-f5b0-10f8-c1d9"
           },
           {
-            "name": "Ordo Xenos",
-            "id": "0a67-5c88-3c18-fe97",
+            "name": "Character",
+            "id": "95d5-c681-69d0-e81a",
             "primary": false,
-            "targetId": "d4a9-8d49-ddc2-d084"
-          },
-          {
-            "name": "Imperium",
-            "id": "4d46-c2b6-07dd-54e9",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Kill Team",
-            "id": "c1e1-f183-1d98-6e51",
-            "primary": false,
-            "targetId": "81b0-a893-4fb7-c298"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Infantry",
@@ -9674,10 +9662,22 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
+            "name": "Kill Team",
+            "id": "c1e1-f183-1d98-6e51",
+            "primary": false,
+            "targetId": "81b0-a893-4fb7-c298"
+          },
+          {
             "name": "Grenades",
             "id": "7f32-2bf0-e017-28ae",
             "primary": false,
             "targetId": "5a61-81ac-eb7c-a87e"
+          },
+          {
+            "name": "Imperium",
+            "id": "4d46-c2b6-07dd-54e9",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Allied Stub",
@@ -10018,360 +10018,8 @@
             ]
           },
           {
-            "name": "Frag cannon",
-            "id": "5931-c722-ae95-f85d",
-            "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "18\"",
-                "typeId": "9896-9419-16a1-92fc"
-              },
-              {
-                "name": "A",
-                "$text": "D3",
-                "typeId": "3bb-c35f-f54-fb08"
-              },
-              {
-                "name": "BS",
-                "$text": "4+",
-                "typeId": "94d-8a98-cf90-183e"
-              },
-              {
-                "name": "S",
-                "$text": "7",
-                "typeId": "2229-f494-25db-c5d3"
-              },
-              {
-                "name": "AP",
-                "$text": "-1",
-                "typeId": "9ead-8a10-520-de15"
-              },
-              {
-                "name": "D",
-                "$text": "2",
-                "typeId": "a354-c1c8-a745-f9e3"
-              },
-              {
-                "name": "Keywords",
-                "$text": "blast, heavy, rapid fire d3",
-                "typeId": "7f1b-8591-2fcf-d01c"
-              }
-            ]
-          },
-          {
-            "name": "Twin lightning claws",
-            "id": "9291-cbeb-6163-c149",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "4",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "3+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "5",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "-2",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "1",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "twin-linked",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
-            "name": "Bolt pistol",
-            "id": "4b16-34f1-e424-a46c",
-            "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "12\"",
-                "typeId": "9896-9419-16a1-92fc"
-              },
-              {
-                "name": "A",
-                "$text": "1",
-                "typeId": "3bb-c35f-f54-fb08"
-              },
-              {
-                "name": "BS",
-                "$text": "3+",
-                "typeId": "94d-8a98-cf90-183e"
-              },
-              {
-                "name": "S",
-                "$text": "4",
-                "typeId": "2229-f494-25db-c5d3"
-              },
-              {
-                "name": "AP",
-                "$text": "0",
-                "typeId": "9ead-8a10-520-de15"
-              },
-              {
-                "name": "D",
-                "$text": "1",
-                "typeId": "a354-c1c8-a745-f9e3"
-              },
-              {
-                "name": "Keywords",
-                "$text": "pistol",
-                "typeId": "7f1b-8591-2fcf-d01c"
-              }
-            ]
-          },
-          {
-            "name": "Heavy flamer",
-            "id": "c903-090c-8d1c-1951",
-            "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "12\"",
-                "typeId": "9896-9419-16a1-92fc"
-              },
-              {
-                "name": "A",
-                "$text": "D6",
-                "typeId": "3bb-c35f-f54-fb08"
-              },
-              {
-                "name": "BS",
-                "$text": "-",
-                "typeId": "94d-8a98-cf90-183e"
-              },
-              {
-                "name": "S",
-                "$text": "5",
-                "typeId": "2229-f494-25db-c5d3"
-              },
-              {
-                "name": "AP",
-                "$text": "-1",
-                "typeId": "9ead-8a10-520-de15"
-              },
-              {
-                "name": "D",
-                "$text": "1",
-                "typeId": "a354-c1c8-a745-f9e3"
-              },
-              {
-                "name": "Keywords",
-                "$text": "ignores cover, torrent",
-                "typeId": "7f1b-8591-2fcf-d01c"
-              }
-            ]
-          },
-          {
-            "name": "Power fist",
-            "id": "18df-8061-dbe0-5f54",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "3",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "3+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "8",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "-2",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "2",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "-",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
-            "name": "Long Vigil melee weapon",
-            "id": "9cc7-9649-49b5-37f2",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "3",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "3+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "5",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "-2",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "1",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "-",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
-            "name": "Force weapon",
-            "id": "0b2c-dafb-94f0-692c",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "5",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "2+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "5",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "-3",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "D3",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "psychic",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
-            "name": "Close combat weapon",
-            "id": "a131-00a6-3088-871b",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "Melee",
-                "typeId": "914c-b413-91e3-a132"
-              },
-              {
-                "name": "A",
-                "$text": "3",
-                "typeId": "2337-daa1-6682-b110"
-              },
-              {
-                "name": "WS",
-                "$text": "3+",
-                "typeId": "95d1-95f-45b4-11d6"
-              },
-              {
-                "name": "S",
-                "$text": "5",
-                "typeId": "ab33-d393-96ce-ccba"
-              },
-              {
-                "name": "AP",
-                "$text": "-2",
-                "typeId": "41a0-1301-112a-e2f2"
-              },
-              {
-                "name": "D",
-                "$text": "1",
-                "typeId": "3254-9fe6-d824-513e"
-              },
-              {
-                "name": "Keywords",
-                "$text": "-",
-                "typeId": "893f-9000-ccf7-648e"
-              }
-            ]
-          },
-          {
             "name": "Artificer crozius",
-            "id": "d914-905e-bd05-d4e1",
+            "id": "68cb-8d3b-e1b8-02ae",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -10414,96 +10062,52 @@
             ]
           },
           {
-            "name": "Long Vigil ranged weapon",
-            "id": "5ef6-070c-15e0-bc32",
+            "name": "Close combat weapon",
+            "id": "c4b8-a1ad-9379-ec37",
             "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
             "characteristics": [
               {
                 "name": "Range",
-                "$text": "24\"",
-                "typeId": "9896-9419-16a1-92fc"
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
               },
               {
                 "name": "A",
-                "$text": "1",
-                "typeId": "3bb-c35f-f54-fb08"
+                "$text": "3",
+                "typeId": "2337-daa1-6682-b110"
               },
               {
-                "name": "BS",
-                "$text": "4+",
-                "typeId": "94d-8a98-cf90-183e"
-              },
-              {
-                "name": "S",
-                "$text": "4",
-                "typeId": "2229-f494-25db-c5d3"
-              },
-              {
-                "name": "AP",
-                "$text": "0",
-                "typeId": "9ead-8a10-520-de15"
-              },
-              {
-                "name": "D",
-                "$text": "1",
-                "typeId": "a354-c1c8-a745-f9e3"
-              },
-              {
-                "name": "Keywords",
-                "$text": "anti-infantry 4+, devastating wounds, rapid fire 1",
-                "typeId": "7f1b-8591-2fcf-d01c"
-              }
-            ]
-          },
-          {
-            "name": "Boltgun",
-            "id": "3efd-1965-01dc-c289",
-            "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "$text": "24\"",
-                "typeId": "9896-9419-16a1-92fc"
-              },
-              {
-                "name": "A",
-                "$text": "2",
-                "typeId": "3bb-c35f-f54-fb08"
-              },
-              {
-                "name": "BS",
+                "name": "WS",
                 "$text": "3+",
-                "typeId": "94d-8a98-cf90-183e"
+                "typeId": "95d1-95f-45b4-11d6"
               },
               {
                 "name": "S",
-                "$text": "4",
-                "typeId": "2229-f494-25db-c5d3"
+                "$text": "5",
+                "typeId": "ab33-d393-96ce-ccba"
               },
               {
                 "name": "AP",
-                "$text": "0",
-                "typeId": "9ead-8a10-520-de15"
+                "$text": "-2",
+                "typeId": "41a0-1301-112a-e2f2"
               },
               {
                 "name": "D",
                 "$text": "1",
-                "typeId": "a354-c1c8-a745-f9e3"
+                "typeId": "3254-9fe6-d824-513e"
               },
               {
                 "name": "Keywords",
                 "$text": "-",
-                "typeId": "7f1b-8591-2fcf-d01c"
+                "typeId": "893f-9000-ccf7-648e"
               }
             ]
           },
           {
             "name": "Deathwatch twin boltgun",
-            "id": "ae5b-882d-1dce-1d69",
+            "id": "80d2-4b46-26ed-c198",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -10547,7 +10151,7 @@
           },
           {
             "name": "Psychic Cleanse",
-            "id": "1dcb-2373-bf8d-0c1e",
+            "id": "31b1-09ef-c3b8-6f14",
             "hidden": false,
             "typeId": "f77d-b953-8fa4-b762",
             "typeName": "Ranged Weapons",
@@ -10586,6 +10190,402 @@
                 "name": "Keywords",
                 "$text": "psychic",
                 "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Long Vigil ranged weapon",
+            "id": "26f3-5530-9117-5fdd",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "24\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "1",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "4+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "4",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "0",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "anti-infantry 4+, devastating wounds, rapid fire 1",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Boltgun",
+            "id": "cf7f-3af4-75d6-d17d",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "24\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "2",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "3+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "4",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "0",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "-",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Bolt pistol",
+            "id": "3e42-bdcf-673d-9f7d",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "12\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "1",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "3+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "4",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "0",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "pistol",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Frag cannon",
+            "id": "cf2e-6159-8e35-aad9",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "18\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "D3",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "4+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "7",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "-1",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "2",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "blast, heavy, rapid fire d3",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Heavy flamer",
+            "id": "a6c8-4ed1-1311-a467",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "12\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "D6",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "-",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "5",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "-1",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "ignores cover, torrent",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Twin lightning claws",
+            "id": "b647-5b1a-59f8-3dc3",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "4",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "3+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "5",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "-2",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "twin-linked",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          },
+          {
+            "name": "Long Vigil melee weapon",
+            "id": "00bf-b7d2-6d27-3eae",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "3",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "3+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "5",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "-2",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "-",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          },
+          {
+            "name": "Force weapon",
+            "id": "45d7-9a1f-c736-13a9",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "5",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "2+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "5",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "-3",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "D3",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "psychic",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          },
+          {
+            "name": "Power fist",
+            "id": "30ca-8961-f299-2df5",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "3",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "3+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "8",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "-2",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "2",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "-",
+                "typeId": "893f-9000-ccf7-648e"
               }
             ]
           },
@@ -10681,16 +10681,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "57d3-bea5-0df6-125d",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Explosives",
             "id": "670b-4c89-b8d9-c391",
             "primary": false,
             "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Infantry",
+            "id": "57d3-bea5-0df6-125d",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Kill Team",
@@ -10699,10 +10699,10 @@
             "targetId": "81b0-a893-4fb7-c298"
           },
           {
-            "name": "Smoke",
-            "id": "9750-3a16-f34d-9b3a",
+            "name": "Phobos",
+            "id": "2ef2-c803-e2a3-ac6a",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "98fe-db87-aa15-e925"
           },
           {
             "name": "Imperium",
@@ -10711,10 +10711,10 @@
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Phobos",
-            "id": "2ef2-c803-e2a3-ac6a",
+            "name": "Smoke",
+            "id": "9750-3a16-f34d-9b3a",
             "primary": false,
-            "targetId": "98fe-db87-aa15-e925"
+            "targetId": "6df-937-16bc-8c1a"
           },
           {
             "name": "Spectrus Kill Team",
@@ -10723,16 +10723,16 @@
             "targetId": "cf46-a204-c26d-65b2"
           },
           {
-            "name": "Faction: Adeptus Astartes",
-            "id": "2ba8-69eb-7736-6a4f",
-            "primary": false,
-            "targetId": "6e7-40c-58d9-e402"
-          },
-          {
             "name": "Faction: Deathwatch",
             "id": "08bc-81ae-53c5-79b7",
             "primary": false,
             "targetId": "d39c-9989-db7f-d815"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "2ba8-69eb-7736-6a4f",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
           }
         ],
         "costs": [
@@ -11826,34 +11826,10 @@
             "targetId": "d546-dfc2-3a7a-8418"
           },
           {
-            "name": "Imperium",
-            "id": "d3c4-4a26-31b1-19bb",
+            "name": "Gravis",
+            "id": "cea6-f27f-c2ce-fe36",
             "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
-          },
-          {
-            "name": "Fly",
-            "id": "2ae1-f44d-8bd1-1c7e",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
-            "name": "Jump Pack",
-            "id": "8d3e-80df-2f4d-adf3",
-            "primary": false,
-            "targetId": "dda2-bb0a-215e-ad9c"
-          },
-          {
-            "name": "Explosives",
-            "id": "234c-3eed-0ea9-b368",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
-            "name": "Kill Team",
-            "id": "e349-f6bd-ade7-38af",
-            "primary": false,
-            "targetId": "81b0-a893-4fb7-c298"
+            "targetId": "f9c8-d11a-b5f4-1a53"
           },
           {
             "name": "Infantry",
@@ -11862,10 +11838,34 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Gravis",
-            "id": "cea6-f27f-c2ce-fe36",
+            "name": "Jump Pack",
+            "id": "8d3e-80df-2f4d-adf3",
             "primary": false,
-            "targetId": "f9c8-d11a-b5f4-1a53"
+            "targetId": "dda2-bb0a-215e-ad9c"
+          },
+          {
+            "name": "Kill Team",
+            "id": "e349-f6bd-ade7-38af",
+            "primary": false,
+            "targetId": "81b0-a893-4fb7-c298"
+          },
+          {
+            "name": "Fly",
+            "id": "2ae1-f44d-8bd1-1c7e",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Explosives",
+            "id": "234c-3eed-0ea9-b368",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Imperium",
+            "id": "d3c4-4a26-31b1-19bb",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Talonstrike Kill Team",
@@ -13241,22 +13241,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Explosives",
-            "id": "1460-99a1-f99c-8d8f",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
             "name": "Kill Team",
             "id": "8678-d175-4d32-a0f6",
             "primary": false,
             "targetId": "81b0-a893-4fb7-c298"
-          },
-          {
-            "name": "Imperium",
-            "id": "f29f-c4d7-aa69-1177",
-            "primary": false,
-            "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
             "name": "Character",
@@ -13277,22 +13265,34 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
+            "name": "Explosives",
+            "id": "1460-99a1-f99c-8d8f",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Imperium",
+            "id": "f29f-c4d7-aa69-1177",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
             "name": "Watch Captain Artemis",
             "id": "0ff9-5382-ab68-03e3",
             "primary": false,
             "targetId": "2c4c-cf25-ed70-aa7b"
           },
           {
-            "name": "Faction: Adeptus Astartes",
-            "id": "9090-dbff-d522-1add",
-            "primary": false,
-            "targetId": "6e7-40c-58d9-e402"
-          },
-          {
             "name": "Faction: Deathwatch",
             "id": "d4ba-fcca-a2fe-0207",
             "primary": false,
             "targetId": "d39c-9989-db7f-d815"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "9090-dbff-d522-1add",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
           }
         ],
         "costs": [
@@ -13526,8 +13526,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "5578-d100-b655-3b24",
-                    "childName": "Decimus Kill Team",
+                    "childId": "37c7-8ac2-c153-de03",
+                    "childName": "Deathwatch Veterans",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -13544,8 +13544,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "37c7-8ac2-c153-de03",
-                    "childName": "Deathwatch Veterans",
+                    "childId": "5578-d100-b655-3b24",
+                    "childName": "Decimus Kill Team",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -13628,16 +13628,22 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Explosives",
+            "id": "a440-9112-b1e7-4264",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
             "name": "Imperium",
             "id": "5c09-d02e-df62-efc7",
             "primary": false,
             "targetId": "aff3-d6a3-2a95-9dc"
           },
           {
-            "name": "Explosives",
-            "id": "a440-9112-b1e7-4264",
+            "name": "Kill Team",
+            "id": "211e-7595-2481-d41b",
             "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
+            "targetId": "81b0-a893-4fb7-c298"
           },
           {
             "name": "Infantry",
@@ -13650,12 +13656,6 @@
             "id": "40da-fbbc-2fa3-94fe",
             "primary": false,
             "targetId": "2d7f-1892-2fd0-e29c"
-          },
-          {
-            "name": "Kill Team",
-            "id": "211e-7595-2481-d41b",
-            "primary": false,
-            "targetId": "81b0-a893-4fb7-c298"
           },
           {
             "name": "Watch Master",
@@ -13916,8 +13916,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "5578-d100-b655-3b24",
-                    "childName": "Decimus Kill Team",
+                    "childId": "16b4-6d86-5fdd-3a73",
+                    "childName": "Fortis Kill Team",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -13925,8 +13925,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "16b4-6d86-5fdd-3a73",
-                    "childName": "Fortis Kill Team",
+                    "childId": "5578-d100-b655-3b24",
+                    "childName": "Decimus Kill Team",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,

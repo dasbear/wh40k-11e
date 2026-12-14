@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 19,
+    "revision": 20,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -119,6 +119,16 @@
       {
         "name": "Burna-bommer",
         "id": "e663-4450-9dcd-946e",
+        "hidden": false
+      },
+      {
+        "name": "Da Red Gobbo",
+        "id": "2e47-88bf-57a8-3dbb",
+        "hidden": false
+      },
+      {
+        "name": "Da Red Gobbo's Squigmobile",
+        "id": "d9f3-49ac-b645-8426",
         "hidden": false
       },
       {
@@ -554,6 +564,14 @@
         "hidden": false,
         "import": true,
         "targetId": "031b-017c-adfb-ac3e",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Da Red Gobbo's Squigmobile",
+        "id": "7cc9-a225-fcdf-88ec",
+        "hidden": false,
+        "import": true,
+        "targetId": "ef8c-7cc3-0c31-604e",
         "type": "selectionEntry"
       },
       {
@@ -1411,6 +1429,12 @@
         "description": "While this model is within range of your home objective, add the OC of models embarked within this model to this model's OC."
       },
       {
+        "name": "Redistributin' da Gifts",
+        "id": "4a56-d6cd-cdb3-d5ed",
+        "hidden": false,
+        "description": "You can target this unit with the Explosives stratagem, regardless of any other uses of that stratagem this phase. If you do:\n\n- That use is -1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase."
+      },
+      {
         "name": "Rokkit Barrage",
         "id": "8c9a-2714-ebda-e0d9",
         "hidden": false,
@@ -1976,8 +2000,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "deab-a067-0261-59a6",
-                    "childName": "Nobz",
+                    "childId": "5358-e6f9-9609-792e",
+                    "childName": "Boyz",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -1985,8 +2009,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "5358-e6f9-9609-792e",
-                    "childName": "Boyz",
+                    "childId": "deab-a067-0261-59a6",
+                    "childName": "Nobz",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -2070,10 +2094,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "1842-6146-d727-4f09",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Transport",
+            "id": "4f50-0df2-6bdb-0e01",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Frame",
@@ -2082,16 +2106,16 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
+            "name": "Vehicle",
+            "id": "1842-6146-d727-4f09",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Wagon",
             "id": "3f71-ed33-68dd-cd40",
             "primary": false,
             "targetId": "a2e7-cc5d-b7d9-94d2"
-          },
-          {
-            "name": "Transport",
-            "id": "4f50-0df2-6bdb-0e01",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Battlewagon",
@@ -2725,16 +2749,16 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Mob",
-            "id": "71ac-f257-8dfa-2a4e",
-            "primary": false,
-            "targetId": "4c75-714a-0900-cdca"
-          },
-          {
             "name": "Beast Snagga",
             "id": "3871-b9ff-9267-dba5",
             "primary": false,
             "targetId": "1a1f-986a-3f3f-d11a"
+          },
+          {
+            "name": "Mob",
+            "id": "71ac-f257-8dfa-2a4e",
+            "primary": false,
+            "targetId": "4c75-714a-0900-cdca"
           },
           {
             "name": "Infantry",
@@ -3409,10 +3433,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Warboss",
-            "id": "7ad0-e872-5ef3-106a",
+            "name": "Infantry",
+            "id": "f7cb-be5b-3748-1790",
             "primary": false,
-            "targetId": "e177-961e-bfdf-5045"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Beast Snagga",
@@ -3421,10 +3445,10 @@
             "targetId": "1a1f-986a-3f3f-d11a"
           },
           {
-            "name": "Infantry",
-            "id": "f7cb-be5b-3748-1790",
+            "name": "Warboss",
+            "id": "7ad0-e872-5ef3-106a",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "e177-961e-bfdf-5045"
           },
           {
             "name": "Beastboss",
@@ -3782,12 +3806,6 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Monster",
-            "id": "02a2-1725-a347-f533",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
             "name": "Warboss",
             "id": "a1fd-50d6-3043-4157",
             "primary": false,
@@ -3798,6 +3816,12 @@
             "id": "d5e1-eefb-bd89-ba50",
             "primary": false,
             "targetId": "1a1f-986a-3f3f-d11a"
+          },
+          {
+            "name": "Monster",
+            "id": "02a2-1725-a347-f533",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Beastboss on Squigosaur",
@@ -4355,16 +4379,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Explosives",
-            "id": "9ce8-9f77-00f7-2dfc",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
             "name": "Infantry",
             "id": "3ff3-08fd-7654-e2cd",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Explosives",
+            "id": "9ce8-9f77-00f7-2dfc",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Big Mek",
@@ -4522,6 +4546,15 @@
                 "type": "or",
                 "conditions": [
                   {
+                    "childId": "9631-d2af-a057-edab",
+                    "childName": "Breaka Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "aa00-f442-046f-6f49",
                     "childName": "Lootas",
                     "field": "selections",
@@ -4531,8 +4564,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "7ebd-58b9-2aed-48b1",
-                    "childName": "Tankbustas",
+                    "childId": "deab-a067-0261-59a6",
+                    "childName": "Nobz",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -4558,15 +4591,6 @@
                     "value": 1
                   },
                   {
-                    "childId": "deab-a067-0261-59a6",
-                    "childName": "Nobz",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "5358-e6f9-9609-792e",
                     "childName": "Boyz",
                     "field": "selections",
@@ -4576,8 +4600,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "9631-d2af-a057-edab",
-                    "childName": "Breaka Boyz",
+                    "childId": "7ebd-58b9-2aed-48b1",
+                    "childName": "Tankbustas",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -5164,16 +5188,16 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Walker",
-            "id": "5e8d-3570-1ed6-351a",
-            "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
-          },
-          {
             "name": "Big Mek",
             "id": "604b-1dfb-8138-d492",
             "primary": false,
             "targetId": "1a01-6bfa-7fe4-0046"
+          },
+          {
+            "name": "Walker",
+            "id": "5e8d-3570-1ed6-351a",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Big Mek Dakkarig",
@@ -5563,16 +5587,16 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Mega Armour",
-            "id": "c35a-2345-b123-40fe",
-            "primary": false,
-            "targetId": "56cc-5b79-3e65-af98"
-          },
-          {
             "name": "Explosives",
             "id": "9ffa-dfca-16c0-db5e",
             "primary": false,
             "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Mega Armour",
+            "id": "c35a-2345-b123-40fe",
+            "primary": false,
+            "targetId": "56cc-5b79-3e65-af98"
           },
           {
             "name": "Big Mek",
@@ -6618,16 +6642,16 @@
             "targetId": "e33d-891d-33aa-e9bf"
           },
           {
-            "name": "Infantry",
-            "id": "eb0e-83cd-624a-2d80",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Big Mek",
             "id": "5ec6-ab43-c9ad-60d0",
             "primary": false,
             "targetId": "1a01-6bfa-7fe4-0046"
+          },
+          {
+            "name": "Infantry",
+            "id": "eb0e-83cd-624a-2d80",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Big Mek With Shokk Attack Gun",
@@ -6873,8 +6897,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "aa00-f442-046f-6f49",
-                    "childName": "Lootas",
+                    "childId": "deab-a067-0261-59a6",
+                    "childName": "Nobz",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -6884,6 +6908,15 @@
                   {
                     "childId": "5358-e6f9-9609-792e",
                     "childName": "Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "aa00-f442-046f-6f49",
+                    "childName": "Lootas",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -6902,15 +6935,6 @@
                   {
                     "childId": "0e1c-698b-ff0d-deb2",
                     "childName": "Mek Gunz",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "deab-a067-0261-59a6",
-                    "childName": "Nobz",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -7047,16 +7071,16 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Transport",
-            "id": "ca46-cfb7-8054-c06e",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
             "name": "Frame",
             "id": "46d1-6617-28db-97b0",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Transport",
+            "id": "ca46-cfb7-8054-c06e",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Big Trakk",
@@ -7680,16 +7704,16 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
-            "name": "Transport",
-            "id": "8817-cabd-c6ee-0ed9",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
             "name": "Vehicle",
             "id": "5fb4-208c-413e-394f",
             "primary": false,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Transport",
+            "id": "8817-cabd-c6ee-0ed9",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Frame",
@@ -8372,15 +8396,6 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "deab-a067-0261-59a6",
-                    "childName": "Nobz",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "5358-e6f9-9609-792e",
                     "childName": "Boyz",
                     "field": "selections",
@@ -8392,6 +8407,15 @@
                   {
                     "childId": "9631-d2af-a057-edab",
                     "childName": "Breaka Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "deab-a067-0261-59a6",
+                    "childName": "Nobz",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -8475,10 +8499,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Aircraft",
-            "id": "0717-5147-d303-23aa",
+            "name": "Fly",
+            "id": "350f-68d0-bea0-a0ff",
             "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
+            "targetId": "c619-2086-bbcf-69c9"
           },
           {
             "name": "Speed Freeks",
@@ -8487,10 +8511,10 @@
             "targetId": "39b8-ef96-d094-87ba"
           },
           {
-            "name": "Fly",
-            "id": "350f-68d0-bea0-a0ff",
+            "name": "Aircraft",
+            "id": "0717-5147-d303-23aa",
             "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
+            "targetId": "63f1-e6e8-f6f6-a4f0"
           },
           {
             "name": "Vehicle",
@@ -8831,10 +8855,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "7895-486a-22a5-caa5",
+            "name": "Infantry",
+            "id": "d847-6ed5-46a0-6c01",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Smoke",
@@ -8849,10 +8873,10 @@
             "targetId": "e33d-891d-33aa-e9bf"
           },
           {
-            "name": "Infantry",
-            "id": "d847-6ed5-46a0-6c01",
+            "name": "Character",
+            "id": "7895-486a-22a5-caa5",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Boss Snikrot",
@@ -9195,10 +9219,10 @@
             "targetId": "dda2-bb0a-215e-ad9c"
           },
           {
-            "name": "Character",
-            "id": "30f0-2f4e-55e8-a7de",
+            "name": "Infantry",
+            "id": "dece-f80a-cc05-831d",
             "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Fly",
@@ -9207,10 +9231,10 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Infantry",
-            "id": "dece-f80a-cc05-831d",
+            "name": "Character",
+            "id": "30f0-2f4e-55e8-a7de",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Boss Zagstruk",
@@ -9559,16 +9583,16 @@
             "targetId": "e338-111e-d0c6-b687"
           },
           {
-            "name": "Infantry",
-            "id": "a379-ebee-bd0e-dc9b",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Explosives",
             "id": "616b-caa0-c1cf-f296",
             "primary": false,
             "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Infantry",
+            "id": "a379-ebee-bd0e-dc9b",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Mob",
@@ -12612,28 +12636,28 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Fly",
-            "id": "c507-e1a2-b293-0254",
-            "primary": false,
-            "targetId": "c619-2086-bbcf-69c9"
-          },
-          {
             "name": "Speed Freeks",
             "id": "1dd5-dec6-906a-96ce",
             "primary": false,
             "targetId": "39b8-ef96-d094-87ba"
           },
           {
-            "name": "Vehicle",
-            "id": "4487-3a53-c3ec-d33a",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Aircraft",
             "id": "5346-802b-02ad-29a2",
             "primary": false,
             "targetId": "63f1-e6e8-f6f6-a4f0"
+          },
+          {
+            "name": "Fly",
+            "id": "c507-e1a2-b293-0254",
+            "primary": false,
+            "targetId": "c619-2086-bbcf-69c9"
+          },
+          {
+            "name": "Vehicle",
+            "id": "4487-3a53-c3ec-d33a",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Burna-bommer",
@@ -13071,6 +13095,319 @@
         "comment": "Composition: 1 Burna-bommer model\nLoadout: This model is equipped with: 1 Armoured Impact; 1 Dual Big Shoota; 1 Dual Supa Shoota.\nCosts: 1 model = 125 pts\nELIGIBLE_ENH:4f8d-5bb8-7ce4-4fad,4d8d-00bd-7455-4369"
       },
       {
+        "name": "Da Red Gobbo's Squigmobile",
+        "id": "ef8c-7cc3-0c31-604e",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "cd91-2f38-654d-8459",
+            "primary": true,
+            "targetId": "4f3a-f0f7-6647-348d"
+          },
+          {
+            "name": "Mounted",
+            "id": "20f7-3d4a-92ff-4337",
+            "primary": false,
+            "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
+            "name": "Grots",
+            "id": "2eb1-fec3-e0d3-bd59",
+            "primary": false,
+            "targetId": "532d-069c-4a77-a4a5"
+          },
+          {
+            "name": "Character",
+            "id": "2616-a72b-f553-3dc8",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
+            "name": "Explosives",
+            "id": "97bf-c44c-26df-a7fc",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Da Red Gobbo",
+            "id": "b31a-8c27-ec08-dbf5",
+            "primary": false,
+            "targetId": "2e47-88bf-57a8-3dbb"
+          },
+          {
+            "name": "Da Red Gobbo's Squigmobile",
+            "id": "123a-7415-eb81-d6f0",
+            "primary": false,
+            "targetId": "d9f3-49ac-b645-8426"
+          },
+          {
+            "name": "Faction: Orks",
+            "id": "5739-ac62-b837-5753",
+            "primary": false,
+            "targetId": "56cc-5f43-2403-8da0"
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 60
+          },
+          {
+            "name": "Crusade Points",
+            "typeId": "b03b-c239-15a5-da55",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Battle Honours",
+            "typeId": "75bb-ded1-c86d-bdf0",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Experience",
+            "typeId": "a623-fe74-1d33-cddf",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Weapon Modifications",
+            "typeId": "716d-91b7-d55a-1022",
+            "value": 0
+          },
+          {
+            "name": "Blackstone Fragments",
+            "typeId": "ac6b-ced3-9b5e-9a6e",
+            "value": 0
+          },
+          {
+            "name": "Detachment Points",
+            "typeId": "82ae-1066-5107-6ae0",
+            "value": 0
+          },
+          {
+            "name": "Enhancements",
+            "typeId": "f759-1bc4-cb3a-f0d2",
+            "value": 0
+          }
+        ],
+        "constraints": [
+          {
+            "id": "6fab-064f-2caf-8824",
+            "field": "selections",
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "95bb-e0dd-3723-eac7",
+            "childId": "any",
+            "field": "f759-1bc4-cb3a-f0d2",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "message": "An Attached Unit can only take 1 Enhancement.",
+            "scope": "root-entry",
+            "shared": true,
+            "traverseAssociationGroup": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Da Red Gobbo's Squigmobile",
+            "id": "bcf3-8184-3eb0-ab86",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {
+                "name": "M",
+                "$text": "12\"",
+                "typeId": "e703-ecb6-5ce7-aec1"
+              },
+              {
+                "name": "T",
+                "$text": "6",
+                "typeId": "d29d-cf75-fc2d-34a4"
+              },
+              {
+                "name": "Sv",
+                "$text": "4+",
+                "typeId": "450-a17e-9d5e-29da"
+              },
+              {
+                "name": "W",
+                "$text": "4",
+                "typeId": "750a-a2ec-90d3-21fe"
+              },
+              {
+                "name": "LD",
+                "$text": "7+",
+                "typeId": "58d2-b879-49c7-43bc"
+              },
+              {
+                "name": "OC",
+                "$text": "2",
+                "typeId": "bef7-942a-1a23-59f8"
+              },
+              {
+                "name": "InSv",
+                "$text": "5+",
+                "typeId": "55a7-5b54-c60d-11dc"
+              }
+            ]
+          },
+          {
+            "name": "Kustom Grot Blasta",
+            "id": "39e7-d1ec-150a-67f4",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "12\"",
+                "typeId": "9896-9419-16a1-92fc"
+              },
+              {
+                "name": "A",
+                "$text": "D3",
+                "typeId": "3bb-c35f-f54-fb08"
+              },
+              {
+                "name": "BS",
+                "$text": "3+",
+                "typeId": "94d-8a98-cf90-183e"
+              },
+              {
+                "name": "S",
+                "$text": "5",
+                "typeId": "2229-f494-25db-c5d3"
+              },
+              {
+                "name": "AP",
+                "$text": "-1",
+                "typeId": "9ead-8a10-520-de15"
+              },
+              {
+                "name": "D",
+                "$text": "2",
+                "typeId": "a354-c1c8-a745-f9e3"
+              },
+              {
+                "name": "Keywords",
+                "$text": "CLOSE-QUARTERS, LETHAL HITS: non-MONSTER/VEHICLE",
+                "typeId": "7f1b-8591-2fcf-d01c"
+              }
+            ]
+          },
+          {
+            "name": "Sack of Gifts",
+            "id": "419e-b949-a134-7d6a",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "$text": "Melee",
+                "typeId": "914c-b413-91e3-a132"
+              },
+              {
+                "name": "A",
+                "$text": "3",
+                "typeId": "2337-daa1-6682-b110"
+              },
+              {
+                "name": "WS",
+                "$text": "3+",
+                "typeId": "95d1-95f-45b4-11d6"
+              },
+              {
+                "name": "S",
+                "$text": "3",
+                "typeId": "ab33-d393-96ce-ccba"
+              },
+              {
+                "name": "AP",
+                "$text": "0",
+                "typeId": "41a0-1301-112a-e2f2"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "3254-9fe6-d824-513e"
+              },
+              {
+                "name": "Keywords",
+                "$text": "-",
+                "typeId": "893f-9000-ccf7-648e"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise 1",
+            "id": "1ae0-c78d-1314-d6ba",
+            "hidden": false,
+            "targetId": "b68a-5ded-65ac-98c",
+            "type": "rule"
+          },
+          {
+            "name": "Lone Operative",
+            "id": "f58c-cf13-b9bb-9e13",
+            "hidden": false,
+            "targetId": "a8a0-8fe7-898-e0f3",
+            "type": "rule"
+          },
+          {
+            "name": "Scouts 6\"",
+            "id": "c5b2-9c3f-868d-b052",
+            "hidden": false,
+            "targetId": "08fb-4cb5-36fb-d638",
+            "type": "rule"
+          },
+          {
+            "name": "Da Boss",
+            "id": "9405-416f-7b82-7310",
+            "hidden": false,
+            "targetId": "241f-309b-d0f2-4eaa",
+            "type": "rule"
+          },
+          {
+            "name": "Waaagh!",
+            "id": "eaf9-c6c1-d1ce-d9e3",
+            "hidden": false,
+            "targetId": "ca0e-ffc5-c784-af27",
+            "type": "rule"
+          },
+          {
+            "name": "Redistributin' da Gifts",
+            "id": "a5ef-47fe-e432-d43d",
+            "hidden": false,
+            "targetId": "4a56-d6cd-cdb3-d5ed",
+            "type": "rule"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "cbe9-fde1-789c-3b6e",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "8d27-0b27-1c11-d2f6",
+            "type": "selectionEntry"
+          }
+        ],
+        "comment": "Composition: 1 Da Red Gobbo's Squigmobile model\nLoadout: This model is equipped with: 1 Kustom Grot Blasta; 1 Sack of Gifts.\nCosts: 1 model = 60 pts"
+      },
+      {
         "name": "Dakkajet",
         "id": "1ba3-7e30-35a5-3427",
         "hidden": false,
@@ -13084,10 +13421,10 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Aircraft",
-            "id": "94ed-1a49-7a83-ab85",
+            "name": "Speed Freeks",
+            "id": "8645-be9c-9992-f2d3",
             "primary": false,
-            "targetId": "63f1-e6e8-f6f6-a4f0"
+            "targetId": "39b8-ef96-d094-87ba"
           },
           {
             "name": "Fly",
@@ -13096,10 +13433,10 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Speed Freeks",
-            "id": "8645-be9c-9992-f2d3",
+            "name": "Aircraft",
+            "id": "94ed-1a49-7a83-ab85",
             "primary": false,
-            "targetId": "39b8-ef96-d094-87ba"
+            "targetId": "63f1-e6e8-f6f6-a4f0"
           },
           {
             "name": "Dakkajet",
@@ -14741,16 +15078,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Warboss",
-            "id": "6dfa-4d50-5c36-5a56",
-            "primary": false,
-            "targetId": "e177-961e-bfdf-5045"
-          },
-          {
             "name": "Speed Freeks",
             "id": "0946-8cff-3b58-2bf8",
             "primary": false,
             "targetId": "39b8-ef96-d094-87ba"
+          },
+          {
+            "name": "Warboss",
+            "id": "6dfa-4d50-5c36-5a56",
+            "primary": false,
+            "targetId": "e177-961e-bfdf-5045"
           },
           {
             "name": "Mounted",
@@ -15240,10 +15577,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Explosives",
-            "id": "05a2-0ae9-a96a-9713",
+            "name": "Speed Freeks",
+            "id": "26f5-378e-eaec-d0ef",
             "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
+            "targetId": "39b8-ef96-d094-87ba"
           },
           {
             "name": "Fly",
@@ -15252,10 +15589,10 @@
             "targetId": "c619-2086-bbcf-69c9"
           },
           {
-            "name": "Speed Freeks",
-            "id": "26f5-378e-eaec-d0ef",
+            "name": "Explosives",
+            "id": "05a2-0ae9-a96a-9713",
             "primary": false,
-            "targetId": "39b8-ef96-d094-87ba"
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Mounted",
@@ -15949,16 +16286,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "2a84-c933-806d-b50b",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Explosives",
             "id": "ae6d-a206-272d-7ee0",
             "primary": false,
             "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Infantry",
+            "id": "2a84-c933-806d-b50b",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Flash Gitz",
@@ -16528,16 +16865,22 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Towering",
-            "id": "da55-f600-02d0-7d9b",
+            "name": "Titanic",
+            "id": "39f4-38fb-eece-46eb",
             "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
+            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Transport",
             "id": "67aa-1785-740b-7472",
             "primary": false,
             "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Towering",
+            "id": "da55-f600-02d0-7d9b",
+            "primary": false,
+            "targetId": "d666-e2c9-b6cc-5716"
           },
           {
             "name": "Monster",
@@ -16550,12 +16893,6 @@
             "id": "6643-994a-4258-2548",
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Titanic",
-            "id": "39f4-38fb-eece-46eb",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Gargantuan Squiggoth",
@@ -17382,10 +17719,10 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Explosives",
-            "id": "e5f0-e055-06ca-6ad7",
+            "name": "Infantry",
+            "id": "2bec-2c73-f8f7-2987",
             "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Character",
@@ -17394,10 +17731,10 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Infantry",
-            "id": "2bec-2c73-f8f7-2987",
+            "name": "Explosives",
+            "id": "e5f0-e055-06ca-6ad7",
             "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Warboss",
@@ -17784,6 +18121,12 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
+            "name": "Towering",
+            "id": "65be-3a19-9f85-a9b8",
+            "primary": false,
+            "targetId": "d666-e2c9-b6cc-5716"
+          },
+          {
             "name": "Titanic",
             "id": "49ba-fb68-a6e5-e15c",
             "primary": false,
@@ -17794,12 +18137,6 @@
             "id": "a01c-e73e-7fcd-8064",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Towering",
-            "id": "65be-3a19-9f85-a9b8",
-            "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
           },
           {
             "name": "Transport",
@@ -18367,16 +18704,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Infantry",
-            "id": "229a-1dde-74b8-c0f1",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
-          },
-          {
             "name": "Grots",
             "id": "5190-66f6-e4e1-91b4",
             "primary": false,
             "targetId": "532d-069c-4a77-a4a5"
+          },
+          {
+            "name": "Infantry",
+            "id": "229a-1dde-74b8-c0f1",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Gretchin",
@@ -18781,10 +19118,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Grots",
-            "id": "fa5f-3d85-94d9-8e5d",
+            "name": "Frame",
+            "id": "00a5-b003-84c8-e2a2",
             "primary": false,
-            "targetId": "532d-069c-4a77-a4a5"
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Vehicle",
@@ -18793,10 +19130,10 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Frame",
-            "id": "00a5-b003-84c8-e2a2",
+            "name": "Grots",
+            "id": "fa5f-3d85-94d9-8e5d",
             "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
+            "targetId": "532d-069c-4a77-a4a5"
           },
           {
             "name": "Grot Mega-tank",
@@ -20195,16 +20532,16 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Frame",
-            "id": "790a-4bc9-a544-39cc",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Grots",
             "id": "4479-a252-4e01-33ae",
             "primary": false,
             "targetId": "532d-069c-4a77-a4a5"
+          },
+          {
+            "name": "Frame",
+            "id": "790a-4bc9-a544-39cc",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Grot Tanks",
@@ -21548,16 +21885,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Wagon",
-            "id": "d4e6-4f81-ac45-0fb5",
-            "primary": false,
-            "targetId": "a2e7-cc5d-b7d9-94d2"
-          },
-          {
-            "name": "Transport",
-            "id": "3d23-7b0c-e809-7a7d",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
+            "name": "Vehicle",
+            "id": "883e-ef5a-d31c-e5b2",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Frame",
@@ -21566,10 +21897,16 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Vehicle",
-            "id": "883e-ef5a-d31c-e5b2",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Transport",
+            "id": "3d23-7b0c-e809-7a7d",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Wagon",
+            "id": "d4e6-4f81-ac45-0fb5",
+            "primary": false,
+            "targetId": "a2e7-cc5d-b7d9-94d2"
           },
           {
             "name": "Gunwagon",
@@ -22654,16 +22991,16 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Monster",
-            "id": "1933-d5f4-c2e5-0005",
-            "primary": true,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
             "name": "Wagon",
             "id": "4e68-34d4-3fd4-33a2",
             "primary": false,
             "targetId": "a2e7-cc5d-b7d9-94d2"
+          },
+          {
+            "name": "Transport",
+            "id": "ae08-3ba6-461e-81fa",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Beast Snagga",
@@ -22672,10 +23009,10 @@
             "targetId": "1a1f-986a-3f3f-d11a"
           },
           {
-            "name": "Transport",
-            "id": "ae08-3ba6-461e-81fa",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
+            "name": "Monster",
+            "id": "1933-d5f4-c2e5-0005",
+            "primary": true,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Hunta Rig",
@@ -23173,16 +23510,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "9e6a-56eb-5f93-6e6b",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
             "name": "Infantry",
             "id": "584d-637f-505b-f009",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Character",
+            "id": "9e6a-56eb-5f93-6e6b",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Kaptin Badrukk",
@@ -23599,10 +23936,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Transport",
-            "id": "41c1-4589-6671-cfe4",
+            "name": "Psyker",
+            "id": "3f99-c4ff-6099-fe6c",
             "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
+            "targetId": "13bf-2bee-3ae0-b414"
           },
           {
             "name": "Wagon",
@@ -23623,10 +23960,10 @@
             "targetId": "1a1f-986a-3f3f-d11a"
           },
           {
-            "name": "Psyker",
-            "id": "3f99-c4ff-6099-fe6c",
+            "name": "Transport",
+            "id": "41c1-4589-6671-cfe4",
             "primary": false,
-            "targetId": "13bf-2bee-3ae0-b414"
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Kill Rig",
@@ -24183,28 +24520,28 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Frame",
-            "id": "bcc1-5dd8-29cc-7d3c",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
-            "name": "Transport",
-            "id": "c894-3d2d-62f3-9fc3",
-            "primary": false,
-            "targetId": "75e8-57c4-40e3-1817"
-          },
-          {
             "name": "Wagon",
             "id": "5437-9e39-b135-16d0",
             "primary": false,
             "targetId": "a2e7-cc5d-b7d9-94d2"
           },
           {
+            "name": "Frame",
+            "id": "bcc1-5dd8-29cc-7d3c",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
             "name": "Vehicle",
             "id": "98fb-465e-28f5-a658",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Transport",
+            "id": "c894-3d2d-62f3-9fc3",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
           },
           {
             "name": "Kill Tank",
@@ -25755,6 +26092,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Grots",
+            "id": "a558-5e58-928c-ca66",
+            "primary": false,
+            "targetId": "532d-069c-4a77-a4a5"
+          },
+          {
             "name": "Walker",
             "id": "4cbc-af3b-c8f4-852e",
             "primary": false,
@@ -25765,12 +26108,6 @@
             "id": "9ebc-8ef9-dcab-9830",
             "primary": true,
             "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Grots",
-            "id": "a558-5e58-928c-ca66",
-            "primary": false,
-            "targetId": "532d-069c-4a77-a4a5"
           },
           {
             "name": "Killa Kans",
@@ -26292,16 +26629,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Explosives",
-            "id": "583d-4f84-6314-7a21",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
             "name": "Infantry",
             "id": "4eb2-f597-c2d5-d7da",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Explosives",
+            "id": "583d-4f84-6314-7a21",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Smoke",
@@ -27411,16 +27748,16 @@
             "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Frame",
-            "id": "f198-ce78-f99e-59d4",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Wagon",
             "id": "b3cb-2e27-bce9-e5aa",
             "primary": false,
             "targetId": "a2e7-cc5d-b7d9-94d2"
+          },
+          {
+            "name": "Frame",
+            "id": "f198-ce78-f99e-59d4",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Lifta Wagon",
@@ -29172,12 +29509,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "05a7-aa0f-5615-c0e1",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
             "name": "Infantry",
             "id": "fe13-d9c3-1cb7-aac2",
             "primary": false,
@@ -29188,6 +29519,12 @@
             "id": "c9e1-2aef-62f4-cb51",
             "primary": false,
             "targetId": "1a28-e965-3c73-07c8"
+          },
+          {
+            "name": "Character",
+            "id": "05a7-aa0f-5615-c0e1",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Mad Dok Grotsnik",
@@ -29477,6 +29814,15 @@
                 "type": "or",
                 "conditions": [
                   {
+                    "childId": "aa00-f442-046f-6f49",
+                    "childName": "Lootas",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "deab-a067-0261-59a6",
                     "childName": "Nobz",
                     "field": "selections",
@@ -29495,8 +29841,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "aa00-f442-046f-6f49",
-                    "childName": "Lootas",
+                    "childId": "7ebd-58b9-2aed-48b1",
+                    "childName": "Tankbustas",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -29506,15 +29852,6 @@
                   {
                     "childId": "3289-3cd9-6f9c-b333",
                     "childName": "Burna Boyz",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "7ebd-58b9-2aed-48b1",
-                    "childName": "Tankbustas",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -29603,10 +29940,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Mega Armour",
-            "id": "26a0-35be-130b-198a",
-            "primary": false,
-            "targetId": "56cc-5b79-3e65-af98"
+            "name": "Infantry",
+            "id": "b47f-cd68-ecd9-f691",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Explosives",
@@ -29615,10 +29952,10 @@
             "targetId": "e33d-891d-33aa-e9bf"
           },
           {
-            "name": "Infantry",
-            "id": "b47f-cd68-ecd9-f691",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
+            "name": "Mega Armour",
+            "id": "26a0-35be-130b-198a",
+            "primary": false,
+            "targetId": "56cc-5b79-3e65-af98"
           },
           {
             "name": "Meganobz",
@@ -30595,16 +30932,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
-            "name": "Explosives",
-            "id": "1ec6-da1e-ad95-edd6",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
             "name": "Infantry",
             "id": "cb2a-27b9-e88a-9113",
             "primary": false,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Explosives",
+            "id": "1ec6-da1e-ad95-edd6",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Support",
@@ -30856,8 +31193,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "2777-828a-191e-ab3c",
-                    "childName": "Flash Gitz",
+                    "childId": "0e1c-698b-ff0d-deb2",
+                    "childName": "Mek Gunz",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -30867,6 +31204,15 @@
                   {
                     "childId": "deab-a067-0261-59a6",
                     "childName": "Nobz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "aa00-f442-046f-6f49",
+                    "childName": "Lootas",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -30892,17 +31238,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "aa00-f442-046f-6f49",
-                    "childName": "Lootas",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "0e1c-698b-ff0d-deb2",
-                    "childName": "Mek Gunz",
+                    "childId": "2777-828a-191e-ab3c",
+                    "childName": "Flash Gitz",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -30993,10 +31330,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "c2a2-37dc-192f-98fe",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Grots",
+            "id": "2598-23f2-6619-d466",
+            "primary": false,
+            "targetId": "532d-069c-4a77-a4a5"
           },
           {
             "name": "Frame",
@@ -31005,10 +31342,10 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Grots",
-            "id": "2598-23f2-6619-d466",
-            "primary": false,
-            "targetId": "532d-069c-4a77-a4a5"
+            "name": "Vehicle",
+            "id": "c2a2-37dc-192f-98fe",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Mek Gunz",
@@ -31791,16 +32128,16 @@
             "targetId": "19d7-9c74-2140-5851"
           },
           {
-            "name": "Frame",
-            "id": "9132-bebf-beab-dd63",
-            "primary": false,
-            "targetId": "b927-8eeb-7cc3-8dec"
-          },
-          {
             "name": "Vehicle",
             "id": "d005-5ba4-9f73-0ac2",
             "primary": false,
             "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Frame",
+            "id": "9132-bebf-beab-dd63",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
             "name": "Mekboy Workshop",
@@ -32054,6 +32391,18 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Vehicle",
+            "id": "7a39-f80d-6472-3406",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Titanic",
+            "id": "7a84-472c-43dc-0dec",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
+          },
+          {
             "name": "Towering",
             "id": "97fc-e5f8-b96e-b82a",
             "primary": false,
@@ -32070,18 +32419,6 @@
             "id": "e68d-de03-5437-d21c",
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Vehicle",
-            "id": "7a39-f80d-6472-3406",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
-            "name": "Titanic",
-            "id": "7a84-472c-43dc-0dec",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Morkanaut",
@@ -32605,12 +32942,6 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Monster",
-            "id": "6967-a2d5-6e1c-abb2",
-            "primary": false,
-            "targetId": "9693-cf84-fe69-37a9"
-          },
-          {
             "name": "Character",
             "id": "0624-4504-bedf-e8fa",
             "primary": false,
@@ -32621,6 +32952,12 @@
             "id": "0d30-e044-4453-1c38",
             "primary": false,
             "targetId": "1a1f-986a-3f3f-d11a"
+          },
+          {
+            "name": "Monster",
+            "id": "6967-a2d5-6e1c-abb2",
+            "primary": false,
+            "targetId": "9693-cf84-fe69-37a9"
           },
           {
             "name": "Mozrog Skragbad",
@@ -32987,6 +33324,18 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
+            "name": "Infantry",
+            "id": "aa77-d969-01a0-99c0",
+            "primary": false,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Character",
+            "id": "1471-18c8-e2c0-ed82",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Mega Armour",
             "id": "8a78-4775-258e-399a",
             "primary": false,
@@ -32997,18 +33346,6 @@
             "id": "38c3-388d-32a3-a21b",
             "primary": false,
             "targetId": "e177-961e-bfdf-5045"
-          },
-          {
-            "name": "Character",
-            "id": "1471-18c8-e2c0-ed82",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
-            "name": "Infantry",
-            "id": "aa77-d969-01a0-99c0",
-            "primary": false,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Nazdreg",
@@ -33471,16 +33808,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Explosives",
-            "id": "c804-1d62-09a8-3bbe",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
             "name": "Infantry",
             "id": "5a31-638f-efa4-9bdc",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Explosives",
+            "id": "c804-1d62-09a8-3bbe",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Nobz",
@@ -35145,6 +35482,33 @@
                 "type": "or",
                 "conditions": [
                   {
+                    "childId": "5358-e6f9-9609-792e",
+                    "childName": "Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "aa00-f442-046f-6f49",
+                    "childName": "Lootas",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "3289-3cd9-6f9c-b333",
+                    "childName": "Burna Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "2777-828a-191e-ab3c",
                     "childName": "Flash Gitz",
                     "field": "selections",
@@ -35163,17 +35527,8 @@
                     "value": 1
                   },
                   {
-                    "childId": "3289-3cd9-6f9c-b333",
-                    "childName": "Burna Boyz",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "aa00-f442-046f-6f49",
-                    "childName": "Lootas",
+                    "childId": "deab-a067-0261-59a6",
+                    "childName": "Nobz",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -35183,24 +35538,6 @@
                   {
                     "childId": "9631-d2af-a057-edab",
                     "childName": "Breaka Boyz",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "5358-e6f9-9609-792e",
-                    "childName": "Boyz",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "deab-a067-0261-59a6",
-                    "childName": "Nobz",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -35291,6 +35628,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Vehicle",
+            "id": "40ba-b5a5-749a-9f24",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
             "name": "Explosives",
             "id": "5e8c-051d-04d9-0c02",
             "primary": false,
@@ -35301,12 +35644,6 @@
             "id": "5c72-db5f-7a3c-d46b",
             "primary": false,
             "targetId": "39b8-ef96-d094-87ba"
-          },
-          {
-            "name": "Vehicle",
-            "id": "40ba-b5a5-749a-9f24",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Rukkatrukk Squigbuggies",
@@ -36101,10 +36438,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Mobile",
-            "id": "8e20-03a4-1181-1215",
+            "name": "Beast Snagga",
+            "id": "c579-d07d-47f8-cfd1",
             "primary": false,
-            "targetId": "355c-0ee6-3cde-6c71"
+            "targetId": "1a1f-986a-3f3f-d11a"
           },
           {
             "name": "Explosives",
@@ -36113,10 +36450,10 @@
             "targetId": "e33d-891d-33aa-e9bf"
           },
           {
-            "name": "Beast Snagga",
-            "id": "c579-d07d-47f8-cfd1",
+            "name": "Mobile",
+            "id": "8e20-03a4-1181-1215",
             "primary": false,
-            "targetId": "1a1f-986a-3f3f-d11a"
+            "targetId": "355c-0ee6-3cde-6c71"
           },
           {
             "name": "Mounted",
@@ -36776,10 +37113,10 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "d3ad-d7e8-4efe-ac28",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Titanic",
+            "id": "dab2-7488-6bc9-9907",
+            "primary": false,
+            "targetId": "5929-ad51-d006-e008"
           },
           {
             "name": "Frame",
@@ -36788,16 +37125,16 @@
             "targetId": "b927-8eeb-7cc3-8dec"
           },
           {
-            "name": "Titanic",
-            "id": "dab2-7488-6bc9-9907",
-            "primary": false,
-            "targetId": "5929-ad51-d006-e008"
+            "name": "Vehicle",
+            "id": "d3ad-d7e8-4efe-ac28",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
-            "name": "Towering",
-            "id": "ae00-cd3d-ed84-4b1d",
+            "name": "Walker",
+            "id": "b080-2e7f-94ff-2e8f",
             "primary": false,
-            "targetId": "d666-e2c9-b6cc-5716"
+            "targetId": "6dda-e157-334d-e93a"
           },
           {
             "name": "Transport",
@@ -36806,10 +37143,10 @@
             "targetId": "75e8-57c4-40e3-1817"
           },
           {
-            "name": "Walker",
-            "id": "b080-2e7f-94ff-2e8f",
+            "name": "Towering",
+            "id": "ae00-cd3d-ed84-4b1d",
             "primary": false,
-            "targetId": "6dda-e157-334d-e93a"
+            "targetId": "d666-e2c9-b6cc-5716"
           },
           {
             "name": "Stompa",
@@ -37327,6 +37664,12 @@
         "type": "unit",
         "categoryLinks": [
           {
+            "name": "Infantry",
+            "id": "0df3-f90e-3710-c8d1",
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
             "name": "Fly",
             "id": "255f-6f50-fe34-8a29",
             "primary": false,
@@ -37337,12 +37680,6 @@
             "id": "5705-feea-ef56-daa4",
             "primary": false,
             "targetId": "dda2-bb0a-215e-ad9c"
-          },
-          {
-            "name": "Infantry",
-            "id": "0df3-f90e-3710-c8d1",
-            "primary": true,
-            "targetId": "cf47-a0d7-7207-29dc"
           },
           {
             "name": "Explosives",
@@ -38022,16 +38359,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Explosives",
-            "id": "5701-4236-0f66-5811",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
             "name": "Infantry",
             "id": "4186-d09a-6d3d-ac35",
             "primary": true,
             "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Explosives",
+            "id": "5701-4236-0f66-5811",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Tankbustas",
@@ -39674,16 +40011,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Speed Freeks",
-            "id": "c13d-15cd-e7bc-ce9d",
-            "primary": false,
-            "targetId": "39b8-ef96-d094-87ba"
-          },
-          {
             "name": "Explosives",
             "id": "c49b-c9b6-1f22-7269",
             "primary": false,
             "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Speed Freeks",
+            "id": "c13d-15cd-e7bc-ce9d",
+            "primary": false,
+            "targetId": "39b8-ef96-d094-87ba"
           },
           {
             "name": "Mounted",
@@ -40275,16 +40612,16 @@
             "targetId": "cf47-a0d7-7207-29dc"
           },
           {
-            "name": "Explosives",
-            "id": "1da7-6c19-4b59-1cda",
-            "primary": false,
-            "targetId": "e33d-891d-33aa-e9bf"
-          },
-          {
             "name": "Warboss",
             "id": "816b-dbb8-599f-4983",
             "primary": false,
             "targetId": "e177-961e-bfdf-5045"
+          },
+          {
+            "name": "Explosives",
+            "id": "1da7-6c19-4b59-1cda",
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
           },
           {
             "name": "Faction: Orks",
@@ -40436,6 +40773,15 @@
                 "type": "or",
                 "conditions": [
                   {
+                    "childId": "5358-e6f9-9609-792e",
+                    "childName": "Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "deab-a067-0261-59a6",
                     "childName": "Nobz",
                     "field": "selections",
@@ -40447,15 +40793,6 @@
                   {
                     "childId": "9631-d2af-a057-edab",
                     "childName": "Breaka Boyz",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "5358-e6f9-9609-792e",
-                    "childName": "Boyz",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -42254,10 +42591,10 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "b385-dc50-22e4-4004",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
+            "name": "Speed Freeks",
+            "id": "4de2-2bc5-14d1-6cb2",
+            "primary": false,
+            "targetId": "39b8-ef96-d094-87ba"
           },
           {
             "name": "Explosives",
@@ -42266,10 +42603,10 @@
             "targetId": "e33d-891d-33aa-e9bf"
           },
           {
-            "name": "Speed Freeks",
-            "id": "4de2-2bc5-14d1-6cb2",
-            "primary": false,
-            "targetId": "39b8-ef96-d094-87ba"
+            "name": "Vehicle",
+            "id": "b385-dc50-22e4-4004",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Warbuggies",
@@ -42910,16 +43247,16 @@
         "type": "unit",
         "categoryLinks": [
           {
-            "name": "Speed Freeks",
-            "id": "6471-fb43-b5d3-0eec",
-            "primary": false,
-            "targetId": "39b8-ef96-d094-87ba"
-          },
-          {
             "name": "Mounted",
             "id": "7c4d-f9f4-6f18-90e7",
             "primary": true,
             "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
+            "name": "Speed Freeks",
+            "id": "6471-fb43-b5d3-0eec",
+            "primary": false,
+            "targetId": "39b8-ef96-d094-87ba"
           },
           {
             "name": "Wartrakks",
@@ -43368,12 +43705,6 @@
         "type": "model",
         "categoryLinks": [
           {
-            "name": "Vehicle",
-            "id": "bd00-3352-cfd9-f33c",
-            "primary": true,
-            "targetId": "dbd4-63-af05-998"
-          },
-          {
             "name": "Aircraft",
             "id": "575c-f0b6-7165-634f",
             "primary": false,
@@ -43396,6 +43727,12 @@
             "id": "9e88-2a43-f2cc-d7e1",
             "primary": false,
             "targetId": "39b8-ef96-d094-87ba"
+          },
+          {
+            "name": "Vehicle",
+            "id": "bd00-3352-cfd9-f33c",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Wazbom Blastajet",
@@ -44141,10 +44478,10 @@
             "targetId": "14a0-40c9-2748-ae6e"
           },
           {
-            "name": "Smoke",
-            "id": "6e38-d78c-3597-0163",
+            "name": "Vehicle",
+            "id": "0f9d-f633-5097-0be8",
             "primary": false,
-            "targetId": "6df-937-16bc-8c1a"
+            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Character",
@@ -44153,16 +44490,16 @@
             "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
+            "name": "Smoke",
+            "id": "6e38-d78c-3597-0163",
+            "primary": false,
+            "targetId": "6df-937-16bc-8c1a"
+          },
+          {
             "name": "Speed Freeks",
             "id": "ddaa-5c60-7ee7-1790",
             "primary": false,
             "targetId": "39b8-ef96-d094-87ba"
-          },
-          {
-            "name": "Vehicle",
-            "id": "0f9d-f633-5097-0be8",
-            "primary": false,
-            "targetId": "dbd4-63-af05-998"
           },
           {
             "name": "Wazdakka Gutsmek",
@@ -45018,16 +45355,16 @@
             "targetId": "4f3a-f0f7-6647-348d"
           },
           {
-            "name": "Character",
-            "id": "9b6f-83ee-7723-a7ec",
-            "primary": false,
-            "targetId": "9cfd-1c32-585f-7d5c"
-          },
-          {
             "name": "Runtherd",
             "id": "45a2-f727-4d92-e8e4",
             "primary": false,
             "targetId": "11dc-7e74-de05-f668"
+          },
+          {
+            "name": "Character",
+            "id": "9b6f-83ee-7723-a7ec",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Infantry",

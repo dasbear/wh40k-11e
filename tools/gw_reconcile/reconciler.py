@@ -36,6 +36,7 @@ from .matcher import (
 from .overlay import (
     OverlayOutcome,
     apply_overlay_entry,
+    load_gs_categories,
     load_overlay,
     validate_overlay_targets,
 )
@@ -502,6 +503,7 @@ def run_reconcile(
             dirty_files.add(fn)
 
     # 6. Apply overlay entries AFTER the GW pass.
+    gs_categories = load_gs_categories(catalogue_dir) if overlay_entries else {}
     for ov in overlay_entries:
         frep = faction_reports_by_cat.get(ov.catalogue)
         if frep is None:
@@ -510,7 +512,9 @@ def run_reconcile(
             faction_reports_by_cat[ov.catalogue] = frep
             report.factions.append(frep)
 
-        outcome, changed = apply_overlay_entry(ov, loaded_catalogues[ov.catalogue])
+        outcome, changed = apply_overlay_entry(
+            ov, loaded_catalogues[ov.catalogue], gs_categories=gs_categories
+        )
         if outcome.status == "applied":
             frep.overlay_applied.append(outcome)
         elif outcome.status == "noop":

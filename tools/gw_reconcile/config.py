@@ -21,6 +21,8 @@ PTS_COST_TYPE_ID = "51b2-306e-1021-d207"
 DP_COST_TYPE_ID = "82ae-1066-5107-6ae0"
 THREE_DP_CATEGORY_NAME = "3DP Detachment"
 THREE_DP_CATEGORY_ID = "7d80-2de5-816e-9d2b"
+ABILITIES_PROFILE_TYPE_ID = "9cc3-6d83-4dd3-9b64"
+ABILITIES_DESCRIPTION_CHAR_ID = "9b8f-694b-e5e-b573"
 
 # Root JSON files that are not faction catalogues
 NON_CATALOGUE_JSON_FILES: frozenset[str] = frozenset(

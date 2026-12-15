@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": true,
-    "revision": 14,
+    "revision": 15,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -6411,7 +6411,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "twin-linked",
+                "$text": "twin-linked, ignores cover",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -7251,7 +7251,7 @@
             "characteristics": [
               {
                 "name": "Range",
-                "$text": "48\"",
+                "$text": "36\"",
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
@@ -7295,7 +7295,7 @@
             "characteristics": [
               {
                 "name": "Range",
-                "$text": "48\"",
+                "$text": "36\"",
                 "typeId": "9896-9419-16a1-92fc"
               },
               {
@@ -22045,7 +22045,7 @@
           },
           {
             "name": "Omnissian axe",
-            "id": "3216-a649-ab38-4b6f",
+            "id": "15d4-ac49-9f6c-949a",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -22361,7 +22361,7 @@
                     "profiles": [
                       {
                         "name": "Phosphor serpenta",
-                        "id": "57bd-7790-718c-76d6",
+                        "id": "3fa1-5330-3163-1a23",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -22483,7 +22483,7 @@
                     "profiles": [
                       {
                         "name": "Volkite blaster",
-                        "id": "9d95-f7eb-684f-3544",
+                        "id": "1f8e-387a-c7ba-0acf",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -22577,52 +22577,8 @@
                     ],
                     "profiles": [
                       {
-                        "name": "Eradication ray - focused",
-                        "id": "7ccf-9996-1878-cf67",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {
-                            "name": "Range",
-                            "$text": "12\"",
-                            "typeId": "9896-9419-16a1-92fc"
-                          },
-                          {
-                            "name": "A",
-                            "$text": "D3",
-                            "typeId": "3bb-c35f-f54-fb08"
-                          },
-                          {
-                            "name": "BS",
-                            "$text": "3+",
-                            "typeId": "94d-8a98-cf90-183e"
-                          },
-                          {
-                            "name": "S",
-                            "$text": "6",
-                            "typeId": "2229-f494-25db-c5d3"
-                          },
-                          {
-                            "name": "AP",
-                            "$text": "-2",
-                            "typeId": "9ead-8a10-520-de15"
-                          },
-                          {
-                            "name": "D",
-                            "$text": "2",
-                            "typeId": "a354-c1c8-a745-f9e3"
-                          },
-                          {
-                            "name": "Keywords",
-                            "$text": "-",
-                            "typeId": "7f1b-8591-2fcf-d01c"
-                          }
-                        ]
-                      },
-                      {
                         "name": "Eradication ray - dissipated",
-                        "id": "b0a5-d7b4-4131-023a",
+                        "id": "5229-a0c2-a400-5394",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -22655,6 +22611,50 @@
                           {
                             "name": "D",
                             "$text": "1",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "-",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Eradication ray - focused",
+                        "id": "140b-e088-7547-2b95",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "12\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "D3",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "6",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "2",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {

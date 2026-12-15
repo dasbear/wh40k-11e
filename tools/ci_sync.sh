@@ -38,6 +38,12 @@ echo "==> Verifying schema validation and manifest after GW reconciliation..."
 python3 -m tools.wahapedia_sync validate
 python3 -m tools.wahapedia_sync manifest --check
 
+echo "==> Running Phase 2 errata drift checker (report-only)..."
+python3 -m tools.errata_check run \
+  --report-dir "$REPORT_DIR" \
+  --reconcile-report "$REPORT_DIR/gw-reconcile-report.json" || \
+  echo "WARNING: errata_check exited non-zero; continuing (report-only in v1)."
+
 if git diff --quiet && [ -z "$(git status --porcelain -- '*.json' .wahapedia-state.json)" ]; then
   echo "==> No catalogue or manifest changes detected. Nothing to commit."
   exit 0

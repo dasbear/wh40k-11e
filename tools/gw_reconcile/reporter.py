@@ -149,7 +149,7 @@ def render_markdown_report(report: ReconcileReport) -> str:
             lines.append("**Overlay Applied:**")
             for ov in f.overlay_applied:
                 lines.append(
-                    f"- `{ov.entry}` / `{ov.field}`: {ov.detail} "
+                    f"- [{ov.kind}] `{ov.entry}` / `{ov.field}`: {ov.detail} "
                     f"*(source: {ov.source}, {ov.date})*"
                 )
             lines.append("")
@@ -157,16 +157,22 @@ def render_markdown_report(report: ReconcileReport) -> str:
         if f.overlay_noops:
             lines.append("**Overlay No-ops (Retirement Candidates):**")
             for ov in f.overlay_noops:
-                lines.append(
-                    f"- `{ov.entry}` / `{ov.field}` == `{ov.new_value}` — {ov.detail} "
-                    f"*(source: {ov.source}, {ov.date})*"
-                )
+                if ov.kind == "field-set" and ov.new_value is not None:
+                    lines.append(
+                        f"- [{ov.kind}] `{ov.entry}` / `{ov.field}` == `{ov.new_value}` — {ov.detail} "
+                        f"*(source: {ov.source}, {ov.date})*"
+                    )
+                else:
+                    lines.append(
+                        f"- [{ov.kind}] `{ov.entry}` / `{ov.field}` — {ov.detail} "
+                        f"*(source: {ov.source}, {ov.date})*"
+                    )
             lines.append("")
 
         if f.overlay_errors:
             lines.append("**Overlay Errors:**")
             for ov in f.overlay_errors:
-                lines.append(f"- `{ov.entry}` / `{ov.field}`: {ov.detail}")
+                lines.append(f"- [{ov.kind}] `{ov.entry}` / `{ov.field}`: {ov.detail}")
             lines.append("")
 
         if f.ambiguous_matches:

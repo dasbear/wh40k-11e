@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "faction": "space-marines",
+  "assertions": [
+    {
+      "id": "sm-01-aggressor-auto-boltstorm-keywords",
+      "catalogue": "Imperium - Space Marines.json",
+      "target": "Aggressor Squad",
+      "check": "profile-field-equals",
+      "profileType": "Ranged Weapons",
+      "profileName": "Auto Boltstorm Gauntlets",
+      "field": "Keywords",
+      "expected": "Twin-linked",
+      "source": "GW 40k-rules Space Marines updates page",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-02-chaplain-bike-twin-bolt-rifle-assault",
+      "catalogue": "Imperium - Space Marines.json",
+      "target": "Chaplain on Bike",
+      "check": "profile-field-equals",
+      "profileType": "Ranged Weapons",
+      "profileName": "Twin Bolt Rifle",
+      "field": "Keywords",
+      "expected": "Assault, Twin-linked, Rapid Fire 2",
+      "source": "GW 40k-rules Space Marines updates page",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-03-tigurius-imperium",
+      "catalogue": "Imperium - Ultramarines.json",
+      "target": "Chief Librarian Tigurius",
+      "check": "category-present",
+      "expected": "Imperium",
+      "source": "GW 40k-rules Space Marines updates page",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-05-kaius-konorius-imperium",
+      "catalogue": "Imperium - Ultramarines.json",
+      "target": "Kaius Konorius",
+      "check": "category-present",
+      "expected": "Imperium",
+      "source": "GW 40k-rules Space Marines updates page",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-06-land-raider-crusader-multimelta-d",
+      "catalogue": "Imperium - Space Marines.json",
+      "target": "Land Raider Crusader",
+      "check": "profile-field-equals",
+      "profileType": "Ranged Weapons",
+      "profileName": "Multi-melta",
+      "field": "D",
+      "expected": "D3+2",
+      "source": "GW 40k-rules Space Marines updates page",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-07-outrider-twin-bolt-rifle-bs3",
+      "catalogue": "Imperium - Space Marines.json",
+      "target": "Outrider Squad",
+      "check": "profile-field-equals",
+      "profileType": "Ranged Weapons",
+      "profileName": "Twin Bolt Rifle",
+      "field": "BS",
+      "expected": "3+",
+      "source": "GW 40k-rules Space Marines updates page",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-09-titus-righteous-fury",
+      "catalogue": "Imperium - Ultramarines.json",
+      "target": "Captain Titus",
+      "check": "ability-text-contains",
+      "ability": "Righteous Fury",
+      "expected": "2D3",
+      "source": "GW 40k-rules Space Marines updates page",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-10-feirros-iron-father",
+      "catalogue": "Imperium - Iron Hands.json",
+      "target": "Iron Father Feirros",
+      "check": "ability-text-contains",
+      "ability": "Iron Father",
+      "expected": "Lone Operative",
+      "source": "GW 40k-rules Space Marines updates page",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-11a-shrike-character",
+      "catalogue": "Imperium - Raven Guard.json",
+      "target": "Kayvaan Shrike",
+      "check": "category-present",
+      "expected": "Character",
+      "source": "GW 40k-rules Space Marines updates page",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-11b-shrike-epic-hero",
+      "catalogue": "Imperium - Raven Guard.json",
+      "target": "Kayvaan Shrike",
+      "check": "category-present",
+      "expected": "Epic Hero",
+      "source": "GW 40k-rules Space Marines updates page",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-12-techmarine-lone-operative",
+      "catalogue": "Imperium - Space Marines.json",
+      "target": "Techmarine",
+      "check": "ability-text-contains",
+      "ability": "Techmarine",
+      "expected": "Lone Operative",
+      "source": "GW 40k-rules Space Marines updates page",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-13-librarian-terminator-character",
+      "catalogue": "Imperium - Space Marines.json",
+      "target": "Librarian in Terminator Armour",
+      "check": "category-present",
+      "expected": "Character",
+      "source": "GW 40k-rules Space Marines updates page",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-14-guilliman-pts",
+      "catalogue": "Imperium - Ultramarines.json",
+      "target": "Roboute Guilliman",
+      "check": "points-equals",
+      "expected": 430,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-15-calgar-pts",
+      "catalogue": "Imperium - Ultramarines.json",
+      "target": "Marneus Calgar",
+      "check": "points-equals",
+      "expected": 200,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-16-sicarius-pts",
+      "catalogue": "Imperium - Ultramarines.json",
+      "target": "Cato Sicarius",
+      "check": "points-equals",
+      "expected": 115,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-17-titus-pts",
+      "catalogue": "Imperium - Ultramarines.json",
+      "target": "Captain Titus",
+      "check": "points-equals",
+      "expected": 115,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-18-kaius-pts",
+      "catalogue": "Imperium - Ultramarines.json",
+      "target": "Kaius Konorius",
+      "check": "points-equals",
+      "expected": 100,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-19-tigurius-pts",
+      "catalogue": "Imperium - Ultramarines.json",
+      "target": "Chief Librarian Tigurius",
+      "check": "points-equals",
+      "expected": 115,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-20a-victrix-3-pts",
+      "catalogue": "Imperium - Ultramarines.json",
+      "target": "Victrix Honour Guard",
+      "check": "points-equals",
+      "band": 3,
+      "expected": 120,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-20b-victrix-6-pts",
+      "catalogue": "Imperium - Ultramarines.json",
+      "target": "Victrix Honour Guard",
+      "check": "points-equals",
+      "band": 6,
+      "expected": 250,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-21-wardens-ultramar-pts",
+      "catalogue": "Imperium - Ultramarines.json",
+      "target": "Wardens of Ultramar",
+      "check": "points-equals",
+      "expected": 135,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-22-lysander-pts",
+      "catalogue": "Imperium - Imperial Fists.json",
+      "target": "Darnath Lysander",
+      "check": "points-equals",
+      "expected": 160,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-23-tor-garadon-pts",
+      "catalogue": "Imperium - Imperial Fists.json",
+      "target": "Tor Garadon",
+      "check": "points-equals",
+      "expected": 90,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-24-feirros-pts",
+      "catalogue": "Imperium - Iron Hands.json",
+      "target": "Iron Father Feirros",
+      "check": "points-equals",
+      "expected": 105,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-25-caanok-var-pts",
+      "catalogue": "Imperium - Iron Hands.json",
+      "target": "Caanok Var",
+      "check": "points-equals",
+      "expected": 110,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-26-shrike-pts",
+      "catalogue": "Imperium - Raven Guard.json",
+      "target": "Kayvaan Shrike",
+      "check": "points-equals",
+      "expected": 95,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-27-aethon-shaan-pts",
+      "catalogue": "Imperium - Raven Guard.json",
+      "target": "Aethon Shaan",
+      "check": "points-equals",
+      "expected": 105,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-28-adrax-pts",
+      "catalogue": "Imperium - Salamanders.json",
+      "target": "Adrax Agatone",
+      "check": "points-equals",
+      "expected": 90,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-29-vulkan-pts",
+      "catalogue": "Imperium - Salamanders.json",
+      "target": "Vulkan He'stan",
+      "check": "points-equals",
+      "expected": 105,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-30-korsarro-pts",
+      "catalogue": "Imperium - White Scars.json",
+      "target": "Kor'sarro Khan",
+      "check": "points-equals",
+      "expected": 80,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-31-suboden-pts",
+      "catalogue": "Imperium - White Scars.json",
+      "target": "Suboden Khan",
+      "check": "points-equals",
+      "expected": 105,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-37a-chaplain-bike-leader-list",
+      "catalogue": "Imperium - Space Marines.json",
+      "target": "Chaplain on Bike",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": ["Outrider Squad", "Ravenwing Black Knights"],
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-38a-lysander-leader-list",
+      "catalogue": "Imperium - Imperial Fists.json",
+      "target": "Darnath Lysander",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": ["Terminator Assault Squad", "Terminator Squad"],
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-38b-shrike-leader-list",
+      "catalogue": "Imperium - Raven Guard.json",
+      "target": "Kayvaan Shrike",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": ["Assault Intercessors with Jump Packs", "Vanguard Veteran Squad with Jump Packs"],
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-38c-suboden-leader-list",
+      "catalogue": "Imperium - White Scars.json",
+      "target": "Suboden Khan",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": ["Outrider Squad"],
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-39a-guilliman-no-leader-list",
+      "catalogue": "Imperium - Ultramarines.json",
+      "target": "Roboute Guilliman",
+      "check": "leader-list-equals",
+      "expected": [],
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-39b-aethon-shaan-no-leader-list",
+      "catalogue": "Imperium - Raven Guard.json",
+      "target": "Aethon Shaan",
+      "check": "leader-list-equals",
+      "expected": [],
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-40a-guilliman-no-enhancements",
+      "catalogue": "Imperium - Ultramarines.json",
+      "target": "Roboute Guilliman",
+      "check": "enhancement-eligible-count",
+      "expected": 0,
+      "source": "Space Marines sweep (Epic Hero enhancement block)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "sm-40b-shrike-no-enhancements",
+      "catalogue": "Imperium - Raven Guard.json",
+      "target": "Kayvaan Shrike",
+      "check": "enhancement-eligible-count",
+      "expected": 0,
+      "source": "Space Marines sweep (Epic Hero enhancement block)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "sm-41-black-spear-mission-tactics",
+      "catalogue": "Imperium - Space Marines.json",
+      "target": "Black Spear Task Force",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Mission Tactics",
+      "expected": "DEATHWATCH ALLIES",
+      "source": "Overlay approved Dec 14, 2026 (Black Spear Task Force Mission Tactics)",
+      "date": "2026-12-14",
+      "note": "Overlay-fixed: Mission Tactics attached to Black Spear Task Force"
+    },
+    {
+      "id": "sm-43-gladius-dp",
+      "catalogue": "Imperium - Space Marines.json",
+      "target": "Gladius Task Force",
+      "targetType": "detachment",
+      "check": "points-equals",
+      "field": "Detachment Points",
+      "expected": 3,
+      "source": "Space Marines sweep (Gladius Task Force DP)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "sm-pts-terminator-squad-5",
+      "catalogue": "Imperium - Space Marines.json",
+      "target": "Terminator Squad",
+      "check": "points-equals",
+      "band": 5,
+      "expected": 190,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-pts-terminator-squad-10",
+      "catalogue": "Imperium - Space Marines.json",
+      "target": "Terminator Squad",
+      "check": "points-equals",
+      "band": 10,
+      "expected": 400,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-pts-land-raider-crusader",
+      "catalogue": "Imperium - Space Marines.json",
+      "target": "Land Raider Crusader",
+      "check": "points-equals",
+      "expected": 220,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-pts-land-raider-crusader-2nd",
+      "catalogue": "Imperium - Space Marines.json",
+      "target": "Land Raider Crusader",
+      "check": "points-equals",
+      "copyTier": 1,
+      "expected": 240,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-pts-damned-legionnaires",
+      "catalogue": "Imperium - Space Marines.json",
+      "target": "Damned Legionnaires",
+      "check": "points-equals",
+      "expected": 165,
+      "source": "GW 40k-rules Space Marines points page (MFM v1.7)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sm-bt05-terminator-teleport-homer-8in",
+      "catalogue": "Imperium - Space Marines.json",
+      "target": "Terminator Squad",
+      "check": "ability-text-contains",
+      "ability": "Teleport Homer",
+      "expected": "not within 8\"",
+      "source": "Faction Pack: Black Templars / Space Marines (Jun 2026)",
+      "date": "2026-06-08"
+    }
+  ]
+}

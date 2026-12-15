@@ -1,0 +1,499 @@
+{
+  "schemaVersion": 1,
+  "faction": "black-templars",
+  "assertions": [
+    {
+      "id": "bt-01a-grimaldus-faithful-cenobytes-present",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Chaplain Grimaldus",
+      "check": "ability-text-contains",
+      "ability": "Faithful Cenobytes",
+      "expected": "0 transport capacity",
+      "source": "GW 40k-rules Black Templars updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "bt-01b-grimaldus-faithful-cenobytes-no-destroyed",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Chaplain Grimaldus",
+      "check": "ability-text-not-contains",
+      "ability": "Faithful Cenobytes",
+      "expected": "destroyed",
+      "source": "GW 40k-rules Black Templars updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "bt-02-castellan-support-role",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Castellan",
+      "check": "category-present",
+      "expected": "Support",
+      "source": "Faction Pack: Black Templars (Jun 2026)",
+      "date": "2026-06-08"
+    },
+    {
+      "id": "bt-03-crusade-ancient-support-role",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Crusade Ancient",
+      "check": "category-present",
+      "expected": "Support",
+      "source": "Faction Pack: Black Templars (Jun 2026)",
+      "date": "2026-06-08"
+    },
+    {
+      "id": "bt-04a-gladiator-lancer-frame",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Gladiator Lancer",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "Faction Pack: Black Templars (Jun 2026)",
+      "date": "2026-06-08"
+    },
+    {
+      "id": "bt-04b-gladiator-reaper-frame",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Gladiator Reaper",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "Faction Pack: Black Templars (Jun 2026)",
+      "date": "2026-06-08"
+    },
+    {
+      "id": "bt-04c-gladiator-valiant-frame",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Gladiator Valiant",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "Faction Pack: Black Templars (Jun 2026)",
+      "date": "2026-06-08"
+    },
+    {
+      "id": "bt-04d-impulsor-frame",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Impulsor",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "Faction Pack: Black Templars (Jun 2026)",
+      "date": "2026-06-08"
+    },
+    {
+      "id": "bt-04e-repulsor-frame",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Repulsor",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "Faction Pack: Black Templars (Jun 2026)",
+      "date": "2026-06-08"
+    },
+    {
+      "id": "bt-04f-repulsor-executioner-frame",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Repulsor Executioner",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "Faction Pack: Black Templars (Jun 2026)",
+      "date": "2026-06-08"
+    },
+    {
+      "id": "bt-06-castellan-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Castellan",
+      "check": "points-equals",
+      "expected": 65,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-07-grimaldus-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Chaplain Grimaldus",
+      "check": "points-equals",
+      "expected": 110,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-08-crusade-ancient-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Crusade Ancient",
+      "check": "points-equals",
+      "expected": 45,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-09a-crusader-squad-10-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Crusader Squad",
+      "check": "points-equals",
+      "band": 10,
+      "expected": 160,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-09b-crusader-squad-20-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Crusader Squad",
+      "check": "points-equals",
+      "band": 20,
+      "expected": 305,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-10-emperors-champion-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Emperor's Champion",
+      "check": "points-equals",
+      "expected": 100,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-11-execrator-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Execrator",
+      "check": "points-equals",
+      "expected": 65,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-12a-gladiator-lancer-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Gladiator Lancer",
+      "check": "points-equals",
+      "expected": 165,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-12b-gladiator-lancer-3rd-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Gladiator Lancer",
+      "check": "points-equals",
+      "copyTier": 2,
+      "expected": 185,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-13-gladiator-reaper-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Gladiator Reaper",
+      "check": "points-equals",
+      "expected": 165,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-14-gladiator-valiant-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Gladiator Valiant",
+      "check": "points-equals",
+      "expected": 145,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-15-helbrecht-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "High Marshal Helbrecht",
+      "check": "points-equals",
+      "expected": 115,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-16a-impulsor-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Impulsor",
+      "check": "points-equals",
+      "expected": 90,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-16b-impulsor-4th-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Impulsor",
+      "check": "points-equals",
+      "copyTier": 3,
+      "expected": 100,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-17-marshal-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Marshal",
+      "check": "points-equals",
+      "expected": 80,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-18-repulsor-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Repulsor",
+      "check": "points-equals",
+      "expected": 200,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-19-repulsor-executioner-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Repulsor Executioner",
+      "check": "points-equals",
+      "expected": 270,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-20a-sword-brethren-4-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Sword Brethren Squad",
+      "check": "points-equals",
+      "band": 4,
+      "expected": 105,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-20b-sword-brethren-5-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Sword Brethren Squad",
+      "check": "points-equals",
+      "band": 5,
+      "expected": 130,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-20c-sword-brethren-9-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Sword Brethren Squad",
+      "check": "points-equals",
+      "band": 9,
+      "expected": 235,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-20d-sword-brethren-10-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Sword Brethren Squad",
+      "check": "points-equals",
+      "band": 10,
+      "expected": 260,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-20e-sword-brethren-3rd-pts",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Sword Brethren Squad",
+      "check": "points-equals",
+      "band": 4,
+      "copyTier": 2,
+      "expected": 125,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-21a-impulsor-wargear-multimelta",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Impulsor",
+      "check": "points-equals",
+      "wargear": "Multi-melta",
+      "expected": 10,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-21b-impulsor-wargear-bellicatus",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Impulsor",
+      "check": "points-equals",
+      "wargear": "Bellicatus Missile Array",
+      "expected": 5,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-21c-impulsor-wargear-orbital-comms",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Impulsor",
+      "check": "points-equals",
+      "wargear": "Orbital Comms Array",
+      "expected": 10,
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-23-castellan-leader-list",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Castellan",
+      "check": "leader-list-equals",
+      "role": "Support",
+      "expected": [
+        "Assault Intercessor Squad",
+        "Bladeguard Veteran Squad",
+        "Company Heroes",
+        "Crusader Squad",
+        "Infernus Squad",
+        "Intercessor Squad",
+        "Sternguard Veteran Squad",
+        "Sword Brethren Squad"
+      ],
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-24-grimaldus-leader-list",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Chaplain Grimaldus",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": [
+        "Assault Intercessor Squad",
+        "Crusader Squad",
+        "Infernus Squad",
+        "Intercessor Squad",
+        "Sword Brethren Squad"
+      ],
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-25-crusade-ancient-leader-list",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Crusade Ancient",
+      "check": "leader-list-equals",
+      "role": "Support",
+      "expected": [
+        "Crusader Squad",
+        "Sword Brethren Squad"
+      ],
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-26-emperors-champion-leader-list",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Emperor's Champion",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": [
+        "Assault Intercessor Squad",
+        "Crusader Squad",
+        "Intercessor Squad",
+        "Sternguard Veteran Squad",
+        "Sword Brethren Squad"
+      ],
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-27-execrator-leader-list",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Execrator",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": [
+        "Crusader Squad",
+        "Sword Brethren Squad"
+      ],
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-28-helbrecht-leader-list",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "High Marshal Helbrecht",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": [
+        "Assault Intercessor Squad",
+        "Bladeguard Veteran Squad",
+        "Company Heroes",
+        "Crusader Squad",
+        "Intercessor Squad",
+        "Sword Brethren Squad"
+      ],
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-29-marshal-leader-list",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Marshal",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": [
+        "Assault Intercessor Squad",
+        "Bladeguard Veteran Squad",
+        "Crusader Squad",
+        "Infernus Squad",
+        "Intercessor Squad",
+        "Sternguard Veteran Squad",
+        "Sword Brethren Squad"
+      ],
+      "source": "GW 40k-rules Black Templars points page (MFM v1.7)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bt-30a-grimaldus-no-enhancements",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Chaplain Grimaldus",
+      "check": "enhancement-eligible-count",
+      "expected": 0,
+      "source": "Black Templars sweep (Epic Hero enhancement block)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "bt-30b-helbrecht-no-enhancements",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "High Marshal Helbrecht",
+      "check": "enhancement-eligible-count",
+      "expected": 0,
+      "source": "Black Templars sweep (Epic Hero enhancement block)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "bt-35a-marshals-household-dp",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Marshal's Household",
+      "targetType": "detachment",
+      "check": "points-equals",
+      "field": "Detachment Points",
+      "expected": 1,
+      "source": "GW Jun 8, 2026 Space Marine Faction Packs article",
+      "date": "2026-06-08"
+    },
+    {
+      "id": "bt-35b-vow-sworn-crusaders-dp",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Vow-sworn Crusaders",
+      "targetType": "detachment",
+      "check": "points-equals",
+      "field": "Detachment Points",
+      "expected": 2,
+      "source": "Codex: Space Marines (Oct 2026)",
+      "date": "2026-10-01"
+    },
+    {
+      "id": "bt-35c-fist-god-emperor-dp",
+      "catalogue": "Imperium - Black Templars.json",
+      "target": "Fist of the God-Emperor",
+      "targetType": "detachment",
+      "check": "points-equals",
+      "field": "Detachment Points",
+      "expected": 1,
+      "source": "Codex: Space Marines (Oct 2026)",
+      "date": "2026-10-01"
+    }
+  ]
+}

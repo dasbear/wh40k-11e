@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "faction": "agents",
+  "assertions": [
+    {
+      "id": "agents-01-gk-terminators-t6",
+      "catalogue": "Imperium - Agents of the Imperium.json",
+      "target": "Grey Knights Terminator Squad",
+      "check": "profile-field-equals",
+      "profileType": "Unit",
+      "field": "T",
+      "expected": "6",
+      "source": "GW Faction Pack: Imperial Agents v1.2 Rules Updates",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "agents-02a-gk-terminators-storm-bolter-s",
+      "catalogue": "Imperium - Agents of the Imperium.json",
+      "target": "Grey Knights Terminator Squad",
+      "check": "profile-field-equals",
+      "profileType": "Ranged Weapons",
+      "profileName": "Storm bolter",
+      "field": "S",
+      "expected": "5",
+      "source": "GW Faction Pack: Imperial Agents v1.2 Rules Updates",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "agents-02b-gk-terminators-storm-bolter-ap",
+      "catalogue": "Imperium - Agents of the Imperium.json",
+      "target": "Grey Knights Terminator Squad",
+      "check": "profile-field-equals",
+      "profileType": "Ranged Weapons",
+      "profileName": "Storm bolter",
+      "field": "AP",
+      "expected": "-1",
+      "source": "GW Faction Pack: Imperial Agents v1.2 Rules Updates",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "agents-02c-rhino-storm-bolter-s",
+      "catalogue": "Imperium - Agents of the Imperium.json",
+      "target": "Imperial Rhino",
+      "check": "profile-field-equals",
+      "profileType": "Ranged Weapons",
+      "profileName": "Storm bolter",
+      "field": "S",
+      "expected": "5",
+      "source": "GW Faction Pack: Imperial Agents v1.2 Rules Updates",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "agents-02d-rhino-storm-bolter-ap",
+      "catalogue": "Imperium - Agents of the Imperium.json",
+      "target": "Imperial Rhino",
+      "check": "profile-field-equals",
+      "profileType": "Ranged Weapons",
+      "profileName": "Storm bolter",
+      "field": "AP",
+      "expected": "-1",
+      "source": "GW Faction Pack: Imperial Agents v1.2 Rules Updates",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "agents-03a-rhino-frame",
+      "catalogue": "Imperium - Agents of the Imperium.json",
+      "target": "Imperial Rhino",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "GW Faction Pack: Imperial Agents v1.2 Rules Updates",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "agents-03b-chimera-frame",
+      "catalogue": "Imperium - Agents of the Imperium.json",
+      "target": "Inquisitorial Chimera",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "GW Faction Pack: Imperial Agents v1.2 Rules Updates",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "agents-03c-immolator-frame",
+      "catalogue": "Imperium - Agents of the Imperium.json",
+      "target": "Sisters of Battle Immolator",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "GW Faction Pack: Imperial Agents v1.2 Rules Updates",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "agents-04a-corvus-m14",
+      "catalogue": "Imperium - Agents of the Imperium.json",
+      "target": "Corvus Blackstar",
+      "check": "profile-field-equals",
+      "profileType": "Unit",
+      "field": "M",
+      "expected": "14\"",
+      "source": "GW Faction Pack: Imperial Agents v1.2 Rules Updates",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "agents-04b-corvus-no-aircraft",
+      "catalogue": "Imperium - Agents of the Imperium.json",
+      "target": "Corvus Blackstar",
+      "check": "category-absent",
+      "expected": "Aircraft",
+      "source": "GW Faction Pack: Imperial Agents v1.2 Rules Updates",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "agents-05-callidus-acrobatic-escape",
+      "catalogue": "Imperium - Agents of the Imperium.json",
+      "target": "Callidus Assassin",
+      "check": "ability-text-contains",
+      "ability": "Acrobatic Escape",
+      "expected": "Strategic Reserves",
+      "source": "GW Faction Pack: Imperial Agents v1.2 Rules Updates",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "agents-06-callidus-reign-of-confusion",
+      "catalogue": "Imperium - Agents of the Imperium.json",
+      "target": "Callidus Assassin",
+      "check": "ability-text-contains",
+      "ability": "Reign of Confusion",
+      "expected": "within 12\"",
+      "source": "GW Faction Pack: Imperial Agents v1.2 Rules Updates",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "agents-07-callidus-neural-shredder-keywords",
+      "catalogue": "Imperium - Agents of the Imperium.json",
+      "target": "Callidus Assassin",
+      "check": "profile-field-equals",
+      "profileType": "Ranged Weapons",
+      "profileName": "Neural shredder",
+      "field": "Keywords",
+      "expected": "anti-infantry 2+, blast 2, torrent",
+      "source": "GW Faction Pack: Imperial Agents v1.2 Rules Updates",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "agents-08-culexus-etheric-emergence",
+      "catalogue": "Imperium - Agents of the Imperium.json",
+      "target": "Culexus Assassin",
+      "check": "ability-text-contains",
+      "ability": "Etheric Emergence",
+      "expected": "more than 6\"",
+      "source": "GW Faction Pack: Imperial Agents v1.2 Rules Updates",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "agents-09-rhino-transport",
+      "catalogue": "Imperium - Agents of the Imperium.json",
+      "target": "Imperial Rhino",
+      "check": "ability-text-contains",
+      "ability": "Imperial Rhino Transport",
+      "expected": "12 AGENTS OF THE IMPERIUM Infantry models",
+      "source": "GW Faction Pack: Imperial Agents v1.2 Rules Updates",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "agents-10a-ministorum-priest-support",
+      "catalogue": "Imperium - Agents of the Imperium.json",
+      "target": "Ministorum Priest",
+      "check": "category-present",
+      "expected": "Support",
+      "source": "GW Faction Pack: Imperial Agents v1.2 Rules Updates",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "agents-10b-ministorum-priest-no-leader",
+      "catalogue": "Imperium - Agents of the Imperium.json",
+      "target": "Ministorum Priest",
+      "check": "category-absent",
+      "expected": "Leader",
+      "source": "GW Faction Pack: Imperial Agents v1.2 Rules Updates",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "agents-11-gift-of-the-prescient",
+      "catalogue": "Imperium - Agents of the Imperium.json",
+      "target": "Gift of the Prescient",
+      "targetType": "enhancement",
+      "check": "ability-text-contains",
+      "ability": "*",
+      "expected": "more than 6\"",
+      "source": "GW Faction Pack: Imperial Agents v1.2 Rules Updates",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "agents-12-draxus-leader-list",
+      "catalogue": "Imperium - Agents of the Imperium.json",
+      "target": "Inquisitor Draxus",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": [
+        "Aquila Kill Team",
+        "Deathwatch Terminator Squad",
+        "Exaction Squad",
+        "Fortis Kill Team",
+        "Imperial Navy Breachers",
+        "Indomitor Kill Team",
+        "Inquisitorial Agents",
+        "Proteus Kill Team",
+        "Sanctifiers",
+        "Spectrus Kill Team",
+        "Subductor Squad",
+        "Vigilant Squad"
+      ],
+      "source": "GW Faction Pack: Imperial Agents v1.2 Rules Updates",
+      "date": "2026-12-14",
+      "note": "Overlay-fixed: Deathwatch Kill Team removed from Inquisitor Draxus"
+    },
+    {
+      "id": "agents-13-inquisitor-leader-list",
+      "catalogue": "Imperium - Agents of the Imperium.json",
+      "target": "Inquisitor",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": [
+        "Aquila Kill Team",
+        "Deathwatch Terminator Squad",
+        "Exaction Squad",
+        "Fortis Kill Team",
+        "Grey Knights Terminator Squad",
+        "Imperial Navy Breachers",
+        "Indomitor Kill Team",
+        "Inquisitorial Agents",
+        "Proteus Kill Team",
+        "Sanctifiers",
+        "Sisters of Battle Squad",
+        "Spectrus Kill Team",
+        "Subductor Squad",
+        "Vigilant Squad"
+      ],
+      "source": "GW Faction Pack: Imperial Agents v1.2 Rules Updates",
+      "date": "2026-12-14",
+      "note": "Overlay-fixed: Deathwatch Kill Team removed from Inquisitor"
+    },
+    {
+      "id": "agents-14-coteaz-leader-list",
+      "catalogue": "Imperium - Agents of the Imperium.json",
+      "target": "Inquisitor Coteaz",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": [
+        "Aquila Kill Team",
+        "Deathwatch Kill Team",
+        "Deathwatch Terminator Squad",
+        "Exaction Squad",
+        "Fortis Kill Team",
+        "Grey Knights Terminator Squad",
+        "Imperial Navy Breachers",
+        "Indomitor Kill Team",
+        "Inquisitorial Agents",
+        "Proteus Kill Team",
+        "Spectrus Kill Team",
+        "Subductor Squad",
+        "Vigilant Squad"
+      ],
+      "source": "GW Faction Pack: Imperial Agents v1.2 Rules Updates",
+      "date": "2026-12-14",
+      "note": "Errata does not name Coteaz; retains Deathwatch Kill Team"
+    }
+  ]
+}

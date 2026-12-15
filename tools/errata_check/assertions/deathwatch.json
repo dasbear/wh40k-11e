@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "faction": "deathwatch",
+  "assertions": [
+    {
+      "id": "dw-01-combi-damnatus-melta2",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Deathwatch Veterans",
+      "check": "profile-field-equals",
+      "profileType": "Ranged Weapons",
+      "profileName": "Combi-weapon - Damnatus",
+      "field": "Keywords",
+      "expected": "Melta 2",
+      "source": "GW 40k-rules Deathwatch updates page",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-02-combi-purgatus-no-keywords",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Deathwatch Veterans",
+      "check": "profile-field-equals",
+      "profileType": "Ranged Weapons",
+      "profileName": "Combi-weapon - Purgatus",
+      "field": "Keywords",
+      "expected": "-",
+      "source": "GW 40k-rules Deathwatch updates page",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-03-deathwatch-support-allies-text",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Deathwatch Support",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Mission Tactics",
+      "expected": "up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit",
+      "source": "GW 40k-rules Deathwatch updates page",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-04-talonstrike-tacticus",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Talonstrike Kill Team",
+      "check": "category-present",
+      "expected": "Tacticus",
+      "source": "GW 40k-rules Deathwatch updates page",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-05-talonstrike-gravis",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Talonstrike Kill Team",
+      "check": "category-present",
+      "expected": "Gravis",
+      "source": "GW 40k-rules Deathwatch updates page",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-06a-dw-terminators-plasma-cannon-std-s7",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Deathwatch Terminator Squad",
+      "check": "profile-field-equals",
+      "profileType": "Ranged Weapons",
+      "profileName": "Plasma Cannon - Standard",
+      "field": "S",
+      "expected": "7",
+      "source": "GW 40k-rules Deathwatch updates page",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-06b-dw-terminators-plasma-cannon-sup-s8",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Deathwatch Terminator Squad",
+      "check": "profile-field-equals",
+      "profileType": "Ranged Weapons",
+      "profileName": "Plasma Cannon - Supercharge",
+      "field": "S",
+      "expected": "8",
+      "source": "GW 40k-rules Deathwatch updates page",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-08-corvus-blackstar-pts",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Corvus Blackstar",
+      "check": "points-equals",
+      "expected": 180,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-09a-dw-terminators-5-pts",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Deathwatch Terminator Squad",
+      "check": "points-equals",
+      "band": 5,
+      "expected": 190,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-09b-dw-terminators-10-pts",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Deathwatch Terminator Squad",
+      "check": "points-equals",
+      "band": 10,
+      "expected": 400,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-09c-dw-terminators-3rd-pts",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Deathwatch Terminator Squad",
+      "check": "points-equals",
+      "band": 5,
+      "copyTier": 2,
+      "expected": 230,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-10a-dw-terminators-wargear-storm-shield",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Deathwatch Terminator Squad",
+      "check": "points-equals",
+      "wargear": "Storm Shield",
+      "expected": 10,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-10b-dw-terminators-wargear-cyclone",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Deathwatch Terminator Squad",
+      "check": "points-equals",
+      "wargear": "Cyclone Missile Launcher",
+      "expected": 10,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-10c-dw-terminators-wargear-chainfist",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Deathwatch Terminator Squad",
+      "check": "points-equals",
+      "wargear": "Chainfist",
+      "expected": 5,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-10d-dw-terminators-wargear-plasma-cannon",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Deathwatch Terminator Squad",
+      "check": "points-equals",
+      "wargear": "Plasma Cannon",
+      "expected": 10,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-11a-dw-veterans-5-pts",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Deathwatch Veterans",
+      "check": "points-equals",
+      "band": 5,
+      "expected": 115,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-11b-dw-veterans-10-pts",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Deathwatch Veterans",
+      "check": "points-equals",
+      "band": 10,
+      "expected": 220,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-12a-decimus-5-pts",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Decimus Kill Team",
+      "check": "points-equals",
+      "band": 5,
+      "expected": 110,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-12b-decimus-10-pts",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Decimus Kill Team",
+      "check": "points-equals",
+      "band": 10,
+      "expected": 210,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-13a-fortis-pts",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Fortis Kill Team",
+      "check": "points-equals",
+      "expected": 210,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-13b-fortis-3rd-pts",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Fortis Kill Team",
+      "check": "points-equals",
+      "copyTier": 2,
+      "expected": 225,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-14a-indomitor-pts",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Indomitor Kill Team",
+      "check": "points-equals",
+      "expected": 280,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-14b-indomitor-3rd-pts",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Indomitor Kill Team",
+      "check": "points-equals",
+      "copyTier": 2,
+      "expected": 300,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-15a-spectrus-pts",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Spectrus Kill Team",
+      "check": "points-equals",
+      "expected": 185,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-15b-spectrus-3rd-pts",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Spectrus Kill Team",
+      "check": "points-equals",
+      "copyTier": 2,
+      "expected": 195,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-16a-talonstrike-pts",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Talonstrike Kill Team",
+      "check": "points-equals",
+      "expected": 280,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-16b-talonstrike-3rd-pts",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Talonstrike Kill Team",
+      "check": "points-equals",
+      "copyTier": 2,
+      "expected": 300,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-17-artemis-pts",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Watch Captain Artemis",
+      "check": "points-equals",
+      "expected": 75,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-18-watch-master-pts",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Watch Master",
+      "check": "points-equals",
+      "expected": 105,
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-19a-corvus-m14",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Corvus Blackstar",
+      "check": "profile-field-equals",
+      "profileType": "Unit",
+      "field": "M",
+      "expected": "14\"",
+      "source": "GW 40k-rules Deathwatch updates / codex datasheet",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "dw-19b-corvus-t10",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Corvus Blackstar",
+      "check": "profile-field-equals",
+      "profileType": "Unit",
+      "field": "T",
+      "expected": "10",
+      "source": "GW 40k-rules Deathwatch updates / codex datasheet",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "dw-19c-corvus-w14",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Corvus Blackstar",
+      "check": "profile-field-equals",
+      "profileType": "Unit",
+      "field": "W",
+      "expected": "14",
+      "source": "GW 40k-rules Deathwatch updates / codex datasheet",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "dw-19d-corvus-no-aircraft",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Corvus Blackstar",
+      "check": "category-absent",
+      "expected": "Aircraft",
+      "source": "GW 40k-rules Deathwatch updates / codex datasheet",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "dw-20-corvus-transport",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Corvus Blackstar",
+      "check": "ability-text-contains",
+      "ability": "Corvus Blackstar Transport",
+      "expected": "12 DEATHWATCH INFANTRY models",
+      "source": "GW 40k-rules Deathwatch updates / codex datasheet",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "dw-21-watch-master-leader-list",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Watch Master",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": [
+        "Deathwatch Veterans",
+        "Decimus Kill Team",
+        "Fortis Kill Team"
+      ],
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-22-artemis-leader-list",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Watch Captain Artemis",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": [
+        "Deathwatch Veterans",
+        "Decimus Kill Team",
+        "Fortis Kill Team"
+      ],
+      "source": "GW 40k-rules Deathwatch points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dw-23a-artemis-epic-hero",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Watch Captain Artemis",
+      "check": "category-present",
+      "expected": "Epic Hero",
+      "source": "GW Faction Pack: Deathwatch / codex datasheet",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "dw-23b-artemis-no-enhancements",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Watch Captain Artemis",
+      "check": "enhancement-eligible-count",
+      "expected": 0,
+      "source": "GW Faction Pack: Deathwatch / codex datasheet",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "dw-24a-artemis-hellfire-s4",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Watch Captain Artemis",
+      "check": "profile-field-equals",
+      "profileType": "Ranged Weapons",
+      "profileName": "Hellfire Extremis",
+      "field": "S",
+      "expected": "4",
+      "source": "GW Faction Pack: Deathwatch / codex datasheet",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "dw-24b-artemis-hellfire-ap-1",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Watch Captain Artemis",
+      "check": "profile-field-equals",
+      "profileType": "Ranged Weapons",
+      "profileName": "Hellfire Extremis",
+      "field": "AP",
+      "expected": "-1",
+      "source": "GW Faction Pack: Deathwatch / codex datasheet",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "dw-24c-artemis-fnp6",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Watch Captain Artemis",
+      "check": "ability-text-contains",
+      "ability": "*",
+      "expected": "Feel No Pain 6+",
+      "source": "GW Faction Pack: Deathwatch / codex datasheet",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "dw-28-cassius-legends-pts",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Kill Team Cassius [Legends]",
+      "check": "points-equals",
+      "expected": 220,
+      "source": "Deathwatch sweep record (Legends)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "dw-31-black-spear-mission-tactics",
+      "catalogue": "Imperium - Deathwatch.json",
+      "target": "Black Spear Task Force",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Mission Tactics",
+      "expected": "Furor Tactics",
+      "source": "Overlay approved Dec 14, 2026 (Mission Tactics attached to Black Spear Task Force)",
+      "date": "2026-12-14",
+      "note": "Overlay-fixed: Mission Tactics detachment ability attached to Black Spear Task Force"
+    }
+  ]
+}

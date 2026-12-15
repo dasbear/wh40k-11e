@@ -1,0 +1,817 @@
+{
+  "schemaVersion": 1,
+  "faction": "world-eaters",
+  "assertions": [
+    {
+      "id": "we-01a-angron-strategic-commander",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Angron",
+      "check": "ability-text-contains",
+      "ability": "Strategic Commander",
+      "expected": "gain 1 CP",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-01b-dp-khorne-strategic-commander",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Daemon Prince of Khorne",
+      "check": "ability-text-contains",
+      "ability": "Strategic Commander",
+      "expected": "gain 1 CP",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-01c-dp-wings-strategic-commander",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Daemon Prince of Khorne with Wings",
+      "check": "ability-text-contains",
+      "ability": "Strategic Commander",
+      "expected": "gain 1 CP",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-01d-invocatus-strategic-commander",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Lord Invocatus",
+      "check": "ability-text-contains",
+      "ability": "Strategic Commander",
+      "expected": "gain 1 CP",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-01e-lord-juggernaut-strategic-commander",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Lord on Juggernaut",
+      "check": "ability-text-contains",
+      "ability": "Strategic Commander",
+      "expected": "gain 1 CP",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-02a-dp-khorne-tactical-leader",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Daemon Prince of Khorne",
+      "check": "ability-text-contains",
+      "ability": "Tactical Leader",
+      "expected": "-1 CP",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-02b-dp-khorne-no-direct-the-slaughter",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Daemon Prince of Khorne",
+      "check": "ability-text-not-contains",
+      "ability": "*",
+      "expected": "Direct the Slaughter",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-03-angron-driven-by-ultimate-rage",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Angron",
+      "check": "ability-text-contains",
+      "ability": "Driven by Ultimate Rage",
+      "expected": "within 6\"",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-04-berzerkers-wrath",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Berzerker Warband",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Berzerker's Wrath",
+      "expected": "8\"",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-05-berzerker-warband-relentless-rage",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Berzerker Warband",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Relentless Rage",
+      "expected": "+1 A",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-06-blessings-unbridled-bloodlust",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Khorne Berzerkers",
+      "check": "ability-text-contains",
+      "ability": "Blessings of Khorne",
+      "expected": "+1 to charge rolls",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-07-possessed-brazen-fury",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Possessed Slaughterband",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Brazen Fury",
+      "expected": "Brazen Fury move",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-08a-land-raider-frame",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Chaos Land Raider",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-08b-predator-annihilator-frame",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Chaos Predator Annihilator",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-08c-predator-destructor-frame",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Chaos Predator Destructor",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-08d-rhino-frame",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Chaos Rhino",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-08e-lord-of-skulls-frame",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Khorne Lord of Skulls",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-09a-rhino-meet-any-challenge-8in",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Chaos Rhino",
+      "check": "ability-text-contains",
+      "ability": "Meet Any Challenge",
+      "expected": "within 8\"",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-09b-rhino-meet-any-challenge-no-9in",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Chaos Rhino",
+      "check": "ability-text-not-contains",
+      "ability": "Meet Any Challenge",
+      "expected": "9\"",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-10-terminators-bloody-fury",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Chaos Terminators",
+      "check": "ability-text-contains",
+      "ability": "Bloody Fury",
+      "expected": "closest eligible target",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-11-butcher-lord-infiltrators",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Butcher Lord",
+      "targetType": "enhancement",
+      "detachment": "Cult of Blood",
+      "check": "ability-text-contains",
+      "ability": "*",
+      "expected": "Infiltrators",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-12a-terminators-t6",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Chaos Terminators",
+      "check": "profile-field-equals",
+      "profileType": "Unit",
+      "field": "T",
+      "expected": "6",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-12b-kharn-t5",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Khârn the Betrayer",
+      "check": "profile-field-equals",
+      "profileType": "Unit",
+      "field": "T",
+      "expected": "5",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-12c-berzerkers-t5",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Khorne Berzerkers",
+      "check": "profile-field-equals",
+      "profileType": "Unit",
+      "field": "T",
+      "expected": "5",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-12d-moe-t5",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Master of Executions",
+      "check": "profile-field-equals",
+      "profileType": "Unit",
+      "field": "T",
+      "expected": "5",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-13a-berzerkers-bolt-pistol-s5",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Khorne Berzerkers",
+      "check": "profile-field-equals",
+      "profileType": "Ranged Weapons",
+      "profileName": "Bolt pistol",
+      "field": "S",
+      "expected": "5",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-13b-berzerkers-bolt-pistol-ap-1",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Khorne Berzerkers",
+      "check": "profile-field-equals",
+      "profileType": "Ranged Weapons",
+      "profileName": "Bolt pistol",
+      "field": "AP",
+      "expected": "-1",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-14-berzerkers-chainblade-s5",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Khorne Berzerkers",
+      "check": "profile-field-equals",
+      "profileType": "Melee Weapons",
+      "profileName": "Chainblade",
+      "field": "S",
+      "expected": "5",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-15-terminators-combi-bolter-s5",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Chaos Terminators",
+      "check": "profile-field-equals",
+      "profileType": "Ranged Weapons",
+      "profileName": "Combi-bolter",
+      "field": "S",
+      "expected": "5",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-16-terminators-combi-weapon-s5",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Chaos Terminators",
+      "check": "profile-field-equals",
+      "profileType": "Ranged Weapons",
+      "profileName": "Combi-weapon",
+      "field": "S",
+      "expected": "5",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-17-defiler-unleash-wrath-charge-bonus",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Defiler",
+      "check": "ability-text-contains",
+      "ability": "Unleash Wrath",
+      "expected": "does not receive any Charge bonus",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-14",
+      "note": "Overlay-fixed: Unleash Wrath 2nd bullet includes no Charge bonus note"
+    },
+    {
+      "id": "we-18-exalted-eightbound-rend-and-tear",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Exalted Eightbound",
+      "check": "ability-text-contains",
+      "ability": "Rend and Tear",
+      "expected": "MONSTER or VEHICLE",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-19-goretrack-fury-unleashed",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Goretrack Onslaught",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Fury Unleashed",
+      "expected": "D6+2\"",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-20-goremongers-loping-speed",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Goremongers",
+      "check": "ability-text-contains",
+      "ability": "Loping Speed",
+      "expected": "within 8\"",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-21-helbrute-frenzy",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Helbrute",
+      "check": "ability-text-contains",
+      "ability": "Frenzy",
+      "expected": "fight next",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-22a-heldrake-m12",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Heldrake",
+      "check": "profile-field-equals",
+      "profileType": "Unit",
+      "field": "M",
+      "expected": "12\"",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-22b-heldrake-oc0",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Heldrake",
+      "check": "profile-field-equals",
+      "profileType": "Unit",
+      "field": "OC",
+      "expected": "0",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-22c-heldrake-no-aircraft",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Heldrake",
+      "check": "category-absent",
+      "expected": "Aircraft",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-23-kharn-the-betrayer",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Khârn the Betrayer",
+      "check": "ability-text-contains",
+      "ability": "The Betrayer",
+      "expected": "Charge phase",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-24-berzerkers-murderous-charge",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Khorne Berzerkers",
+      "check": "ability-text-contains",
+      "ability": "Murderous Charge",
+      "expected": "Charge move",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-25-berzerkers-icon-bloodshed",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Khorne Berzerkers",
+      "check": "ability-text-contains",
+      "ability": "Icon of Khorne",
+      "expected": "Bloodshed",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-26-berzerkers-blood-surge",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Khorne Berzerkers",
+      "check": "ability-text-contains",
+      "ability": "Blood Surge",
+      "expected": "D6+2\"",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-27-disciple-of-khorne",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Disciple of Khorne",
+      "targetType": "enhancement",
+      "detachment": "Khorne Daemonkin",
+      "check": "ability-text-contains",
+      "ability": "*",
+      "expected": "BLOOD LEGIONS",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-28-maulerfiend-scent-of-blood",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Maulerfiend",
+      "check": "ability-text-contains",
+      "ability": "The Scent of Blood",
+      "expected": "within 9\"",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-29-rapid-manifestation-6in",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Possessed Slaughterband",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Rapid Manifestation",
+      "expected": "more than 6\"",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-30-slaughterbound-lacerator-s10",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Slaughterbound",
+      "check": "profile-field-equals",
+      "profileType": "Melee Weapons",
+      "profileName": "Lacerator and daemonic claw",
+      "field": "S",
+      "expected": "10",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-31-summoned-by-slaughter",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Khorne Daemonkin",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Summoned by Slaughter",
+      "expected": "more than 6\"",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-32-warp-stalkers",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Possessed Slaughterband",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Warp Stalkers",
+      "expected": "Desperate Escape",
+      "source": "GW 40k-rules World Eaters updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "we-33-angron-pts",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Angron",
+      "check": "points-equals",
+      "expected": 350,
+      "source": "GW 40k-rules World Eaters points page (MFM v1.7)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-39a-terminators-5-pts",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Chaos Terminators",
+      "check": "points-equals",
+      "band": 5,
+      "expected": 175,
+      "source": "GW 40k-rules World Eaters points page (MFM v1.7)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-39b-terminators-10-pts",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Chaos Terminators",
+      "check": "points-equals",
+      "band": 10,
+      "expected": 350,
+      "source": "GW 40k-rules World Eaters points page (MFM v1.7)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-42a-defiler-pts",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Defiler",
+      "check": "points-equals",
+      "expected": 270,
+      "source": "GW 40k-rules World Eaters points page (MFM v1.7)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-42b-defiler-2nd-pts",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Defiler",
+      "check": "points-equals",
+      "copyTier": 1,
+      "expected": 310,
+      "source": "GW 40k-rules World Eaters points page (MFM v1.7)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-50-kharn-pts",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Khârn the Betrayer",
+      "check": "points-equals",
+      "expected": 115,
+      "source": "GW 40k-rules World Eaters points page (MFM v1.7)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-51a-berzerkers-10-pts",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Khorne Berzerkers",
+      "check": "points-equals",
+      "band": 10,
+      "expected": 180,
+      "source": "GW 40k-rules World Eaters points page (MFM v1.7)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-51b-berzerkers-20-pts",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Khorne Berzerkers",
+      "check": "points-equals",
+      "band": 20,
+      "expected": 340,
+      "source": "GW 40k-rules World Eaters points page (MFM v1.7)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-52a-lord-of-skulls-pts",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Khorne Lord of Skulls",
+      "check": "points-equals",
+      "expected": 505,
+      "source": "GW 40k-rules World Eaters points page (MFM v1.7)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-52b-lord-of-skulls-2nd-pts",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Khorne Lord of Skulls",
+      "check": "points-equals",
+      "copyTier": 1,
+      "expected": 535,
+      "source": "GW 40k-rules World Eaters points page (MFM v1.7)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-58a-defiler-wargear-hades-lascannon",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Defiler",
+      "check": "points-equals",
+      "wargear": "Hades lascannon",
+      "expected": 10,
+      "source": "GW 40k-rules World Eaters points page (MFM v1.7)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-58b-defiler-wargear-reaper-autocannon",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Defiler",
+      "check": "points-equals",
+      "wargear": "Heavy reaper autocannon",
+      "expected": 15,
+      "source": "GW 40k-rules World Eaters points page (MFM v1.7)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-59-forgefiend-wargear-ectoplasma",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Forgefiend",
+      "check": "points-equals",
+      "wargear": "Ectoplasma cannon",
+      "expected": 5,
+      "source": "GW 40k-rules World Eaters points page (MFM v1.7)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-60a-bloodthirster-pts",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Bloodthirster",
+      "check": "points-equals",
+      "expected": 310,
+      "source": "GW MFM v1.7 via Chaos Daemons points page",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-60b-bloodthirster-3rd-pts",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Bloodthirster",
+      "check": "points-equals",
+      "copyTier": 2,
+      "expected": 325,
+      "source": "GW MFM v1.7 via Chaos Daemons points page",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-61-bloodletters-pts",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Bloodletters",
+      "check": "points-equals",
+      "expected": 100,
+      "source": "GW MFM v1.7 via Chaos Daemons points page",
+      "date": "2026-12-14",
+      "note": "Overlay-fixed: WE embedded Bloodletters synced to 100 pts"
+    },
+    {
+      "id": "we-62a-bloodcrushers-3-pts",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Bloodcrushers",
+      "check": "points-equals",
+      "band": 3,
+      "expected": 95,
+      "source": "GW MFM v1.7 via Chaos Daemons points page",
+      "date": "2026-12-14",
+      "note": "Overlay-fixed: WE embedded Bloodcrushers 3 models"
+    },
+    {
+      "id": "we-62b-bloodcrushers-6-pts",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Bloodcrushers",
+      "check": "points-equals",
+      "band": 6,
+      "expected": 210,
+      "source": "GW MFM v1.7 via Chaos Daemons points page",
+      "date": "2026-12-14",
+      "note": "Overlay-fixed: WE embedded Bloodcrushers 6 models synced to 210 pts"
+    },
+    {
+      "id": "we-62c-bloodcrushers-3rd-pts",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Bloodcrushers",
+      "check": "points-equals",
+      "band": 3,
+      "copyTier": 2,
+      "expected": 135,
+      "source": "GW MFM v1.7 via Chaos Daemons points page",
+      "date": "2026-12-14",
+      "note": "Overlay-fixed: WE embedded Bloodcrushers 3rd+ surcharge +40 (135 pts)"
+    },
+    {
+      "id": "we-63a-flesh-hounds-5-pts",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Flesh Hounds",
+      "check": "points-equals",
+      "band": 5,
+      "expected": 80,
+      "source": "GW MFM v1.7 via Chaos Daemons points page",
+      "date": "2026-12-14",
+      "note": "Overlay-fixed: WE embedded Flesh Hounds 5 models synced to 80 pts"
+    },
+    {
+      "id": "we-63b-flesh-hounds-10-pts",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Flesh Hounds",
+      "check": "points-equals",
+      "band": 10,
+      "expected": 150,
+      "source": "GW MFM v1.7 via Chaos Daemons points page",
+      "date": "2026-12-14",
+      "note": "Overlay-fixed: WE embedded Flesh Hounds 10 models 150 pts"
+    },
+    {
+      "id": "we-64-skarbrand-pts",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Skarbrand",
+      "check": "points-equals",
+      "expected": 330,
+      "source": "GW MFM v1.7 via Chaos Daemons points page",
+      "date": "2026-12-14",
+      "note": "Overlay-fixed: WE embedded Skarbrand synced to 330 pts"
+    },
+    {
+      "id": "we-65-kharn-leader-list",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Khârn the Betrayer",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": ["Khorne Berzerkers"],
+      "source": "GW 40k-rules World Eaters points page (MFM v1.7)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-66-invocatus-leader-list",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Lord Invocatus",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": ["Eightbound", "Exalted Eightbound", "Khorne Berzerkers"],
+      "source": "GW 40k-rules World Eaters points page (MFM v1.7)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-67-lord-juggernaut-leader-list",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Lord on Juggernaut",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": ["Eightbound", "Exalted Eightbound", "Khorne Berzerkers"],
+      "source": "GW 40k-rules World Eaters points page (MFM v1.7)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-68-moe-leader-list",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Master of Executions",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": ["Khorne Berzerkers"],
+      "source": "GW 40k-rules World Eaters points page (MFM v1.7)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-69-slaughterbound-leader-list",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Slaughterbound",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": ["Eightbound", "Exalted Eightbound"],
+      "source": "GW 40k-rules World Eaters points page (MFM v1.7)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-70a-angron-no-enhancements",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Angron",
+      "check": "enhancement-eligible-count",
+      "expected": 0,
+      "source": "World Eaters sweep (Epic Hero enhancement block)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-70b-kharn-no-enhancements",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Khârn the Betrayer",
+      "check": "enhancement-eligible-count",
+      "expected": 0,
+      "source": "World Eaters sweep (Epic Hero enhancement block)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-70c-invocatus-no-enhancements",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Lord Invocatus",
+      "check": "enhancement-eligible-count",
+      "expected": 0,
+      "source": "World Eaters sweep (Epic Hero enhancement block)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "we-70d-skarbrand-no-enhancements",
+      "catalogue": "Chaos - World Eaters.json",
+      "target": "Skarbrand",
+      "check": "enhancement-eligible-count",
+      "expected": 0,
+      "source": "World Eaters sweep (Epic Hero enhancement block)",
+      "date": "2026-12-14"
+    }
+  ]
+}

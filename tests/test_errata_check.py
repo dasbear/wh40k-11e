@@ -1255,6 +1255,15 @@ class TestCommittedConfigsAndRealDataSmoke(unittest.TestCase):
         self.assertEqual(report.coverage[CHECK_LEADER_CONSISTENCY]["leader_units_checked"], 373)
         self.assertEqual(len(report.known_findings), 140)
         self.assertEqual(len(report.resolved_findings), 0)
+        retired_csm_dp = {"Huron's Marauders", "Renegade Raiders", "Creations of Bile"}
+        self.assertFalse(
+            any(
+                item["catalogue"] == "Chaos - Chaos Space Marines.json"
+                and item["entry"] in retired_csm_dp
+                for item in report.overlay_obsolete
+            ),
+            "Retired legacy CSM Detachment Points entries must not appear in overlay_obsolete",
+        )
 
         # Ensure report serialization and Markdown rendering succeed cleanly
         payload = report_to_dict(report)

@@ -63,6 +63,34 @@ sync_wahapedia:
     - if: '$CI_PIPELINE_SOURCE == "web"'
       when: manual
 
+errata_check:
+  stage: sync
+  image: $PYTHON_IMAGE
+  needs:
+    - job: sync_wahapedia
+      artifacts: true
+  allow_failure: true
+  script:
+    - |
+      if [ -f reports/drift-report.json ] && [ -f reports/drift-report.md ]; then
+        echo "==> Publishing drift report generated against freshly synced catalogues by sync_wahapedia."
+        cat reports/drift-report.md
+      elif [ -f reports/gw-reconcile-report.json ]; then
+        python3 -m tools.errata_check run --report-dir reports --reconcile-report reports/gw-reconcile-report.json
+      else
+        python3 -m tools.errata_check run --report-dir reports
+      fi
+  artifacts:
+    when: always
+    expire_in: 30 days
+    paths:
+      - reports/drift-report.json
+      - reports/drift-report.md
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "schedule"'
+    - if: '$CI_PIPELINE_SOURCE == "web"'
+      when: manual
+
 pages:
   stage: deploy
   image: $PYTHON_IMAGE

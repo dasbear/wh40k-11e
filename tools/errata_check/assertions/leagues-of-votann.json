@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "faction": "leagues-of-votann",
+  "assertions": [
+    {
+      "id": "lov-01a-berehk-strategic-commander",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Berehk Stornbröw",
+      "check": "ability-text-contains",
+      "ability": "Strategic Commander",
+      "expected": "gain 1 CP",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-01b-buri-strategic-commander",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Buri Aegnirssen",
+      "check": "ability-text-contains",
+      "ability": "Strategic Commander",
+      "expected": "gain 1 CP",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-01c-kahl-strategic-commander",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Kâhl",
+      "check": "ability-text-contains",
+      "ability": "Strategic Commander",
+      "expected": "gain 1 CP",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-01d-uthar-strategic-commander",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Ûthar the Destined",
+      "check": "ability-text-contains",
+      "ability": "Strategic Commander",
+      "expected": "gain 1 CP",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-02-hearthfyre-first-concern",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Hearthfyre Arsenal",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "First Concern",
+      "expected": "up to 5\"",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-03-graviton-vault-text",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Graviton Vault",
+      "targetType": "enhancement",
+      "detachment": "Hearthfyre Arsenal",
+      "check": "ability-text-contains",
+      "ability": "*",
+      "expected": "suppressed",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-04-mantle-of-elders-text",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Mantle of Elders",
+      "targetType": "enhancement",
+      "detachment": "Hearthfyre Arsenal",
+      "check": "ability-text-contains",
+      "ability": "*",
+      "expected": "IGNORES COVER",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-05-hearthfyre-optimal-application",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Hearthfyre Arsenal",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Optimal Application",
+      "expected": "re-roll hit rolls of 1",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-06-hearthfyre-unwavering-accuracy",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Hearthfyre Arsenal",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Unwavering Accuracy",
+      "expected": "1YP",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-07a-uthar-tactical-leader",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Ûthar the Destined",
+      "check": "ability-text-contains",
+      "ability": "Tactical Leader",
+      "expected": "-1 CP",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-07b-uthar-no-grim-efficiency",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Ûthar the Destined",
+      "check": "ability-text-not-contains",
+      "ability": "*",
+      "expected": "Grim Efficiency",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-08-persecution-assailed-every-angle",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Persecution Prospect",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Assailed from Every Angle",
+      "expected": "assailed",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-09-surgical-saboteur-text",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Surgical Saboteur",
+      "targetType": "enhancement",
+      "detachment": "Persecution Prospect",
+      "check": "ability-text-contains",
+      "ability": "*",
+      "expected": "assailed",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-10-writ-of-acquisition-text",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Writ of Acquisition",
+      "targetType": "enhancement",
+      "detachment": "Persecution Prospect",
+      "check": "ability-text-contains",
+      "ability": "*",
+      "expected": "ASSAULT",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-11-persecution-dispersed-formation",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Persecution Prospect",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Dispersed Formation",
+      "expected": "start an Action",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-12-berehk-relentless-avalanche",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Berehk Stornbröw",
+      "check": "ability-text-contains",
+      "ability": "Relentless Avalanche",
+      "expected": "Heroic Intervention",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-13-brandfast-secure-positions",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Brandfast Oathband",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Secure Positions",
+      "expected": "wholly within 6\"",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-14-buri-unhinged-vengeance",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Buri Aegnirssen",
+      "check": "ability-text-contains",
+      "ability": "Unhinged Vengeance",
+      "expected": "D6+2\"",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-15-delvewerke-navigator",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Dêlvwerke Navigator",
+      "targetType": "enhancement",
+      "detachment": "Dêlve Assault Shift",
+      "check": "ability-text-contains",
+      "ability": "*",
+      "expected": "every 2YP you just spent",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-16a-hekaton-frame",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Hekaton Land Fortress",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-16b-sagitaur-frame",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Sagitaur",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-17-hekaton-transport",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Hekaton Land Fortress",
+      "check": "ability-text-contains",
+      "ability": "Hekaton Land Fortress Transport",
+      "expected": "14 Leagues of Votann Infantry models",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-18-yaegirs-pragmatic-hunters",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Hernkyn Yaegirs",
+      "check": "ability-text-contains",
+      "ability": "Pragmatic Hunters",
+      "expected": "within 8\"",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-19-memnyr-predictive-guidance",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Memnyr Strategist",
+      "check": "ability-text-contains",
+      "ability": "Predictive Guidance",
+      "expected": "-1 CP",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-20-needgaard-reactive-reprisal",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Needgaârd Oathband",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Reactive Reprisal",
+      "expected": "as if it were your Shooting phase",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-21-needgaard-void-hardened",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Needgaârd Oathband",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Void Hardened",
+      "expected": "worsen the Armour Penetration characteristic",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-22a-persecution-claimstaker-8in",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Persecution Prospect",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Claimstaker Reflex",
+      "expected": "within 8\"",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-22b-persecution-claimstaker-no-9in",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Persecution Prospect",
+      "targetType": "detachment",
+      "check": "ability-text-not-contains",
+      "ability": "Claimstaker Reflex",
+      "expected": "9\"",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-23-sagitaur-transport",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Sagitaur",
+      "check": "ability-text-contains",
+      "ability": "Sagitaur Transport",
+      "expected": "6 Leagues of Votann Infantry models",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-24-uthar-ancestral-fortune",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Ûthar the Destined",
+      "check": "ability-text-contains",
+      "ability": "Ancestral Fortune",
+      "expected": "unmodified 6",
+      "source": "GW 40k-rules Leagues of Votann updates page (Faction Pack v1.3)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-26-kahl-pts",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Kâhl",
+      "check": "points-equals",
+      "expected": 75,
+      "source": "GW MFM v1.7 (Dec 9, 2026)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-27-uthar-pts",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Ûthar the Destined",
+      "check": "points-equals",
+      "expected": 80,
+      "source": "GW MFM v1.7 (Dec 9, 2026)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-28-writ-of-acquisition-pts",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Writ of Acquisition",
+      "targetType": "enhancement",
+      "detachment": "Persecution Prospect",
+      "check": "points-equals",
+      "expected": 20,
+      "source": "GW MFM v1.7 (Dec 9, 2026)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-29-graviton-vault-pts",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Graviton Vault",
+      "targetType": "enhancement",
+      "detachment": "Hearthfyre Arsenal",
+      "check": "points-equals",
+      "expected": 10,
+      "source": "GW MFM v1.7 (Dec 9, 2026)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-30-mantle-of-elders-pts",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Mantle of Elders",
+      "targetType": "enhancement",
+      "detachment": "Hearthfyre Arsenal",
+      "check": "points-equals",
+      "expected": 15,
+      "source": "GW MFM v1.7 (Dec 9, 2026)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "lov-32a-uthar-no-enhancements",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Ûthar the Destined",
+      "check": "enhancement-eligible-count",
+      "expected": 0,
+      "source": "Leagues of Votann sweep (Epic Hero enhancement block)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "lov-32b-berehk-no-enhancements",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Berehk Stornbröw",
+      "check": "enhancement-eligible-count",
+      "expected": 0,
+      "source": "Leagues of Votann sweep (Epic Hero enhancement block)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "lov-32c-buri-no-enhancements",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Buri Aegnirssen",
+      "check": "enhancement-eligible-count",
+      "expected": 0,
+      "source": "Leagues of Votann sweep (Epic Hero enhancement block)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "lov-34a-kahl-leader-list",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Kâhl",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": [
+        "Einhyr Hearthguard",
+        "Hearthkyn Warriors"
+      ],
+      "source": "Leagues of Votann sweep (compiled leader lists)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "lov-34b-memnyr-leader-list",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Memnyr Strategist",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": [
+        "Ironkin Steeljacks with Heavy Volkanite Disintegrators",
+        "Ironkin Steeljacks with Melee Weapons"
+      ],
+      "source": "Leagues of Votann sweep (compiled leader lists)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "lov-37-sagitaur-enhancements-count",
+      "catalogue": "Leagues of Votann.json",
+      "target": "Sagitaur",
+      "check": "enhancement-eligible-count",
+      "expected": 2,
+      "source": "Leagues of Votann sweep (unit-upgrade enhancement eligibility)",
+      "date": "2026-12-14"
+    }
+  ]
+}

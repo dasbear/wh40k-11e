@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "faction": "dark-angels",
+  "assertions": [
+    {
+      "id": "da-01-belial-leader-list",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Belial",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": [
+        "Deathwing Knights",
+        "Deathwing Terminator Squad",
+        "Terminator Assault Squad",
+        "Terminator Squad"
+      ],
+      "source": "GW 40k-rules Dark Angels updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "da-02-lion-bodyguard-adeptus-astartes",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Lion El'Jonson",
+      "check": "ability-text-contains",
+      "ability": "Dark Angels Bodyguard",
+      "expected": "Adeptus Astartes",
+      "source": "GW 40k-rules Dark Angels updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "da-03-lion-primarch-adeptus-astartes",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Lion El'Jonson",
+      "check": "ability-text-contains",
+      "ability": "Martial Exemplar",
+      "expected": "ADEPTUS ASTARTES",
+      "source": "GW 40k-rules Dark Angels updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "da-04-darkshroud-icon-old-caliban",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Ravenwing Darkshroud",
+      "check": "ability-text-contains",
+      "ability": "Icon of Old Caliban",
+      "expected": "ADEPTUS ASTARTES",
+      "source": "GW 40k-rules Dark Angels updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "da-05-lion-insv-4plus",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Lion El'Jonson",
+      "check": "profile-field-equals",
+      "profileType": "Unit",
+      "field": "InSv",
+      "expected": "4+",
+      "source": "GW 40k-rules Dark Angels updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "da-06-lion-emperors-shield",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Lion El'Jonson",
+      "check": "ability-text-contains",
+      "ability": "The Emperor's Shield",
+      "expected": "3+ InSv",
+      "source": "GW 40k-rules Dark Angels updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "da-07-lion-no-the-watchers-ability",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Lion El'Jonson",
+      "check": "ability-text-not-contains",
+      "ability": "*",
+      "expected": "Feel No Pain 4+",
+      "source": "GW 40k-rules Dark Angels updates page",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "da-09a-land-speeder-vengeance-frame",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Land Speeder Vengeance",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "Faction Pack: Dark Angels (Jun 2026)",
+      "date": "2026-06-08"
+    },
+    {
+      "id": "da-09b-darkshroud-frame",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Ravenwing Darkshroud",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "Faction Pack: Dark Angels (Jun 2026)",
+      "date": "2026-06-08"
+    },
+    {
+      "id": "da-09c-sammael-frame",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Sammael",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "Faction Pack: Dark Angels (Jun 2026)",
+      "date": "2026-06-08"
+    },
+    {
+      "id": "da-10a-nephilim-no-hover",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Nephilim Jetfighter",
+      "check": "ability-text-not-contains",
+      "ability": "*",
+      "expected": "Hover",
+      "source": "Faction Pack: Dark Angels (Jun 2026)",
+      "date": "2026-06-08"
+    },
+    {
+      "id": "da-10b-dark-talon-no-hover",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Ravenwing Dark Talon",
+      "check": "ability-text-not-contains",
+      "ability": "*",
+      "expected": "Hover",
+      "source": "Faction Pack: Dark Angels (Jun 2026)",
+      "date": "2026-06-08"
+    },
+    {
+      "id": "da-11-deathwing-knights-teleport-homer-8in",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Deathwing Knights",
+      "check": "ability-text-contains",
+      "ability": "Teleport Homer",
+      "expected": "not within 8\"",
+      "source": "Faction Pack: Dark Angels (Jun 2026)",
+      "date": "2026-06-08"
+    },
+    {
+      "id": "da-12-asmodai-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Asmodai",
+      "check": "points-equals",
+      "expected": 80,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-13-azrael-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Azrael",
+      "check": "points-equals",
+      "expected": 150,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-14-belial-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Belial",
+      "check": "points-equals",
+      "expected": 100,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-15a-deathwing-knights-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Deathwing Knights",
+      "check": "points-equals",
+      "expected": 255,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-15b-deathwing-knights-3rd-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Deathwing Knights",
+      "check": "points-equals",
+      "copyTier": 2,
+      "expected": 275,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-16a-dw-terminator-squad-5-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Deathwing Terminator Squad",
+      "check": "points-equals",
+      "band": 5,
+      "expected": 190,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-16b-dw-terminator-squad-10-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Deathwing Terminator Squad",
+      "check": "points-equals",
+      "band": 10,
+      "expected": 400,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-16c-dw-terminator-squad-3rd-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Deathwing Terminator Squad",
+      "check": "points-equals",
+      "band": 5,
+      "copyTier": 2,
+      "expected": 230,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-17-ezekiel-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Ezekiel",
+      "check": "points-equals",
+      "expected": 110,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-18a-inner-circle-companions-3-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Inner Circle Companions",
+      "check": "points-equals",
+      "band": 3,
+      "expected": 90,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-18b-inner-circle-companions-6-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Inner Circle Companions",
+      "check": "points-equals",
+      "band": 6,
+      "expected": 180,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-19-land-speeder-vengeance-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Land Speeder Vengeance",
+      "check": "points-equals",
+      "expected": 160,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-20-lazarus-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Lazarus",
+      "check": "points-equals",
+      "expected": 80,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-21-lion-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Lion El'Jonson",
+      "check": "points-equals",
+      "expected": 385,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-22-nephilim-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Nephilim Jetfighter",
+      "check": "points-equals",
+      "expected": 210,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-23a-ravenwing-black-knights-3-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Ravenwing Black Knights",
+      "check": "points-equals",
+      "band": 3,
+      "expected": 85,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-23b-ravenwing-black-knights-6-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Ravenwing Black Knights",
+      "check": "points-equals",
+      "band": 6,
+      "expected": 170,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-24a-ravenwing-command-squad-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Ravenwing Command Squad",
+      "check": "points-equals",
+      "expected": 135,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-24b-ravenwing-command-squad-2nd-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Ravenwing Command Squad",
+      "check": "points-equals",
+      "copyTier": 1,
+      "expected": 155,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-25-dark-talon-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Ravenwing Dark Talon",
+      "check": "points-equals",
+      "expected": 190,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-26-darkshroud-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Ravenwing Darkshroud",
+      "check": "points-equals",
+      "expected": 110,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-27-sammael-pts",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Sammael",
+      "check": "points-equals",
+      "expected": 120,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-28a-dw-terminator-wargear-cyclone",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Deathwing Terminator Squad",
+      "check": "points-equals",
+      "wargear": "Cyclone Missile Launcher",
+      "expected": 10,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-28b-dw-terminator-wargear-chainfist",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Deathwing Terminator Squad",
+      "check": "points-equals",
+      "wargear": "Chainfist",
+      "expected": 5,
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-29-asmodai-leader-list",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Asmodai",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": [
+        "Assault Intercessor Squad",
+        "Bladeguard Veteran Squad",
+        "Hellblaster Squad",
+        "Infernus Squad",
+        "Inner Circle Companions",
+        "Intercessor Squad",
+        "Sternguard Veteran Squad"
+      ],
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-30-azrael-leader-list",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Azrael",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": [
+        "Assault Intercessor Squad",
+        "Bladeguard Veteran Squad",
+        "Company Heroes",
+        "Hellblaster Squad",
+        "Infernus Squad",
+        "Inner Circle Companions",
+        "Intercessor Squad",
+        "Sternguard Veteran Squad"
+      ],
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-31-ezekiel-leader-list",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Ezekiel",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": [
+        "Assault Intercessor Squad",
+        "Bladeguard Veteran Squad",
+        "Hellblaster Squad",
+        "Infernus Squad",
+        "Inner Circle Companions",
+        "Intercessor Squad",
+        "Sternguard Veteran Squad"
+      ],
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-32-lazarus-leader-list",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Lazarus",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": [
+        "Assault Intercessor Squad",
+        "Bladeguard Veteran Squad",
+        "Company Heroes",
+        "Infernus Squad",
+        "Inner Circle Companions",
+        "Intercessor Squad",
+        "Sternguard Veteran Squad"
+      ],
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-33-sammael-leader-list",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Sammael",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": [
+        "Outrider Squad",
+        "Ravenwing Black Knights"
+      ],
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-34-ravenwing-cmd-leader-list",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Ravenwing Command Squad",
+      "check": "leader-list-equals",
+      "role": "Support",
+      "expected": [
+        "Outrider Squad",
+        "Ravenwing Black Knights"
+      ],
+      "source": "GW 40k-rules Dark Angels points page (MFM v1.7)",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "da-35a-lion-no-enhancements",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Lion El'Jonson",
+      "check": "enhancement-eligible-count",
+      "expected": 0,
+      "source": "Dark Angels sweep (Epic Hero enhancement block)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "da-35b-azrael-no-enhancements",
+      "catalogue": "Imperium - Dark Angels.json",
+      "target": "Azrael",
+      "check": "enhancement-eligible-count",
+      "expected": 0,
+      "source": "Dark Angels sweep (Epic Hero enhancement block)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "da-37-damned-legionnaires-no-enhancements",
+      "catalogue": "Imperium - Space Marines.json",
+      "target": "Damned Legionnaires",
+      "check": "enhancement-eligible-count",
+      "expected": 0,
+      "source": "Dark Angels sweep item 37 (Aid Unlooked For; overlay-fixed)",
+      "date": "2026-12-15",
+      "note": "Overlay-fixed: Aid Unlooked For forbids Enhancements on Damned Legionnaires"
+    }
+  ]
+}

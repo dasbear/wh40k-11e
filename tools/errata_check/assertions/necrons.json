@@ -1,0 +1,704 @@
+{
+  "schemaVersion": 1,
+  "faction": "necrons",
+  "assertions": [
+    {
+      "id": "nec-01a-annihilation-barge-frame",
+      "catalogue": "Necrons.json",
+      "target": "Annihilation Barge",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-01b-catacomb-command-barge-frame",
+      "catalogue": "Necrons.json",
+      "target": "Catacomb Command Barge",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-01c-convergence-dominion-frame",
+      "catalogue": "Necrons.json",
+      "target": "Convergence of Dominion",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-01d-doomsday-ark-frame",
+      "catalogue": "Necrons.json",
+      "target": "Doomsday Ark",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-01e-ghost-ark-frame",
+      "catalogue": "Necrons.json",
+      "target": "Ghost Ark",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-01f-monolith-frame",
+      "catalogue": "Necrons.json",
+      "target": "Monolith",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-01g-obelisk-frame",
+      "catalogue": "Necrons.json",
+      "target": "Obelisk",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-01h-seraptek-frame",
+      "catalogue": "Necrons.json",
+      "target": "Seraptek Heavy Construct",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-01i-tesseract-vault-frame",
+      "catalogue": "Necrons.json",
+      "target": "Tesseract Vault",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-01j-triarch-stalker-frame",
+      "catalogue": "Necrons.json",
+      "target": "Triarch Stalker",
+      "check": "category-present",
+      "expected": "Frame",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-02-annihilation-protocol",
+      "catalogue": "Necrons.json",
+      "target": "Annihilation Legion",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Annihilation Protocol",
+      "expected": "closest eligible target",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-03-reanimation-protocols-heals",
+      "catalogue": "Necrons.json",
+      "target": "Necron Warriors",
+      "check": "ability-text-contains",
+      "ability": "Reanimation Protocols",
+      "expected": "heals D3 wounds",
+      "source": "Faction Pack: Necrons v1.4, Rules Updates p.29",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-04-reanimation-protocols-timing",
+      "catalogue": "Necrons.json",
+      "target": "Necron Warriors",
+      "check": "ability-text-contains",
+      "ability": "Reanimation Protocols",
+      "expected": "in your Command phase",
+      "source": "Faction Pack: Necrons v1.4, Rules Updates p.29 (adjudicated Dec 14, 2026)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-05-eternal-revenant",
+      "catalogue": "Necrons.json",
+      "target": "Awakened Dynasty",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Protocol of the Eternal Revenant",
+      "expected": "half of its starting number of wounds",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-06-veil-of-darkness",
+      "catalogue": "Necrons.json",
+      "target": "Veil of Darkness",
+      "targetType": "enhancement",
+      "detachment": "Awakened Dynasty",
+      "check": "ability-text-contains",
+      "ability": "*",
+      "expected": "ingress move",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-07-cynosure-of-eradication",
+      "catalogue": "Necrons.json",
+      "target": "Canoptek Court",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Cynosure of Eradication",
+      "expected": "DEVASTATING WOUNDS",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-08a-reactive-subroutines-8in",
+      "catalogue": "Necrons.json",
+      "target": "Canoptek Court",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Reactive Subroutines",
+      "expected": "within 8\"",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-08b-reactive-subroutines-no-9in",
+      "catalogue": "Necrons.json",
+      "target": "Canoptek Court",
+      "targetType": "detachment",
+      "check": "ability-text-not-contains",
+      "ability": "Reactive Subroutines",
+      "expected": "9\"",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-09-reanimator-beam",
+      "catalogue": "Necrons.json",
+      "target": "Canoptek Reanimator",
+      "check": "ability-text-contains",
+      "ability": "Nanoscarab Reanimation Beam (Aura)",
+      "expected": "heals an additional D3 wounds",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-10a-ccb-noble-category",
+      "catalogue": "Necrons.json",
+      "target": "Catacomb Command Barge",
+      "check": "category-present",
+      "expected": "Noble",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-10b-ccb-resurrection-orb",
+      "catalogue": "Necrons.json",
+      "target": "Catacomb Command Barge",
+      "check": "ability-text-contains",
+      "ability": "Resurrection Orb",
+      "expected": "D6",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-11a-chronomancer-support",
+      "catalogue": "Necrons.json",
+      "target": "Chronomancer",
+      "check": "category-present",
+      "expected": "Support",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-11b-technomancer-support",
+      "catalogue": "Necrons.json",
+      "target": "Technomancer",
+      "check": "category-present",
+      "expected": "Support",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-11c-chronomancer-no-already-attached",
+      "catalogue": "Necrons.json",
+      "target": "Chronomancer",
+      "check": "ability-text-not-contains",
+      "ability": "*",
+      "expected": "already been attached",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-12-chronomancer-timesplinter-mantle",
+      "catalogue": "Necrons.json",
+      "target": "Chronomancer",
+      "check": "ability-text-contains",
+      "ability": "Timesplinter Mantle",
+      "expected": "Stealth",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-13-cursed-circlet",
+      "catalogue": "Necrons.json",
+      "target": "Cursed Circlet",
+      "targetType": "enhancement",
+      "detachment": "Cursed Legion",
+      "check": "ability-text-contains",
+      "ability": "*",
+      "expected": "surge move",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-14a-doom-scythe-m-dash",
+      "catalogue": "Necrons.json",
+      "target": "Doom Scythe",
+      "check": "profile-field-equals",
+      "profileType": "Unit",
+      "field": "M",
+      "expected": "-",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-14b-doom-scythe-oc-dash",
+      "catalogue": "Necrons.json",
+      "target": "Doom Scythe",
+      "check": "profile-field-equals",
+      "profileType": "Unit",
+      "field": "OC",
+      "expected": "-",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-15-cosmic-precision",
+      "catalogue": "Necrons.json",
+      "target": "Hypercrypt Legion",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Cosmic Precision",
+      "expected": "ingress move",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-16-hyperphasing",
+      "catalogue": "Necrons.json",
+      "target": "Hypercrypt Legion",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Hyperphasing",
+      "expected": "Strike Force",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-17-insanitys-ire",
+      "catalogue": "Necrons.json",
+      "target": "Annihilation Legion",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Insanity's Ire",
+      "expected": "surge move",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-18-overlord-resurrection-orb",
+      "catalogue": "Necrons.json",
+      "target": "Overlord",
+      "check": "ability-text-contains",
+      "ability": "Resurrection Orb",
+      "expected": "D6",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-19-monolith-eternity-gate",
+      "catalogue": "Necrons.json",
+      "target": "Monolith",
+      "check": "ability-text-contains",
+      "ability": "Eternity Gate",
+      "expected": "wholly within 6\"",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-20a-night-scythe-m14",
+      "catalogue": "Necrons.json",
+      "target": "Night Scythe",
+      "check": "profile-field-equals",
+      "profileType": "Unit",
+      "field": "M",
+      "expected": "14\"",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-20b-night-scythe-no-aircraft",
+      "catalogue": "Necrons.json",
+      "target": "Night Scythe",
+      "check": "category-absent",
+      "expected": "Aircraft",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-21-territorial-obsession",
+      "catalogue": "Necrons.json",
+      "target": "Obeisance Phalanx",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Territorial Obsession",
+      "expected": "LYCHGUARD or TRIARCH",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-22-worthy-foes",
+      "catalogue": "Necrons.json",
+      "target": "Obeisance Phalanx",
+      "targetType": "detachment",
+      "check": "ability-text-contains",
+      "ability": "Worthy Foes",
+      "expected": "add 1 to the Wound roll",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-23a-ophydian-tunnelling-horrors-8in",
+      "catalogue": "Necrons.json",
+      "target": "Ophydian Destroyers",
+      "check": "ability-text-contains",
+      "ability": "Tunnelling Horrors",
+      "expected": "ingress move",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-23b-ophydian-tunnelling-horrors-no-9in",
+      "catalogue": "Necrons.json",
+      "target": "Ophydian Destroyers",
+      "check": "ability-text-not-contains",
+      "ability": "Tunnelling Horrors",
+      "expected": "9\"",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-24-singularity-matrix",
+      "catalogue": "Necrons.json",
+      "target": "Singularity Matrix",
+      "targetType": "enhancement",
+      "detachment": "Pantheon of Woe",
+      "check": "ability-text-contains",
+      "ability": "*",
+      "expected": "within 12\"",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-25-plasmancer-living-lightning",
+      "catalogue": "Necrons.json",
+      "target": "Plasmancer",
+      "check": "ability-text-contains",
+      "ability": "Living Lightning",
+      "expected": "within 18\"",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-26-silent-king-no-bringer-of-unity",
+      "catalogue": "Necrons.json",
+      "target": "The Silent King",
+      "check": "ability-text-not-contains",
+      "ability": "*",
+      "expected": "Bringer of Unity",
+      "source": "Faction Pack: Necrons v1.4, Rules Updates p.30",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-27a-silent-king-relentless-march-no-monster-excl",
+      "catalogue": "Necrons.json",
+      "target": "The Silent King",
+      "check": "ability-text-not-contains",
+      "ability": "Relentless March (Aura)",
+      "expected": "(excluding Monster units)",
+      "source": "Faction Pack: Necrons v1.4, Rules Updates p.30",
+      "date": "2026-12-09",
+      "note": "Overlay-fixed: removes Monster exclusion from Relentless March (Aura)"
+    },
+    {
+      "id": "nec-27b-silent-king-relentless-march-move-bonus",
+      "catalogue": "Necrons.json",
+      "target": "The Silent King",
+      "check": "ability-text-contains",
+      "ability": "Relentless March (Aura)",
+      "expected": "add 2\" to the Move characteristic",
+      "source": "Faction Pack: Necrons v1.4, Rules Updates p.30",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-28-transcendent-ctan-displacement-8in",
+      "catalogue": "Necrons.json",
+      "target": "Transcendent C'tan",
+      "check": "ability-text-contains",
+      "ability": "Transdimensional Displacement",
+      "expected": "more than 8\"",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-29a-seraptek-super-heavy-walker",
+      "catalogue": "Necrons.json",
+      "target": "Seraptek Heavy Construct",
+      "check": "ability-text-contains",
+      "ability": "Super-Heavy Walker",
+      "expected": "4\" or less in height",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-29b-seraptek-no-titanic-walker",
+      "catalogue": "Necrons.json",
+      "target": "Seraptek Heavy Construct",
+      "check": "ability-text-not-contains",
+      "ability": "*",
+      "expected": "Titanic Walker",
+      "source": "GW 40k-rules Necrons updates page (Faction Pack v1.4)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-31-doomstalker-pts",
+      "catalogue": "Necrons.json",
+      "target": "Canoptek Doomstalker",
+      "check": "points-equals",
+      "expected": 125,
+      "source": "GW 40k-rules Necrons points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "nec-32a-spyders-1-pts",
+      "catalogue": "Necrons.json",
+      "target": "Canoptek Spyders",
+      "check": "points-equals",
+      "band": 1,
+      "expected": 60,
+      "source": "GW 40k-rules Necrons points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "nec-32b-spyders-2-pts",
+      "catalogue": "Necrons.json",
+      "target": "Canoptek Spyders",
+      "check": "points-equals",
+      "band": 2,
+      "expected": 100,
+      "source": "GW 40k-rules Necrons points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "nec-33a-chronomancer-pts",
+      "catalogue": "Necrons.json",
+      "target": "Chronomancer",
+      "check": "points-equals",
+      "expected": 60,
+      "source": "GW 40k-rules Necrons points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "nec-33b-chronomancer-2nd-pts",
+      "catalogue": "Necrons.json",
+      "target": "Chronomancer",
+      "check": "points-equals",
+      "copyTier": 1,
+      "expected": 70,
+      "source": "GW 40k-rules Necrons points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "nec-34-geomancer-pts",
+      "catalogue": "Necrons.json",
+      "target": "Geomancer",
+      "check": "points-equals",
+      "expected": 65,
+      "source": "GW 40k-rules Necrons points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "nec-35-hexmark-pts",
+      "catalogue": "Necrons.json",
+      "target": "Hexmark Destroyer",
+      "check": "points-equals",
+      "expected": 65,
+      "source": "GW 40k-rules Necrons points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "nec-36a-immortals-5-pts",
+      "catalogue": "Necrons.json",
+      "target": "Immortals",
+      "check": "points-equals",
+      "band": 5,
+      "expected": 65,
+      "source": "GW 40k-rules Necrons points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "nec-36b-immortals-10-pts",
+      "catalogue": "Necrons.json",
+      "target": "Immortals",
+      "check": "points-equals",
+      "band": 10,
+      "expected": 120,
+      "source": "GW 40k-rules Necrons points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "nec-37a-warriors-10-pts",
+      "catalogue": "Necrons.json",
+      "target": "Necron Warriors",
+      "check": "points-equals",
+      "band": 10,
+      "expected": 80,
+      "source": "GW 40k-rules Necrons points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "nec-37b-warriors-20-pts",
+      "catalogue": "Necrons.json",
+      "target": "Necron Warriors",
+      "check": "points-equals",
+      "band": 20,
+      "expected": 180,
+      "source": "GW 40k-rules Necrons points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "nec-38a-silent-king-pts",
+      "catalogue": "Necrons.json",
+      "target": "The Silent King",
+      "check": "points-equals",
+      "expected": 420,
+      "source": "GW 40k-rules Necrons points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "nec-38b-monolith-pts",
+      "catalogue": "Necrons.json",
+      "target": "Monolith",
+      "check": "points-equals",
+      "expected": 420,
+      "source": "GW 40k-rules Necrons points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "nec-38c-doomsday-ark-pts",
+      "catalogue": "Necrons.json",
+      "target": "Doomsday Ark",
+      "check": "points-equals",
+      "expected": 200,
+      "source": "GW 40k-rules Necrons points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "nec-39a-overlord-leader-list",
+      "catalogue": "Necrons.json",
+      "target": "Overlord",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": ["Immortals", "Lychguard", "Necron Warriors"],
+      "source": "GW 40k-rules Necrons points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "nec-39b-technomancer-leader-list",
+      "catalogue": "Necrons.json",
+      "target": "Technomancer",
+      "check": "leader-list-equals",
+      "role": "Support",
+      "expected": ["Canoptek Wraiths", "Immortals", "Necron Warriors"],
+      "source": "GW 40k-rules Necrons points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "nec-39c-lokhust-lord-leader-list",
+      "catalogue": "Necrons.json",
+      "target": "Lokhust Lord",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": ["Lokhust Destroyers", "Lokhust Heavy Destroyers"],
+      "source": "GW 40k-rules Necrons points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "nec-39d-skorpekh-lord-leader-list",
+      "catalogue": "Necrons.json",
+      "target": "Skorpekh Lord",
+      "check": "leader-list-equals",
+      "role": "Leader",
+      "expected": ["Skorpekh Destroyers"],
+      "source": "GW 40k-rules Necrons points page (MFM v1.7)",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "nec-40-imotekh-no-enhancements",
+      "catalogue": "Necrons.json",
+      "target": "Imotekh the Stormlord",
+      "check": "enhancement-eligible-count",
+      "expected": 0,
+      "source": "Necrons sweep (Epic Hero enhancement block)",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "nec-44a-imotekh-tactical-leader",
+      "catalogue": "Necrons.json",
+      "target": "Imotekh the Stormlord",
+      "check": "ability-text-contains",
+      "ability": "Tactical Leader",
+      "expected": "-1 CP",
+      "source": "Faction Pack: Necrons v1.4, Rules Updates pp.29-30",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-44b-imotekh-no-grand-strategist",
+      "catalogue": "Necrons.json",
+      "target": "Imotekh the Stormlord",
+      "check": "ability-text-not-contains",
+      "ability": "*",
+      "expected": "Grand Strategist",
+      "source": "Faction Pack: Necrons v1.4, Rules Updates pp.29-30",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-44c-overlord-tactical-leader",
+      "catalogue": "Necrons.json",
+      "target": "Overlord",
+      "check": "ability-text-contains",
+      "ability": "Tactical Leader",
+      "expected": "-1 CP",
+      "source": "Faction Pack: Necrons v1.4, Rules Updates pp.29-30",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "nec-44d-overlord-no-my-will-be-done",
+      "catalogue": "Necrons.json",
+      "target": "Overlord",
+      "check": "ability-text-not-contains",
+      "ability": "*",
+      "expected": "My Will Be Done",
+      "source": "Faction Pack: Necrons v1.4, Rules Updates pp.29-30",
+      "date": "2026-12-09"
+    }
+  ]
+}

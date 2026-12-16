@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 35,
+    "revision": 36,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -22180,17 +22180,6 @@
             "type": "rule"
           }
         ],
-        "entryLinks": [
-          {
-            "name": "Enhancements",
-            "id": "bb7d-0827-7b3e-3a33",
-            "hidden": false,
-            "import": true,
-            "sortIndex": 3,
-            "targetId": "5879-0680-c0ea-d7f6",
-            "type": "selectionEntryGroup"
-          }
-        ],
         "selectionEntryGroups": [
           {
             "name": "Wargear",
@@ -23089,7 +23078,7 @@
             ]
           }
         ],
-        "comment": "Composition: 1 Legionnaire Sergeant model; 9 Legionnaire models\nLoadout: The Legionnaire Sergeant is equipped with: 1 Bolt Pistol; 1 Chainsword. Every Legionnaire is equipped with: 1 Boltgun; 1 Bolt Pistol; 1 Spectral Weapon.\nCosts: 10 models = 165 pts; 10 models = 180 pts\nELIGIBLE_ENH:4200-4183-4135-6971"
+        "comment": "Composition: 1 Legionnaire Sergeant model; 9 Legionnaire models\nLoadout: The Legionnaire Sergeant is equipped with: 1 Bolt Pistol; 1 Chainsword. Every Legionnaire is equipped with: 1 Boltgun; 1 Bolt Pistol; 1 Spectral Weapon.\nCosts: 10 models = 165 pts; 10 models = 180 pts"
       },
       {
         "name": "Desolation Squad",
@@ -82019,6 +82008,20 @@
               }
             ],
             "profiles": [
+              {
+                "name": "Mission Tactics",
+                "id": "9e10-9e52-12cc-3d96",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "Friendly KILL TEAM units with this ability have the following abilities:\n\nFuror Tactics\nWhen the enemy horde grows close, the Deathwatch will be tasked with the decimation of their core. Aiming not for clinical kills but for maximum destruction over a wide area, they tear the heart from the enemy army.\nIf the devastator doctrine is active for your unit, your unit's attacks have [SUSTAINED HITS 1].\n\nMalleus Tactics\nWhen the giants of war lumber forth, the Deathwatch will adopt Malleus tactics. Even the largest behemoth has a weak point, and the archives of the Deathwatch number them all.\nIf the tactical doctrine is active for your unit, your unit's attacks have [LETHAL HITS].\n\nPurgatus Tactics\nBy adopting Purgatus tactics, the Deathwatch focus their deadly ire upon the commanders of the enemy host, assassinating them one after another with pitiless head shots and killing thrusts of the blade.\nIf the assault doctrine is active for your unit, your unit's attacks that target an enemy unit within 9\" of this unit have [PRECISION].\n\nDEATHWATCH ALLIES\nYou can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.\n\nWhen mustering your army, unless otherwise stated, you cannot select a DEATHWATCH model to be your WARLORD. In addition DEATHWATCH units can only contain enhancements taken from this detachment.\n\nThis is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.",
+                    "typeId": "9b8f-694b-e5e-b573"
+                  }
+                ]
+              },
               {
                 "name": "Stratagem: ADAPTIVE TACTICS (1CP)",
                 "id": "1664-f05c-0736-ee9b",

@@ -27,6 +27,9 @@ def cmd_run(args: argparse.Namespace) -> int:
     reconcile_report_path = (
         Path(args.reconcile_report).resolve() if args.reconcile_report else None
     )
+    gw_rules_diff_path = (
+        Path(args.gw_rules_diff).resolve() if args.gw_rules_diff else None
+    )
     overlay_path = Path(args.overlay).resolve()
     report_dir = Path(args.report_dir).resolve() if args.report_dir else None
 
@@ -37,6 +40,7 @@ def cmd_run(args: argparse.Namespace) -> int:
             detachments_registry=detachments_registry,
             baseline_path=baseline_path,
             reconcile_report_path=reconcile_report_path,
+            gw_rules_diff_path=gw_rules_diff_path,
             apply_overlay=args.apply_overlay,
             overlay_path=overlay_path,
         )
@@ -100,6 +104,10 @@ def build_parser() -> argparse.ArgumentParser:
     p_run.add_argument(
         "--reconcile-report",
         help="Path to gw-reconcile-report.json for Check 8 (overlay obsolescence).",
+    )
+    p_run.add_argument(
+        "--gw-rules-diff",
+        help="Path to gw-rules-diff.json for Check 9 (GW rules changes and source warnings).",
     )
     p_run.add_argument(
         "--apply-overlay",

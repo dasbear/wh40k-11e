@@ -1026,8 +1026,8 @@ class TestRepoOverlayBacklog(unittest.TestCase):
         repo_root = Path(__file__).resolve().parents[1]
         entries = load_overlay(DEFAULT_OVERLAY_PATH)
 
-        # 3 legacy CSM entries + 13 approved backlog entries
-        self.assertGreaterEqual(len(entries), 16)
+        # 3 legacy CSM entries + 13 Brief 6 backlog entries + 6 Brief 8 backlog entries
+        self.assertGreaterEqual(len(entries), 22)
 
         # Inquisitor Coteaz must deliberately NOT be an entry
         self.assertFalse(
@@ -1075,6 +1075,71 @@ class TestRepoOverlayBacklog(unittest.TestCase):
             out2, changed2 = apply_overlay_entry(ov, working[ov.catalogue], gs_categories=gs_cats)
             self.assertEqual(out2.status, "noop", f"Expected noop on pass 2 for {ov}, got {out2}")
             self.assertFalse(changed2)
+
+    def test_backlog2_entries_clear_ik_acastus_and_sync_daemon_allies(self) -> None:
+        repo_root = Path(__file__).resolve().parents[1]
+        entries = load_overlay(DEFAULT_OVERLAY_PATH)
+
+        expected_keys = {
+            (KIND_ENHANCEMENT_CLEAR, "Imperium - Imperial Knights.json", "Acastus Knight Asterius"),
+            (KIND_ENHANCEMENT_CLEAR, "Imperium - Imperial Knights.json", "Acastus Knight Porphyrion"),
+            (KIND_POINTS_SET, "Chaos - Death Guard.json", "Beasts of Nurgle"),
+            (KIND_POINTS_SET, "Chaos - Emperor's Children.json", "Fiends"),
+            (KIND_POINTS_SET, "Chaos - Thousand Sons.json", "Blue Horrors"),
+            (KIND_POINTS_SET, "Chaos - Thousand Sons.json", "Pink Horrors"),
+        }
+        present = {(e.kind, e.catalogue, e.entry): e for e in entries}
+        self.assertTrue(expected_keys.issubset(present.keys()))
+
+        target_entries = [present[k] for k in sorted(expected_keys)]
+        loaded: dict[str, dict[str, Any]] = {}
+        validate_overlay_targets(target_entries, repo_root, loaded)
+
+        working = {k: copy.deepcopy(v) for k, v in loaded.items()}
+        for ov in target_entries:
+            out, _ = apply_overlay_entry(ov, working[ov.catalogue])
+            self.assertIn(out.status, ("applied", "noop"), f"Unexpected error on {ov}: {out.detail}")
+
+        # Verify Imperial Knights Acastus entries have no Enhancements link or ELIGIBLE_ENH tag
+        ik_units = {
+            e["name"]: e
+            for e in working["Imperium - Imperial Knights.json"]["catalogue"].get("sharedSelectionEntries", [])
+        }
+        for name in ("Acastus Knight Asterius", "Acastus Knight Porphyrion"):
+            unit = ik_units[name]
+            enh_links = [
+                el for el in unit.get("entryLinks", []) if el.get("name", "").lower() == "enhancements"
+            ]
+            self.assertEqual(enh_links, [], f"{name} still has Enhancements entryLink")
+            self.assertNotIn("ELIGIBLE_ENH:", unit.get("comment", ""))
+
+        # Verify the 4 cult-legion Daemon ally entries match their overlay points specs
+        def _find_unit(cat_name: str, unit_name: str) -> dict[str, Any]:
+            return next(
+                e
+                for e in working[cat_name]["catalogue"].get("sharedSelectionEntries", [])
+                if e.get("name") == unit_name
+            )
+
+        for cat_name, unit_name in (
+            ("Chaos - Death Guard.json", "Beasts of Nurgle"),
+            ("Chaos - Emperor's Children.json", "Fiends"),
+            ("Chaos - Thousand Sons.json", "Blue Horrors"),
+            ("Chaos - Thousand Sons.json", "Pink Horrors"),
+        ):
+            ov = present[(KIND_POINTS_SET, cat_name, unit_name)]
+            assert ov.points is not None
+            unit = _find_unit(cat_name, unit_name)
+            base_cost = pts_cost(unit)
+            assert base_cost is not None
+            self.assertEqual(base_cost["value"], ov.points.base)
+            if ov.points.bands:
+                sc = size_children(unit)
+                actual_bands = {sz: base_cost["value"] + pts_cost(child)["value"] for sz, child in sc.items()}
+                self.assertEqual(actual_bands, ov.points.bands)
+            actual_surcharges = tuple(sorted((cb, m["value"]) for cb, m in tier_modifiers(unit)))
+            expected_surcharges = tuple((s.copies_before, s.increment) for s in ov.points.surcharges)
+            self.assertEqual(actual_surcharges, expected_surcharges)
 
 
 if __name__ == "__main__":

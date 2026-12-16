@@ -1026,8 +1026,21 @@ class TestRepoOverlayBacklog(unittest.TestCase):
         repo_root = Path(__file__).resolve().parents[1]
         entries = load_overlay(DEFAULT_OVERLAY_PATH)
 
-        # 3 legacy CSM entries + 13 Brief 6 backlog entries + 6 Brief 8 backlog entries
-        self.assertGreaterEqual(len(entries), 22)
+        # 13 Brief 6 backlog entries + 6 Brief 8 backlog entries (3 legacy CSM DP entries retired)
+        self.assertEqual(len(entries), 19)
+
+        # Retired legacy CSM Detachment Points entries must NOT be present
+        retired_csm_dp = {"Huron's Marauders", "Renegade Raiders", "Creations of Bile"}
+        self.assertFalse(
+            any(
+                e.kind == KIND_FIELD_SET
+                and e.catalogue == "Chaos - Chaos Space Marines.json"
+                and e.entry in retired_csm_dp
+                and e.field == "Detachment Points"
+                for e in entries
+            ),
+            "Retired legacy CSM Detachment Points entries must not be present in overlay.json",
+        )
 
         # Inquisitor Coteaz must deliberately NOT be an entry
         self.assertFalse(

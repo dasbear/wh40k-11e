@@ -38,19 +38,29 @@ echo "==> Verifying schema validation and manifest after GW reconciliation..."
 python3 -m tools.wahapedia_sync validate
 python3 -m tools.wahapedia_sync manifest --check
 
-echo "==> Running Phase 2 errata drift checker (report-only)..."
-python3 -m tools.errata_check run \
+echo "==> Watching GW rules-update pages and errata/faction-pack PDFs (report-only)..."
+python3 -m tools.gw_rules watch \
   --report-dir "$REPORT_DIR" \
-  --reconcile-report "$REPORT_DIR/gw-reconcile-report.json" || \
+  --update-snapshots || \
+  echo "WARNING: gw_rules watch exited non-zero; continuing (report-only in v1)."
+
+echo "==> Running Phase 2 errata drift checker (report-only)..."
+ERRATA_ARGS=(run --report-dir "$REPORT_DIR" --reconcile-report "$REPORT_DIR/gw-reconcile-report.json")
+if [ -f "$REPORT_DIR/gw-rules-diff.json" ]; then
+  ERRATA_ARGS+=(--gw-rules-diff "$REPORT_DIR/gw-rules-diff.json")
+fi
+python3 -m tools.errata_check "${ERRATA_ARGS[@]}" || \
   echo "WARNING: errata_check exited non-zero; continuing (report-only in v1)."
 
-if git diff --quiet && [ -z "$(git status --porcelain -- '*.json' .wahapedia-state.json)" ]; then
-  echo "==> No catalogue or manifest changes detected. Nothing to commit."
+SYNC_PATHS=(':(glob)*.json' .wahapedia-state.json tools/gw_rules/snapshots tools/gw_rules/documents.json)
+
+if git diff --quiet -- "${SYNC_PATHS[@]}" && [ -z "$(git status --porcelain -- "${SYNC_PATHS[@]}")" ]; then
+  echo "==> No catalogue, manifest, or GW rules snapshot changes detected. Nothing to commit."
   exit 0
 fi
 
 echo "==> Changed files:"
-git status --short -- '*.json' .wahapedia-state.json
+git status --short -- "${SYNC_PATHS[@]}"
 
 if [ -z "${GITLAB_SYNC_TOKEN:-}" ]; then
   echo "WARNING: GITLAB_SYNC_TOKEN is not set; skipping git commit/push."
@@ -68,7 +78,7 @@ LAST_UPDATE="$(python3 -c 'import json; print(json.load(open(".wahapedia-state.j
 TARGET_BRANCH="${CI_COMMIT_REF_NAME:-main}"
 REMOTE_URL="https://oauth2:${GITLAB_SYNC_TOKEN}@${CI_SERVER_HOST}/${CI_PROJECT_PATH}.git"
 
-git add -- '*.json' .wahapedia-state.json
+git add -- "${SYNC_PATHS[@]}"
 git commit -m "chore(wahapedia): sync 11e catalogues (${LAST_UPDATE})"
 
 if [ "$SYNC_MODE" = "mr" ]; then

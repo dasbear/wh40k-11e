@@ -9,7 +9,12 @@ from pathlib import Path
 from typing import Any
 
 from tools.gw_reconcile.matcher import normalize_name, pts_cost, tier_modifiers
-from tools.gw_reconcile.overlay import OverlayOutcome
+from tools.gw_reconcile.overlay import OverlayConfigError, load_overlay
+from tools.gw_reconcile.verdicts import (
+    SourceVerdictsError,
+    load_source_verdicts,
+    read_wahapedia_last_update,
+)
 
 from .assertions import run_errata_assertions
 from .config import (
@@ -24,6 +29,8 @@ from .config import (
     CHECK_OVERLAY_OBSOLESCENCE,
     CHECK_PHANTOM_ID_CENSUS,
     CHECK_POINTS_COVERAGE,
+    DEFAULT_OVERLAY_PATH,
+    DEFAULT_SOURCE_VERDICTS_PATH,
 )
 from .loader import (
     LoadedCatalogue,
@@ -820,214 +827,193 @@ def check_detachment_registry(
 
 
 # ---------------------------------------------------------------------------
-# Check 8: Overlay obsolescence
+# Check 8: Overlay obsolescence (source-verdict driven)
 # ---------------------------------------------------------------------------
-
-
-def _outcomes_from_reconcile_report(
-    report_path: Path,
-) -> tuple[list[dict[str, Any]], list[dict[str, Any]], int, list[Finding]]:
-    """Extract (noops, errors, applied_count, integrity_findings) from gw-reconcile-report.json."""
-    if not report_path.exists():
-        return (
-            [],
-            [],
-            0,
-            [
-                Finding(
-                    key=f"{CHECK_INPUT_INTEGRITY}::(reconcile-report)::missing-file",
-                    check=CHECK_INPUT_INTEGRITY,
-                    severity="error",
-                    catalogue="(reconcile-report)",
-                    target=str(report_path),
-                    message=f"Reconcile report file not found: {report_path}",
-                )
-            ],
-        )
-    try:
-        raw = json.loads(report_path.read_text(encoding="utf-8"))
-    except json.JSONDecodeError as exc:
-        return (
-            [],
-            [],
-            0,
-            [
-                Finding(
-                    key=f"{CHECK_INPUT_INTEGRITY}::(reconcile-report)::invalid-json",
-                    check=CHECK_INPUT_INTEGRITY,
-                    severity="error",
-                    catalogue="(reconcile-report)",
-                    target=str(report_path),
-                    message=f"Malformed JSON in reconcile report {report_path}: {exc}",
-                )
-            ],
-        )
-
-    factions = raw.get("factions") if isinstance(raw, dict) else None
-    if not isinstance(factions, list):
-        return (
-            [],
-            [],
-            0,
-            [
-                Finding(
-                    key=f"{CHECK_INPUT_INTEGRITY}::(reconcile-report)::invalid-schema",
-                    check=CHECK_INPUT_INTEGRITY,
-                    severity="error",
-                    catalogue="(reconcile-report)",
-                    target=str(report_path),
-                    message=f"Reconcile report {report_path} missing 'factions' list",
-                )
-            ],
-        )
-
-    noops: list[dict[str, Any]] = []
-    errors: list[dict[str, Any]] = []
-    applied_count = 0
-
-    for f in factions:
-        if not isinstance(f, dict):
-            continue
-        applied_count += len(f.get("overlay_applied") or [])
-        for item in f.get("overlay_noops") or []:
-            if isinstance(item, dict):
-                noops.append(item)
-        for item in f.get("overlay_errors") or []:
-            if isinstance(item, dict):
-                errors.append(item)
-
-    return noops, errors, applied_count, []
-
-
-def _outcomes_from_memory(
-    outcomes: list[OverlayOutcome],
-) -> tuple[list[dict[str, Any]], list[dict[str, Any]], int]:
-    noops: list[dict[str, Any]] = []
-    errors: list[dict[str, Any]] = []
-    applied = 0
-    for ov in outcomes:
-        rec = {
-            "catalogue": ov.catalogue,
-            "entry": ov.entry,
-            "field": ov.field,
-            "kind": ov.kind,
-            "status": ov.status,
-            "detail": ov.detail,
-            "source": ov.source,
-            "date": ov.date,
-            "note": ov.note,
-        }
-        if ov.status == "noop":
-            noops.append(rec)
-        elif ov.status == "error":
-            errors.append(rec)
-        elif ov.status == "applied":
-            applied += 1
-    return noops, errors, applied
 
 
 def check_overlay_obsolescence(
     corpus: LoadedCorpus,
     *,
+    source_verdicts_path: Path | None = DEFAULT_SOURCE_VERDICTS_PATH,
+    overlay_path: Path | None = DEFAULT_OVERLAY_PATH,
     reconcile_report_path: Path | None = None,
 ) -> tuple[list[Finding], dict[str, Any], list[dict[str, Any]]]:
-    """Flag any overlay entry with outcome 'noop' as possibly obsolete."""
-    findings: list[Finding] = []
-    obsolete_records: list[dict[str, Any]] = []
+    """Flag an overlay entry ONLY when its recorded raw-source verdict is 'noop'.
 
-    if reconcile_report_path is not None:
-        noops, errors, applied_count, integrity = _outcomes_from_reconcile_report(reconcile_report_path)
-        findings.extend(integrity)
-        mode = "reconcile-report"
-    elif corpus.overlay_applied_in_memory:
-        noops, errors, applied_count = _outcomes_from_memory(corpus.overlay_outcomes)
-        mode = "in-memory-overlay"
-    else:
+    Never falls back to judging against baked catalogues (disk or in-memory overlay
+    outcomes, or gw-reconcile-report.json). Missing state file or unrecorded entries
+    are never flagged. Stale verdicts for retired entries absent from overlay.json
+    are ignored.
+    """
+    del reconcile_report_path  # Retained in signature for CLI/API compatibility; unused by design.
+
+    if source_verdicts_path is None or not source_verdicts_path.exists():
         return (
             [],
             {
-                "mode": "skipped-no-reconcile-report",
+                "mode": "no-source-verdicts",
+                "verdicts_wahapedia_last_update": "",
+                "catalogue_wahapedia_last_update": read_wahapedia_last_update(corpus.catalogue_dir),
+                "stamp_mismatch": False,
+                "overlay_entries": 0,
                 "overlay_applied": 0,
                 "overlay_noops": 0,
                 "overlay_errors": 0,
+                "overlay_unrecorded": 0,
+                "stale_verdicts_ignored": 0,
             },
             [],
         )
 
-    for item in sorted(
-        noops,
-        key=lambda x: (
-            str(x.get("catalogue", "")),
-            str(x.get("entry", "")),
-            str(x.get("kind", "")),
-            str(x.get("field", "")),
-        ),
+    try:
+        verdicts_report = load_source_verdicts(source_verdicts_path)
+    except SourceVerdictsError as exc:
+        return (
+            [
+                Finding(
+                    key=f"{CHECK_INPUT_INTEGRITY}::(source-verdicts)::invalid-file",
+                    check=CHECK_INPUT_INTEGRITY,
+                    severity="error",
+                    catalogue="(source-verdicts)",
+                    target=str(source_verdicts_path),
+                    message=str(exc),
+                )
+            ],
+            {
+                "mode": "invalid-source-verdicts",
+                "verdicts_wahapedia_last_update": "",
+                "catalogue_wahapedia_last_update": read_wahapedia_last_update(corpus.catalogue_dir),
+                "stamp_mismatch": False,
+                "overlay_entries": 0,
+                "overlay_applied": 0,
+                "overlay_noops": 0,
+                "overlay_errors": 0,
+                "overlay_unrecorded": 0,
+                "stale_verdicts_ignored": 0,
+            },
+            [],
+        )
+
+    if overlay_path is None:
+        return (
+            [],
+            {
+                "mode": "skipped-no-overlay",
+                "verdicts_wahapedia_last_update": verdicts_report.wahapedia_last_update,
+                "catalogue_wahapedia_last_update": read_wahapedia_last_update(corpus.catalogue_dir),
+                "stamp_mismatch": False,
+                "overlay_entries": 0,
+                "overlay_applied": 0,
+                "overlay_noops": 0,
+                "overlay_errors": 0,
+                "overlay_unrecorded": 0,
+                "stale_verdicts_ignored": len(verdicts_report.verdicts),
+            },
+            [],
+        )
+
+    try:
+        overlay_entries = load_overlay(overlay_path)
+    except OverlayConfigError as exc:
+        return (
+            [
+                Finding(
+                    key=f"{CHECK_INPUT_INTEGRITY}::(overlay)::invalid-overlay",
+                    check=CHECK_INPUT_INTEGRITY,
+                    severity="error",
+                    catalogue="(overlay)",
+                    target=str(overlay_path),
+                    message=f"Failed to load overlay for obsolescence check: {exc}",
+                )
+            ],
+            {
+                "mode": "invalid-overlay",
+                "verdicts_wahapedia_last_update": verdicts_report.wahapedia_last_update,
+                "catalogue_wahapedia_last_update": read_wahapedia_last_update(corpus.catalogue_dir),
+                "stamp_mismatch": False,
+                "overlay_entries": 0,
+                "overlay_applied": 0,
+                "overlay_noops": 0,
+                "overlay_errors": 0,
+                "overlay_unrecorded": 0,
+                "stale_verdicts_ignored": 0,
+            },
+            [],
+        )
+
+    catalogue_stamp = read_wahapedia_last_update(corpus.catalogue_dir)
+    verdicts_stamp = verdicts_report.wahapedia_last_update
+    stamp_mismatch = bool(verdicts_stamp and catalogue_stamp and verdicts_stamp != catalogue_stamp)
+
+    findings: list[Finding] = []
+    obsolete_records: list[dict[str, Any]] = []
+    applied_count = 0
+    error_count = 0
+    unrecorded_count = 0
+
+    current_keys: set[str] = set()
+    for ov in sorted(
+        overlay_entries,
+        key=lambda x: (x.catalogue, x.entry, x.kind, x.field_label()),
     ):
-        cat = str(item.get("catalogue", ""))
-        entry = str(item.get("entry", ""))
-        kind = str(item.get("kind", "field-set"))
-        field_lbl = str(item.get("field", ""))
-        source = str(item.get("source", ""))
-        date = str(item.get("date", ""))
-        note = str(item.get("note", ""))
-        detail = str(item.get("detail", ""))
+        ekey = ov.entry_key()
+        current_keys.add(ekey)
+        verdict = verdicts_report.verdicts.get(ekey)
+        if verdict is None:
+            unrecorded_count += 1
+            continue
 
-        rec = {
-            "catalogue": cat,
-            "entry": entry,
-            "kind": kind,
-            "field": field_lbl,
-            "source": source,
-            "date": date,
-            "note": note,
-            "detail": detail,
-        }
-        obsolete_records.append(rec)
-        findings.append(
-            Finding(
-                key=f"{CHECK_OVERLAY_OBSOLESCENCE}::{cat}::{kind}::{entry}::{field_lbl}",
-                check=CHECK_OVERLAY_OBSOLESCENCE,
-                severity="info",
-                catalogue=cat,
-                target=f"{entry} / {field_lbl}",
-                message=(
-                    f"Overlay entry [{kind}] {entry!r} ({field_lbl}) is possibly obsolete — "
-                    "underlying data may have caught up"
-                ),
-                details=rec,
-            )
-        )
+        if verdict.status == "applied":
+            applied_count += 1
+            continue
 
-    for item in errors:
-        cat = str(item.get("catalogue", ""))
-        entry = str(item.get("entry", ""))
-        kind = str(item.get("kind", "field-set"))
-        field_lbl = str(item.get("field", ""))
-        detail = str(item.get("detail", ""))
-        findings.append(
-            Finding(
-                key=f"{CHECK_OVERLAY_OBSOLESCENCE}::error::{cat}::{kind}::{entry}::{field_lbl}",
-                check=CHECK_OVERLAY_OBSOLESCENCE,
-                severity="error",
-                catalogue=cat,
-                target=f"{entry} / {field_lbl}",
-                message=f"Overlay entry [{kind}] {entry!r} ({field_lbl}) failed with error: {detail}",
-                details={
-                    "kind": kind,
-                    "entry": entry,
-                    "field": field_lbl,
-                    "detail": detail,
-                    "source": str(item.get("source", "")),
-                    "date": str(item.get("date", "")),
-                },
+        if verdict.status == "error":
+            # Recorded source error is not proof of obsolescence; never flag as obsolete.
+            error_count += 1
+            continue
+
+        if verdict.status == "noop":
+            field_lbl = ov.field_label()
+            rec = {
+                "catalogue": ov.catalogue,
+                "entry": ov.entry,
+                "kind": ov.kind,
+                "field": field_lbl,
+                "source": ov.source,
+                "date": ov.date,
+                "note": ov.note,
+                "detail": verdict.detail,
+                "wahapedia_last_update": verdicts_stamp,
+            }
+            obsolete_records.append(rec)
+            findings.append(
+                Finding(
+                    key=f"{CHECK_OVERLAY_OBSOLESCENCE}::{ekey}",
+                    check=CHECK_OVERLAY_OBSOLESCENCE,
+                    severity="info",
+                    catalogue=ov.catalogue,
+                    target=f"{ov.entry} / {field_lbl}",
+                    message=(
+                        f"Overlay entry [{ov.kind}] {ov.entry!r} ({field_lbl}) is possibly obsolete — "
+                        "no-op against raw source data"
+                    ),
+                    details=rec,
+                )
             )
-        )
+
+    stale_count = sum(1 for k in verdicts_report.verdicts if k not in current_keys)
 
     coverage = {
-        "mode": mode,
+        "mode": "source-verdicts",
+        "verdicts_wahapedia_last_update": verdicts_stamp,
+        "catalogue_wahapedia_last_update": catalogue_stamp,
+        "stamp_mismatch": stamp_mismatch,
+        "overlay_entries": len(overlay_entries),
         "overlay_applied": applied_count,
         "overlay_noops": len(obsolete_records),
-        "overlay_errors": len(errors),
+        "overlay_errors": error_count,
+        "overlay_unrecorded": unrecorded_count,
+        "stale_verdicts_ignored": stale_count,
     }
     return findings, coverage, obsolete_records
 
@@ -1238,6 +1224,8 @@ def run_all_checks(
     detachments_registry: Path | None,
     reconcile_report_path: Path | None = None,
     gw_rules_diff_path: Path | None = None,
+    overlay_path: Path | None = DEFAULT_OVERLAY_PATH,
+    source_verdicts_path: Path | None = DEFAULT_SOURCE_VERDICTS_PATH,
 ) -> tuple[list[Finding], dict[str, Any], dict[str, dict[str, Any]], list[dict[str, Any]]]:
     """Execute all check classes and return (findings, coverage, phantom_census, overlay_obsolete)."""
     findings: list[Finding] = list(corpus.load_findings)
@@ -1296,7 +1284,10 @@ def run_all_checks(
 
     # 8. Overlay obsolescence
     f8, c8, overlay_obsolete = check_overlay_obsolescence(
-        corpus, reconcile_report_path=reconcile_report_path
+        corpus,
+        source_verdicts_path=source_verdicts_path,
+        overlay_path=overlay_path,
+        reconcile_report_path=reconcile_report_path,
     )
     findings.extend(f8)
     coverage[CHECK_OVERLAY_OBSOLESCENCE] = c8

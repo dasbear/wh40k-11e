@@ -12,6 +12,7 @@ from .config import (
     DEFAULT_BASELINE_PATH,
     DEFAULT_DETACHMENTS_REGISTRY,
     DEFAULT_OVERLAY_PATH,
+    DEFAULT_SOURCE_VERDICTS_PATH,
 )
 
 
@@ -31,6 +32,9 @@ def cmd_run(args: argparse.Namespace) -> int:
         Path(args.gw_rules_diff).resolve() if args.gw_rules_diff else None
     )
     overlay_path = Path(args.overlay).resolve()
+    source_verdicts_path = (
+        None if args.no_source_verdicts else Path(args.source_verdicts).resolve()
+    )
     report_dir = Path(args.report_dir).resolve() if args.report_dir else None
 
     try:
@@ -43,6 +47,7 @@ def cmd_run(args: argparse.Namespace) -> int:
             gw_rules_diff_path=gw_rules_diff_path,
             apply_overlay=args.apply_overlay,
             overlay_path=overlay_path,
+            source_verdicts_path=source_verdicts_path,
         )
     except CheckerConfigError as exc:
         print(f"ERROR: Errata checker configuration error: {exc}", file=sys.stderr)
@@ -103,7 +108,17 @@ def build_parser() -> argparse.ArgumentParser:
     )
     p_run.add_argument(
         "--reconcile-report",
-        help="Path to gw-reconcile-report.json for Check 8 (overlay obsolescence).",
+        help="Deprecated compatibility flag; Check 8 (overlay obsolescence) reads --source-verdicts.",
+    )
+    p_run.add_argument(
+        "--source-verdicts",
+        default=str(DEFAULT_SOURCE_VERDICTS_PATH),
+        help="Path to source_verdicts.json for Check 8 (overlay obsolescence).",
+    )
+    p_run.add_argument(
+        "--no-source-verdicts",
+        action="store_true",
+        help="Skip reading source_verdicts.json for Check 8 (overlay obsolescence).",
     )
     p_run.add_argument(
         "--gw-rules-diff",
@@ -117,7 +132,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_run.add_argument(
         "--overlay",
         default=str(DEFAULT_OVERLAY_PATH),
-        help="Path to overlay.json when --apply-overlay is used.",
+        help="Path to overlay.json (used by --apply-overlay and Check 8).",
     )
     p_run.add_argument(
         "--report-dir",

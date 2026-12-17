@@ -29,7 +29,7 @@ python3 -m tools.errata_check run --apply-overlay --report-dir reports
    Distinct faction homonyms with different `Faction:` keywords (e.g., CSM vs Death Guard `Chaos Rhino`) are counted separately in coverage.
 6. **`detachment-registry`** — Checks every expected detachment in `registries/detachments.json` exists and is visible when that faction's catalogue is primary (resolving `catalogueLinks` and chapter `notInstanceOf` visibility modifiers for Space Marine chapters).
 7. **`errata-assertions`** — Evaluates every per-faction assertion file in `assertions/<faction>.json`.
-8. **`overlay-obsolescence`** — Consumes `gw-reconcile-report.json` (or in-memory overlay outcomes when `--apply-overlay` is used) and flags every `noop` overlay entry as *"possibly obsolete — underlying data may have caught up"* with its provenance (`source`, `date`, `note`).
+8. **`overlay-obsolescence`** — Reads `tools/gw_reconcile/source_verdicts.json` (recorded against raw Wahapedia catalogues before `gw_reconcile` applies the overlay) and flags an `overlay.json` entry ONLY when its recorded source verdict is `noop`. Entries recorded `applied` or `error`, entries without a recorded verdict (or when the state file is missing), and stale verdicts for retired entries are never flagged as obsolete.
 
 ## Assertion JSON Schema (`assertions/<faction>.json`)
 

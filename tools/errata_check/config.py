@@ -4,7 +4,11 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from tools.gw_reconcile.config import DEFAULT_OVERLAY_PATH, NON_CATALOGUE_JSON_FILES
+from tools.gw_reconcile.config import (
+    DEFAULT_OVERLAY_PATH,
+    DEFAULT_SOURCE_VERDICTS_PATH,
+    NON_CATALOGUE_JSON_FILES,
+)
 from tools.wahapedia_sync.config import DETACHMENT_UNIT_GATES
 
 PACKAGE_DIR = Path(__file__).resolve().parent
@@ -80,6 +84,7 @@ __all__ = [
     "DEFAULT_BASELINE_PATH",
     "DEFAULT_DETACHMENTS_REGISTRY",
     "DEFAULT_OVERLAY_PATH",
+    "DEFAULT_SOURCE_VERDICTS_PATH",
     "DETACHMENT_UNIT_GATES",
     "IGNORED_CATALOGUE_FILES",
     "PACKAGE_DIR",

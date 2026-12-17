@@ -132,12 +132,20 @@ def render_markdown_report(report: DriftReport) -> str:
         )
 
     c_ov = cov.get(CHECK_OVERLAY_OBSOLESCENCE, {})
+    ov_extra: list[str] = []
+    if c_ov.get("overlay_unrecorded"):
+        ov_extra.append(f"{c_ov['overlay_unrecorded']} unrecorded")
+    if c_ov.get("stale_verdicts_ignored"):
+        ov_extra.append(f"{c_ov['stale_verdicts_ignored']} stale ignored")
+    if c_ov.get("verdicts_wahapedia_last_update"):
+        ov_extra.append(f"stamp=`{c_ov['verdicts_wahapedia_last_update']}`")
+    ov_extra_str = (", " + ", ".join(ov_extra)) if ov_extra else ""
     lines.append(
         f"| `{CHECK_OVERLAY_OBSOLESCENCE}` | "
         f"mode=`{c_ov.get('mode', 'unknown')}`, "
         f"{c_ov.get('overlay_applied', 0)} applied, "
         f"{c_ov.get('overlay_noops', 0)} noop, "
-        f"{c_ov.get('overlay_errors', 0)} errors |"
+        f"{c_ov.get('overlay_errors', 0)} errors{ov_extra_str} |"
     )
 
     c_gw = cov.get(CHECK_GW_RULES_CHANGES, {})

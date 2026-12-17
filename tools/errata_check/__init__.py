@@ -11,6 +11,7 @@ from .config import (
     DEFAULT_BASELINE_PATH,
     DEFAULT_DETACHMENTS_REGISTRY,
     DEFAULT_OVERLAY_PATH,
+    DEFAULT_SOURCE_VERDICTS_PATH,
 )
 from .loader import load_corpus
 from .models import BaselineEntry, CheckerConfigError, DriftReport, Finding
@@ -27,6 +28,7 @@ def run_errata_check(
     gw_rules_diff_path: Path | None = None,
     apply_overlay: bool = False,
     overlay_path: Path = DEFAULT_OVERLAY_PATH,
+    source_verdicts_path: Path | None = DEFAULT_SOURCE_VERDICTS_PATH,
 ) -> DriftReport:
     """Run all check classes and diff findings against the committed baseline."""
     corpus = load_corpus(
@@ -40,6 +42,8 @@ def run_errata_check(
         detachments_registry=detachments_registry,
         reconcile_report_path=reconcile_report_path,
         gw_rules_diff_path=gw_rules_diff_path,
+        overlay_path=overlay_path,
+        source_verdicts_path=source_verdicts_path,
     )
     baseline = load_baseline(baseline_path) if baseline_path is not None else []
     new_findings, known_findings, resolved_findings = diff_findings(findings, baseline)

@@ -17,6 +17,8 @@ from .config import (
     CHECK_CROSS_CATALOGUE,
     CHECK_DETACHMENT_REGISTRY,
     CHECK_ENHANCEMENT_ELIGIBILITY,
+    CHECK_GW_RULES_CHANGES,
+    CHECK_GW_RULES_SOURCE,
     CHECK_INPUT_INTEGRITY,
     CHECK_LEADER_CONSISTENCY,
     CHECK_OVERLAY_OBSOLESCENCE,
@@ -1031,6 +1033,200 @@ def check_overlay_obsolescence(
 
 
 # ---------------------------------------------------------------------------
+# Check 9: GW rules changes (consuming diff artifact from tools/gw_rules)
+# ---------------------------------------------------------------------------
+
+
+def check_gw_rules_changes(
+    gw_rules_diff_path: Path | None,
+) -> tuple[list[Finding], dict[str, Any]]:
+    """Consume gw-rules-diff.json and emit gw-rules-changes / gw-rules-source findings."""
+    if gw_rules_diff_path is None:
+        return (
+            [],
+            {
+                "mode": "skipped-no-diff-artifact",
+                "factions_watched": 0,
+                "documents_tracked": 0,
+                "candidates": 0,
+                "source_warnings": 0,
+            },
+        )
+
+    if not gw_rules_diff_path.exists():
+        return (
+            [
+                Finding(
+                    key=f"{CHECK_INPUT_INTEGRITY}::(gw-rules-diff)::missing-file",
+                    check=CHECK_INPUT_INTEGRITY,
+                    severity="error",
+                    catalogue="(gw-rules-diff)",
+                    target=str(gw_rules_diff_path),
+                    message=f"GW rules diff artifact not found: {gw_rules_diff_path}",
+                )
+            ],
+            {
+                "mode": "missing-diff-artifact",
+                "factions_watched": 0,
+                "documents_tracked": 0,
+                "candidates": 0,
+                "source_warnings": 0,
+            },
+        )
+
+    try:
+        raw = json.loads(gw_rules_diff_path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        return (
+            [
+                Finding(
+                    key=f"{CHECK_INPUT_INTEGRITY}::(gw-rules-diff)::invalid-json",
+                    check=CHECK_INPUT_INTEGRITY,
+                    severity="error",
+                    catalogue="(gw-rules-diff)",
+                    target=str(gw_rules_diff_path),
+                    message=f"Malformed JSON in GW rules diff artifact {gw_rules_diff_path}: {exc}",
+                )
+            ],
+            {
+                "mode": "invalid-diff-artifact",
+                "factions_watched": 0,
+                "documents_tracked": 0,
+                "candidates": 0,
+                "source_warnings": 0,
+            },
+        )
+
+    if (
+        not isinstance(raw, dict)
+        or not isinstance(raw.get("candidates"), list)
+        or not isinstance(raw.get("source_warnings"), list)
+    ):
+        return (
+            [
+                Finding(
+                    key=f"{CHECK_INPUT_INTEGRITY}::(gw-rules-diff)::invalid-schema",
+                    check=CHECK_INPUT_INTEGRITY,
+                    severity="error",
+                    catalogue="(gw-rules-diff)",
+                    target=str(gw_rules_diff_path),
+                    message=f"GW rules diff artifact {gw_rules_diff_path} missing 'candidates' or 'source_warnings' list",
+                )
+            ],
+            {
+                "mode": "invalid-diff-artifact",
+                "factions_watched": 0,
+                "documents_tracked": 0,
+                "candidates": 0,
+                "source_warnings": 0,
+            },
+        )
+
+    findings: list[Finding] = []
+    candidates_count = 0
+    warnings_count = 0
+
+    for idx, item in enumerate(raw["candidates"]):
+        if not isinstance(item, dict):
+            continue
+        candidates_count += 1
+        faction = str(item.get("faction", "")).strip() or "unknown"
+        catalogue = str(item.get("catalogue", "")).strip() or faction
+        heading = str(item.get("section_heading", "")).strip() or f"section-{idx}"
+        change_type = str(item.get("change_type", "modified")).strip()
+        source_type = str(item.get("source_type", "faction-updates")).strip()
+        source_url = str(item.get("source_url", "")).strip()
+        doc_date = str(item.get("document_date", "")).strip()
+        before_excerpt = str(item.get("before_excerpt", ""))
+        after_excerpt = str(item.get("after_excerpt", ""))
+        note = str(item.get("note", "")).strip()
+        finding_key = str(item.get("finding_key", "")).strip()
+        if not finding_key:
+            finding_key = f"{CHECK_GW_RULES_CHANGES}::{faction}::{heading}::{change_type}"
+
+        if source_type == "document-pdf":
+            msg = (
+                f"GW rules PDF {heading!r} ({change_type}, date={doc_date or 'unknown'}): "
+                f"{note or 'document changed — manual text review'}"
+            )
+        else:
+            msg = (
+                f"GW rules update ({change_type}, date={doc_date or 'unknown'}) in "
+                f"{faction!r} — {heading}"
+            )
+
+        findings.append(
+            Finding(
+                key=finding_key,
+                check=CHECK_GW_RULES_CHANGES,
+                severity="warning",
+                catalogue=catalogue,
+                target=heading,
+                message=msg,
+                details={
+                    "faction": faction,
+                    "section_heading": heading,
+                    "change_type": change_type,
+                    "source_type": source_type,
+                    "before_excerpt": before_excerpt,
+                    "after_excerpt": after_excerpt,
+                    "source_url": source_url,
+                    "document_date": doc_date,
+                    **({"note": note} if note else {}),
+                },
+            )
+        )
+
+    for idx, warn in enumerate(raw["source_warnings"]):
+        if not isinstance(warn, dict):
+            continue
+        warnings_count += 1
+        faction = str(warn.get("faction", "")).strip() or "unknown"
+        catalogue = str(warn.get("catalogue", "")).strip() or faction
+        target = str(warn.get("target", "")).strip() or f"{faction}-source"
+        source_type = str(warn.get("source_type", "faction-updates")).strip()
+        source_url = str(warn.get("source_url", "")).strip()
+        err = str(warn.get("error", "")).strip()
+        msg = str(warn.get("message", "")).strip() or (
+            f"GW rules source failure for {faction!r} ({source_url}): {err}"
+        )
+        finding_key = str(warn.get("finding_key", "")).strip()
+        if not finding_key:
+            finding_key = f"{CHECK_GW_RULES_SOURCE}::{faction}::{idx}"
+
+        findings.append(
+            Finding(
+                key=finding_key,
+                check=CHECK_GW_RULES_SOURCE,
+                severity="warning",
+                catalogue=catalogue,
+                target=target,
+                message=msg,
+                details={
+                    "faction": faction,
+                    "source_type": source_type,
+                    "source_url": source_url,
+                    "error": err,
+                },
+            )
+        )
+
+    summary = raw.get("summary") if isinstance(raw.get("summary"), dict) else {}
+    coverage = {
+        "mode": "diff-artifact",
+        "pdf_text_mode": str(raw.get("pdf_text_mode", "detect-only")),
+        "factions_watched": int(summary.get("factions_watched", 0)),
+        "factions_succeeded": int(summary.get("factions_succeeded", 0)),
+        "factions_failed": int(summary.get("factions_failed", 0)),
+        "factions_seeded": int(summary.get("factions_seeded", 0)),
+        "documents_tracked": int(summary.get("documents_tracked", 0)),
+        "candidates": candidates_count,
+        "source_warnings": warnings_count,
+    }
+    return findings, coverage
+
+
+# ---------------------------------------------------------------------------
 # Master runner
 # ---------------------------------------------------------------------------
 
@@ -1041,8 +1237,9 @@ def run_all_checks(
     assertions_dir: Path | None,
     detachments_registry: Path | None,
     reconcile_report_path: Path | None = None,
+    gw_rules_diff_path: Path | None = None,
 ) -> tuple[list[Finding], dict[str, Any], dict[str, dict[str, Any]], list[dict[str, Any]]]:
-    """Execute all 8 check classes and return (findings, coverage, phantom_census, overlay_obsolete)."""
+    """Execute all check classes and return (findings, coverage, phantom_census, overlay_obsolete)."""
     findings: list[Finding] = list(corpus.load_findings)
     coverage: dict[str, Any] = {
         "corpus": {
@@ -1103,6 +1300,11 @@ def run_all_checks(
     )
     findings.extend(f8)
     coverage[CHECK_OVERLAY_OBSOLESCENCE] = c8
+
+    # 9. GW rules changes + source warnings
+    f9, c9 = check_gw_rules_changes(gw_rules_diff_path)
+    findings.extend(f9)
+    coverage[CHECK_GW_RULES_CHANGES] = c9
 
     findings.sort(key=lambda f: f.sort_key())
     return findings, coverage, phantom_census, overlay_obsolete

@@ -11,6 +11,7 @@ from .config import (
     CHECK_DETACHMENT_REGISTRY,
     CHECK_ENHANCEMENT_ELIGIBILITY,
     CHECK_ERRATA_ASSERTIONS,
+    CHECK_GW_RULES_CHANGES,
     CHECK_LEADER_CONSISTENCY,
     CHECK_OVERLAY_OBSOLESCENCE,
     CHECK_PHANTOM_ID_CENSUS,
@@ -138,6 +139,19 @@ def render_markdown_report(report: DriftReport) -> str:
         f"{c_ov.get('overlay_noops', 0)} noop, "
         f"{c_ov.get('overlay_errors', 0)} errors |"
     )
+
+    c_gw = cov.get(CHECK_GW_RULES_CHANGES, {})
+    if c_gw.get("mode") == "skipped-no-diff-artifact":
+        lines.append(f"| `{CHECK_GW_RULES_CHANGES}` | skipped (no diff artifact) |")
+    else:
+        lines.append(
+            f"| `{CHECK_GW_RULES_CHANGES}` | "
+            f"mode=`{c_gw.get('mode', 'unknown')}`, "
+            f"{c_gw.get('factions_watched', 0)} factions, "
+            f"{c_gw.get('documents_tracked', 0)} documents (pdf=`{c_gw.get('pdf_text_mode', 'detect-only')}`), "
+            f"{c_gw.get('candidates', 0)} candidates, "
+            f"{c_gw.get('source_warnings', 0)} source warnings |"
+        )
     lines.append("")
 
     # New findings (highlighted first!)
@@ -274,6 +288,7 @@ def format_stdout_summary(report: DriftReport) -> str:
     c_det = cov.get(CHECK_DETACHMENT_REGISTRY, {})
     c_as = cov.get(CHECK_ERRATA_ASSERTIONS, {})
     c_ov = cov.get(CHECK_OVERLAY_OBSOLESCENCE, {})
+    c_gw = cov.get(CHECK_GW_RULES_CHANGES, {})
 
     lines = [
         f"Errata Check Summary (overlay_mode={report.overlay_mode}):",
@@ -294,6 +309,8 @@ def format_stdout_summary(report: DriftReport) -> str:
         f"({c_as.get('assertions_failed', 0)} failed)",
         f"  Overlay obsolescence     : {c_ov.get('overlay_noops', 0)} noop / {c_ov.get('overlay_applied', 0)} applied "
         f"(mode={c_ov.get('mode', 'unknown')})",
+        f"  GW rules changes         : {c_gw.get('candidates', 0)} candidates / "
+        f"{c_gw.get('source_warnings', 0)} source warnings (mode={c_gw.get('mode', 'skipped')})",
         f"  Findings                 : {counts['new_findings']} new, "
         f"{counts['known_findings']} known, {counts['resolved_findings']} resolved",
     ]

@@ -24,10 +24,11 @@ def run_errata_check(
     detachments_registry: Path | None = DEFAULT_DETACHMENTS_REGISTRY,
     baseline_path: Path | None = DEFAULT_BASELINE_PATH,
     reconcile_report_path: Path | None = None,
+    gw_rules_diff_path: Path | None = None,
     apply_overlay: bool = False,
     overlay_path: Path = DEFAULT_OVERLAY_PATH,
 ) -> DriftReport:
-    """Run all 8 check classes and diff findings against the committed baseline."""
+    """Run all check classes and diff findings against the committed baseline."""
     corpus = load_corpus(
         catalogue_dir,
         apply_overlay=apply_overlay,
@@ -38,6 +39,7 @@ def run_errata_check(
         assertions_dir=assertions_dir,
         detachments_registry=detachments_registry,
         reconcile_report_path=reconcile_report_path,
+        gw_rules_diff_path=gw_rules_diff_path,
     )
     baseline = load_baseline(baseline_path) if baseline_path is not None else []
     new_findings, known_findings, resolved_findings = diff_findings(findings, baseline)

@@ -33,6 +33,7 @@ NON_CATALOGUE_JSON_FILES: frozenset[str] = frozenset(
 )
 
 DEFAULT_OVERLAY_PATH = Path(__file__).resolve().parent / "overlay.json"
+DEFAULT_SOURCE_VERDICTS_PATH = Path(__file__).resolve().parent / "source_verdicts.json"
 
 TOTAL_FAILURE_BANNER = "GW-RECONCILE-TOTAL-FAILURE"
 

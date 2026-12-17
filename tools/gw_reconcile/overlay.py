@@ -133,6 +133,10 @@ class OverlayEntry:
             return "points"
         return self.kind
 
+    def entry_key(self) -> str:
+        """Return canonical stable identity shared with errata_check."""
+        return overlay_entry_key(self.catalogue, self.kind, self.entry, self.field_label())
+
 
 @dataclass(frozen=True)
 class OverlayOutcome:
@@ -147,6 +151,15 @@ class OverlayOutcome:
     source: str = ""
     date: str = ""
     note: str = ""
+
+    def entry_key(self) -> str:
+        """Return canonical stable identity shared with errata_check."""
+        return overlay_entry_key(self.catalogue, self.kind, self.entry, self.field)
+
+
+def overlay_entry_key(catalogue: str, kind: str, entry: str, field_label: str) -> str:
+    """Return canonical stable entry identity used by source verdicts and errata_check."""
+    return f"{catalogue}::{kind}::{entry}::{field_label}"
 
 
 def _det_id(*parts: str) -> str:

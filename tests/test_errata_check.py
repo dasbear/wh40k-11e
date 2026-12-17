@@ -47,9 +47,16 @@ from tools.errata_check.config import (
     DEFAULT_BASELINE_PATH,
     DEFAULT_DETACHMENTS_REGISTRY,
     DEFAULT_OVERLAY_PATH,
+    DEFAULT_SOURCE_VERDICTS_PATH,
 )
 from tools.errata_check.loader import load_corpus
 from tools.gw_reconcile.config import DP_COST_TYPE_ID, PTS_COST_TYPE_ID
+from tools.gw_reconcile.overlay import KIND_ABILITY_TEXT_REPLACE, KIND_POINTS_SET, load_overlay
+from tools.gw_reconcile.verdicts import (
+    evaluate_overlay_verdicts,
+    load_source_verdicts,
+    write_source_verdicts,
+)
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
@@ -1001,51 +1008,310 @@ class TestAssertionCheckTypesAndAdversarialTraps(unittest.TestCase):
 
 
 class TestOverlayObsolescenceAndBaselineDiffing(unittest.TestCase):
-    def test_overlay_obsolescence_from_reconcile_report(self) -> None:
+    def test_overlay_obsolescence_from_source_verdicts_and_genuinely_obsolete_fixture(self) -> None:
+        """Genuine obsolescence: raw data already carries target -> verdict noop -> checker flags it;
+        applied-at-source entry is NOT flagged even after being baked into catalogues."""
         with tempfile.TemporaryDirectory() as td:
             td_path = Path(td)
-            _write_json(td_path / "Cat.json", _make_catalogue("Cat", units=[_make_unit("U1")]))
-            rec_path = _write_json(
+            raw_dir = td_path / "raw"
+            baked_dir = td_path / "baked"
+            _write_json(
+                raw_dir / ".wahapedia-state.json",
+                {"wahapedia_last_update": "2026-12-16 09:00:00"},
+            )
+            _write_json(
+                raw_dir / "Chaos - Chaos Space Marines.json",
+                _make_catalogue(
+                    "CSM",
+                    cid="csm-1",
+                    units=[_make_unit("Marine", pts=100)],
+                    detachments=[
+                        # Already at target DP=2 in raw data -> genuinely obsolete (noop)
+                        _make_detachment("Renegade Raiders", did="d1", dp=2),
+                        # Still DP=3 in raw data -> actively needed (applied)
+                        _make_detachment("Huron's Marauders", did="d2", dp=3),
+                    ],
+                ),
+            )
+            ov_path = _write_json(
+                td_path / "overlay.json",
+                [
+                    {
+                        "catalogue": "Chaos - Chaos Space Marines.json",
+                        "entry": "Renegade Raiders",
+                        "field": "Detachment Points",
+                        "value": 2,
+                        "source": "GW Dec 2026",
+                        "date": "2026-12-12",
+                        "note": "Already 2 DP in raw data",
+                    },
+                    {
+                        "catalogue": "Chaos - Chaos Space Marines.json",
+                        "entry": "Huron's Marauders",
+                        "field": "Detachment Points",
+                        "value": 2,
+                        "source": "GW Dec 2026",
+                        "date": "2026-12-12",
+                        "note": "Still 3 DP in raw data",
+                    },
+                ],
+            )
+            # 1. Evaluate verdicts against raw data (must not modify raw files)
+            raw_before = (raw_dir / "Chaos - Chaos Space Marines.json").read_bytes()
+            verdicts = evaluate_overlay_verdicts(catalogue_dir=raw_dir, overlay_path=ov_path)
+            self.assertEqual(
+                (raw_dir / "Chaos - Chaos Space Marines.json").read_bytes(), raw_before
+            )
+            verdicts_path = write_source_verdicts(verdicts, td_path / "source_verdicts.json")
+
+            # 2. Simulate baked catalogues (both detachments now DP=2 on disk)
+            _write_json(
+                baked_dir / ".wahapedia-state.json",
+                {"wahapedia_last_update": "2026-12-16 09:00:00"},
+            )
+            _write_json(
+                baked_dir / "Chaos - Chaos Space Marines.json",
+                _make_catalogue(
+                    "CSM",
+                    cid="csm-1",
+                    units=[_make_unit("Marine", pts=100)],
+                    detachments=[
+                        _make_detachment("Renegade Raiders", did="d1", dp=2),
+                        _make_detachment("Huron's Marauders", did="d2", dp=2),
+                    ],
+                ),
+            )
+            # Even if a baked reconcile-report says both are noop, checker uses source_verdicts
+            baked_rec_report = _write_json(
                 td_path / "gw-reconcile-report.json",
                 {
                     "factions": [
                         {
                             "catalogue": "Chaos - Chaos Space Marines.json",
-                            "overlay_applied": [{"entry": "A"}],
+                            "overlay_applied": [],
                             "overlay_noops": [
-                                {
-                                    "catalogue": "Chaos - Chaos Space Marines.json",
-                                    "entry": "Renegade Raiders",
-                                    "field": "Detachment Points",
-                                    "kind": "field-set",
-                                    "detail": "already satisfied",
-                                    "source": "GW Dec 2026",
-                                    "date": "2026-12-12",
-                                    "note": "DP 3 -> 2",
-                                }
+                                {"catalogue": "Chaos - Chaos Space Marines.json", "entry": "Huron's Marauders", "field": "Detachment Points", "kind": "field-set"},
+                                {"catalogue": "Chaos - Chaos Space Marines.json", "entry": "Renegade Raiders", "field": "Detachment Points", "kind": "field-set"},
                             ],
                             "overlay_errors": [],
                         }
                     ]
                 },
             )
-            corpus = load_corpus(td_path)
+
+            corpus = load_corpus(baked_dir)
             findings, cov, obsolete = check_overlay_obsolescence(
-                corpus, reconcile_report_path=rec_path
+                corpus,
+                source_verdicts_path=verdicts_path,
+                overlay_path=ov_path,
+                reconcile_report_path=baked_rec_report,
             )
-            self.assertEqual(cov["mode"], "reconcile-report")
+            self.assertEqual(cov["mode"], "source-verdicts")
             self.assertEqual(cov["overlay_applied"], 1)
             self.assertEqual(cov["overlay_noops"], 1)
+            self.assertEqual(cov["overlay_errors"], 0)
             self.assertEqual(len(obsolete), 1)
+            self.assertEqual(obsolete[0]["entry"], "Renegade Raiders")
             self.assertEqual(obsolete[0]["source"], "GW Dec 2026")
             self.assertEqual(len(findings), 1)
             self.assertEqual(findings[0].check, CHECK_OVERLAY_OBSOLESCENCE)
-
-            # Missing reconcile report must emit input-integrity error (never silently pass)
-            missing_f, _, _ = check_overlay_obsolescence(
-                corpus, reconcile_report_path=td_path / "does-not-exist.json"
+            self.assertEqual(
+                findings[0].key,
+                f"{CHECK_OVERLAY_OBSOLESCENCE}::Chaos - Chaos Space Marines.json::field-set::Renegade Raiders::Detachment Points",
             )
-            self.assertTrue(any(f.check == CHECK_INPUT_INTEGRITY for f in missing_f))
+
+    def test_overlay_obsolescence_edge_cases(self) -> None:
+        """Covers: entry added post-sync, missing state file, differing Wahapedia stamp,
+        verdict error on one entry, and stale verdict for retired entry (CSM precedent)."""
+        with tempfile.TemporaryDirectory() as td:
+            td_path = Path(td)
+            cat_dir = td_path / "cats"
+            _write_json(
+                cat_dir / ".wahapedia-state.json",
+                {"wahapedia_last_update": "2026-12-20 12:00:00"},
+            )
+            _write_json(
+                cat_dir / "Necrons.json",
+                _make_catalogue(
+                    "Necrons",
+                    cid="nec-1",
+                    units=[
+                        _make_unit(
+                            "The Silent King",
+                            uid="u-tsk",
+                            pts=420,
+                            profiles=[
+                                {
+                                    "name": "Relentless March (Aura)",
+                                    "typeName": "Abilities",
+                                    "characteristics": [
+                                        {
+                                            "name": "Description",
+                                            "$text": "Completely rewritten ability text.",
+                                        }
+                                    ],
+                                }
+                            ],
+                        ),
+                        _make_unit("Warriors", uid="u-w", pts=100),
+                        _make_unit("Immortals", uid="u-i", pts=70),
+                    ],
+                ),
+            )
+            corpus = load_corpus(cat_dir)
+
+            # Edge case 1: State file missing entirely -> clean, no findings, no exception
+            missing_findings, missing_cov, missing_obs = check_overlay_obsolescence(
+                corpus,
+                source_verdicts_path=td_path / "does-not-exist.json",
+                overlay_path=DEFAULT_OVERLAY_PATH,
+            )
+            self.assertEqual(missing_findings, [])
+            self.assertEqual(missing_obs, [])
+            self.assertEqual(missing_cov["mode"], "no-source-verdicts")
+
+            # Build raw fixture to produce:
+            # - Warriors: applied (90 -> 100)
+            # - The Silent King: error (guard mismatch — must not abort verdict mode or flag obsolete)
+            # - Retired Unit: noop (will be removed from overlay.json later -> CSM retirement precedent)
+            raw_dir = td_path / "raw"
+            _write_json(
+                raw_dir / ".wahapedia-state.json",
+                {"wahapedia_last_update": "2026-12-15 11:53:37"},  # differs from cat_dir's 2026-12-20!
+            )
+            _write_json(
+                raw_dir / "Necrons.json",
+                _make_catalogue(
+                    "Necrons",
+                    cid="nec-1",
+                    units=[
+                        _make_unit(
+                            "The Silent King",
+                            uid="u-tsk",
+                            pts=420,
+                            profiles=[
+                                {
+                                    "name": "Relentless March (Aura)",
+                                    "typeName": "Abilities",
+                                    "characteristics": [
+                                        {
+                                            "name": "Description",
+                                            "$text": "Unexpected wording without guard.",
+                                        }
+                                    ],
+                                }
+                            ],
+                        ),
+                        _make_unit("Warriors", uid="u-w", pts=90),
+                        _make_unit("Retired Unit", uid="u-ret", pts=50),
+                    ],
+                ),
+            )
+            sync_overlay = _write_json(
+                td_path / "overlay-at-sync.json",
+                [
+                    {
+                        "kind": KIND_POINTS_SET,
+                        "catalogue": "Necrons.json",
+                        "entry": "Warriors",
+                        "points": {"base": 100},
+                        "source": "MFM",
+                        "date": "2026-12-15",
+                        "note": "Applied at source",
+                    },
+                    {
+                        "kind": KIND_ABILITY_TEXT_REPLACE,
+                        "catalogue": "Necrons.json",
+                        "entry": "The Silent King",
+                        "ability": "Relentless March (Aura)",
+                        "guard": "(excluding Monster units)",
+                        "value": "New text.",
+                        "source": "Errata",
+                        "date": "2026-12-15",
+                        "note": "Guard mismatch -> error verdict",
+                    },
+                    {
+                        "kind": KIND_POINTS_SET,
+                        "catalogue": "Necrons.json",
+                        "entry": "Retired Unit",
+                        "points": {"base": 50},
+                        "source": "MFM",
+                        "date": "2026-12-15",
+                        "note": "Noop at sync, later retired",
+                    },
+                ],
+            )
+            verdicts = evaluate_overlay_verdicts(catalogue_dir=raw_dir, overlay_path=sync_overlay)
+            self.assertEqual(verdicts.counts(), {"total": 3, "applied": 1, "noop": 1, "error": 1})
+            verdicts_path = write_source_verdicts(verdicts, td_path / "source_verdicts.json")
+
+            # Current overlay.json:
+            # - Keeps Warriors (recorded applied)
+            # - Keeps The Silent King (recorded error -> must NOT flag obsolete)
+            # - Retires Retired Unit (stale noop in verdicts file -> must be ignored!)
+            # - Adds Immortals post-sync (no verdict recorded -> no flag, no crash)
+            current_overlay = _write_json(
+                td_path / "overlay-current.json",
+                [
+                    {
+                        "kind": KIND_POINTS_SET,
+                        "catalogue": "Necrons.json",
+                        "entry": "Warriors",
+                        "points": {"base": 100},
+                        "source": "MFM",
+                        "date": "2026-12-15",
+                        "note": "Applied at source",
+                    },
+                    {
+                        "kind": KIND_ABILITY_TEXT_REPLACE,
+                        "catalogue": "Necrons.json",
+                        "entry": "The Silent King",
+                        "ability": "Relentless March (Aura)",
+                        "guard": "(excluding Monster units)",
+                        "value": "New text.",
+                        "source": "Errata",
+                        "date": "2026-12-15",
+                        "note": "Guard mismatch -> error verdict",
+                    },
+                    {
+                        "kind": KIND_POINTS_SET,
+                        "catalogue": "Necrons.json",
+                        "entry": "Immortals",
+                        "points": {"base": 70},
+                        "source": "MFM",
+                        "date": "2026-12-17",
+                        "note": "Added after last sync (no verdict recorded)",
+                    },
+                ],
+            )
+
+            findings, cov, obsolete = check_overlay_obsolescence(
+                corpus,
+                source_verdicts_path=verdicts_path,
+                overlay_path=current_overlay,
+            )
+            self.assertEqual(findings, [])
+            self.assertEqual(obsolete, [])
+            self.assertEqual(cov["mode"], "source-verdicts")
+            self.assertTrue(cov["stamp_mismatch"])
+            self.assertEqual(cov["verdicts_wahapedia_last_update"], "2026-12-15 11:53:37")
+            self.assertEqual(cov["catalogue_wahapedia_last_update"], "2026-12-20 12:00:00")
+            self.assertEqual(cov["overlay_applied"], 1)
+            self.assertEqual(cov["overlay_noops"], 0)
+            self.assertEqual(cov["overlay_errors"], 1)
+            self.assertEqual(cov["overlay_unrecorded"], 1)
+            self.assertEqual(cov["stale_verdicts_ignored"], 1)
+
+            # Malformed state file emits input-integrity finding (never crashes)
+            bad_verdicts = td_path / "bad_verdicts.json"
+            bad_verdicts.write_text("{not valid json", encoding="utf-8")
+            bad_f, bad_cov, _ = check_overlay_obsolescence(
+                corpus,
+                source_verdicts_path=bad_verdicts,
+                overlay_path=current_overlay,
+            )
+            self.assertEqual(bad_cov["mode"], "invalid-source-verdicts")
+            self.assertTrue(any(f.check == CHECK_INPUT_INTEGRITY for f in bad_f))
 
     def test_baseline_diffing_classifies_new_known_resolved(self) -> None:
         baseline = [
@@ -1188,7 +1454,9 @@ class TestOverlayObsolescenceAndBaselineDiffing(unittest.TestCase):
             with self.assertRaises(CheckerConfigError):
                 load_all_assertions(bad_adir)
 
-    def test_in_memory_overlay_captures_noop_obsolescence(self) -> None:
+    def test_in_memory_overlay_does_not_fallback_to_baked_catalogues(self) -> None:
+        """Without recorded source verdicts, --apply-overlay against baked catalogues must NOT
+        flag entries as obsolete (never fall back to judging baked data)."""
         with tempfile.TemporaryDirectory() as td:
             td_path = Path(td)
             cat_dir = td_path / "cats"
@@ -1212,23 +1480,42 @@ class TestOverlayObsolescenceAndBaselineDiffing(unittest.TestCase):
                         "value": 2,
                         "source": "GW Dec 2026",
                         "date": "2026-12-12",
-                        "note": "Already 2 DP",
+                        "note": "Already 2 DP in baked catalogue",
                     }
                 ],
             )
-            report = run_errata_check(
+            # Missing verdicts file -> no obsolescence finding even with apply_overlay=True
+            report_missing = run_errata_check(
                 catalogue_dir=cat_dir,
                 assertions_dir=None,
                 detachments_registry=None,
                 baseline_path=None,
                 apply_overlay=True,
                 overlay_path=ov_path,
+                source_verdicts_path=td_path / "missing-verdicts.json",
             )
-            self.assertEqual(report.overlay_mode, "in-memory")
-            self.assertEqual(len(report.overlay_obsolete), 1)
-            self.assertEqual(report.overlay_obsolete[0]["entry"], "Renegade Raiders")
+            self.assertEqual(report_missing.overlay_mode, "in-memory")
+            self.assertEqual(report_missing.overlay_obsolete, [])
+            self.assertFalse(
+                any(f.check == CHECK_OVERLAY_OBSOLESCENCE for f in report_missing.new_findings)
+            )
+
+            # With recorded noop source verdict -> flagged as obsolete
+            verdicts = evaluate_overlay_verdicts(catalogue_dir=cat_dir, overlay_path=ov_path)
+            verdicts_path = write_source_verdicts(verdicts, td_path / "source_verdicts.json")
+            report_noop = run_errata_check(
+                catalogue_dir=cat_dir,
+                assertions_dir=None,
+                detachments_registry=None,
+                baseline_path=None,
+                apply_overlay=True,
+                overlay_path=ov_path,
+                source_verdicts_path=verdicts_path,
+            )
+            self.assertEqual(len(report_noop.overlay_obsolete), 1)
+            self.assertEqual(report_noop.overlay_obsolete[0]["entry"], "Renegade Raiders")
             self.assertTrue(
-                any(f.check == CHECK_OVERLAY_OBSOLESCENCE for f in report.new_findings)
+                any(f.check == CHECK_OVERLAY_OBSOLESCENCE for f in report_noop.new_findings)
             )
 
 
@@ -1241,6 +1528,13 @@ class TestCommittedConfigsAndRealDataSmoke(unittest.TestCase):
         self.assertGreaterEqual(sum(len(v) for v in by_faction.values()), 600)
         baseline = load_baseline(DEFAULT_BASELINE_PATH)
         self.assertEqual(len(baseline), 140)
+        verdicts = load_source_verdicts(DEFAULT_SOURCE_VERDICTS_PATH)
+        overlay_entries = load_overlay(DEFAULT_OVERLAY_PATH)
+        self.assertEqual(verdicts.wahapedia_last_update, "2026-12-15 11:53:37")
+        self.assertEqual(len(verdicts.verdicts), len(overlay_entries))
+        self.assertEqual(verdicts.counts()["applied"], len(overlay_entries))
+        self.assertEqual(verdicts.counts()["noop"], 0)
+        self.assertEqual(verdicts.counts()["error"], 0)
 
     def test_real_repo_post_overlay_assertions_all_pass_and_report_renders(self) -> None:
         report = run_errata_check(
@@ -1250,9 +1544,15 @@ class TestCommittedConfigsAndRealDataSmoke(unittest.TestCase):
             baseline_path=DEFAULT_BASELINE_PATH,
             apply_overlay=True,
             overlay_path=DEFAULT_OVERLAY_PATH,
+            source_verdicts_path=DEFAULT_SOURCE_VERDICTS_PATH,
         )
         self.assertEqual(report.coverage[CHECK_ERRATA_ASSERTIONS]["assertions_failed"], 0)
         self.assertEqual(report.coverage[CHECK_LEADER_CONSISTENCY]["leader_units_checked"], 373)
+        self.assertEqual(report.coverage[CHECK_OVERLAY_OBSOLESCENCE]["mode"], "source-verdicts")
+        self.assertEqual(report.coverage[CHECK_OVERLAY_OBSOLESCENCE]["overlay_applied"], 19)
+        self.assertEqual(report.coverage[CHECK_OVERLAY_OBSOLESCENCE]["overlay_noops"], 0)
+        self.assertEqual(report.overlay_obsolete, [])
+        self.assertEqual(report.new_findings, [])
         self.assertEqual(len(report.known_findings), 140)
         self.assertEqual(len(report.resolved_findings), 0)
         retired_csm_dp = {"Huron's Marauders", "Renegade Raiders", "Creations of Bile"}

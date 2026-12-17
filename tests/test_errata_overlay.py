@@ -3,12 +3,15 @@
 from __future__ import annotations
 
 import copy
+import io
 import json
 import tempfile
 import unittest
+from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
 from typing import Any
 
+from tools.gw_reconcile.__main__ import main as cli_main
 from tools.gw_reconcile.config import (
     ABILITIES_DESCRIPTION_CHAR_ID,
     ABILITIES_PROFILE_TYPE_ID,
@@ -30,10 +33,18 @@ from tools.gw_reconcile.overlay import (
     apply_overlay_entry,
     load_gs_categories,
     load_overlay,
+    overlay_entry_key,
     validate_overlay_targets,
 )
 from tools.gw_reconcile.reconciler import run_reconcile
 from tools.gw_reconcile.reporter import render_markdown_report, report_to_dict
+from tools.gw_reconcile.verdicts import (
+    SOURCE_VERDICTS_SCHEMA_VERSION,
+    SourceVerdictsError,
+    evaluate_overlay_verdicts,
+    load_source_verdicts,
+    write_source_verdicts,
+)
 
 
 def _write_json(path: Path, payload: object) -> None:
@@ -1153,6 +1164,193 @@ class TestRepoOverlayBacklog(unittest.TestCase):
             actual_surcharges = tuple(sorted((cb, m["value"]) for cb, m in tier_modifiers(unit)))
             expected_surcharges = tuple((s.copies_before, s.increment) for s in ov.points.surcharges)
             self.assertEqual(actual_surcharges, expected_surcharges)
+
+
+class TestOverlaySourceVerdictsMode(unittest.TestCase):
+    """Tests for read-only overlay verdict evaluation, CLI, and state file schema."""
+
+    def setUp(self) -> None:
+        self._tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self._tmp.name)
+
+    def tearDown(self) -> None:
+        self._tmp.cleanup()
+
+    def test_verdicts_mode_is_read_only_records_applied_noop_error_and_cli_exits_zero(self) -> None:
+        cat_dir = self.root / "raw"
+        cat_dir.mkdir()
+        _write_json(
+            cat_dir / ".wahapedia-state.json",
+            {"wahapedia_last_update": "2026-12-15 11:53:37"},
+        )
+        king = _make_unit(
+            "The Silent King",
+            "u-tsk",
+            420,
+            profiles=[
+                _make_ability_profile("Relentless March (Aura)", "Old (excluding Monster units) text.", pid="p-1"),
+                _make_ability_profile("Other Aura", "Rewritten text without guard.", pid="p-2"),
+            ],
+            category_links=[{"name": "Frame", "id": "cl-1", "primary": False, "targetId": "b927-8eeb-7cc3-8dec"}],
+        )
+        nec_path = cat_dir / "Necrons.json"
+        _write_json(nec_path, _make_catalogue("Necrons", "cid-nec", units=[king]))
+        raw_bytes_before = nec_path.read_bytes()
+
+        ov_path = self.root / "overlay.json"
+        _write_json(
+            ov_path,
+            [
+                {
+                    "kind": KIND_ABILITY_TEXT_REPLACE,
+                    "catalogue": "Necrons.json",
+                    "entry": "The Silent King",
+                    "ability": "Relentless March (Aura)",
+                    "guard": "(excluding Monster units)",
+                    "value": "Old text.",
+                    "source": "Necrons v1.4",
+                    "date": "2026-12-09",
+                    "note": "Applies cleanly",
+                },
+                {
+                    "kind": KIND_CATEGORY_ADD,
+                    "catalogue": "Necrons.json",
+                    "entry": "The Silent King",
+                    "category": "Frame",
+                    "source": "Test",
+                    "date": "2026-12-14",
+                    "note": "Already present -> noop",
+                },
+                {
+                    "kind": KIND_ABILITY_TEXT_REPLACE,
+                    "catalogue": "Necrons.json",
+                    "entry": "The Silent King",
+                    "ability": "Other Aura",
+                    "guard": "missing guard",
+                    "value": "Replacement",
+                    "source": "Test",
+                    "date": "2026-12-14",
+                    "note": "Guard mismatch -> error",
+                },
+                {
+                    "kind": KIND_POINTS_SET,
+                    "catalogue": "Missing Catalogue.json",
+                    "entry": "Ghost Unit",
+                    "points": {"base": 100},
+                    "source": "Test",
+                    "date": "2026-12-14",
+                    "note": "Missing catalogue -> error without aborting",
+                },
+            ],
+        )
+
+        out_path = self.root / "source_verdicts.json"
+        stdout_buf = io.StringIO()
+        stderr_buf = io.StringIO()
+        with redirect_stdout(stdout_buf), redirect_stderr(stderr_buf):
+            rc = cli_main(
+                [
+                    "verdicts",
+                    "--catalogue-dir",
+                    str(cat_dir),
+                    "--overlay",
+                    str(ov_path),
+                    "--output",
+                    str(out_path),
+                ]
+            )
+
+        # Even with per-entry errors, CLI MUST exit 0 so sync does not abort.
+        self.assertEqual(rc, 0, stderr_buf.getvalue())
+        self.assertEqual(nec_path.read_bytes(), raw_bytes_before, "Verdict mode must never mutate catalogues")
+        self.assertTrue(out_path.exists())
+
+        loaded = load_source_verdicts(out_path)
+        self.assertEqual(loaded.schema_version, SOURCE_VERDICTS_SCHEMA_VERSION)
+        self.assertEqual(loaded.wahapedia_last_update, "2026-12-15 11:53:37")
+        self.assertEqual(loaded.counts(), {"total": 4, "applied": 1, "noop": 1, "error": 2})
+
+        k_applied = overlay_entry_key("Necrons.json", KIND_ABILITY_TEXT_REPLACE, "The Silent King", "ability (Relentless March (Aura))")
+        k_noop = overlay_entry_key("Necrons.json", KIND_CATEGORY_ADD, "The Silent King", "category (Frame)")
+        k_guard_err = overlay_entry_key("Necrons.json", KIND_ABILITY_TEXT_REPLACE, "The Silent King", "ability (Other Aura)")
+        k_cat_err = overlay_entry_key("Missing Catalogue.json", KIND_POINTS_SET, "Ghost Unit", "points")
+
+        self.assertEqual(loaded.verdicts[k_applied].status, "applied")
+        self.assertEqual(loaded.verdicts[k_noop].status, "noop")
+        self.assertEqual(loaded.verdicts[k_guard_err].status, "error")
+        self.assertEqual(loaded.verdicts[k_cat_err].status, "error")
+
+    def test_verdicts_cli_stdout_and_malformed_schema_rejection(self) -> None:
+        cat_dir = self.root / "cats"
+        cat_dir.mkdir()
+        _write_json(cat_dir / "Necrons.json", _make_catalogue("Necrons", "cid-nec", units=[_make_unit("Warriors", "u-w", 90)]))
+        ov_path = self.root / "overlay.json"
+        _write_json(
+            ov_path,
+            [
+                {
+                    "kind": KIND_POINTS_SET,
+                    "catalogue": "Necrons.json",
+                    "entry": "Warriors",
+                    "points": {"base": 100},
+                    "source": "MFM",
+                    "date": "2026-12-15",
+                    "note": "90 -> 100",
+                }
+            ],
+        )
+
+        # CLI without --output emits JSON to stdout and honors --wahapedia-last-update
+        out_buf = io.StringIO()
+        with redirect_stdout(out_buf):
+            rc = cli_main(
+                [
+                    "verdicts",
+                    "--catalogue-dir",
+                    str(cat_dir),
+                    "--overlay",
+                    str(ov_path),
+                    "--wahapedia-last-update",
+                    "2026-12-16 00:00:00",
+                ]
+            )
+        self.assertEqual(rc, 0)
+        parsed = json.loads(out_buf.getvalue())
+        self.assertEqual(parsed["schemaVersion"], 1)
+        self.assertEqual(parsed["wahapedia_last_update"], "2026-12-16 00:00:00")
+        self.assertEqual(parsed["summary"], {"total": 1, "applied": 1, "noop": 0, "error": 0})
+
+        # Malformed overlay JSON returns non-zero
+        bad_ov = self.root / "bad-overlay.json"
+        bad_ov.write_text("{not valid json", encoding="utf-8")
+        err_buf = io.StringIO()
+        with redirect_stderr(err_buf):
+            rc_bad = cli_main(["verdicts", "--catalogue-dir", str(cat_dir), "--overlay", str(bad_ov)])
+        self.assertEqual(rc_bad, 1)
+
+        # load_source_verdicts rejects wrong schemaVersion and invalid status
+        bad_v1 = self.root / "bad-schema.json"
+        _write_json(bad_v1, {"schemaVersion": 99, "wahapedia_last_update": "", "verdicts": {}})
+        with self.assertRaises(SourceVerdictsError):
+            load_source_verdicts(bad_v1)
+
+        bad_v2 = self.root / "bad-status.json"
+        _write_json(
+            bad_v2,
+            {
+                "schemaVersion": 1,
+                "wahapedia_last_update": "",
+                "verdicts": {"k": {"status": "unknown"}},
+            },
+        )
+        with self.assertRaises(SourceVerdictsError):
+            load_source_verdicts(bad_v2)
+
+        # Round-trip determinism
+        rep = evaluate_overlay_verdicts(catalogue_dir=cat_dir, overlay_path=ov_path, wahapedia_last_update="2026-12-16 00:00:00")
+        p1 = write_source_verdicts(rep, self.root / "v1.json")
+        p2 = write_source_verdicts(rep, self.root / "v2.json")
+        self.assertEqual(p1.read_bytes(), p2.read_bytes())
 
 
 if __name__ == "__main__":

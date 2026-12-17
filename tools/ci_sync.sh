@@ -31,6 +31,17 @@ echo "==> Verifying tests and schema validation after sync..."
 python3 -m unittest discover -s tests -v
 python3 -m tools.wahapedia_sync validate
 
+echo "==> Recording overlay source verdicts against raw catalogues (if rebuilt)..."
+SYNC_STATUS="$(python3 -c 'import json, sys; print(json.load(open(sys.argv[1])).get("status", ""))' "$REPORT_DIR/sync-summary.json" 2>/dev/null || echo "")"
+if [ "$SYNC_STATUS" = "synced" ]; then
+  python3 -m tools.gw_reconcile verdicts \
+    --catalogue-dir . \
+    --state-file .wahapedia-state.json \
+    --output tools/gw_reconcile/source_verdicts.json
+else
+  echo "==> Wahapedia catalogues were not rebuilt (status=${SYNC_STATUS:-unknown}); preserving existing source verdicts."
+fi
+
 echo "==> Running GW points and overlay reconciliation..."
 python3 -m tools.gw_reconcile run --report-dir "$REPORT_DIR"
 
@@ -45,14 +56,14 @@ python3 -m tools.gw_rules watch \
   echo "WARNING: gw_rules watch exited non-zero; continuing (report-only in v1)."
 
 echo "==> Running Phase 2 errata drift checker (report-only)..."
-ERRATA_ARGS=(run --report-dir "$REPORT_DIR" --reconcile-report "$REPORT_DIR/gw-reconcile-report.json")
+ERRATA_ARGS=(run --report-dir "$REPORT_DIR" --source-verdicts tools/gw_reconcile/source_verdicts.json --reconcile-report "$REPORT_DIR/gw-reconcile-report.json")
 if [ -f "$REPORT_DIR/gw-rules-diff.json" ]; then
   ERRATA_ARGS+=(--gw-rules-diff "$REPORT_DIR/gw-rules-diff.json")
 fi
 python3 -m tools.errata_check "${ERRATA_ARGS[@]}" || \
   echo "WARNING: errata_check exited non-zero; continuing (report-only in v1)."
 
-SYNC_PATHS=(':(glob)*.json' .wahapedia-state.json tools/gw_rules/snapshots tools/gw_rules/documents.json)
+SYNC_PATHS=(':(glob)*.json' .wahapedia-state.json tools/gw_reconcile/source_verdicts.json tools/gw_rules/snapshots tools/gw_rules/documents.json)
 
 if git diff --quiet -- "${SYNC_PATHS[@]}" && [ -z "$(git status --porcelain -- "${SYNC_PATHS[@]}")" ]; then
   echo "==> No catalogue, manifest, or GW rules snapshot changes detected. Nothing to commit."

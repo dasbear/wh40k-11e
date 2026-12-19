@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 16,
     "library": false,
-    "revision": 13,
+    "revision": 14,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -3675,8 +3675,8 @@
             ]
           },
           {
-            "name": "Servo-arms",
-            "id": "c6dc-a4d8-f157-1717",
+            "name": "Servo-arm",
+            "id": "ba0b-c56b-8f0d-db2e",
             "hidden": false,
             "typeId": "8a40-4aaa-c780-9046",
             "typeName": "Melee Weapons",
@@ -3736,15 +3736,6 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6351-d152-9118-2d1f",
-                    "childName": "Purifier Squad",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
                     "childId": "7ffb-41ed-7b9e-54e3",
                     "childName": "Purgation Squad",
                     "field": "selections",
@@ -3756,6 +3747,15 @@
                   {
                     "childId": "434b-9ac7-9f90-a09d",
                     "childName": "Strike Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6351-d152-9118-2d1f",
+                    "childName": "Purifier Squad",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -17101,7 +17101,7 @@
               },
               {
                 "name": "BS",
-                "$text": "2+",
+                "$text": "3+",
                 "typeId": "94d-8a98-cf90-183e"
               },
               {
@@ -18451,7 +18451,7 @@
                           },
                           {
                             "name": "S",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "ab33-d393-96ce-ccba"
                           },
                           {
@@ -18590,7 +18590,7 @@
                           },
                           {
                             "name": "S",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "ab33-d393-96ce-ccba"
                           },
                           {
@@ -18729,7 +18729,7 @@
                           },
                           {
                             "name": "S",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "ab33-d393-96ce-ccba"
                           },
                           {

@@ -27,10 +27,6 @@ if [ "$FORCE_SYNC" = "true" ]; then
 fi
 python3 -m tools.wahapedia_sync "${SYNC_ARGS[@]}"
 
-echo "==> Verifying tests and schema validation after sync..."
-python3 -m unittest discover -s tests -v
-python3 -m tools.wahapedia_sync validate
-
 echo "==> Recording overlay source verdicts against raw catalogues (if rebuilt)..."
 SYNC_STATUS="$(python3 -c 'import json, sys; print(json.load(open(sys.argv[1])).get("status", ""))' "$REPORT_DIR/sync-summary.json" 2>/dev/null || echo "")"
 if [ "$SYNC_STATUS" = "synced" ]; then
@@ -41,6 +37,10 @@ if [ "$SYNC_STATUS" = "synced" ]; then
 else
   echo "==> Wahapedia catalogues were not rebuilt (status=${SYNC_STATUS:-unknown}); preserving existing source verdicts."
 fi
+
+echo "==> Verifying tests and schema validation after sync..."
+python3 -m unittest discover -s tests -v
+python3 -m tools.wahapedia_sync validate
 
 echo "==> Running GW points and overlay reconciliation..."
 python3 -m tools.gw_reconcile run --report-dir "$REPORT_DIR"

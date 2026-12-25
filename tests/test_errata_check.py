@@ -57,6 +57,7 @@ from tools.gw_reconcile.verdicts import (
     load_source_verdicts,
     write_source_verdicts,
 )
+from tools.wahapedia_sync.config import STATE_FILENAME
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
@@ -1530,7 +1531,11 @@ class TestCommittedConfigsAndRealDataSmoke(unittest.TestCase):
         self.assertEqual(len(baseline), 140)
         verdicts = load_source_verdicts(DEFAULT_SOURCE_VERDICTS_PATH)
         overlay_entries = load_overlay(DEFAULT_OVERLAY_PATH)
-        self.assertEqual(verdicts.wahapedia_last_update, "2026-12-15 11:53:37")
+        state = json.loads((REPO_ROOT / STATE_FILENAME).read_text(encoding="utf-8"))
+        expected_last_update = state["wahapedia_last_update"]
+        self.assertIsInstance(expected_last_update, str)
+        self.assertTrue(expected_last_update.strip())
+        self.assertEqual(verdicts.wahapedia_last_update, expected_last_update)
         self.assertEqual(len(verdicts.verdicts), len(overlay_entries))
         self.assertEqual(verdicts.counts()["applied"], len(overlay_entries))
         self.assertEqual(verdicts.counts()["noop"], 0)

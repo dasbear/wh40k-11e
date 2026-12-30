@@ -1,0 +1,135 @@
+name: Wahapedia Sync
+
+# Translation of the GitLab CI sync_wahapedia job (schedule / manual web),
+# including its gw_rules_watch and errata_check report-publishing jobs
+# (both tools already run inside tools/ci_sync.sh in report-only mode;
+# their reports are surfaced in the run summary and as an artifact here,
+# as the GitLab jobs did with artifacts + log output).
+#
+# Schedule: GitLab ran cron '0 6 * * *' in America/Boise. GitHub cron is
+# UTC-only, so both UTC hours that can be 06:00 in Boise are scheduled —
+# 12:00 UTC (06:00 MDT, UTC-6) and 13:00 UTC (06:00 MST, UTC-7) — and a
+# gate job lets the sync proceed only when it is actually 06:00 in
+# America/Boise. Manual workflow_dispatch runs always proceed.
+#
+# Push-back: GitLab used project access token id 25 via GITLAB_SYNC_TOKEN.
+# Here the workflow GITHUB_TOKEN (contents: write) is mapped onto the
+# environment ci_sync.sh already understands — the script builds an
+# oauth2 HTTPS remote from GITLAB_SYNC_TOKEN + CI_SERVER_HOST +
+# CI_PROJECT_PATH, which works unchanged against github.com.
+# SYNC_MODE is fixed to 'commit' (the GitLab schedule's mode): the 'mr'
+# mode relied on GitLab push options (merge_request.create) that have no
+# GitHub equivalent in a raw git push.
+#
+# The trailing pages job lives in this workflow because pushes made with
+# GITHUB_TOKEN do not trigger other workflows — the push-triggered
+# pages.yml would never see sync commits.
+
+on:
+  schedule:
+    - cron: "0 12 * * *"
+    - cron: "0 13 * * *"
+  workflow_dispatch:
+    inputs:
+      force_sync:
+        type: boolean
+        default: false
+        description: "Force a full rebuild even when Wahapedia Last_update.csv is unchanged"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: wahapedia-sync
+  cancel-in-progress: false
+
+jobs:
+  gate:
+    name: Boise-hour gate
+    runs-on: ubuntu-latest
+    outputs:
+      proceed: ${{ steps.gate.outputs.proceed }}
+    steps:
+      - id: gate
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "Manual dispatch — proceeding."
+            echo "proceed=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          hour="$(TZ=America/Boise date +%H)"
+          echo "Boise hour: $hour"
+          if [ "$hour" = "06" ]; then
+            echo "proceed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Not 06:00 in America/Boise — skipping this UTC slot."
+            echo "proceed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  sync:
+    name: Sync Wahapedia catalogues
+    needs: gate
+    if: needs.gate.outputs.proceed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run ci_sync.sh (tests, sync, verdicts, validate, reconcile, reports)
+        env:
+          FORCE_SYNC: ${{ inputs.force_sync || false }}
+          SYNC_MODE: commit
+          GITLAB_SYNC_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLAB_SYNC_NAME: Wahapedia Sync Bot
+          GITLAB_SYNC_EMAIL: wahapedia-sync-bot@users.noreply.github.com
+          CI_SERVER_HOST: github.com
+          CI_PROJECT_PATH: dasbear/wh40k-11e
+          CI_COMMIT_REF_NAME: main
+        run: bash tools/ci_sync.sh
+      - name: Publish reports to run summary (gw_rules_watch / errata_check equivalent)
+        if: always()
+        run: |
+          for f in reports/gw-rules-diff.md reports/gw-proposals.md reports/drift-report.md; do
+            if [ -f "$f" ]; then
+              echo "===== $f =====" >> "$GITHUB_STEP_SUMMARY"
+              cat "$f" >> "$GITHUB_STEP_SUMMARY"
+            fi
+          done
+      - name: Upload sync reports (GitLab kept these 30 days)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sync-reports
+          path: reports/
+          retention-days: 30
+          if-no-files-found: ignore
+
+  pages:
+    name: Publish Pages feed
+    needs: sync
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build Pages bundle (same command as the GitLab pages job)
+        run: |
+          python3 -m tools.wahapedia_sync manifest --pages-dir public
+          ls -lh public/index.json public/index.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - id: deployment
+        uses: actions/deploy-pages@v4

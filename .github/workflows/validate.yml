@@ -1,0 +1,43 @@
+name: Validate
+
+# Translation of the GitLab CI test_and_validate job, mirroring
+# scripts/verify.sh stage order: FUNCTIONAL first, UNIT second.
+# GitLab ran this on merge_request / push / web pipelines; GitHub push +
+# pull_request events are the equivalent gate. (Sync pushes made with
+# GITHUB_TOKEN do not trigger this workflow — tools/ci_sync.sh runs the
+# same validate + manifest --check + tests internally, before and after
+# syncing, exactly as it did under GitLab.)
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  functional:
+    name: FUNCTIONAL — validate + manifest --check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: FUNCTIONAL — wahapedia_sync validate over all committed catalogues
+        run: python3 -m tools.wahapedia_sync validate
+      - name: FUNCTIONAL — wahapedia_sync manifest --check
+        run: python3 -m tools.wahapedia_sync manifest --check
+
+  unit:
+    name: UNIT — unittest discover
+    needs: functional
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: UNIT — unittest discover
+        run: python3 -m unittest discover -s tests -v

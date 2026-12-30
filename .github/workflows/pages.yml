@@ -1,0 +1,43 @@
+name: Pages
+
+# Translation of the GitLab CI pages job: on push to the default branch
+# (or manual dispatch), build the static feed bundle with
+# 'wahapedia_sync manifest --pages-dir public' and publish it.
+# Sync commits are pushed with GITHUB_TOKEN and therefore do NOT trigger
+# this workflow; sync.yml carries its own trailing pages job for those.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  pages:
+    name: Build and deploy Pages feed
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build Pages bundle (same command as the GitLab pages job)
+        run: |
+          python3 -m tools.wahapedia_sync manifest --pages-dir public
+          ls -lh public/index.json public/index.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - id: deployment
+        uses: actions/deploy-pages@v4

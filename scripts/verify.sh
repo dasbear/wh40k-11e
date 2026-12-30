@@ -25,7 +25,8 @@
 #     clone against a stubbed Wahapedia snapshot and assert the
 #     post-sync validate/manifest/test sequence passes.
 #
-# Mirrors .gitlab-ci.yml, test_and_validate job (the MR/push gate) —
+# Mirrors .github/workflows/validate.yml (translated from the old
+# .gitlab-ci.yml test_and_validate job; the PR/push gate) —
 # all CI steps still run, reordered functional-first:
 #   python3 -m tools.wahapedia_sync validate          (FUNCTIONAL)
 #   python3 -m tools.wahapedia_sync manifest --check  (FUNCTIONAL)
